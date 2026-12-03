@@ -369,26 +369,27 @@ fin:"Kai est libre. Il t'a laissé sa marque : le serpent noir. Mais à Ewing, l
 phrase:"Les falaises gardent les corps. Elles n'ont jamais su garder les hommes qui refusent de mourir.",
 intro:"Huit mois ont passé. Kai a disparu de nouveau, et Ewing compte ses morts. Sept indices mènent à lui. Chacun se paie en roses.",
 verrous:[
-{cout:60,t:"Premier indice",x:"Sur le pas de ta porte, une rose noire. Pas de mot. Il n'en a jamais eu besoin."},
-{cout:100,t:"Deuxième indice",x:"Un témoin parle d'un homme au bras tatoué, vu près des docks à l'heure où même les chats se cachent. Il payait en liquide et ne souriait pas."},
-{cout:150,t:"Troisième indice",x:"Le serpent noir est peint sur un mur du vieux quartier, encore frais. Ce n'est pas une signature. C'est un avertissement, pour les autres."},
-{cout:200,t:"Quatrième indice",x:"Ton téléphone vibre, numéro masqué. Une seule phrase : « Arrête de me chercher. » Tu souris : s'il écrit, c'est qu'il regarde."},
-{cout:280,t:"Cinquième indice",x:"Les morts d'Ewing ont tous un point commun, et ce n'est pas lui. Quelqu'un d'autre utilise son ombre. Il te faut le prouver avant l'Organisation."},
-{cout:360,t:"Sixième indice",x:"Dans une église désaffectée, une bougie allumée et ton prénom gravé dans le bois du banc. Il était là. Il y a une heure à peine."},
-{cout:460,t:"Septième indice",x:"Il t'attend sur le toit, sous la pluie, comme s'il savait que tu viendrais exactement maintenant. « Tu es la seule personne au monde capable de me retrouver. C'est ça qui me fait peur. »"}
+{cout:60,t:"Premier indice",tz:"Quelqu'un a laissé quelque chose devant ta porte. Quelqu'un qui connaît ton adresse.",x:"Sur le pas de ta porte, une rose noire. Pas de mot. Il n'en a jamais eu besoin."},
+{cout:100,t:"Deuxième indice",tz:"Un témoin a vu un homme au bras tatoué. Il refuse d'en dire plus… pour l'instant.",x:"Un témoin parle d'un homme au bras tatoué, vu près des docks à l'heure où même les chats se cachent. Il payait en liquide et ne souriait pas."},
+{cout:150,t:"Troisième indice",tz:"Sur un mur du vieux quartier, la peinture est encore fraîche.",x:"Le serpent noir est peint sur un mur du vieux quartier, encore frais. Ce n'est pas une signature. C'est un avertissement, pour les autres."},
+{cout:200,t:"Quatrième indice",tz:"Ton téléphone va vibrer. Numéro masqué.",x:"Ton téléphone vibre, numéro masqué. Une seule phrase : « Arrête de me chercher. » Tu souris : s'il écrit, c'est qu'il regarde."},
+{cout:280,t:"Cinquième indice",tz:"Et si ce n'était pas lui qui tuait à Ewing ?",x:"Les morts d'Ewing ont tous un point commun, et ce n'est pas lui. Quelqu'un d'autre utilise son ombre. Il te faut le prouver avant l'Organisation."},
+{cout:360,t:"Sixième indice",tz:"Une bougie brûle dans une église où personne n'entre plus. Ton prénom y est gravé.",x:"Dans une église désaffectée, une bougie allumée et ton prénom gravé dans le bois du banc. Il était là. Il y a une heure à peine."},
+{cout:460,t:"Septième indice",tz:"Il t'attend. Il sait que tu vas venir. Il a peur, et ce n'est pas de la Cure.",x:"Il t'attend sur le toit, sous la pluie, comme s'il savait que tu viendrais exactement maintenant. « Tu es la seule personne au monde capable de me retrouver. C'est ça qui me fait peur. »"}
 ],
-fin:"Les ombres d'Ewing reculent. Mais une autre famille t'a repérée, et elle ne laisse jamais partir ceux qu'elle adopte…"},
+fin:"Les ombres d'Ewing reculent. Kai reste à tes côtés, pour l'instant. Mais au bout de la rue, un moteur tourne depuis une heure. Une autre famille t'a repérée, et elle ne laisse jamais partir ceux qu'elle adopte…"},
 {id:"ds1",serie:"The Devil's Sons",titre:"Tome 1 · L'initiation",embleme:"ailes",
+phrase:"On n'entre pas chez eux par hasard. On y entre parce qu'ailleurs, plus personne ne vous attendait.",
 intro:"Un gang. Une famille. Pour porter leurs couleurs, il faut passer sept épreuves. Les roses sont la seule monnaie qu'ils respectent.",
 verrous:[
-{cout:80,t:"Première épreuve",x:"Le garage sent l'huile et le cuir. Six regards se tournent vers toi, aucun n'est accueillant. « Elle tiendra pas une semaine », lâche quelqu'un. Tu restes."},
-{cout:130,t:"Deuxième épreuve",x:"On te confie un secret, pour voir si tu sais te taire. Trois jours plus tard, il n'est sorti nulle part. Un hochement de tête : c'est tout, mais c'est beaucoup."},
-{cout:190,t:"Troisième épreuve",x:"Course de nuit, moteurs hurlants, la ville comme une traînée de lumière. Tu ne fermes pas les yeux une seule fois."},
-{cout:260,t:"Quatrième épreuve",x:"Un rival menace l'un des leurs. Tu trouves la faille dans son histoire avant tout le monde. Ta tête vaut mieux que bien des poings."},
-{cout:340,t:"Cinquième épreuve",x:"Le chef te regarde longtemps, un tatouage d'ailes noires sur la nuque. « Ici, on ne demande pas d'où tu viens. On demande si tu restes. »"},
-{cout:430,t:"Sixième épreuve",x:"Tu tombes, ils te relèvent. Tu comprends enfin : ce n'était pas un test de force, c'était un test de loyauté. Dans les deux sens."},
-{cout:540,t:"Septième épreuve",x:"Un blouson de cuir posé sur tes épaules, les ailes noires dans le dos. Personne ne fait de discours. Ce soir, tu fais partie de la famille. Pour toujours."}
+{cout:80,t:"Première épreuve",tz:"Six regards. Aucun sourire. Tiendras-tu une semaine ?",x:"Le garage sent l'huile et le cuir. Six regards se tournent vers toi, aucun n'est accueillant. « Elle tiendra pas une semaine », lâche quelqu'un. Tu restes."},
+{cout:130,t:"Deuxième épreuve",tz:"Ils vont te confier un secret. Juste pour voir.",x:"On te confie un secret, pour voir si tu sais te taire. Trois jours plus tard, il n'est sorti nulle part. Un hochement de tête : c'est tout, mais c'est beaucoup."},
+{cout:190,t:"Troisième épreuve",tz:"Ce soir, les moteurs hurlent. Garderas-tu les yeux ouverts ?",x:"Course de nuit, moteurs hurlants, la ville comme une traînée de lumière. Tu ne fermes pas les yeux une seule fois."},
+{cout:260,t:"Quatrième épreuve",tz:"Un rival menace l'un des leurs. Ils vont découvrir que ta tête vaut plus que leurs poings.",x:"Un rival menace l'un des leurs. Tu trouves la faille dans son histoire avant tout le monde. Ta tête vaut mieux que bien des poings."},
+{cout:340,t:"Cinquième épreuve",tz:"Le chef veut te parler. Seul à seul.",x:"Le chef te regarde longtemps, un tatouage d'ailes noires sur la nuque. « Ici, on ne demande pas d'où tu viens. On demande si tu restes. »"},
+{cout:430,t:"Sixième épreuve",tz:"Tu vas tomber. La vraie question : qui te relèvera ?",x:"Tu tombes, ils te relèvent. Tu comprends enfin : ce n'était pas un test de force, c'était un test de loyauté. Dans les deux sens."},
+{cout:540,t:"Septième épreuve",tz:"Quelque chose en cuir t'attend, plié avec soin. Il porte des ailes noires.",x:"Un blouson de cuir posé sur tes épaules, les ailes noires dans le dos. Personne ne fait de discours. Ce soir, tu fais partie de la famille. Pour toujours."}
 ],
-fin:"Tu portes leurs couleurs. La suite de la saga s'écrit bientôt…"}
+fin:"Tu portes leurs couleurs. Cette nuit-là, sur ton téléphone, un seul message d'un inconnu : « Ils ne t'ont pas tout dit sur eux. » La suite s'écrit bientôt…"}
 ];
 NOC.tomesAVenir = ["The Devil's Sons · Tome 2","The Devil's Sons · Tome 3","Captive · Tome 1"];
