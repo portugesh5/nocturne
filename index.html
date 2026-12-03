@@ -97,6 +97,11 @@ nav.bar button.on{color:var(--gold2)}
 .mem button .b{color:var(--gold);opacity:.6;font-family:var(--serif);font-size:22px}
 .mem button.up{background:#efe4d8;color:#000;transform:rotateY(0)}
 .mem button.found{opacity:.35}
+/* Puzzle */
+.pz{display:grid;gap:3px;margin:12px auto;max-width:360px;aspect-ratio:1;transition:gap .5s}
+.pz button{border:0;border-radius:4px;background-repeat:no-repeat;outline:2px solid transparent;transition:outline .2s}
+.pz button.sel{outline:3px solid var(--gold2);transform:scale(.94)}
+.pz button.ok{box-shadow:inset 0 0 0 2px rgba(226,200,145,.55)}
 /* Taquin */
 .taq{display:grid;gap:6px;margin:12px auto;max-width:360px}
 .taq button{aspect-ratio:1;border-radius:10px;border:1px solid #4a3a2a;background:linear-gradient(160deg,#3a1520,#1d1218);font-family:var(--serif);font-size:30px;color:var(--gold2)}
@@ -189,7 +194,7 @@ function gradeCard(id,ok){const c=S.cards[id];if(!c)return;if(ok){c.b=Math.min(c
 
 /* ===================== Navigation ===================== */
 const R={};let cur='home';
-function go(v,arg){cur=v;document.querySelectorAll('nav.bar button').forEach(b=>b.classList.toggle('on',b.dataset.go===({home:'home',carnet:'carnet',games:'games',kai:'kai'}[v]||((['sudoku','memory','taquin','cw'].includes(v))?'games':'learn'))));window.scrollTo(0,0);(R[v]||R.home)(arg);hdr()}
+function go(v,arg){cur=v;document.querySelectorAll('nav.bar button').forEach(b=>b.classList.toggle('on',b.dataset.go===({home:'home',carnet:'carnet',games:'games',kai:'kai'}[v]||((['sudoku','memory','puzzle','cw'].includes(v))?'games':'learn'))));window.scrollTo(0,0);(R[v]||R.home)(arg);hdr()}
 document.querySelectorAll('nav.bar button').forEach(b=>b.onclick=()=>go(b.dataset.go));
 function backBtn(to='learn',lbl='Retour'){return `<button class="back" onclick="go('${to}')">‹ ${lbl}</button>`}
 
@@ -354,7 +359,7 @@ R.games=function(){const w=S.games.wins;
    <button class="tile" onclick="go('sudoku')"><div class="ic">🔢</div><div><b>Sudoku</b><span>${w.sudoku} gagné${w.sudoku>1?'s':''}</span></div></button>
    <button class="tile" onclick="go('cw')"><div class="ic">✒️</div><div><b>Mots croisés</b><span>${w.cw} grille${w.cw>1?'s':''}</span></div></button>
    <button class="tile" onclick="go('memory')"><div class="ic">🥀</div><div><b>Memory</b><span>${w.memory} partie${w.memory>1?'s':''}</span></div></button>
-   <button class="tile" onclick="go('taquin')"><div class="ic">🧩</div><div><b>Taquin</b><span>Puzzle glissant</span></div></button>
+   <button class="tile" onclick="go('puzzle')"><div class="ic">🧩</div><div><b>Puzzle</b><span>${w.puzzle||0} terminé${(w.puzzle||0)>1?'s':''}</span></div></button>
   </div>`};
 function win(k,xp,msg){S.games.wins[k]=(S.games.wins[k]||0)+1;addXP(xp);save();toast(msg)}
 
@@ -387,13 +392,23 @@ R.memory=function(lv){const sym=['🥀','🗝️','🕯️','🖤','🍷','🌙'
     if(open.length===2){moves++;$('#mv').textContent=moves+' coups';const[a,c]=open;if(deck[+a.dataset.i]===deck[+c.dataset.i]){a.classList.add('found');c.classList.add('found');open=[];found++;if(found===pairs)setTimeout(()=>{win('memory',10,'Toutes les paires en '+moves+' coups 🥀')},300)}
       else{lock=true;setTimeout(()=>{[a,c].forEach(x=>{x.classList.remove('up');x.innerHTML='<span class="b">N</span>'});open=[];lock=false},800)}}})};
 
-/* ---- Taquin ---- */
-R.taquin=function(n){n=n||3;let t=[...Array(n*n).keys()].map(x=>(x+1)%(n*n));let e=n*n-1;
-  for(let k=0;k<n*n*40;k++){const nb=[e-1,e+1,e-n,e+n].filter(j=>j>=0&&j<n*n&&(Math.abs(j%n-e%n)+Math.abs(Math.floor(j/n)-Math.floor(e/n))===1));const j=nb[Math.floor(Math.random()*nb.length)];[t[e],t[j]]=[t[j],t[e]];e=j}
-  let moves=0;const rom=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV'];
-  function draw(){V().innerHTML=`${backBtn('games','Jeux')}<div class="row" style="align-items:center"><h2 style="font-size:28px">Taquin</h2><div class="muted small" style="text-align:right">${moves} coups</div></div><div class="muted small">Remets les chiffres romains dans l'ordre, case vide en bas à droite.</div><div class="tabs"><button class="${n===3?'on':''}" onclick="R.taquin(3)">3 × 3</button><button class="${n===4?'on':''}" onclick="R.taquin(4)">4 × 4</button></div><div class="taq" style="grid-template-columns:repeat(${n},1fr)">${t.map((v,i)=>`<button class="${v?'':'e'}" data-i="${i}" style="font-size:${n===4?22:30}px">${rom[v]||''}</button>`).join('')}</div>`;
-    V().querySelectorAll('.taq button').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;const ez=t.indexOf(0);if(Math.abs(i%n-ez%n)+Math.abs(Math.floor(i/n)-Math.floor(ez/n))!==1)return;[t[i],t[ez]]=[t[ez],t[i]];moves++;draw();
-      if(t.every((v,k)=>v===(k+1)%(n*n)))setTimeout(()=>win('taquin',n===4?20:10,'Puzzle résolu en '+moves+' coups 🧩'),200)})}
+/* ---- Puzzle (échange de pièces) ---- */
+const SCENES=[
+{n:"Le château sous la lune",svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><defs><radialGradient id="s" cx="50%" cy="30%" r="80%"><stop offset="0" stop-color="#5a1a2c"/><stop offset="1" stop-color="#0c0a0d"/></radialGradient></defs><rect width="300" height="300" fill="url(#s)"/><circle cx="215" cy="80" r="42" fill="#efe4d8"/><circle cx="232" cy="70" r="40" fill="#3d1220" opacity=".55"/><g fill="#c2a36b" opacity=".8"><circle cx="40" cy="40" r="1.6"/><circle cx="90" cy="70" r="1.2"/><circle cx="140" cy="30" r="1.5"/><circle cx="270" cy="150" r="1.2"/><circle cx="60" cy="120" r="1"/></g><path d="M0 300 V230 Q60 205 120 225 T300 215 V300Z" fill="#1d1318"/><g fill="#0b080a"><rect x="70" y="150" width="34" height="100"/><path d="M66 150 L87 112 L108 150Z"/><rect x="104" y="185" width="90" height="65"/><rect x="190" y="130" width="36" height="120"/><path d="M186 130 L208 88 L230 130Z"/><rect x="120" y="165" width="20" height="25"/><rect x="155" y="165" width="20" height="25"/></g><g fill="#e2c891"><rect x="82" y="175" width="8" height="12" rx="4"/><rect x="202" y="155" width="8" height="12" rx="4"/><rect x="146" y="215" width="10" height="35" rx="5"/></g><path d="M20 90 q8 -6 16 0 q8 -6 16 0" stroke="#0b080a" stroke-width="3" fill="none"/><path d="M250 190 q6 -5 12 0 q6 -5 12 0" stroke="#0b080a" stroke-width="2.5" fill="none"/></svg>`},
+{n:"La rose et la bougie",svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><rect width="300" height="300" fill="#140e12"/><circle cx="150" cy="130" r="120" fill="#3a1220" opacity=".6"/><rect x="190" y="150" width="34" height="110" rx="4" fill="#efe4d8"/><path d="M207 150 q-12 -22 0 -42 q12 20 0 42Z" fill="#e2c891"/><circle cx="207" cy="135" r="40" fill="#e2c891" opacity=".12"/><path d="M110 270 C112 220,118 190,120 150" stroke="#3d5a3a" stroke-width="5" fill="none"/><path d="M116 215 q-30 -10 -38 -30 q30 0 38 30Z" fill="#3d5a3a"/><g fill="#7a1628"><circle cx="120" cy="120" r="34"/></g><g fill="none" stroke="#a3243a" stroke-width="5"><path d="M120 92 q22 6 18 28 q-6 18 -24 14 q-14 -6 -8 -20 q6 -10 16 -4"/><path d="M92 112 q4 -20 26 -22"/><path d="M98 140 q20 16 42 -4"/></g><rect x="0" y="262" width="300" height="38" fill="#0b080a"/><text x="60" y="292" font-size="26">🗝️</text></svg>`},
+{n:"Le serpent noir",svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><rect width="300" height="300" fill="#1a1016"/><circle cx="150" cy="150" r="135" fill="none" stroke="#c2a36b" stroke-width="3"/><circle cx="150" cy="150" r="125" fill="#2a1219"/><g transform="translate(50 20) scale(1)"><g fill="none" stroke-linecap="round"><path d="M104 46 C165 52,168 100,100 108 C34 116,36 166,100 172 C152 178,154 222,112 238" stroke="#c2a36b" stroke-width="19"/><path d="M104 46 C165 52,168 100,100 108 C34 116,36 166,100 172 C152 178,154 222,112 238" stroke="#0b090b" stroke-width="14"/></g><ellipse cx="94" cy="40" rx="20" ry="13" transform="rotate(-18 94 40)" fill="#0b090b" stroke="#c2a36b" stroke-width="2.5"/><circle cx="86" cy="36" r="2.6" fill="#a3243a"/></g><circle cx="150" cy="140" r="16" fill="#a3243a"/></svg>`}
+];
+R.puzzle=function(n){n=n||3;const sc=S.games.scene=((S.games.scene||0))%SCENES.length;const scene=SCENES[sc];const url='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(scene.svg);
+  let t=shuffle([...Array(n*n).keys()]);while(t.every((v,i)=>v===i))t=shuffle(t);let sel=-1,moves=0;
+  function draw(){const done=t.every((v,i)=>v===i);
+    V().innerHTML=`${backBtn('games','Jeux')}<div class="row" style="align-items:center"><h2 style="font-size:28px">Puzzle</h2><div class="muted small" style="text-align:right">${moves} coups</div></div><div class="muted small">« ${esc(scene.n)} ». Touche deux pièces pour les échanger. Les pièces bien placées s'illuminent.</div>
+    <div class="tabs"><button class="${n===3?'on':''}" onclick="R.puzzle(3)">9 pièces</button><button class="${n===4?'on':''}" onclick="R.puzzle(4)">16 pièces</button></div>
+    <div class="pz" style="grid-template-columns:repeat(${n},1fr);${done?'gap:0':''}">${t.map((v,i)=>`<button data-i="${i}" class="${i===sel?'sel':''} ${v===i&&!done?'ok':''}" style="background-image:url('${url}');background-size:${n*100}% ${n*100}%;background-position:${(v%n)/(n-1)*100}% ${Math.floor(v/n)/(n-1)*100}%"></button>`).join('')}</div>
+    <div class="row"><button class="btn ghost" id="peek">Voir le modèle</button><button class="btn ghost" id="nxt">Autre image</button></div><div id="model"></div>`;
+    V().querySelectorAll('.pz button').forEach(b=>b.onclick=()=>{if(t.every((v,i)=>v===i))return;const i=+b.dataset.i;if(sel<0){sel=i;draw();return}if(sel===i){sel=-1;draw();return}[t[sel],t[i]]=[t[i],t[sel]];sel=-1;moves++;draw();
+      if(t.every((v,k)=>v===k))setTimeout(()=>win('puzzle',n===4?15:10,'Puzzle terminé en '+moves+' coups 🖼️'),300)});
+    $('#peek').onclick=()=>{const m=$('#model');m.innerHTML=m.innerHTML?'':`<img src="${url}" style="width:50%;display:block;margin:10px auto;border-radius:10px;border:1px solid var(--line)">`};
+    $('#nxt').onclick=()=>{S.games.scene=(sc+1)%SCENES.length;save();R.puzzle(n)}}
   draw()};
 
 /* ---- Mots croisés (générés) ---- */
