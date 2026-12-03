@@ -98,6 +98,16 @@ nav.bar button.on{color:var(--gold2)}
 .mem button.up{background:#efe4d8;color:#000;transform:rotateY(0)}
 .mem button.found{opacity:.35}
 .fall{animation:fall 4s ease-in infinite}@keyframes fall{0%{transform:translate(168px,58px) rotate(0)}100%{transform:translate(196px,222px) rotate(220deg);opacity:0}}
+.library{background:linear-gradient(#1d1418,#140e12);border:1px solid #4a3a2a;border-radius:12px;padding:14px 12px 6px;margin:14px 0}
+.shelf{display:flex;align-items:flex-end;gap:6px;height:150px;border-bottom:10px solid #3a2a20;box-shadow:0 6px 8px -4px rgba(0,0,0,.7);margin-bottom:14px;padding:0 4px}
+.book{flex:0 0 calc(20% - 5px);height:132px;border:1px solid #c2a36b55;border-radius:3px 3px 1px 1px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:8px 2px;color:var(--gold2);box-shadow:inset -3px 0 6px rgba(0,0,0,.5)}
+.book .bt{writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--serif);font-size:13px;letter-spacing:1px;max-height:70px;overflow:hidden}
+.book .bn{font-size:9px;color:var(--muted)}.book .be{font-size:15px;color:var(--gold)}
+.book.empty{border:1px dashed #4a3a2a55;background:transparent;box-shadow:none;height:118px;justify-content:center;color:#4a3a2a;font-family:var(--serif);font-size:18px}
+.book.slidein{animation:slin 1.2s cubic-bezier(.2,.8,.3,1)}@keyframes slin{from{transform:translateY(-140px) rotate(-12deg);opacity:0}to{transform:none;opacity:1}}
+.flybook{width:150px;height:210px;border:1px solid var(--gold);border-radius:4px 10px 10px 4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:14px;text-align:center;color:var(--gold2);box-shadow:-6px 0 0 #0006 inset,0 20px 50px rgba(0,0,0,.7);animation:fly 2.2s ease-in-out forwards}
+.flybook span{font-size:11px;letter-spacing:1px;text-transform:uppercase}.flybook b{font-family:var(--serif);font-size:20px}.flybook i{font-style:normal;font-size:26px;color:var(--gold)}
+@keyframes fly{0%{transform:scale(.6) translateY(40px);opacity:0}35%{transform:scale(1) translateY(0);opacity:1}75%{transform:scale(1)}100%{transform:scale(.25) translateY(260px) rotate(-8deg);opacity:0}}
 /* Puzzle */
 .pz{display:grid;gap:3px;margin:12px auto;max-width:360px;aspect-ratio:1;transition:gap .5s}
 .pz button{border:0;border-radius:4px;background-repeat:no-repeat;outline:2px solid transparent;transition:outline .2s}
@@ -459,8 +469,24 @@ R.kai=function(fx){const ti=tomeIdx();const T=NOC.tomes[ti];const o=S.kai.prog[T
   <div class="door ${free?'free':''}">${free?`<div class="reveal">${emb}</div>`:`<div class="ghost">${emb}</div><div class="bars">${'<i></i>'.repeat(7)}</div><div class="locks">${T.verrous.map((v,i)=>`<div class="lk ${i<o?'open':''} ${i===o?'next':''} ${fx&&i===o-1?'lockfx':''}">${i<o?'✕':'🔒'}</div>`).join('')}</div>`}</div>
   <div class="card" style="text-align:center">${free?`<h3>${T.embleme==='ailes'?'Tu es des leurs':ti===0?'Kai est libre':'Tu l\'as retrouvé'}</h3><div class="muted small">${esc(T.fin)}</div>${hasNext?`<button class="btn" onclick="S.kai.tome=${ti+1};save();R.kai()">Ouvrir le tome suivant</button>`:`<div class="muted small" style="margin-top:8px">À venir : ${NOC.tomesAVenir.map(esc).join(' · ')}</div>`}`:`<div class="muted small">${T.embleme==='ailes'?'Épreuve':'Verrou'} ${o+1} / 7</div><div class="rank">${nx.cout} 🥀</div><div class="muted small">Tu as ${dispo} rose${dispo>1?'s':''} à offrir</div><div class="prog"><i style="width:${Math.min(100,dispo/nx.cout*100)}%"></i></div><button class="btn" id="offer" ${dispo<nx.cout?'disabled':''}>${dispo<nx.cout?'Encore '+(nx.cout-dispo)+' roses à gagner':'Offrir '+nx.cout+' roses'}</button>`}</div>
   ${o?`<div class="card"><h3>Le récit</h3>${T.verrous.slice(0,o).map(v=>`<div class="chap"><b>${esc(v.t)}</b>${esc(v.x)}</div>`).reverse().join('')}</div>`:''}
+  <button class="btn gold" id="lib">📚 Ma bibliothèque · ${NOC.tomes.filter(t=>(S.kai.prog[t.id]||0)>=7).length} tome${NOC.tomes.filter(t=>(S.kai.prog[t.id]||0)>=7).length>1?'s':''}</button>
   <div class="muted small" style="text-align:center;margin:8px 0 16px">Offrir des roses ne fait pas baisser ton rang.</div>`;
-  const b=$('#offer');if(b)b.onclick=()=>{if(rosesDispo()<nx.cout)return;S.kai.spent=(S.kai.spent||0)+nx.cout;S.kai.prog[T.id]=o+1;save();hdr();toast(o+1>=7?(T.embleme==='ailes'?'Les ailes noires sont à toi 🖤':'Le dernier verrou cède 🥀'):(T.embleme==='ailes'?'Épreuve réussie…':'Un verrou cède…'));R.kai(true)}};
+  const b=$('#offer');if(b)b.onclick=()=>{if(rosesDispo()<nx.cout)return;S.kai.spent=(S.kai.spent||0)+nx.cout;S.kai.prog[T.id]=o+1;save();hdr();toast(o+1>=7?(T.embleme==='ailes'?'Les ailes noires sont à toi 🖤':'Le dernier verrou cède 🥀'):(T.embleme==='ailes'?'Épreuve réussie…':'Un verrou cède…'));R.kai(true);if(o+1>=7)setTimeout(()=>shelve(ti),2200)};
+  const lb=$('#lib');if(lb)lb.onclick=()=>R.biblio()};
+
+
+/* ===================== Bibliothèque ===================== */
+const SPINE={"Lakestone":["#6e1423","#3a0c14"],"The Devil's Sons":["#17141a","#050406"],"Captive":["#2a2a3a","#121220"]};
+function spine(t,i,anim){const c=SPINE[t.serie]||["#3a2a2a","#1a1010"];const done=(S.kai.prog[t.id]||0)>=7;
+  return done?`<button class="book ${anim?'slidein':''}" onclick="readTome(${i})" style="background:linear-gradient(90deg,${c[1]},${c[0]} 30%,${c[0]} 70%,${c[1]})"><span class="bt">${esc(t.serie)}</span><span class="bn">${esc(t.titre.split('·')[0].trim())}</span><span class="be">${t.embleme==='ailes'?'✦':'❦'}</span></button>`:`<div class="book empty"><span>${i+1}</span></div>`}
+function shelfHTML(anim){const T=NOC.tomes;const all=T.map((t,i)=>spine(t,i,anim===i)).concat(NOC.tomesAVenir.map(()=>'<div class="book empty"><span>?</span></div>'));let out='';for(let k=0;k<all.length;k+=5)out+=`<div class="shelf">${all.slice(k,k+5).join('')}</div>`;return out}
+R.biblio=function(anim){V().innerHTML=`<button class="back" onclick="go('kai')">‹ Retour</button><h2 style="font-size:30px">Ma bibliothèque</h2><div class="muted small">Chaque tome terminé rejoint l'étagère. Touche un livre pour le relire.</div><div class="library">${shelfHTML(anim)}</div>`;nav('kai')};
+function nav(k){document.querySelectorAll('nav.bar button').forEach(b=>b.classList.toggle('on',b.dataset.go===k))}
+function shelve(i){S.kai.shelved=S.kai.shelved||{};const t=NOC.tomes[i];if(S.kai.shelved[t.id])return;S.kai.shelved[t.id]=1;save();
+  const w=document.createElement('div');w.className='seal-wrap';w.style.background='#0c0a0d';w.innerHTML=`<div class="muted small" style="letter-spacing:2px;text-transform:uppercase;margin-bottom:10px">Tome terminé</div><div class="flybook" style="background:linear-gradient(90deg,${(SPINE[t.serie]||['#3a2a2a','#1a1010'])[1]},${(SPINE[t.serie]||['#3a2a2a'])[0]})"><span>${esc(t.serie)}</span><b>${esc(t.titre)}</b><i>${t.embleme==='ailes'?'✦':'❦'}</i></div><div class="library" style="width:100%;max-width:420px;margin-top:20px;transform:scale(.8)">${shelfHTML(-1)}</div><div class="letter" style="margin-top:18px;font-size:19px">Il rejoint ta bibliothèque.</div><button class="btn gold" id="seeLib" style="max-width:280px">Voir ma bibliothèque</button>`;
+  document.body.appendChild(w);$('#seeLib').onclick=()=>{w.remove();R.biblio(i)};}
+function readTome(i){const t=NOC.tomes[i];
+  V().innerHTML=`<button class="back" onclick="R.biblio()">‹ Bibliothèque</button><div class="card"><div class="chip">${esc(t.serie)}</div><h2>${esc(t.titre)}</h2><p class="muted">${esc(t.intro)}</p>${t.phrase?`<div class="letter" style="font-size:19px;margin:10px 0">${esc(t.phrase)}</div>`:''}<div class="fleuron">❦</div>${t.verrous.map(v=>`<div class="chap"><b>${esc(v.t)}</b>${esc(v.x)}</div>`).join('')}<div class="fleuron">❦</div><div class="letter" style="font-size:19px">${esc(t.fin)}</div></div>`;window.scrollTo(0,0);nav('kai')}
 
 /* ===================== Easter egg ===================== */
 $('#brand').onclick=()=>{S.eggs=(S.eggs||0)+1;save();if(S.eggs%7===0){const m=['Tu as trouvé la porte dérobée. L\'Organisation t\'observe… avec bienveillance. +7 🥀','Sept coups frappés à minuit : un Devil\'s Son t\'ouvre. +7 🥀','Captive de ce bouton ? On te comprend. +7 🥀'];toast(m[(S.eggs/7-1)%m.length]);addXP(7)}};
