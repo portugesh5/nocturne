@@ -108,6 +108,10 @@ nav.bar button.on{color:var(--gold2)}
 .flybook{width:150px;height:210px;border:1px solid var(--gold);border-radius:4px 10px 10px 4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:14px;text-align:center;color:var(--gold2);box-shadow:-6px 0 0 #0006 inset,0 20px 50px rgba(0,0,0,.7);animation:fly 2.2s ease-in-out forwards}
 .flybook span{font-size:11px;letter-spacing:1px;text-transform:uppercase}.flybook b{font-family:var(--serif);font-size:20px}.flybook i{font-style:normal;font-size:26px;color:var(--gold)}
 @keyframes fly{0%{transform:scale(.6) translateY(40px);opacity:0}35%{transform:scale(1) translateY(0);opacity:1}75%{transform:scale(1)}100%{transform:scale(.25) translateY(260px) rotate(-8deg);opacity:0}}
+.gain{position:fixed;top:calc(env(safe-area-inset-top) + 80px);right:18px;background:#241a20;border:1px solid #4a3a2a;border-radius:10px;padding:2px 8px;z-index:40;color:var(--gold2);font-weight:600;font-size:16px;pointer-events:none;animation:gain 1.4s ease-out forwards}
+@keyframes gain{0%{opacity:0;transform:translateY(10px)}20%{opacity:1}100%{opacity:0;transform:translateY(-28px)}}
+.lucky{position:fixed;z-index:25;font-size:34px;background:none;border:0;filter:drop-shadow(0 0 10px rgba(194,36,58,.7));animation:luck 9s ease-in-out forwards}
+@keyframes luck{0%{opacity:0;transform:translateY(-20px) rotate(-10deg)}10%{opacity:1}50%{transform:translateY(10px) rotate(10deg)}90%{opacity:1}100%{opacity:0;transform:translateY(-10px) rotate(-6deg)}}
 /* Puzzle */
 .pz{display:grid;gap:3px;margin:12px auto;max-width:360px;aspect-ratio:1;transition:gap .5s}
 .pz button{border:0;border-radius:4px;background-repeat:no-repeat;outline:2px solid transparent;transition:outline .2s}
@@ -190,10 +194,11 @@ function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','
 function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),2400)}
 function dayRec(){return S.days[today()]||(S.days[today()]={})}
 function rangOf(xp){let r=NOC.rangs[0],n=null;for(let i=0;i<NOC.rangs.length;i++){if(xp>=NOC.rangs[i][0]){r=NOC.rangs[i];n=NOC.rangs[i+1]||null}}return{r,n}}
-function addXP(n){const before=rangOf(S.xp).r[1];S.xp+=n;const after=rangOf(S.xp).r[1];save();hdr();if(after!==before)setTimeout(()=>toast('Nouveau rang : '+after+' 🥀'),500)}
+function addXP(n){const before=rangOf(S.xp).r[1];S.xp+=n;const after=rangOf(S.xp).r[1];save();hdr();if(n>0)floatGain(n);if(after!==before)setTimeout(()=>toast('Nouveau rang : '+after+' 🥀'),500)}
+function floatGain(n){const e=document.createElement('div');e.className='gain';e.textContent='+'+n+' 🥀';document.body.appendChild(e);setTimeout(()=>e.remove(),1400)}
 function mission(k){const d=dayRec();if(d[k])return;d[k]=true;
-  const t=today();if(S.streak.last!==t){S.streak.n=(S.streak.last===addDays(t,-1))?S.streak.n+1:1;S.streak.last=t;S.streak.best=Math.max(S.streak.best,S.streak.n)}
-  addXP(10);if(['nut','cul','lang','mem'].every(x=>d[x])&&!d.all){d.all=true;addXP(20);setTimeout(()=>toast('Lettre du jour accomplie. Une rose noire de plus 🥀'),900)}save()}
+  const t=today();if(S.streak.last!==t){S.streak.n=(S.streak.last===addDays(t,-1))?S.streak.n+1:1;S.streak.last=t;S.streak.best=Math.max(S.streak.best,S.streak.n);const sb=Math.min(50,5*S.streak.n);setTimeout(()=>{addXP(sb);toast('Bonus de série : '+S.streak.n+' nuit'+(S.streak.n>1?'s':'')+' 🕯️ +'+sb)},1500)}
+  addXP(15);if(['nut','cul','lang','mem'].every(x=>d[x])&&!d.all){d.all=true;addXP(40);setTimeout(()=>toast('Lettre du jour accomplie. Une rose noire de plus 🥀'),900)}save()}
 function hdr(){$('#xp').textContent=S.xp-((S.kai&&S.kai.spent)||0);$('#rangTop').textContent=rangOf(S.xp).r[1];const live=S.streak.last===today()||S.streak.last===addDays(today(),-1);$('#streakTop').textContent=(live&&S.streak.n?S.streak.n:0)+' nuit'+((live&&S.streak.n>1)?'s':'')+' 🕯️'}
 function norm(s){return s.normalize('NFD').replace(/[̀-ͯ]/g,'').toUpperCase().replace(/[^A-Z]/g,'')}
 
@@ -205,7 +210,7 @@ function gradeCard(id,ok){const c=S.cards[id];if(!c)return;if(ok){c.b=Math.min(c
 
 /* ===================== Navigation ===================== */
 const R={};let cur='home';
-function go(v,arg){cur=v;document.querySelectorAll('nav.bar button').forEach(b=>b.classList.toggle('on',b.dataset.go===({home:'home',carnet:'carnet',games:'games',kai:'kai'}[v]||((['sudoku','memory','puzzle','cw'].includes(v))?'games':'learn'))));window.scrollTo(0,0);(R[v]||R.home)(arg);hdr()}
+function go(v,arg){cur=v;document.querySelectorAll('nav.bar button').forEach(b=>b.classList.toggle('on',b.dataset.go===({home:'home',carnet:'carnet',games:'games',kai:'kai'}[v]||((['sudoku','memory','puzzle','cw'].includes(v))?'games':'learn'))));window.scrollTo(0,0);(R[v]||R.home)(arg);hdr();if(S.sealed===today())setTimeout(luckyRose,1500)}
 document.querySelectorAll('nav.bar button').forEach(b=>b.onclick=()=>go(b.dataset.go));
 function backBtn(to='learn',lbl='Retour'){return `<button class="back" onclick="go('${to}')">‹ ${lbl}</button>`}
 
@@ -213,7 +218,7 @@ function backBtn(to='learn',lbl='Retour'){return `<button class="back" onclick="
 const PRENOM='Fabienne';
 function letterText(){const r=rng(dayNum()*7+3);return NOC.lettres[Math.floor(r()*NOC.lettres.length)]}
 function showSeal(){const w=document.createElement('div');w.className='seal-wrap';w.innerHTML=`<div class="muted small" style="letter-spacing:2px;text-transform:uppercase;margin-bottom:22px">Une lettre pour toi</div><div class="envelope"><button class="seal" id="sealBtn">N</button></div><div class="muted small" style="margin-top:22px">Brise le sceau</div>`;document.body.appendChild(w);
-  $('#sealBtn').onclick=e=>{e.target.classList.add('broken');S.sealed=today();save();setTimeout(()=>{w.style.transition='opacity .4s';w.style.opacity=0;setTimeout(()=>w.remove(),400)},450)}}
+  $('#sealBtn').onclick=e=>{e.target.classList.add('broken');S.sealed=today();save();setTimeout(()=>{addXP(15);toast('Le sceau est brisé : +15 roses')},700);setTimeout(()=>{w.style.transition='opacity .4s';w.style.opacity=0;setTimeout(()=>w.remove(),400)},450)}}
 R.home=function(){
   const d=dayRec();const {r,n}=rangOf(S.xp);const pct=n?Math.round((S.xp-r[0])/(n[0]-r[0])*100):100;
   const due=dueCards().length;
@@ -223,9 +228,10 @@ R.home=function(){
   <div class="card"><div class="chip">${new Date().toLocaleDateString('fr-BE',{weekday:'long',day:'numeric',month:'long'})}</div>
    <div class="letter">${salut} ${PRENOM},<br>${esc(letterText())}</div>
    <div class="fleuron">❦</div></div>
-  <div class="card"><h3>Ta lettre du jour</h3><div class="muted small">Environ 15 minutes. Une rose de plus quand tout est fait.</div>
+  <div class="card"><h3>Ta lettre du jour</h3><div class="muted small">Environ 15 minutes. Chaque mission rapporte des roses, et +40 quand tout est fait.</div>
    ${items.map(([k,t,s,v])=>`<div class="check ${d[k]?'done':''}"><div class="dot">${d[k]?'✓':''}</div><div class="lbl"><b>${t}</b><div class="small muted">${s}</div></div><button onclick="go('${v}')">${d[k]?'Revoir':'Ouvrir'}</button></div>`).join('')}
   </div>
+  <div class="card"><h3>⚡ Envie de roses ?</h3><div class="muted small">Défis express de 1 minute : langues, nutrition, culture, cyber. +4 🥀 par bonne réponse.</div><button class="btn" onclick="go('defis')">Lancer un défi</button></div>
   ${due?`<div class="card"><h3>📜 ${due} carte${due>1?'s':''} à réviser</h3><div class="muted small">Ce que tu as appris revient juste avant que tu l'oublies.</div><button class="btn gold" onclick="go('carnet')">Ouvrir le Carnet</button></div>`:''}
   <div class="card"><div class="row" style="align-items:center"><div><div class="muted small">Ton rang</div><div class="rank">${r[1]}</div></div><div style="text-align:right"><div class="muted small">Série</div><div class="rank">${S.streak.last===today()||S.streak.last===addDays(today(),-1)?S.streak.n:0} 🕯️</div></div></div>
    <div class="prog"><i style="width:${pct}%"></i></div><div class="muted small">${n?(n[0]-S.xp)+' roses avant « '+n[1]+' »':'Rang ultime atteint. Respect.'} · record de série : ${S.streak.best}</div></div>`;
@@ -234,7 +240,7 @@ R.home=function(){
 
 /* ===================== Apprendre ===================== */
 R.learn=function(){const d=dayRec();
-  const T=[['nut','🌿','Corps & nutrition','Devenir experte de ton corps'],['mem','🗝️','Mémoire','Techniques et exercices'],['cul','📜','Culture générale','10 faits par jour'],['lang','🕯️','Langues','EN · NL · FR à l\'oral'],['cyber','🛡️','Cybersécurité','Découverte, de zéro'],['carnet','🥀','Carnet','Révisions espacées']];
+  const T=[['defis','⚡','Défis express','Gagner des roses vite'],['nut','🌿','Corps & nutrition','Devenir experte de ton corps'],['mem','🗝️','Mémoire','Techniques et exercices'],['cul','📜','Culture générale','10 faits par jour'],['lang','🕯️','Langues','EN · NL · FR à l\'oral'],['cyber','🛡️','Cybersécurité','Découverte, de zéro'],['carnet','🥀','Carnet','Révisions espacées']];
   V().innerHTML=`<h2 style="font-size:30px;margin:6px 0 2px">Apprendre</h2><div class="muted small">Choisis ton chapitre.</div>
   <div class="grid2">${T.map(([v,i,t,s])=>`<button class="tile ${d[v]?'done':''}" onclick="go('${v}')"><div class="ic">${i}</div><div><b>${t}</b><span>${d[v]?'✓ fait aujourd\'hui':s}</span></div></button>`).join('')}</div>`};
 
@@ -258,9 +264,9 @@ function nutLevel(){const ok=Object.keys(S.nut.ok).length;return{ok,tot:NOC.nutr
 R.nut=function(){nutToday();const f=NOC.fiches[dayNum()%NOC.fiches.length];const L=nutLevel();
   V().innerHTML=`${backBtn()}<h2 style="font-size:30px">Corps & nutrition</h2>
   <div class="muted small">Maîtrise : ${L.ok} / ${L.tot} notions</div><div class="prog"><i style="width:${L.ok/L.tot*100}%"></i></div>
-  <div class="card"><div class="chip">Fiche du jour</div><h3>${esc(f.t)}</h3><p>${esc(f.x)}</p><div class="expl">À essayer : ${esc(f.d)}</div></div>
+  <div class="card"><div class="chip">Fiche du jour</div><h3>${esc(f.t)}</h3><p>${esc(f.x)}</p><div class="expl">À essayer : ${esc(f.d)}</div>${readBtn('fiche')}</div>
   <div class="card" id="nq">${S.nut.done?`<h3>Questions du jour faites ✓</h3><div class="muted small">Tes erreurs sont parties dans le Carnet.</div><button class="btn ghost" id="more">5 questions de plus</button>`:`<h3>5 questions du jour</h3><div class="muted small">Du niveau bases jusqu'à experte, au fil de ta progression.</div><button class="btn" id="start">Commencer</button>`}</div>`;
-  const run=ids=>quiz($('#nq'),ids.map(i=>Object.assign({id:i},NOC.nutrition[i])),{onAnswer:(q,ok)=>{if(ok)S.nut.ok[q.id]=1;else addCard('n:'+q.id);save()},end:s=>{addXP(s*2);S.nut.done=true;save();mission('nut');$('#nq').innerHTML=`<h3>${s} / ${ids.length}</h3><div class="muted">${s===ids.length?'Sans faute. Le corps n\'a plus de secrets pour toi.':s>=3?'Belle série. Les erreurs reviendront dans le Carnet.':'Chaque erreur est une notion qui va se graver. Rendez-vous au Carnet.'}</div><button class="btn ghost" onclick="go('nut')">Retour</button>`}});
+  const run=ids=>quiz($('#nq'),ids.map(i=>Object.assign({id:i},NOC.nutrition[i])),{onAnswer:(q,ok)=>{if(ok)S.nut.ok[q.id]=1;else addCard('n:'+q.id);save()},end:s=>{addXP(s*5);S.nut.done=true;save();mission('nut');$('#nq').innerHTML=`<h3>${s} / ${ids.length}</h3><div class="muted">${s===ids.length?'Sans faute. Le corps n\'a plus de secrets pour toi.':s>=3?'Belle série. Les erreurs reviendront dans le Carnet.':'Chaque erreur est une notion qui va se graver. Rendez-vous au Carnet.'}</div><button class="btn ghost" onclick="go('nut')">Retour</button>`}});
   const st=$('#start');if(st)st.onclick=()=>run(S.nut.ids);
   const mo=$('#more');if(mo)mo.onclick=()=>{const not=NOC.nutrition.map((q,i)=>i).filter(i=>!S.nut.ok[i]);run(shuffle(not.length>=5?not:NOC.nutrition.map((q,i)=>i)).slice(0,5))}};
 
@@ -272,8 +278,8 @@ R.cul=function(){culToday();
   ${S.cul.prev.length&&!S.cul.prevDone?`<div class="card" id="cq"><div class="chip">Quiz d'hier</div><h3>Qu'as-tu retenu ?</h3><div class="muted small">${S.cul.prev.length} questions sur les faits d'hier.</div><button class="btn" id="cqs">Commencer</button></div>`:''}
   <div class="card">${S.cul.ids.map((i,k)=>{const f=NOC.culture[i];return`<div class="fact"><div class="chip">${esc(f.c)}</div><div><span class="n">${k+1}.</span>${esc(f.t)}</div></div>`}).join('')}
   <button class="btn ${S.cul.read?'ghost':''}" id="read">${S.cul.read?'Lu ✓':'J\'ai tout lu'}</button></div>`;
-  $('#read').onclick=()=>{if(!S.cul.read){S.cul.read=true;S.cul.ids.forEach(i=>{if(!S.cards['c:'+i])S.cards['c:'+i]={b:1,due:addDays(today(),3)}});save();mission('cul');toast('Les faits reviendront demain en quiz, puis dans ton Carnet');go('cul')}};
-  const b=$('#cqs');if(b)b.onclick=()=>quiz($('#cq'),S.cul.prev.map(culQ),{onAnswer:(q,ok)=>{if(!ok)addCard('c:'+q.id)},end:s=>{S.cul.prevDone=true;addXP(s);save();$('#cq').innerHTML=`<h3>${s} / ${S.cul.prev.length}</h3><div class="muted">${s>=8?'Mémoire d\'acier.':'Les faits manqués reviendront dans le Carnet.'}</div>`}})};
+  $('#read').onclick=()=>{if(!S.cul.read){S.cul.read=true;addXP(10);S.cul.ids.forEach(i=>{if(!S.cards['c:'+i])S.cards['c:'+i]={b:1,due:addDays(today(),3)}});save();mission('cul');toast('Les faits reviendront demain en quiz, puis dans ton Carnet');go('cul')}};
+  const b=$('#cqs');if(b)b.onclick=()=>quiz($('#cq'),S.cul.prev.map(culQ),{onAnswer:(q,ok)=>{if(!ok)addCard('c:'+q.id)},end:s=>{S.cul.prevDone=true;addXP(s*3);save();$('#cq').innerHTML=`<h3>${s} / ${S.cul.prev.length}</h3><div class="muted">${s>=8?'Mémoire d\'acier.':'Les faits manqués reviendront dans le Carnet.'}</div>`}})};
 
 /* ===================== Langues ===================== */
 const LANGS={en:{n:'Anglais',v:'en-GB'},nl:{n:'Néerlandais',v:'nl-BE'},fr:{n:'Français soigné',v:'fr-BE'}};
@@ -293,20 +299,20 @@ function langXX(t){const el=$('#lz');const P=NOC.phrases;let n=0;
     $('#show').onclick=()=>{$('#rv').innerHTML=`<div class="big say" style="margin-top:12px">${esc(p[t])}</div><div class="row" style="margin-top:12px"><button class="iconbtn" id="play">🔊 Écouter</button>${SR?'<button class="iconbtn" id="mic">🎙️ À toi</button>':''}</div><div id="fb" class="small muted" style="margin-top:6px"></div><div class="row"><button class="btn ghost" id="ko">À revoir</button><button class="btn" id="ok">Je l'avais</button></div>`;speak(p[t],LANGS[t].v);
       $('#play').onclick=()=>speak(p[t],LANGS[t].v);
       const m=$('#mic');if(m)m.onclick=()=>listen(LANGS[t].v,p[t],(sc,h)=>{$('#fb').innerHTML=`Entendu : « ${esc(h)} » · ${sc>=.8?'✓ parfait':sc>=.5?'presque, réessaie':'encore un essai'}`});
-      const nx=ok=>{if(!ok)addCard('l:'+t+':'+i);S.lang.pos[t]++;S.lang.done++;addXP(1);save();n++;draw()};$('#ok').onclick=()=>nx(true);$('#ko').onclick=()=>nx(false)}}
+      const nx=ok=>{if(!ok)addCard('l:'+t+':'+i);S.lang.pos[t]++;S.lang.done++;addXP(3);save();n++;draw()};$('#ok').onclick=()=>nx(true);$('#ko').onclick=()=>nx(false)}}
   draw()}
 function allPhrases(t){const ctx=[...new Set(NOC.phrases.map(p=>p.c))];$('#lz').innerHTML=ctx.map(c=>`<div class="card"><h3>${esc(c)}</h3>${NOC.phrases.map((p,i)=>p.c===c?`<div class="fact"><div class="small muted">${esc(p.fr)}</div><div class="say">${esc(p[t])} <button class="iconbtn" style="padding:3px 8px" onclick="speak(NOC.phrases[${i}].${t},'${LANGS[t].v}')">🔊</button></div></div>`:'').join('')}</div>`).join('')}
 function langFR(){const F=NOC.francais;let n=0;const el=$('#lz');
   function draw(){if(n>=5){mission('lang');el.innerHTML=`<div class="card"><h3>5 tournures travaillées ✓</h3><div class="muted small">Essaie d'en placer une aujourd'hui.</div><button class="btn ghost" id="again">5 de plus</button></div>`;$('#again').onclick=()=>{n=0;draw()};return}
     const i=S.lang.pos.fr%F.length;const f=F[i];
     el.innerHTML=`<div class="card"><div class="chip">Expression orale · ${n+1}/5</div><div class="muted small">Au lieu de…</div><div class="big" style="text-decoration:line-through;opacity:.7">${esc(f.de)}</div><div class="muted small" style="margin-top:10px">Dis plutôt…</div><div class="big say">${esc(f.vers)}</div><div class="expl">${esc(f.n)}</div><div class="row"><button class="iconbtn" onclick="speak(NOC.francais[${i}].vers,'fr-BE')">🔊 Écouter</button></div><button class="btn" id="nx">Suivante</button></div>`;
-    $('#nx').onclick=()=>{S.lang.pos.fr++;addXP(1);save();n++;draw()}}
+    $('#nx').onclick=()=>{S.lang.pos.fr++;addXP(3);save();n++;draw()}}
   draw()}
 
 /* ===================== Mémoire ===================== */
 R.mem=function(){const T=NOC.memoire[dayNum()%NOC.memoire.length];const due=dueCards().length;
   V().innerHTML=`${backBtn()}<h2 style="font-size:30px">Mémoire</h2><div class="muted small">On ne « manque » pas de mémoire : on l'entraîne.</div>
-  <div class="card"><div class="chip">Technique du jour</div><h3>${esc(T.t)}</h3><p>${esc(T.x)}</p><div class="expl">À essayer : ${esc(T.d)}</div><button class="btn ghost" id="allT">Toutes les techniques</button></div>
+  <div class="card"><div class="chip">Technique du jour</div><h3>${esc(T.t)}</h3><p>${esc(T.x)}</p><div class="expl">À essayer : ${esc(T.d)}</div>${readBtn('tech')}<button class="btn ghost" id="allT">Toutes les techniques</button></div>
   <div class="grid2">
    <button class="tile" id="exW"><div class="ic">🕯️</div><div><b>Liste de mots</b><span>10 mots, 45 secondes</span></div></button>
    <button class="tile" id="exD"><div class="ic">🔢</div><div><b>Chiffres</b><span>Record : ${S.games.bestDigits||0} chiffres</span></div></button>
@@ -322,12 +328,12 @@ function exWords(){const W=shuffle(NOC.motsMemoire);const target=W.slice(0,10),d
     V().innerHTML=`${backBtn('mem')}<div class="card"><h3>Lesquels étaient dans la liste ?</h3><div class="muted small">Touche les 10 mots que tu as vus.</div><div class="words" style="margin-top:12px">${all.map(w=>`<button data-w="${w}">${w}</button>`).join('')}</div><button class="btn" id="val">Valider</button></div>`;
     V().querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{const w=b.dataset.w;sel.has(w)?sel.delete(w):sel.add(w);b.classList.toggle('on')});
     $('#val').onclick=()=>{let ok=0,bad=0;V().querySelectorAll('[data-w]').forEach(b=>{const w=b.dataset.w,s=sel.has(w),t=target.includes(w);b.classList.remove('on');if(s&&t){ok++;b.classList.add('ok')}else if(s&&!t){bad++;b.classList.add('ko')}else if(t)b.classList.add('miss')});
-      const sc=Math.max(0,ok-bad);addXP(sc);mission('mem');$('#val').outerHTML=`<div class="expl">${ok}/10 retrouvés${bad?', '+bad+' intrus':''}. ${sc>=9?'Remarquable.':sc>=6?'Très bien. Demain, essaie l\'histoire absurde.':'Essaie le palais de mémoire : place chaque mot dans une pièce.'}</div><button class="btn ghost" onclick="go('mem')">Retour</button>`}}}
+      const sc=Math.max(0,ok-bad);addXP(sc*2);mission('mem');$('#val').outerHTML=`<div class="expl">${ok}/10 retrouvés${bad?', '+bad+' intrus':''}. ${sc>=9?'Remarquable.':sc>=6?'Très bien. Demain, essaie l\'histoire absurde.':'Essaie le palais de mémoire : place chaque mot dans une pièce.'}</div><button class="btn ghost" onclick="go('mem')">Retour</button>`}}}
 function exDigits(){let len=4,lives=2;
   function round(){const num=Array.from({length:len},()=>Math.floor(Math.random()*10)).join('');
     V().innerHTML=`${backBtn('mem')}<div class="card" style="text-align:center"><div class="muted small">${len} chiffres · ${lives} vie${lives>1?'s':''}</div><div class="big" style="font-size:40px;letter-spacing:6px;margin:24px 0" id="dg">${num.replace(/(\d{2})(?=\d)/g,'$1 ')}</div><div class="muted small">Astuce : découpe en paquets de 2.</div></div>`;
     setTimeout(()=>{if(!$('#dg'))return;V().querySelector('.card').innerHTML=`<div class="muted small">Tape les ${len} chiffres</div><input class="ans" id="di" inputmode="numeric" autocomplete="off" style="margin:14px 0"><button class="btn" id="dv">Valider</button>`;const i=$('#di');i.focus();
-      const v=()=>{if(i.value.replace(/\D/g,'')===num){S.games.bestDigits=Math.max(S.games.bestDigits||0,len);addXP(1);len++;save();toast('Exact ! On monte à '+len);round()}else{lives--;if(lives<=0){mission('mem');save();V().querySelector('.card').innerHTML=`<h3>Score : ${len-1} chiffres</h3><div class="muted">C'était ${num}. Record : ${S.games.bestDigits}. La moyenne adulte tourne autour de 7.</div><button class="btn ghost" onclick="go('mem')">Retour</button>`}else{toast('Raté, c\'était '+num);setTimeout(round,1200)}}};
+      const v=()=>{if(i.value.replace(/\D/g,'')===num){S.games.bestDigits=Math.max(S.games.bestDigits||0,len);addXP(3);len++;save();toast('Exact ! On monte à '+len);round()}else{lives--;if(lives<=0){mission('mem');save();V().querySelector('.card').innerHTML=`<h3>Score : ${len-1} chiffres</h3><div class="muted">C'était ${num}. Record : ${S.games.bestDigits}. La moyenne adulte tourne autour de 7.</div><button class="btn ghost" onclick="go('mem')">Retour</button>`}else{toast('Raté, c\'était '+num);setTimeout(round,1200)}}};
       $('#dv').onclick=v;i.onkeydown=e=>{if(e.key==='Enter')v()}},1000+len*700)}
   round()}
 
@@ -336,7 +342,7 @@ R.carnet=function(){const ids=shuffle(dueCards()).slice(0,20);const tot=Object.k
   V().innerHTML=`<h2 style="font-size:30px;margin:6px 0 2px">Le Carnet</h2><div class="muted small">${tot} carte${tot>1?'s':''} au total. Elles reviennent à J+1, J+3, J+7, J+14, J+30.</div><div class="card" id="cz"></div>`;
   const el=$('#cz');if(!ids.length){el.innerHTML=`<h3>Rien à réviser aujourd'hui ✓</h3><div class="muted small">Le Carnet se remplit tout seul : erreurs de nutrition, faits de culture G, phrases « à revoir ».</div>`;return}
   let k=0,good=0;
-  function next(){if(k>=ids.length){mission('mem');addXP(good);el.innerHTML=`<h3>Révision terminée</h3><div class="muted">${good} / ${ids.length} retrouvées. Ce qui a résisté reviendra demain.</div>`;return}
+  function next(){if(k>=ids.length){mission('mem');addXP(good*3);el.innerHTML=`<h3>Révision terminée</h3><div class="muted">${good} / ${ids.length} retrouvées. Ce qui a résisté reviendra demain.</div>`;return}
     const id=ids[k];const [ty,a,b]=id.split(':');
     const hdr=`<div class="muted small">Carte ${k+1} / ${ids.length}</div><div class="prog"><i style="width:${k/ids.length*100}%"></i></div>`;
     if(ty==='n'||ty==='c'){const q=ty==='n'?Object.assign({},NOC.nutrition[+a]):culQ(+a);if(!q.q){k++;return next()}
@@ -355,9 +361,9 @@ R.cyber=function(){const done=S.cyber.done;const n=Object.keys(done).length;
   <div class="card"><div class="chip">Test d'orientation</div><h3>Quelle branche te ressemble ?</h3>${S.cyber.orient?`<div class="expl"><b>${esc(NOC.profils[S.cyber.orient].t)}</b><br>${esc(NOC.profils[S.cyber.orient].x)}</div>`:'<div class="muted small">8 questions, 2 minutes. Idéalement après quelques leçons.</div>'}<button class="btn ${S.cyber.orient?'ghost':''}" onclick="cyOrient()">${S.cyber.orient?'Refaire le test':'Faire le test'}</button></div>`};
 function cyLesson(i){const l=NOC.cyber[i];
   V().innerHTML=`${backBtn('cyber')}<div class="card"><div class="chip">Leçon ${i+1} · ${l.m} min</div><h2>${esc(l.t)}</h2>${l.x.map(p=>`<p>${p}</p>`).join('')}</div><div class="card" id="cyq"><h3>3 questions pour ancrer</h3><button class="btn" id="go">C'est parti</button></div>`;
-  $('#go').onclick=()=>quiz($('#cyq'),l.qz,{end:s=>{if(!S.cyber.done[i]){S.cyber.done[i]=1;addXP(15)}save();$('#cyq').innerHTML=`<h3>${s} / 3</h3><div class="muted">Leçon validée.</div>${i<9?`<button class="btn" onclick="cyLesson(${i+1})">Leçon suivante</button>`:`<button class="btn" onclick="cyOrient()">Faire le test d'orientation</button>`}<button class="btn ghost" onclick="go('cyber')">Sommaire</button>`}})}
+  $('#go').onclick=()=>quiz($('#cyq'),l.qz,{end:s=>{if(!S.cyber.done[i]){S.cyber.done[i]=1;addXP(30)}save();$('#cyq').innerHTML=`<h3>${s} / 3</h3><div class="muted">Leçon validée.</div>${i<9?`<button class="btn" onclick="cyLesson(${i+1})">Leçon suivante</button>`:`<button class="btn" onclick="cyOrient()">Faire le test d'orientation</button>`}<button class="btn ghost" onclick="go('cyber')">Sommaire</button>`}})}
 function cyOrient(){let i=0;const sc={G:0,D:0,O:0,H:0};
-  function draw(){if(i>=NOC.orientation.length){const top=Object.keys(sc).sort((a,b)=>sc[b]-sc[a]);S.cyber.orient=top[0];addXP(10);save();const p=NOC.profils[top[0]],p2=NOC.profils[top[1]];
+  function draw(){if(i>=NOC.orientation.length){const top=Object.keys(sc).sort((a,b)=>sc[b]-sc[a]);S.cyber.orient=top[0];addXP(20);save();const p=NOC.profils[top[0]],p2=NOC.profils[top[1]];
       V().innerHTML=`${backBtn('cyber')}<div class="card"><div class="chip">Ton profil</div><h2>${esc(p.t)}</h2><p>${esc(p.x)}</p><div class="expl">Deuxième affinité : ${esc(p2.t)}</div><div class="muted small" style="margin-top:10px">Ce test est une boussole, pas un verdict. Le vrai test : un cours gratuit de quelques heures.</div></div>`;return}
     const q=NOC.orientation[i];V().innerHTML=`${backBtn('cyber')}<div class="card"><div class="muted small">${i+1} / ${NOC.orientation.length}</div><div class="prog"><i style="width:${i/8*100}%"></i></div><h3 style="margin:10px 0">${esc(q.q)}</h3>${shuffle(q.o).map(o=>`<button class="opt" data-p="${o[1]}">${esc(o[0])}</button>`).join('')}</div>`;
     V().querySelectorAll('.opt').forEach(b=>b.onclick=()=>{sc[b.dataset.p]++;i++;draw()})}
@@ -372,7 +378,7 @@ R.games=function(){const w=S.games.wins;
    <button class="tile" onclick="go('memory')"><div class="ic">🥀</div><div><b>Memory</b><span>${w.memory} partie${w.memory>1?'s':''}</span></div></button>
    <button class="tile" onclick="go('puzzle')"><div class="ic">🧩</div><div><b>Puzzle</b><span>${w.puzzle||0} terminé${(w.puzzle||0)>1?'s':''}</span></div></button>
   </div>`};
-function win(k,xp,msg){S.games.wins[k]=(S.games.wins[k]||0)+1;addXP(xp);save();toast(msg)}
+function win(k,xp,msg){S.games.wins[k]=(S.games.wins[k]||0)+1;addXP(xp*2);save();toast(msg)}
 
 /* ---- Sudoku ---- */
 function sdkOk(b,r,c,v){for(let k=0;k<9;k++){if(b[r*9+k]===v||b[k*9+c]===v)return false}const br=r-r%3,bc=c-c%3;for(let y=0;y<3;y++)for(let x=0;x<3;x++)if(b[(br+y)*9+bc+x]===v)return false;return true}
@@ -487,6 +493,42 @@ function shelve(i){S.kai.shelved=S.kai.shelved||{};const t=NOC.tomes[i];if(S.kai
   document.body.appendChild(w);$('#seeLib').onclick=()=>{w.remove();R.biblio(i)};}
 function readTome(i){const t=NOC.tomes[i];
   V().innerHTML=`<button class="back" onclick="R.biblio()">‹ Bibliothèque</button><div class="card"><div class="chip">${esc(t.serie)}</div><h2>${esc(t.titre)}</h2><p class="muted">${esc(t.intro)}</p>${t.phrase?`<div class="letter" style="font-size:19px;margin:10px 0">${esc(t.phrase)}</div>`:''}<div class="fleuron">❦</div>${t.verrous.map(v=>`<div class="chap"><b>${esc(v.t)}</b>${esc(v.x)}</div>`).join('')}<div class="fleuron">❦</div><div class="letter" style="font-size:19px">${esc(t.fin)}</div></div>`;window.scrollTo(0,0);nav('kai')}
+
+
+/* ===================== Roses faciles ===================== */
+function readBtn(k){const d=dayRec();return d['r_'+k]?`<div class="muted small" style="margin-top:8px">✓ Lu aujourd'hui · +5 🥀</div>`:`<button class="btn ghost" onclick="dayRec()['r_${k}']=1;addXP(5);this.outerHTML='<div class=&quot;muted small&quot; style=&quot;margin-top:8px&quot;>✓ Lu aujourd\\'hui · +5 🥀</div>'">J'ai lu · +5 🥀</button>`}
+function luckyRose(){const d=dayRec();if((d.lucky||0)>=3||document.querySelector('.lucky'))return;if(Math.random()>.35)return;
+  const e=document.createElement('button');e.className='lucky';e.textContent='🥀';e.style.left=(10+Math.random()*70)+'vw';e.style.top=(25+Math.random()*45)+'vh';
+  e.onclick=()=>{const n=10+Math.floor(Math.random()*21);d.lucky=(d.lucky||0)+1;save();addXP(n);toast('Une rose égarée… +'+n+' 🥀');e.remove()};document.body.appendChild(e);setTimeout(()=>e.remove(),9000)}
+
+/* ===================== Défis express ===================== */
+function pick(a,n,ex){return shuffle(a.filter(x=>!ex||!ex.includes(x))).slice(0,n)}
+function qLang(l){const P=NOC.phrases;const i=Math.floor(Math.random()*P.length);const rev=Math.random()<.4;const others=pick(P.map((p,k)=>k).filter(k=>k!==i),2);
+  if(!rev){const o=shuffle([i,...others]);return{q:'Comment dis-tu en '+(l==='en'?'anglais':'néerlandais')+' : « '+P[i].fr+' » ?',o:o.map(k=>P[k][l]),a:o.indexOf(i),say:P[i][l],l}}
+  const o=shuffle([i,...others]);return{q:'Que veut dire : « '+P[i][l]+' » ?',o:o.map(k=>P[k].fr),a:o.indexOf(i),say:P[i][l],l}}
+function qFR(){const F=NOC.francais;const i=Math.floor(Math.random()*F.length);const o=shuffle([i,...pick(F.map((f,k)=>k).filter(k=>k!==i),2)]);return{q:'Pour remplacer « '+F[i].de+' », tu dis plutôt…',o:o.map(k=>F[k].vers.split(' / ')[0]),a:o.indexOf(i),e:F[i].n}}
+function qCyber(){const all=NOC.cyber.flatMap(l=>l.qz);return Object.assign({},all[Math.floor(Math.random()*all.length)])}
+function qNut(){return Object.assign({},NOC.nutrition[Math.floor(Math.random()*NOC.nutrition.length)])}
+function qCul(){return culQ(Math.floor(Math.random()*NOC.culture.length))}
+function qMem(){const t=NOC.memoire;const i=Math.floor(Math.random()*t.length);const o=shuffle([i,...pick(t.map((x,k)=>k).filter(k=>k!==i),2)]);return{q:'Quelle technique correspond à : « '+t[i].x.split('. ')[0]+'. » ?',o:o.map(k=>t[k].t),a:o.indexOf(i)}}
+const DEFIS=[
+ ['en','🇬🇧','Anglais express','5 phrases à reconnaître',()=>qLang('en')],
+ ['nl','🇧🇪','Néerlandais express','5 phrases à reconnaître',()=>qLang('nl')],
+ ['fr','🖋️','Français élégant','Les bonnes tournures',qFR],
+ ['nut','🌿','Flash nutrition','5 questions au hasard',qNut],
+ ['cul','📜','Culture éclair','Faits de tous horizons',qCul],
+ ['cy','🛡️','Réflexes cyber','Phishing, mots de passe…',qCyber],
+ ['mem','🗝️','Les techniques','Reconnais la méthode',qMem],
+ ['mix','🎲','Le grand mélange','Un peu de tout',()=>[()=>qLang('en'),()=>qLang('nl'),qFR,qNut,qCul,qCyber][Math.floor(Math.random()*6)]()]
+];
+R.defis=function(){const d=dayRec();const n=d.defis||0;
+  V().innerHTML=`${backBtn()}<h2 style="font-size:30px">Défis express</h2><div class="muted small">5 questions en 1 minute. +4 🥀 par bonne réponse, +10 si sans faute. Autant que tu veux.</div>
+  <div class="card" style="text-align:center"><div class="muted small">Défis réussis aujourd'hui</div><div class="rank">${n} ⚡</div><div class="muted small">${n<3?'Le 3e défi du jour rapporte +20 bonus':'Bonus du jour obtenu ✓'}</div></div>
+  <div class="grid2">${DEFIS.map(([k,i,t,s])=>`<button class="tile" onclick="runDefi('${k}')"><div class="ic">${i}</div><div><b>${t}</b><span>${s}</span></div></button>`).join('')}</div>`};
+function runDefi(k){const D=DEFIS.find(x=>x[0]===k);const qs=[];const seen=new Set();let g=0;while(qs.length<5&&g++<40){const q=D[4]();if(!q||seen.has(q.q))continue;seen.add(q.q);qs.push(q)}
+  V().innerHTML=`<button class="back" onclick="go('defis')">‹ Défis</button><div class="card" id="dz"></div>`;
+  quiz($('#dz'),qs,{onAnswer:(q,ok)=>{if(ok)addXP(4);if(q.say)speak(q.say,LANGS[q.l].v)},end:s=>{const d=dayRec();if(s===5)addXP(10);if(s>=3){d.defis=(d.defis||0)+1;if(d.defis===3)setTimeout(()=>{addXP(20);toast('3 défis aujourd\'hui : +20 bonus ⚡')},600)}save();
+    $('#dz').innerHTML=`<h3>${s} / 5</h3><div class="muted">${s===5?'Sans faute ! +10 bonus.':s>=3?'Défi réussi.':'Presque. Les bonnes réponses restent, retente !'}</div><button class="btn" onclick="runDefi('${k}')">Rejouer</button><button class="btn ghost" onclick="go('defis')">Autres défis</button>`}})}
 
 /* ===================== Easter egg ===================== */
 $('#brand').onclick=()=>{S.eggs=(S.eggs||0)+1;save();if(S.eggs%7===0){const m=['Tu as trouvé la porte dérobée. L\'Organisation t\'observe… avec bienveillance. +7 🥀','Sept coups frappés à minuit : un Devil\'s Son t\'ouvre. +7 🥀','Captive de ce bouton ? On te comprend. +7 🥀'];toast(m[(S.eggs/7-1)%m.length]);addXP(7)}};
