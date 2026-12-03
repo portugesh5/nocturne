@@ -350,3 +350,18 @@ NOC.lettres = [
 "Ce que tu apprends ce soir, tu le garderas demain. Promis, scellé à la cire."
 ];
 NOC.rangs = [[0,"Inconnue"],[60,"Initiée"],[180,"Confidente"],[400,"Stratège"],[750,"Membre de l'Organisation"],[1300,"Reine de la Nuit"],[2200,"Légende de Lakestone"]];
+
+/* ============ KAI : sept verrous à briser avec des roses (texte original, clin d'œil à Lakestone) ============ */
+NOC.kai = {
+intro:"Quelque part sous Ewing, derrière une porte de fer, la Cure retient Kai. Sept verrous. Chacun ne cède qu'à des roses gagnées à la sueur de ton esprit.",
+verrous:[
+{cout:30,t:"Le premier verrou",x:"Le métal grince. De l'autre côté, un silence qui écoute. Puis une voix basse, éraillée de n'avoir parlé à personne depuis longtemps : « Tu n'aurais pas dû venir. » Il ne dit pas de partir."},
+{cout:60,t:"Le deuxième verrou",x:"Il compte tes pas, il l'avoue. Il connaît déjà ton rythme, ta façon d'hésiter devant la porte. « La Cure efface tout, dit-il. Les noms, les visages. Le tien, ils n'ont pas réussi. »"},
+{cout:100,t:"Le troisième verrou",x:"Une chaîne tombe au sol. Il rit, un son qui a oublié comment on fait. « Des roses. Tu ouvres une prison avec des roses. » Il a l'air de trouver ça insupportablement beau."},
+{cout:150,t:"Le quatrième verrou",x:"Il te raconte la falaise, le froid de l'eau, le moment où il a cru que tout s'arrêtait. Puis il se tait, et demande seulement : « Qu'as-tu appris aujourd'hui ? » Tu réponds. Il retient chaque mot."},
+{cout:220,t:"Le cinquième verrou",x:"La porte s'entrouvre d'un doigt. Assez pour qu'une rose passe. Tu entends qu'il la prend avec une prudence absurde pour un homme comme lui, comme si c'était la chose la plus fragile qu'il ait jamais tenue."},
+{cout:300,t:"Le sixième verrou",x:"« L'Organisation me croit mort. La Cure me croit à elle. Toi seule sais où je suis. » Une pause. « C'est une très mauvaise idée de me libérer, tu sais. » Tu poses une rose de plus contre le dernier verrou."},
+{cout:400,t:"Le septième verrou",x:"Le dernier verrou cède dans un bruit de fin du monde. Kai est libre. Il ne te remercie pas, ce n'est pas son genre. Il dit simplement : « Maintenant, je te dois tout. Et je paie toujours mes dettes. » Puis l'ombre l'avale, et il ne reste qu'une rose noire sur le seuil."}
+],
+fin:"Kai est libre. Mais on raconte que sous Ewing, d'autres portes attendent…"
+};

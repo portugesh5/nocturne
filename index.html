@@ -118,6 +118,21 @@ input.ans{width:100%;background:var(--bg2);border:1px solid var(--gold);border-r
 .words button.ok{border-color:var(--ok)}.words button.ko{border-color:var(--ko)}.words button.miss{border-style:dashed;border-color:var(--ok)}
 .rank{font-family:var(--serif);font-size:20px;color:var(--gold2)}
 a{color:var(--gold2)}
+/* Kai */
+.door{position:relative;margin:14px auto;width:min(78vw,300px);aspect-ratio:.72;border-radius:140px 140px 10px 10px;background:linear-gradient(90deg,#1a1316,#2a2024 50%,#1a1316);border:2px solid #4a3a2a;box-shadow:inset 0 0 40px rgba(0,0,0,.8),0 0 40px rgba(122,22,40,.25);overflow:hidden}
+.door.free{background:radial-gradient(circle at 50% 60%,#3a1520,#0c0a0d 70%);border-color:var(--gold)}
+.door .bars{position:absolute;inset:0;display:flex;justify-content:space-evenly}
+.door .bars i{width:5px;background:linear-gradient(#3b3238,#56484f,#3b3238);opacity:.85}
+.door .locks{position:absolute;left:0;right:0;top:18%;bottom:8%;display:flex;flex-direction:column;justify-content:space-between;align-items:center}
+.door .lk{width:46px;height:30px;border-radius:7px;background:linear-gradient(#5a4a3c,#2c241e);border:1px solid #7a6650;display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--gold2);box-shadow:0 2px 6px rgba(0,0,0,.6);transition:all .6s}
+.door .lk.open{background:none;border:1px dashed rgba(194,163,107,.35);box-shadow:none;color:var(--wine2)}
+.door .lk.next{border-color:var(--gold);box-shadow:0 0 12px rgba(226,200,145,.45)}
+.door .rose{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:64px}
+.chap{border-left:2px solid var(--wine2);padding:6px 12px;margin:10px 0;font-family:var(--serif);font-size:19px;font-style:italic;line-height:1.4}
+.chap b{display:block;font-style:normal;font-size:14px;font-family:var(--sans);color:var(--gold);letter-spacing:.5px;text-transform:uppercase;margin-bottom:2px}
+.lockfx{animation:lf .7s}@keyframes lf{0%{transform:scale(1)}40%{transform:scale(1.25) rotate(-8deg)}100%{transform:scale(1)}}
+nav.bar button{min-width:56px;padding:4px 6px}
+
 </style>
 </head>
 <body>
@@ -130,6 +145,7 @@ a{color:var(--gold2)}
   <button data-go="home"><svg viewBox="0 0 24 24"><path d="M3 7l9 6 9-6M3 7v11h18V7M3 7h18"/></svg>Lettre</button>
   <button data-go="learn"><svg viewBox="0 0 24 24"><path d="M4 5h7a3 3 0 013 3v11a2 2 0 00-2-2H4zM20 5h-5a3 3 0 00-3 3v11a2 2 0 012-2h6z"/></svg>Apprendre</button>
   <button data-go="games"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 12h16M12 4v16"/></svg>Jeux</button>
+  <button data-go="kai"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3M12 14v2"/></svg>Kai</button>
   <button data-go="carnet"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"/></svg>Carnet</button>
 </nav>
 <div class="toast" id="toast"></div>
@@ -138,7 +154,7 @@ a{color:var(--gold2)}
 "use strict";
 /* ===================== État ===================== */
 const KEY='nocturne_v1';
-const DEF={xp:0,streak:{last:null,n:0,best:0},days:{},nut:{ok:{},date:null,ids:[],i:0,score:0,done:false},cul:{idx:0,date:null,ids:[],prev:[],prevDone:false,read:false},lang:{pos:{en:0,nl:0,fr:0},date:null,done:0,tab:'en'},cards:{},cyber:{done:{},orient:null},games:{sudoku:null,wins:{sudoku:0,memory:0,taquin:0,cw:0},bestDigits:0},sealed:null,eggs:0};
+const DEF={xp:0,streak:{last:null,n:0,best:0},days:{},nut:{ok:{},date:null,ids:[],i:0,score:0,done:false},cul:{idx:0,date:null,ids:[],prev:[],prevDone:false,read:false},lang:{pos:{en:0,nl:0,fr:0},date:null,done:0,tab:'en'},cards:{},cyber:{done:{},orient:null},kai:{spent:0,open:0},games:{sudoku:null,wins:{sudoku:0,memory:0,taquin:0,cw:0},bestDigits:0},sealed:null,eggs:0};
 let S;
 try{S=Object.assign({},DEF,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){S=JSON.parse(JSON.stringify(DEF))}
 for(const k of Object.keys(DEF)){if(typeof DEF[k]==='object'&&DEF[k]&&!Array.isArray(DEF[k]))S[k]=Object.assign(JSON.parse(JSON.stringify(DEF[k])),S[k]||{})}
@@ -162,7 +178,7 @@ function addXP(n){const before=rangOf(S.xp).r[1];S.xp+=n;const after=rangOf(S.xp
 function mission(k){const d=dayRec();if(d[k])return;d[k]=true;
   const t=today();if(S.streak.last!==t){S.streak.n=(S.streak.last===addDays(t,-1))?S.streak.n+1:1;S.streak.last=t;S.streak.best=Math.max(S.streak.best,S.streak.n)}
   addXP(10);if(['nut','cul','lang','mem'].every(x=>d[x])&&!d.all){d.all=true;addXP(20);setTimeout(()=>toast('Lettre du jour accomplie. Une rose noire de plus 🥀'),900)}save()}
-function hdr(){$('#xp').textContent=S.xp;$('#rangTop').textContent=rangOf(S.xp).r[1];const live=S.streak.last===today()||S.streak.last===addDays(today(),-1);$('#streakTop').textContent=(live&&S.streak.n?S.streak.n:0)+' nuit'+((live&&S.streak.n>1)?'s':'')+' 🕯️'}
+function hdr(){$('#xp').textContent=S.xp-((S.kai&&S.kai.spent)||0);$('#rangTop').textContent=rangOf(S.xp).r[1];const live=S.streak.last===today()||S.streak.last===addDays(today(),-1);$('#streakTop').textContent=(live&&S.streak.n?S.streak.n:0)+' nuit'+((live&&S.streak.n>1)?'s':'')+' 🕯️'}
 function norm(s){return s.normalize('NFD').replace(/[̀-ͯ]/g,'').toUpperCase().replace(/[^A-Z]/g,'')}
 
 /* ===================== Carnet (répétition espacée) ===================== */
@@ -173,7 +189,7 @@ function gradeCard(id,ok){const c=S.cards[id];if(!c)return;if(ok){c.b=Math.min(c
 
 /* ===================== Navigation ===================== */
 const R={};let cur='home';
-function go(v,arg){cur=v;document.querySelectorAll('nav.bar button').forEach(b=>b.classList.toggle('on',b.dataset.go===({home:'home',carnet:'carnet',games:'games'}[v]||((['sudoku','memory','taquin','cw'].includes(v))?'games':'learn'))));window.scrollTo(0,0);(R[v]||R.home)(arg);hdr()}
+function go(v,arg){cur=v;document.querySelectorAll('nav.bar button').forEach(b=>b.classList.toggle('on',b.dataset.go===({home:'home',carnet:'carnet',games:'games',kai:'kai'}[v]||((['sudoku','memory','taquin','cw'].includes(v))?'games':'learn'))));window.scrollTo(0,0);(R[v]||R.home)(arg);hdr()}
 document.querySelectorAll('nav.bar button').forEach(b=>b.onclick=()=>go(b.dataset.go));
 function backBtn(to='learn',lbl='Retour'){return `<button class="back" onclick="go('${to}')">‹ ${lbl}</button>`}
 
@@ -412,6 +428,17 @@ R.cw=function(){if(!S.games.cw){S.games.cw=cwBuild();save()}const g=S.games.cw;l
       $('#ok').onclick=ok;a.onkeydown=e=>{if(e.key==='Enter')ok()};$('#hint').onclick=()=>{hints=Math.min(w.length,norm(a.value).length+1);a.value=w.slice(0,hints)}}}
   if(!g){V().innerHTML='<div class="card">Grille indisponible, réessaie.</div>';return}
   draw()};
+
+
+/* ===================== Kai ===================== */
+function rosesDispo(){return S.xp-(S.kai.spent||0)}
+R.kai=function(fx){const K=NOC.kai;const o=S.kai.open||0;const free=o>=K.verrous.length;const nx=K.verrous[o];const dispo=rosesDispo();
+  V().innerHTML=`<h2 style="font-size:30px;margin:6px 0 2px">Kai</h2><div class="muted small">${esc(K.intro)}</div>
+  <div class="door ${free?'free':''}">${free?'<div class="rose">🥀</div>':`<div class="bars">${'<i></i>'.repeat(7)}</div>`}${free?'':`<div class="locks">${K.verrous.map((v,i)=>`<div class="lk ${i<o?'open':''} ${i===o?'next':''} ${fx&&i===o-1?'lockfx':''}">${i<o?'✕':'🔒'}</div>`).join('')}</div>`}</div>
+  <div class="card" style="text-align:center">${free?`<h3>Kai est libre</h3><div class="muted small">${esc(K.fin)}</div>`:`<div class="muted small">Verrou ${o+1} / 7</div><div class="rank">${nx.cout} 🥀 pour l'ouvrir</div><div class="muted small">Tu as ${dispo} rose${dispo>1?'s':''} à offrir</div><div class="prog"><i style="width:${Math.min(100,dispo/nx.cout*100)}%"></i></div><button class="btn" id="offer" ${dispo<nx.cout?'disabled':''}>${dispo<nx.cout?'Encore '+(nx.cout-dispo)+' roses à gagner':'Offrir '+nx.cout+' roses'}</button>`}</div>
+  ${o?`<div class="card"><h3>Ce qu'il t'a dit</h3>${K.verrous.slice(0,o).map(v=>`<div class="chap"><b>${esc(v.t)}</b>${esc(v.x)}</div>`).reverse().join('')}</div>`:''}
+  <div class="muted small" style="text-align:center;margin:8px 0 16px">Offrir des roses ne fait pas baisser ton rang.</div>`;
+  const b=$('#offer');if(b)b.onclick=()=>{if(rosesDispo()<nx.cout)return;S.kai.spent=(S.kai.spent||0)+nx.cout;S.kai.open=o+1;save();hdr();toast(S.kai.open>=7?'Le dernier verrou cède. Kai est libre 🥀':'Un verrou cède…');R.kai(true)}};
 
 /* ===================== Easter egg ===================== */
 $('#brand').onclick=()=>{S.eggs=(S.eggs||0)+1;save();if(S.eggs%7===0){const m=['Tu as trouvé la porte dérobée. L\'Organisation t\'observe… avec bienveillance. +7 🥀','Sept coups frappés à minuit : un Devil\'s Son t\'ouvre. +7 🥀','Captive de ce bouton ? On te comprend. +7 🥀'];toast(m[(S.eggs/7-1)%m.length]);addXP(7)}};
