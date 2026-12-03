@@ -371,7 +371,7 @@ function cyOrient(){let i=0;const sc={G:0,D:0,O:0,H:0};
 
 /* ===================== Jeux ===================== */
 R.games=function(){const w=S.games.wins;
-  V().innerHTML=`<h2 style="font-size:30px;margin:6px 0 2px">Le salon de jeux</h2><div class="muted small">Pour le plaisir… et ça entraîne aussi le cerveau.</div>
+  V().innerHTML=`<h2 style="font-size:30px;margin:6px 0 2px">Le salon de jeux</h2><div class="muted small">Parties illimitées : chaque victoire rapporte des roses, autant de fois que tu veux.</div><div class="card small" style="padding:10px 14px"><div class="row"><div>🥀 Memory <b>26 à 36</b></div><div>🥀 Puzzle <b>26 à 40</b></div></div><div class="row" style="margin-top:4px"><div>🥀 Sudoku <b>30 à 50</b></div><div>🥀 Mots croisés <b>40</b></div></div></div>
   <div class="grid2">
    <button class="tile" onclick="go('sudoku')"><div class="ic">🔢</div><div><b>Sudoku</b><span>${w.sudoku} gagné${w.sudoku>1?'s':''}</span></div></button>
    <button class="tile" onclick="go('cw')"><div class="ic">✒️</div><div><b>Mots croisés</b><span>${w.cw} grille${w.cw>1?'s':''}</span></div></button>
@@ -406,7 +406,7 @@ R.memory=function(lv){const sym=['🥀','🗝️','🕯️','🖤','🍷','🌙'
   const deck=shuffle(sym.slice(0,pairs).flatMap(s=>[s,s]));let open=[],found=0,moves=0,lock=false;
   V().innerHTML=`${backBtn('games','Jeux')}<div class="row" style="align-items:center"><h2 style="font-size:28px">Memory</h2><div class="muted small" style="text-align:right" id="mv">0 coups</div></div><div class="tabs"><button class="${lv===2?'':'on'}" onclick="R.memory(1)">8 paires</button><button class="${lv===2?'on':''}" onclick="R.memory(2)">10 paires</button></div><div class="mem" style="${pairs===10?'grid-template-columns:repeat(5,1fr)':''}">${deck.map((s,i)=>`<button data-i="${i}"><span class="b">N</span></button>`).join('')}</div>`;
   V().querySelectorAll('.mem button').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(lock||b.classList.contains('up')||b.classList.contains('found'))return;b.classList.add('up');b.innerHTML=deck[i];open.push(b);
-    if(open.length===2){moves++;$('#mv').textContent=moves+' coups';const[a,c]=open;if(deck[+a.dataset.i]===deck[+c.dataset.i]){a.classList.add('found');c.classList.add('found');open=[];found++;if(found===pairs)setTimeout(()=>{win('memory',10,'Toutes les paires en '+moves+' coups 🥀')},300)}
+    if(open.length===2){moves++;$('#mv').textContent=moves+' coups';const[a,c]=open;if(deck[+a.dataset.i]===deck[+c.dataset.i]){a.classList.add('found');c.classList.add('found');open=[];found++;if(found===pairs)setTimeout(()=>{win('memory',pairs===10?18:13,'Toutes les paires en '+moves+' coups 🥀');V().querySelector('.mem').insertAdjacentHTML('afterend',`<button class="btn" onclick="R.memory(${lv||1})">Rejouer · +${pairs===10?36:26} 🥀</button>`)},300)}
       else{lock=true;setTimeout(()=>{[a,c].forEach(x=>{x.classList.remove('up');x.innerHTML='<span class="b">N</span>'});open=[];lock=false},800)}}})};
 
 /* ---- Puzzle (échange de pièces) ---- */
@@ -423,7 +423,7 @@ R.puzzle=function(n){n=n||3;const sc=S.games.scene=((S.games.scene||0))%SCENES.l
     <div class="pz" style="grid-template-columns:repeat(${n},1fr);${done?'gap:0':''}">${t.map((v,i)=>`<button data-i="${i}" class="${i===sel?'sel':''} ${v===i&&!done?'ok':''}" style="background-image:url('${url}');background-size:${n*100}% ${n*100}%;background-position:${(v%n)/(n-1)*100}% ${Math.floor(v/n)/(n-1)*100}%"></button>`).join('')}</div>
     <div class="row"><button class="btn ghost" id="peek">Voir le modèle</button><button class="btn ghost" id="nxt">Autre image</button></div><div id="model"></div>`;
     V().querySelectorAll('.pz button').forEach(b=>b.onclick=()=>{if(t.every((v,i)=>v===i))return;const i=+b.dataset.i;if(sel<0){sel=i;draw();return}if(sel===i){sel=-1;draw();return}[t[sel],t[i]]=[t[i],t[sel]];sel=-1;moves++;draw();
-      if(t.every((v,k)=>v===k))setTimeout(()=>win('puzzle',n===4?15:10,'Puzzle terminé en '+moves+' coups 🖼️'),300)});
+      if(t.every((v,k)=>v===k))setTimeout(()=>{win('puzzle',n===4?20:13,'Puzzle terminé en '+moves+' coups 🖼️');S.games.scene=(sc+1)%SCENES.length;save();V().querySelector('.pz').insertAdjacentHTML('afterend',`<button class="btn" onclick="R.puzzle(${n})">Image suivante · +${n===4?40:26} 🥀</button>`)},300)});
     $('#peek').onclick=()=>{const m=$('#model');m.innerHTML=m.innerHTML?'':`<img src="${url}" style="width:50%;display:block;margin:10px auto;border-radius:10px;border:1px solid var(--line)">`};
     $('#nxt').onclick=()=>{S.games.scene=(sc+1)%SCENES.length;save();R.puzzle(n)}}
   draw()};
@@ -473,12 +473,12 @@ R.kai=function(fx){const ti=tomeIdx();const T=NOC.tomes[ti];const o=S.kai.prog[T
   ${T.scene?`<div class="card" style="padding:0;overflow:hidden"><div style="aspect-ratio:1.5">${FALAISE}</div><div class="letter" style="padding:14px 16px;font-size:19px">${esc(T.phrase)}</div></div>`:T.phrase?`<div class="card"><div class="letter" style="font-size:19px">${esc(T.phrase)}</div></div>`:''}
   <div class="tabs" style="overflow-x:auto">${NOC.tomes.map((t,i)=>{const ok=i===0||(S.kai.prog[NOC.tomes[i-1].id]||0)>=NOC.tomes[i-1].verrous.length;return`<button class="${i===ti?'on':''}" ${ok?`onclick="S.kai.tome=${i};save();R.kai()"`:'disabled style="opacity:.35"'}>${ok?'':'🔒 '}${i+1}</button>`}).join('')}</div>
   <div class="door ${free?'free':''}">${free?`<div class="reveal">${emb}</div>`:`<div class="ghost">${emb}</div><div class="bars">${'<i></i>'.repeat(7)}</div><div class="locks">${T.verrous.map((v,i)=>`<div class="lk ${i<o?'open':''} ${i===o?'next':''} ${fx&&i===o-1?'lockfx':''}">${i<o?'✕':'🔒'}</div>`).join('')}</div>`}</div>
-  <div class="card" style="text-align:center">${free?`<h3>${T.embleme==='ailes'?'Tu es des leurs':ti===0?'Kai est libre':'Tu l\'as retrouvé'}</h3><div class="muted small">${esc(T.fin)}</div>${hasNext?`<button class="btn" onclick="S.kai.tome=${ti+1};save();R.kai()">Ouvrir le tome suivant</button>`:`<div class="muted small" style="margin-top:8px">À venir : ${NOC.tomesAVenir.map(esc).join(' · ')}</div>`}`:`<div class="muted small">${T.embleme==='ailes'?'Épreuve':'Verrou'} ${o+1} / 7</div>${nx.tzl?`<div class="chip" style="margin-top:8px">Ce qui t'attend</div><div class="letter" style="font-size:18px;margin:2px 0 12px;text-align:left">${esc(nx.tzl)}</div>`:nx.tz?`<div class="letter" style="font-size:18px;margin:4px 0 10px">«&nbsp;${esc(nx.tz)}&nbsp;»</div>`:''}<div class="rank">${nx.cout} 🥀</div><div class="muted small">Tu as ${dispo} rose${dispo>1?'s':''} à offrir</div><div class="prog"><i style="width:${Math.min(100,dispo/nx.cout*100)}%"></i></div><button class="btn" id="offer" ${dispo<nx.cout?'disabled':''}>${dispo<nx.cout?'Encore '+(nx.cout-dispo)+' roses à gagner':'Offrir '+nx.cout+' roses'}</button>`}</div>
+  <div class="card" style="text-align:center">${free?`<h3>${T.embleme==='ailes'?'Tu es des leurs':ti===0?'Kai est libre':'Tu l\'as retrouvé'}</h3><div class="muted small">${esc(T.fin)}</div>${hasNext?`<button class="btn" onclick="S.kai.tome=${ti+1};save();R.kai()">Ouvrir le tome suivant</button>`:`<div class="muted small" style="margin-top:8px">À venir : ${NOC.tomesAVenir.map(esc).join(' · ')}</div>`}`:`<div class="muted small">${T.embleme==='ailes'?'Épreuve':'Verrou'} ${o+1} / 7</div>${nx.tzl?`<div class="chip" style="margin-top:8px">Ce qui t'attend</div><div class="letter" style="font-size:18px;margin:2px 0 12px;text-align:left">${esc(nx.tzl)}</div>`:nx.tz?`<div class="letter" style="font-size:18px;margin:4px 0 10px">«&nbsp;${esc(nx.tz)}&nbsp;»</div>`:''}<div class="rank">${nx.cout} 🥀</div><div class="muted small">Tu as ${dispo} rose${dispo>1?'s':''} à offrir</div><div class="prog"><i style="width:${Math.min(100,dispo/nx.cout*100)}%"></i></div><button class="btn" id="offer" ${dispo<nx.cout?'disabled':''}>${dispo<nx.cout?'Encore '+(nx.cout-dispo)+' roses à gagner':'Offrir '+nx.cout+' roses'}</button><div class="fleuron" style="margin:10px 0 0">ou</div>${forceBtn(T,o)}`}</div>
   ${o?`<div class="card"><h3>Le récit</h3>${T.verrous.slice(0,o).map(v=>`<div class="chap"><b>${esc(v.t)}</b>${esc(v.x)}</div>`).reverse().join('')}</div>`:''}
   <button class="btn gold" id="lib">📚 Ma bibliothèque · ${NOC.tomes.filter(t=>(S.kai.prog[t.id]||0)>=7).length} tome${NOC.tomes.filter(t=>(S.kai.prog[t.id]||0)>=7).length>1?'s':''}</button>
   <div class="muted small" style="text-align:center;margin:8px 0 16px">Offrir des roses ne fait pas baisser ton rang.</div>`;
   const b=$('#offer');if(b)b.onclick=()=>{if(rosesDispo()<nx.cout)return;S.kai.spent=(S.kai.spent||0)+nx.cout;S.kai.prog[T.id]=o+1;save();hdr();toast(o+1>=7?(T.embleme==='ailes'?'Les ailes noires sont à toi 🖤':'Le dernier verrou cède 🥀'):(T.embleme==='ailes'?'Épreuve réussie…':'Un verrou cède…'));R.kai(true);if(o+1>=7)setTimeout(()=>shelve(ti),2200)};
-  const lb=$('#lib');if(lb)lb.onclick=()=>R.biblio()};
+  const lb=$('#lib');if(lb)lb.onclick=()=>R.biblio();const fb=$('#force');if(fb)fb.onclick=()=>forceLock(ti)};
 
 
 /* ===================== Bibliothèque ===================== */
@@ -529,6 +529,22 @@ function runDefi(k){const D=DEFIS.find(x=>x[0]===k);const qs=[];const seen=new S
   V().innerHTML=`<button class="back" onclick="go('defis')">‹ Défis</button><div class="card" id="dz"></div>`;
   quiz($('#dz'),qs,{onAnswer:(q,ok)=>{if(ok)addXP(4);if(q.say)speak(q.say,LANGS[q.l].v)},end:s=>{const d=dayRec();if(s===5)addXP(10);if(s>=3){d.defis=(d.defis||0)+1;if(d.defis===3)setTimeout(()=>{addXP(20);toast('3 défis aujourd\'hui : +20 bonus ⚡')},600)}save();
     $('#dz').innerHTML=`<h3>${s} / 5</h3><div class="muted">${s===5?'Sans faute ! +10 bonus.':s>=3?'Défi réussi.':'Presque. Les bonnes réponses restent, retente !'}</div><button class="btn" onclick="runDefi('${k}')">Rejouer</button><button class="btn ghost" onclick="go('defis')">Autres défis</button>`}})}
+
+
+/* ===================== Forcer un verrou par le savoir ===================== */
+const FORCE_MAX=2;
+function forceN(o){return 5+o}
+function forceBtn(T,o){const d=dayRec();const used=(d.force||0);const n=forceN(o);
+  return used>=FORCE_MAX?`<div class="muted small">Tu as tenté ta chance ${FORCE_MAX} fois aujourd'hui. Reviens demain pour forcer un verrou.</div>`:`<button class="btn gold" id="force">🗝️ Forcer le verrou par le savoir</button><div class="muted small" style="margin-top:6px">${n} questions variées. 80 % : il s'ouvre sans rien payer. 50 à 79 % : +50 🥀. ${FORCE_MAX-used} essai${FORCE_MAX-used>1?'s':''} restant${FORCE_MAX-used>1?'s':''} aujourd'hui.</div>`}
+function forceLock(ti){const T=NOC.tomes[ti];const o=S.kai.prog[T.id]||0;const n=forceN(o);const d=dayRec();if((d.force||0)>=FORCE_MAX)return;d.force=(d.force||0)+1;save();
+  const gens=[()=>qLang('en'),()=>qLang('nl'),qFR,qNut,qNut,qCul,qCul,qCyber,qMem];const qs=[];const seen=new Set();let g=0;while(qs.length<n&&g++<200){const q=gens[Math.floor(Math.random()*gens.length)]();if(!q||seen.has(q.q))continue;seen.add(q.q);qs.push(q)}
+  V().innerHTML=`<div class="chip">${esc(T.serie)} · ${T.embleme==='ailes'?'Épreuve':'Verrou'} ${o+1}</div><h2 style="font-size:26px">Forcer le verrou</h2><div class="muted small">Il te faut ${Math.ceil(n*.8)} bonnes réponses sur ${n}.</div><div class="card" id="fz"></div>`;
+  quiz($('#fz'),qs,{onAnswer:(q,ok)=>{if(q.say)speak(q.say,LANGS[q.l].v)},end:s=>{const p=s/n;let html;
+    if(p>=.8){S.kai.prog[T.id]=o+1;save();html=`<h2>${s} / ${n}</h2><div class="letter" style="font-size:19px">Le verrou cède sous ton savoir. Pas une seule rose dépensée.</div><button class="btn" onclick="R.kai(true)">Voir ce qui s'est ouvert</button>`;
+      if(o+1>=7)setTimeout(()=>shelve(ti),2600)}
+    else if(p>=.5){addXP(50);html=`<h2>${s} / ${n}</h2><div class="muted">Le verrou résiste, mais il a bougé. Tu gagnes 50 roses pour ta peine.</div><button class="btn" onclick="R.kai()">Retour à la porte</button>`}
+    else{html=`<h2>${s} / ${n}</h2><div class="muted">Le verrou n'a pas frémi cette fois. Les Défis express sont un bon entraînement avant de retenter.</div><button class="btn ghost" onclick="go('defis')">S'entraîner</button><button class="btn" onclick="R.kai()">Retour à la porte</button>`}
+    $('#fz').innerHTML=html}})}
 
 /* ===================== Easter egg ===================== */
 $('#brand').onclick=()=>{S.eggs=(S.eggs||0)+1;save();if(S.eggs%7===0){const m=['Tu as trouvé la porte dérobée. L\'Organisation t\'observe… avec bienveillance. +7 🥀','Sept coups frappés à minuit : un Devil\'s Son t\'ouvre. +7 🥀','Captive de ce bouton ? On te comprend. +7 🥀'];toast(m[(S.eggs/7-1)%m.length]);addXP(7)}};
