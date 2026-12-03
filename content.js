@@ -365,7 +365,8 @@ verrous:[
 {cout:400,t:"Le septième verrou",x:"Le dernier verrou cède dans un bruit de fin du monde. Il sort de l'ombre, tatoué jusqu'aux phalanges, le regard de quelqu'un qui n'a jamais demandé la permission. Il ne te remercie pas, ce n'est pas son genre. « Maintenant, je te dois tout. Et je paie toujours mes dettes. »"}
 ],
 fin:"Kai est libre. Il t'a laissé sa marque : le serpent noir. Mais à Ewing, la nuit ne dort jamais…"},
-{id:"lk2",serie:"Lakestone",titre:"Tome 2 · Les ombres d'Ewing",embleme:"serpent",
+{id:"lk2",serie:"Lakestone",titre:"Tome 2 · Les ombres d'Ewing",embleme:"serpent",scene:"falaise",
+phrase:"Les falaises gardent les corps. Elles n'ont jamais su garder les hommes qui refusent de mourir.",
 intro:"Huit mois ont passé. Kai a disparu de nouveau, et Ewing compte ses morts. Sept indices mènent à lui. Chacun se paie en roses.",
 verrous:[
 {cout:60,t:"Premier indice",x:"Sur le pas de ta porte, une rose noire. Pas de mot. Il n'en a jamais eu besoin."},
