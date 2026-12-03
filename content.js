@@ -351,17 +351,43 @@ NOC.lettres = [
 ];
 NOC.rangs = [[0,"Inconnue"],[60,"Initiée"],[180,"Confidente"],[400,"Stratège"],[750,"Membre de l'Organisation"],[1300,"Reine de la Nuit"],[2200,"Légende de Lakestone"]];
 
-/* ============ KAI : sept verrous à briser avec des roses (texte original, clin d'œil à Lakestone) ============ */
-NOC.kai = {
-intro:"Quelque part sous Ewing, derrière une porte de fer, la Cure retient Kai. Sept verrous. Chacun ne cède qu'à des roses gagnées à la sueur de ton esprit.",
+/* ============ KAI & LES TOMES : des verrous à ouvrir avec des roses (textes originaux, clins d'œil) ============ */
+NOC.tomes = [
+{id:"lk1",serie:"Lakestone",titre:"Tome 1 · La porte de fer",embleme:"serpent",
+intro:"Quelque part sous Ewing, derrière une porte de fer marquée d'un serpent noir, la Cure retient Kai. Sept verrous. Chacun ne cède qu'à des roses gagnées à la sueur de ton esprit.",
 verrous:[
 {cout:30,t:"Le premier verrou",x:"Le métal grince. De l'autre côté, un silence qui écoute. Puis une voix basse, éraillée de n'avoir parlé à personne depuis longtemps : « Tu n'aurais pas dû venir. » Il ne dit pas de partir."},
 {cout:60,t:"Le deuxième verrou",x:"Il compte tes pas, il l'avoue. Il connaît déjà ton rythme, ta façon d'hésiter devant la porte. « La Cure efface tout, dit-il. Les noms, les visages. Le tien, ils n'ont pas réussi. »"},
 {cout:100,t:"Le troisième verrou",x:"Une chaîne tombe au sol. Il rit, un son qui a oublié comment on fait. « Des roses. Tu ouvres une prison avec des roses. » Il a l'air de trouver ça insupportablement beau."},
-{cout:150,t:"Le quatrième verrou",x:"Il te raconte la falaise, le froid de l'eau, le moment où il a cru que tout s'arrêtait. Puis il se tait, et demande seulement : « Qu'as-tu appris aujourd'hui ? » Tu réponds. Il retient chaque mot."},
-{cout:220,t:"Le cinquième verrou",x:"La porte s'entrouvre d'un doigt. Assez pour qu'une rose passe. Tu entends qu'il la prend avec une prudence absurde pour un homme comme lui, comme si c'était la chose la plus fragile qu'il ait jamais tenue."},
+{cout:150,t:"Le quatrième verrou",x:"Par la fente, tu aperçois un avant-bras couvert d'encre. Un serpent noir s'y enroule jusqu'au poignet. « Il ne mord que ceux qui le méritent », dit-il en remarquant ton regard."},
+{cout:220,t:"Le cinquième verrou",x:"La porte s'entrouvre d'un doigt. Assez pour qu'une rose passe. Il la prend avec une prudence absurde pour un homme comme lui, comme si c'était la chose la plus fragile qu'il ait jamais tenue."},
 {cout:300,t:"Le sixième verrou",x:"« L'Organisation me croit mort. La Cure me croit à elle. Toi seule sais où je suis. » Une pause. « C'est une très mauvaise idée de me libérer, tu sais. » Tu poses une rose de plus contre le dernier verrou."},
-{cout:400,t:"Le septième verrou",x:"Le dernier verrou cède dans un bruit de fin du monde. Kai est libre. Il ne te remercie pas, ce n'est pas son genre. Il dit simplement : « Maintenant, je te dois tout. Et je paie toujours mes dettes. » Puis l'ombre l'avale, et il ne reste qu'une rose noire sur le seuil."}
+{cout:400,t:"Le septième verrou",x:"Le dernier verrou cède dans un bruit de fin du monde. Il sort de l'ombre, tatoué jusqu'aux phalanges, le regard de quelqu'un qui n'a jamais demandé la permission. Il ne te remercie pas, ce n'est pas son genre. « Maintenant, je te dois tout. Et je paie toujours mes dettes. »"}
 ],
-fin:"Kai est libre. Mais on raconte que sous Ewing, d'autres portes attendent…"
-};
+fin:"Kai est libre. Il t'a laissé sa marque : le serpent noir. Mais à Ewing, la nuit ne dort jamais…"},
+{id:"lk2",serie:"Lakestone",titre:"Tome 2 · Les ombres d'Ewing",embleme:"serpent",
+intro:"Huit mois ont passé. Kai a disparu de nouveau, et Ewing compte ses morts. Sept indices mènent à lui. Chacun se paie en roses.",
+verrous:[
+{cout:60,t:"Premier indice",x:"Sur le pas de ta porte, une rose noire. Pas de mot. Il n'en a jamais eu besoin."},
+{cout:100,t:"Deuxième indice",x:"Un témoin parle d'un homme au bras tatoué, vu près des docks à l'heure où même les chats se cachent. Il payait en liquide et ne souriait pas."},
+{cout:150,t:"Troisième indice",x:"Le serpent noir est peint sur un mur du vieux quartier, encore frais. Ce n'est pas une signature. C'est un avertissement, pour les autres."},
+{cout:200,t:"Quatrième indice",x:"Ton téléphone vibre, numéro masqué. Une seule phrase : « Arrête de me chercher. » Tu souris : s'il écrit, c'est qu'il regarde."},
+{cout:280,t:"Cinquième indice",x:"Les morts d'Ewing ont tous un point commun, et ce n'est pas lui. Quelqu'un d'autre utilise son ombre. Il te faut le prouver avant l'Organisation."},
+{cout:360,t:"Sixième indice",x:"Dans une église désaffectée, une bougie allumée et ton prénom gravé dans le bois du banc. Il était là. Il y a une heure à peine."},
+{cout:460,t:"Septième indice",x:"Il t'attend sur le toit, sous la pluie, comme s'il savait que tu viendrais exactement maintenant. « Tu es la seule personne au monde capable de me retrouver. C'est ça qui me fait peur. »"}
+],
+fin:"Les ombres d'Ewing reculent. Mais une autre famille t'a repérée, et elle ne laisse jamais partir ceux qu'elle adopte…"},
+{id:"ds1",serie:"The Devil's Sons",titre:"Tome 1 · L'initiation",embleme:"ailes",
+intro:"Un gang. Une famille. Pour porter leurs couleurs, il faut passer sept épreuves. Les roses sont la seule monnaie qu'ils respectent.",
+verrous:[
+{cout:80,t:"Première épreuve",x:"Le garage sent l'huile et le cuir. Six regards se tournent vers toi, aucun n'est accueillant. « Elle tiendra pas une semaine », lâche quelqu'un. Tu restes."},
+{cout:130,t:"Deuxième épreuve",x:"On te confie un secret, pour voir si tu sais te taire. Trois jours plus tard, il n'est sorti nulle part. Un hochement de tête : c'est tout, mais c'est beaucoup."},
+{cout:190,t:"Troisième épreuve",x:"Course de nuit, moteurs hurlants, la ville comme une traînée de lumière. Tu ne fermes pas les yeux une seule fois."},
+{cout:260,t:"Quatrième épreuve",x:"Un rival menace l'un des leurs. Tu trouves la faille dans son histoire avant tout le monde. Ta tête vaut mieux que bien des poings."},
+{cout:340,t:"Cinquième épreuve",x:"Le chef te regarde longtemps, un tatouage d'ailes noires sur la nuque. « Ici, on ne demande pas d'où tu viens. On demande si tu restes. »"},
+{cout:430,t:"Sixième épreuve",x:"Tu tombes, ils te relèvent. Tu comprends enfin : ce n'était pas un test de force, c'était un test de loyauté. Dans les deux sens."},
+{cout:540,t:"Septième épreuve",x:"Un blouson de cuir posé sur tes épaules, les ailes noires dans le dos. Personne ne fait de discours. Ce soir, tu fais partie de la famille. Pour toujours."}
+],
+fin:"Tu portes leurs couleurs. La suite de la saga s'écrit bientôt…"}
+];
+NOC.tomesAVenir = ["The Devil's Sons · Tome 2","The Devil's Sons · Tome 3","Captive · Tome 1"];
