@@ -171,6 +171,7 @@ nav.bar button{min-width:56px;padding:4px 6px}
 <div class="toast" id="toast"></div>
 <script src="content.js"></script>
 <script src="tomes2.js"></script>
+<script src="courses.js"></script>
 <script>
 "use strict";
 /* ===================== État ===================== */
@@ -232,6 +233,7 @@ R.home=function(){
   <div class="card"><h3>Ta lettre du jour</h3><div class="muted small">Environ 15 minutes. Chaque mission rapporte des roses, et +40 quand tout est fait.</div>
    ${items.map(([k,t,s,v])=>`<div class="check ${d[k]?'done':''}"><div class="dot">${d[k]?'✓':''}</div><div class="lbl"><b>${t}</b><div class="small muted">${s}</div></div><button onclick="go('${v}')">${d[k]?'Revoir':'Ouvrir'}</button></div>`).join('')}
   </div>
+  <div class="card"><h3>🎓 Ton parcours d'apprentissage</h3><div class="muted small">Chaque leçon réussie débloque un chapitre d'un livre inédit. Le dénouement se gagne à l'examen.</div><button class="btn gold" onclick="go('parcours')">Continuer</button></div>
   <div class="card"><h3>⚡ Envie de roses ?</h3><div class="muted small">Défis express de 1 minute : langues, nutrition, culture, cyber. +4 🥀 par bonne réponse.</div><button class="btn" onclick="go('defis')">Lancer un défi</button></div>
   ${due?`<div class="card"><h3>📜 ${due} carte${due>1?'s':''} à réviser</h3><div class="muted small">Ce que tu as appris revient juste avant que tu l'oublies.</div><button class="btn gold" onclick="go('carnet')">Ouvrir le Carnet</button></div>`:''}
   <div class="card"><div class="row" style="align-items:center"><div><div class="muted small">Ton rang</div><div class="rank">${r[1]}</div></div><div style="text-align:right"><div class="muted small">Série</div><div class="rank">${S.streak.last===today()||S.streak.last===addDays(today(),-1)?S.streak.n:0} 🕯️</div></div></div>
@@ -241,7 +243,7 @@ R.home=function(){
 
 /* ===================== Apprendre ===================== */
 R.learn=function(){const d=dayRec();
-  const T=[['defis','⚡','Défis express','Gagner des roses vite'],['nut','🌿','Corps & nutrition','Devenir experte de ton corps'],['mem','🗝️','Mémoire','Techniques et exercices'],['cul','📜','Culture générale','10 faits par jour'],['lang','🕯️','Langues','EN · NL · FR à l\'oral'],['cyber','🛡️','Cybersécurité','Découverte, de zéro'],['carnet','🥀','Carnet','Révisions espacées']];
+  const T=[['parcours','🎓','Mes parcours','Niveaux, examens, livres'],['defis','⚡','Défis express','Gagner des roses vite'],['nut','🌿','Corps & nutrition','Devenir experte de ton corps'],['mem','🗝️','Mémoire','Techniques et exercices'],['cul','📜','Culture générale','10 faits par jour'],['lang','🕯️','Langues','EN · NL · FR à l\'oral'],['cyber','🛡️','Cybersécurité','Découverte, de zéro'],['carnet','🥀','Carnet','Révisions espacées']];
   V().innerHTML=`<h2 style="font-size:30px;margin:6px 0 2px">Apprendre</h2><div class="muted small">Choisis ton chapitre.</div>
   <div class="grid2">${T.map(([v,i,t,s])=>`<button class="tile ${d[v]?'done':''}" onclick="go('${v}')"><div class="ic">${i}</div><div><b>${t}</b><span>${d[v]?'✓ fait aujourd\'hui':s}</span></div></button>`).join('')}</div>`};
 
@@ -492,7 +494,7 @@ const SPINE={"Lakestone":["#6e1423","#3a0c14"],"The Devil's Sons":["#17141a","#0
 function spine(t,i,anim){const c=SPINE[t.serie]||["#3a2a2a","#1a1010"];const done=(S.kai.prog[t.id]||0)>=7;
   return done?`<button class="book ${anim?'slidein':''}" onclick="readTome(${i})" style="background:linear-gradient(90deg,${c[1]},${c[0]} 30%,${c[0]} 70%,${c[1]})"><span class="bt">${esc(t.serie)}</span><span class="bn">${esc(t.titre.split('·')[0].trim())}</span><span class="be">${({ailes:'✦',cage:'♛',faux:'❄',couronne:'♕'})[t.embleme]||'❦'}</span></button>`:`<div class="book empty"><span>${i+1}</span></div>`}
 function shelfHTML(anim){const T=NOC.tomes;const all=T.map((t,i)=>spine(t,i,anim===i)).concat(NOC.tomesAVenir.map(()=>'<div class="book empty"><span>?</span></div>'));let out='';for(let k=0;k<all.length;k+=5)out+=`<div class="shelf">${all.slice(k,k+5).join('')}</div>`;return out}
-R.biblio=function(anim){V().innerHTML=`<button class="back" onclick="go('kai')">‹ Retour</button><h2 style="font-size:30px">Ma bibliothèque</h2><div class="muted small">Chaque tome terminé rejoint l'étagère. Touche un livre pour le relire.</div><div class="library">${shelfHTML(anim)}</div>`;nav('kai')};
+R.biblio=function(anim){V().innerHTML=`<button class="back" onclick="go('kai')">‹ Retour</button><h2 style="font-size:30px">Ma bibliothèque</h2><div class="muted small">Chaque tome terminé rejoint l'étagère. Touche un livre pour le relire.</div><div class="library">${shelfHTML(anim)}</div>${window.livresShelf?livresShelf():''}`;nav('kai')};
 function nav(k){document.querySelectorAll('nav.bar button').forEach(b=>b.classList.toggle('on',b.dataset.go===k))}
 function shelve(i){S.kai.shelved=S.kai.shelved||{};const t=NOC.tomes[i];if(S.kai.shelved[t.id])return;S.kai.shelved[t.id]=1;save();
   const w=document.createElement('div');w.className='seal-wrap';w.style.background='#0c0a0d';w.innerHTML=`<div class="muted small" style="letter-spacing:2px;text-transform:uppercase;margin-bottom:10px">Tome terminé</div><div class="flybook" style="background:linear-gradient(90deg,${(SPINE[t.serie]||['#3a2a2a','#1a1010'])[1]},${(SPINE[t.serie]||['#3a2a2a'])[0]})"><span>${esc(t.serie)}</span><b>${esc(t.titre)}</b><i>${({ailes:'✦',cage:'♛',faux:'❄',couronne:'♕'})[t.embleme]||'❦'}</i></div><div class="library" style="width:100%;max-width:420px;margin-top:20px;transform:scale(.8)">${shelfHTML(-1)}</div><div class="letter" style="margin-top:18px;font-size:19px">Il rejoint ta bibliothèque.</div><button class="btn gold" id="seeLib" style="max-width:280px">Voir ma bibliothèque</button>`;
@@ -568,5 +570,6 @@ try{speechSynthesis&&speechSynthesis.getVoices()}catch(e){}
 hdr();go('home');if(S.sealed===today())setTimeout(popTexte,300);
 try{if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
 </script>
+<script src="parcours.js"></script>
 </body>
 </html>
