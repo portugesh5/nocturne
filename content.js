@@ -393,3 +393,28 @@ verrous:[
 fin:"Tu portes leurs couleurs. Cette nuit-là, sur ton téléphone, un seul message d'un inconnu : « Ils ne t'ont pas tout dit sur eux. » La suite s'écrit bientôt…"}
 ];
 NOC.tomesAVenir = ["The Devil's Sons · Tome 2","The Devil's Sons · Tome 3","Captive · Tome 1"];
+
+/* ============ TEXTE DU JOUR : micro-récits originaux (inspirés de l'ambiance dark romance) ============ */
+NOC.textes = [
+{t:"La rose sur le rebord",x:"Chaque matin, une rose noire sur le rebord de sa fenêtre. Jamais de mot, jamais de trace de pas dans la neige. Elle aurait dû avoir peur. Elle a seulement commencé à laisser la fenêtre entrouverte."},
+{t:"La règle",x:"« Je n'ai qu'une règle, dit-il. Ne jamais me mentir. » Elle sourit. « Et toi ? » Il hésita une seconde de trop. C'est cette seconde-là qu'elle garda en mémoire."},
+{t:"Minuit moins une",x:"Il arrivait toujours à minuit moins une, comme s'il voulait lui laisser une dernière minute pour fermer la porte. Elle ne l'avait jamais fermée."},
+{t:"L'encre",x:"Il avait sur le poignet un tatouage qu'il couvrait toujours de sa manche. Le jour où il la laissa le voir, elle comprit que c'était plus intime qu'un baiser."},
+{t:"Le prix",x:"« Tout a un prix », dit-il. « Même moi ? » Il la regarda longtemps. « Toi, tu es la seule chose que je n'ai jamais pu acheter. »"},
+{t:"La falaise",x:"Le vent emportait leurs mots avant qu'ils ne se touchent. Alors il se pencha, tout près, et le reste n'eut plus besoin de mots."},
+{t:"Le garage",x:"Ça sentait l'huile, le cuir et la pluie. Ils étaient six à la regarder comme une intruse. Un seul baissa les yeux. C'est celui-là qu'elle surveilla toute la soirée."},
+{t:"La dette",x:"« Tu m'as sauvé la vie. » « Tu ne me dois rien. » Il secoua la tête lentement. « Je paie toujours mes dettes. Même celles qu'on refuse. »"},
+{t:"La lettre brûlée",x:"Elle avait écrit tout ce qu'elle n'osait pas lui dire, puis jeté la lettre au feu. Le lendemain, il cita la dernière phrase mot pour mot."},
+{t:"Le silence",x:"Il ne parlait presque pas. Mais quand elle rentrait tard, la lumière du porche était toujours allumée."},
+{t:"Le bal",x:"Derrière les masques, tout le monde se ressemblait. Elle le reconnut pourtant à sa façon de ne jamais tourner le dos à une porte."},
+{t:"Le nom",x:"Personne ne connaissait son vrai nom. Le soir où il le lui murmura, elle comprit qu'elle venait de recevoir une arme. Ou une clé."},
+{t:"La cicatrice",x:"Elle effleura la cicatrice sur sa clavicule. Il se raidit, puis la laissa faire. « Personne n'a jamais osé », dit-il. « Personne n'a jamais demandé », répondit-elle."},
+{t:"Le blouson",x:"Il posa son blouson sur ses épaules sans un mot. Il était trop grand, il sentait la nuit et la moto. Elle ne le lui rendit jamais."},
+{t:"L'orage",x:"Il détestait les orages. Elle le découvrit une nuit de juillet, en le trouvant assis dans le noir, le dos contre la porte de sa chambre. Comme un gardien."},
+{t:"Les règles du jeu",x:"« Tu perds, tu me dois une réponse sincère. » Elle perdit exprès. Il le savait. Il posa quand même la question."},
+{t:"La photo",x:"Dans son portefeuille, une seule photo, cornée, délavée. La sienne. Prise de loin, le jour de leur première rencontre."},
+{t:"Le choix",x:"« Pars, dit-il. Tant que tu le peux encore. » Elle s'assit à côté de lui sur les marches. Il ne répéta pas la phrase."},
+{t:"Le café",x:"Il ne savait pas dire « je tiens à toi ». Alors chaque matin, un café l'attendait, exactement comme elle l'aimait. Il n'avait jamais demandé comment elle le prenait."},
+{t:"La promesse",x:"« Promets-moi de ne jamais devenir comme moi. » Elle prit sa main. « Promets-moi de redevenir un peu comme avant. »"},
+{t:"La porte",x:"Elle frappa trois coups. De l'autre côté, un rire bas, presque doux. « Tu es la seule à frapper. Les autres enfoncent. »"}
+];

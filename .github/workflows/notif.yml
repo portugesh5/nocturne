@@ -1,0 +1,17 @@
+name: Notification du soir
+on:
+  schedule:
+    - cron: '17 18 * * *'   # 19h17 heure belge en hiver, 20h17 en été
+  workflow_dispatch: {}
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm i web-push@3 --no-save
+      - run: node notif/send.js
+        env:
+          VAPID_PRIVATE: ${{ secrets.VAPID_PRIVATE }}
+          PUSH_SUB: ${{ secrets.PUSH_SUB }}
