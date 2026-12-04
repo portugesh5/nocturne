@@ -6,12 +6,14 @@ const PASS_LESSON=.8, PASS_EXAM=.8, EXAM_N=15;
 const COURSES={
  en:{n:"Anglais",ic:"🇬🇧",lang:true},
  nl:{n:"Néerlandais",ic:"🇧🇪",lang:true},
+ nu:{n:"Corps & nutrition",ic:"🌿",lang:false,lv:NOC.cursusLv.nu},
+ me:{n:"Mémoire",ic:"🗝️",lang:false,lv:NOC.cursusLv.me},
  cy:{n:"Cybersécurité",ic:"🛡️",lang:false,lv:[["intro","Introduction"],["bases","Les bases"]]}
 };
 function levels(c){return COURSES[c].lang?NIVEAUX.map(x=>x[0]):COURSES[c].lv.map(x=>x[0])}
 function lvlName(c,l){return COURSES[c].lang?(l+" · "+NIVEAUX.find(x=>x[0]===l)[1]):COURSES[c].lv.find(x=>x[0]===l)[1]}
 function K(c,l){return c+"-"+l}
-function lessonsOf(c,l){if(COURSES[c].lang)return NOC.lessons[l]||null;return l==="intro"?NOC.cyber:NOC.cyberBases}
+function lessonsOf(c,l){if(COURSES[c].lang)return NOC.lessons[l]||null;if(c==="cy")return l==="intro"?NOC.cyber:NOC.cyberBases;return (NOC.cursus[c]||{})[l]||null}
 function done(c,l){if(c==="cy"&&l==="intro")return Object.keys(S.cyber.done).map(Number);return S.parc.les[K(c,l)]||[]}
 function markDone(c,l,i){if(c==="cy"&&l==="intro"){S.cyber.done[i]=1}else{const a=S.parc.les[K(c,l)]=S.parc.les[K(c,l)]||[];if(!a.includes(i))a.push(i)}save()}
 function examOK(c,l){return !!(S.parc.exam[K(c,l)]||{}).ok}
@@ -81,15 +83,15 @@ window.practiceLesson=function(c,l,j){const lv=NOC.lessons[l];const items=lv[j].
 
 /* ---------- Leçon cyber ---------- */
 function cyCourseLesson(c,l,j){const les=lessonsOf(c,l);const x=les[j];
-  V().innerHTML=`<button class="back" onclick="R.course('cy')">‹ Cybersécurité</button><div class="card"><div class="chip">${lvlName(c,l)} · leçon ${j+1} · ${x.m} min</div><h2>${esc(x.t)}</h2>${x.x.map(p=>`<p>${p}</p>`).join('')}</div><div class="card" id="cq"><h3>3 questions pour valider</h3><div class="muted small">3 bonnes réponses sur 3 pour valider la leçon (80 % requis).</div><button class="btn" id="go">C'est parti</button></div>`;
-  $('#go').onclick=()=>{const qs=x.qz.map(q=>{const o=shuffle(q.o.map((t,k)=>k));return{type:'qcm',q:q.q,o:o.map(k=>q.o[k]),a:o.indexOf(q.a)}});
+  V().innerHTML=`<button class="back" onclick="R.course('${c}')">‹ ${COURSES[c].n}</button><div class="card"><div class="chip">${lvlName(c,l)} · leçon ${j+1} · ${x.m} min</div><h2>${esc(x.t)}</h2>${x.x.map(p=>`<p>${p}</p>`).join('')}</div><div class="card" id="cq"><h3>${x.qz.length} questions pour valider</h3><div class="muted small">${Math.ceil(x.qz.length*PASS_LESSON)} bonnes réponses sur ${x.qz.length} pour valider la leçon (80 % requis).</div><button class="btn" id="go">C'est parti</button></div>`;
+  $('#go').onclick=()=>{const qs=x.qz.map(q=>{const o=shuffle(q.o.map((t,k)=>k));return{type:'qcm',q:q.q,o:o.map(k=>q.o[k]),a:o.indexOf(q.a),e:q.e}});
     drill($('#cq'),qs,{label:'Question',end:(s,n)=>{const ok=s/n>=PASS_LESSON;const first=ok&&!done(c,l).includes(j);const chBefore=chapters(c,l);if(ok)markDone(c,l,j);if(first)addXP(20);const newCh=chapters(c,l)>chBefore;
-      $('#cq').innerHTML=`<h3>${s} / ${n}</h3>${ok?`<div class="muted">Leçon validée.${first?' +20 🥀':''}</div>${newCh?`<div class="expl">📖 Un nouveau chapitre de « ${esc(NOC.livres[K(c,l)].titre)} » s'est débloqué.</div><button class="btn gold" onclick="readLivre('${K(c,l)}')">Lire le chapitre</button>`:''}${j+1<les.length?`<button class="btn" onclick="openLesson('${c}','${l}',${j+1})">Leçon suivante</button>`:''}`:`<div class="muted">Relis la leçon, puis retente.</div><button class="btn" onclick="openLesson('${c}','${l}',${j})">Relire</button>`}<button class="btn ghost" onclick="R.course('cy')">Retour au parcours</button>`}})}}
+      $('#cq').innerHTML=`<h3>${s} / ${n}</h3>${ok?`<div class="muted">Leçon validée.${first?' +20 🥀':''}</div>${newCh?`<div class="expl">📖 Un nouveau chapitre de « ${esc(NOC.livres[K(c,l)].titre)} » s'est débloqué.</div><button class="btn gold" onclick="readLivre('${K(c,l)}')">Lire le chapitre</button>`:''}${j+1<les.length?`<button class="btn" onclick="openLesson('${c}','${l}',${j+1})">Leçon suivante</button>`:''}`:`<div class="muted">Relis la leçon, puis retente.</div><button class="btn" onclick="openLesson('${c}','${l}',${j})">Relire</button>`}<button class="btn ghost" onclick="R.course('${c}')">Retour au parcours</button>`}})}}
 
 /* ---------- Examen ---------- */
 window.startExam=function(c,l){if(examToday(c,l)&&!examOK(c,l))return;S.parc.exam[K(c,l)]=Object.assign(S.parc.exam[K(c,l)]||{},{last:today()});save();
   let exs;if(COURSES[c].lang){const pool=NOC.lessons[l].flatMap(x=>x.items);exs=shuffle(exercises(c,shuffle(pool).slice(0,11),pool,11).concat(shuffle(gqs(c,l)).slice(0,4)))}
-  else{const qz=lessonsOf(c,l).flatMap(x=>x.qz);exs=shuffle(qz).slice(0,EXAM_N).map(q=>{const o=shuffle(q.o.map((t,k)=>k));return{type:'qcm',q:q.q,o:o.map(k=>q.o[k]),a:o.indexOf(q.a)}})}
+  else{const qz=lessonsOf(c,l).flatMap(x=>x.qz);exs=shuffle(qz).slice(0,EXAM_N).map(q=>{const o=shuffle(q.o.map((t,k)=>k));return{type:'qcm',q:q.q,o:o.map(k=>q.o[k]),a:o.indexOf(q.a),e:q.e}})}
   const need=Math.ceil(exs.length*PASS_EXAM);
   V().innerHTML=`<div class="chip">Examen · ${COURSES[c].n} · ${lvlName(c,l)}</div><h2 style="font-size:26px">L'épreuve finale</h2><div class="muted small">${need} bonnes réponses sur ${exs.length} pour réussir. Une seule tentative aujourd'hui.</div><div class="card" id="ez"></div>`;
   drill($('#ez'),exs,{label:'Question',end:(s,n)=>{const ok=s/n>=PASS_EXAM;const bk=NOC.livres[K(c,l)];
@@ -104,6 +106,6 @@ window.readLivre=function(k,toEnd){const b=NOC.livres[k];const[c,l]=keyParts(k);
   ${b.ch.map((t,i)=>i<n?`<div class="chap"><b>Chapitre ${i+1}</b>${esc(t)}</div>`:`<div class="chap" style="opacity:.45;border-color:var(--line)"><b>Chapitre ${i+1} 🔒</b>Réussis la leçon ${i+1} pour le lire.</div>`).join('')}
   <div class="chap" id="fin" style="${fin?'':'opacity:.45;border-color:var(--line)'}"><b>Dénouement ${fin?'':'🔒'}</b>${fin?esc(b.fin):"Réussis l'examen du niveau (80 %) pour connaître la fin. Une tentative par jour."}</div></div>`;
   if(toEnd)setTimeout(()=>{const f=$('#fin');if(f)f.scrollIntoView({behavior:'smooth'})},200)};
-window.livresShelf=function(){const ks=Object.keys(NOC.livres);return `<h3 style="margin-top:18px">Les livres du savoir</h3><div class="muted small">Débloqués en apprenant.</div><div class="library">${[0,5].map(s=>`<div class="shelf">${ks.slice(s,s+5).map(k=>{const b=NOC.livres[k];const[c,l]=keyParts(k);const n=chapters(c,l)+(examOK(c,l)?1:0);
+window.livresShelf=function(){const ks=Object.keys(NOC.livres);return `<h3 style="margin-top:18px">Les livres du savoir</h3><div class="muted small">Débloqués en apprenant.</div><div class="library">${ks.map((_,i)=>i).filter(i=>i%5===0).map(s=>`<div class="shelf">${ks.slice(s,s+5).map(k=>{const b=NOC.livres[k];const[c,l]=keyParts(k);const n=chapters(c,l)+(examOK(c,l)?1:0);
   return n?`<button class="book" onclick="readLivre('${k}')" style="background:linear-gradient(90deg,${b.couleur[1]},${b.couleur[0]} 30%,${b.couleur[0]} 70%,${b.couleur[1]})"><span class="bt">${esc(b.titre.split(' · ')[0])}</span><span class="bn">${n}/6</span><span class="be">${n===6?'✦':'·'}</span></button>`:`<div class="book empty"><span>${esc(COURSES[c].ic)}</span></div>`}).join('')}</div>`).join('')}</div>`};
 })();
