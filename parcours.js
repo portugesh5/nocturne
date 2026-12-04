@@ -2,7 +2,7 @@
 "use strict";
 (function(){
 S.parc=S.parc||{les:{},exam:{}};S.parc.les=S.parc.les||{};S.parc.exam=S.parc.exam||{};
-const PASS_LESSON=.7, PASS_EXAM=.8, EXAM_N=15;
+const PASS_LESSON=.8, PASS_EXAM=.8, EXAM_N=15;
 const COURSES={
  en:{n:"Anglais",ic:"🇬🇧",lang:true},
  nl:{n:"Néerlandais",ic:"🇧🇪",lang:true},
@@ -22,7 +22,7 @@ function curLevel(c){const L=levels(c);let i=0;while(i<L.length-1&&examOK(c,L[i]
 
 /* ---------- Liste des parcours ---------- */
 R.parcours=function(){
-  V().innerHTML=`${backBtn()}<h2 style="font-size:30px">Mes parcours</h2><div class="muted small">Un vrai cycle : leçons, entraînement, puis un examen pour passer au niveau suivant. Chaque leçon réussie débloque un chapitre d'un livre inédit. Le dénouement ? Seulement si tu réussis l'examen.</div>
+  V().innerHTML=`${backBtn()}<h2 style="font-size:30px">Mes parcours</h2><div class="muted small">Un vrai cycle : chaque leçon se réussit à 80 % pour débloquer la suivante, puis un examen pour passer au niveau suivant. Chaque leçon réussie débloque un chapitre d'un livre inédit. Le dénouement ? Seulement si tu réussis l'examen.</div>
   ${Object.keys(COURSES).map(c=>{const L=levels(c);const i=curLevel(c);const l=L[i];const les=lessonsOf(c,l);const d=done(c,l).length;const tot=les?les.length:0;const bk=NOC.livres[K(c,l)];
     return `<button class="card tile" style="width:100%;min-height:0;display:block" onclick="R.course('${c}')"><div class="row" style="align-items:center"><div style="flex:0 0 40px;font-size:30px">${COURSES[c].ic}</div><div style="flex:1"><b>${COURSES[c].n}</b><span>${lvlName(c,l)}${les?` · ${d}/${tot} leçons`:' · en préparation'}</span></div></div>${les?`<div class="prog"><i style="width:${tot?d/tot*100:0}%"></i></div>`:''}${bk?`<span>📖 ${esc(bk.titre)} · ${chapters(c,l)+(examOK(c,l)?1:0)}/6 chapitres</span>`:''}</button>`}).join('')}
   <button class="btn gold" onclick="R.biblio()">📚 Voir ma bibliothèque</button>`};
@@ -35,7 +35,7 @@ R.course=function(c){const L=levels(c);
     if(!les)return `<div class="card"><b>${lvlName(c,l)}</b><div class="muted small">Ce niveau est en préparation. Il arrive bientôt.</div></div>`;
     const d=done(c,l);const all=d.length>=les.length;const bk=NOC.livres[K(c,l)];
     return `<div class="card"><div class="row" style="align-items:center"><h3>${lvlName(c,l)}</h3><div class="muted small" style="text-align:right">${ok?'✓ Validé':d.length+'/'+les.length}</div></div>
-      ${les.map((x,j)=>`<div class="check ${d.includes(j)?'done':''}"><div class="dot">${d.includes(j)?'✓':''}</div><div class="lbl">${j+1}. ${esc(x.t)}</div><button onclick="openLesson('${c}','${l}',${j})">${d.includes(j)?'Revoir':'Étudier'}</button></div>`).join('')}
+      ${les.map((x,j)=>{const op=j===0||d.includes(j-1)||d.includes(j);return `<div class="check ${d.includes(j)?'done':''}" style="${op?'':'opacity:.45'}"><div class="dot">${d.includes(j)?'✓':''}</div><div class="lbl">${j+1}. ${esc(x.t)}${op?'':'<div class="small muted">Réussis la leçon précédente</div>'}</div>${op?`<button onclick="openLesson('${c}','${l}',${j})">${d.includes(j)?'Revoir':'Étudier'}</button>`:'<span>🔒</span>'}</div>`}).join('')}
       ${ok?`<div class="expl">Examen réussi. Niveau validé.</div>`:all?(examToday(c,l)?`<div class="expl">Tu as déjà tenté l'examen aujourd'hui. Reviens demain : révise en attendant !</div>`:`<button class="btn" onclick="startExam('${c}','${l}')">🎓 Passer l'examen (${EXAM_N} questions, 80 % requis)</button><div class="muted small" style="margin-top:6px">Une seule tentative par jour. La réussite débloque le dénouement du livre et le niveau suivant.</div>`):`<div class="muted small" style="margin-top:8px">L'examen se débloque quand toutes les leçons sont réussies.</div>`}
       ${bk?`<button class="btn ghost" onclick="readLivre('${K(c,l)}')">📖 ${esc(bk.titre)} · ${chapters(c,l)+(ok?1:0)}/6 chapitres</button>`:''}</div>`}).join('')}`};
 
@@ -45,8 +45,9 @@ window.openLesson=function(c,l,j){if(!COURSES[c].lang){cyCourseLesson(c,l,j);ret
   V().innerHTML=`<button class="back" onclick="R.course('${c}')">‹ ${COURSES[c].n} ${l}</button><div class="chip">Leçon ${j+1} · ${l}</div><h2 style="font-size:28px">${esc(x.t)}</h2>
   <div class="card"><div class="chip">Le point clé</div><p style="margin:4px 0">${esc(x.g[c])}</p></div>
   <div class="card"><h3>Les phrases</h3><div class="muted small">Écoute chacune, répète-la à voix haute.</div>${x.items.map((it,k)=>`<div class="fact"><div class="small muted">${esc(it[0])}</div><div class="say" style="font-size:18px">${esc(it[c==='en'?1:2])} <button class="iconbtn" style="padding:3px 8px" onclick="speak(NOC.lessons['${l}'][${j}].items[${k}][${c==='en'?1:2}],'${v}')">🔊</button></div></div>`).join('')}</div>
-  <button class="btn" onclick="practiceLesson('${c}','${l}',${j})">S'entraîner · 8 exercices</button><div class="muted small" style="text-align:center;margin:6px 0 16px">70 % pour valider la leçon et débloquer un chapitre.</div>`};
+  <button class="btn" onclick="practiceLesson('${c}','${l}',${j})">S'entraîner · 12 exercices</button><div class="muted small" style="text-align:center;margin:6px 0 16px">80 % pour valider la leçon, débloquer la suivante et un chapitre du livre.</div>`};
 
+function gqs(c,l,idx){const G=(NOC.gq&&NOC.gq[l])||[];return (idx==null?G:[G[idx]]).filter(Boolean).flatMap(x=>x[c]||[]).map(q=>{const o=shuffle(q.o.map((t,k)=>k));return{type:'qcm',q:q.q,o:o.map(k=>q.o[k]),a:o.indexOf(q.a),e:q.e}})}
 function exercises(c,items,pool,n){const t=c==='en'?1:2;const ex=[];const types=['t2','f2','li','or'];const src=shuffle(items);
   for(let k=0;k<n;k++){const it=src[k%src.length];const ty=types[k%4];const others=shuffle(pool.filter(p=>p!==it)).slice(0,2);
     if(ty==='or'){ex.push({type:'or',fr:it[0],ans:it[t],l:c});continue}
@@ -59,12 +60,12 @@ function exercises(c,items,pool,n){const t=c==='en'?1:2;const ex=[];const types=
 window.drill=drill;function drill(el,exs,opts){let i=0,score=0;
   function head(){return `<div class="muted small">${opts.label||'Exercice'} ${i+1} / ${exs.length} · ${score} ✓</div><div class="prog"><i style="width:${i/exs.length*100}%"></i></div>`}
   function next(){i++;draw()}
-  function after(ok,ans,say,l){if(ok)score++;el.querySelector('#dx').innerHTML=`<div class="expl">${ok?'✓ Exact.':'✗ Réponse : '+esc(ans)}${say?` <button class="iconbtn" style="padding:2px 8px" id="rs">🔊</button>`:''}</div><button class="btn" id="dn">${i+1<exs.length?'Suivant':'Voir le résultat'}</button>`;
+  function after(ok,ans,say,l,ex){if(ok)score++;el.querySelector('#dx').innerHTML=`<div class="expl">${ok?'✓ Exact.':'✗ Réponse : '+esc(ans)}${ex?' · '+esc(ex):''}${say?` <button class="iconbtn" style="padding:2px 8px" id="rs">🔊</button>`:''}</div><button class="btn" id="dn">${i+1<exs.length?'Suivant':'Voir le résultat'}</button>`;
     if(say){speak(say,LANGS[l].v);el.querySelector('#rs').onclick=()=>speak(say,LANGS[l].v)}el.querySelector('#dn').onclick=next}
   function draw(){if(i>=exs.length){opts.end(score,exs.length);return}const e=exs[i];
     if(e.type==='qcm'){el.innerHTML=head()+`<h3 style="margin:10px 0">${esc(e.q)}</h3>${e.listen?`<button class="iconbtn" id="pl" style="margin-bottom:6px">🔊 Réécouter</button>`:''}${e.o.map((o,k)=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}<div id="dx"></div>`;
       if(e.listen){speak(e.say,LANGS[e.l].v);el.querySelector('#pl').onclick=()=>speak(e.say,LANGS[e.l].v)}
-      el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(el.querySelector('.opt.ok'))return;const k=+b.dataset.k;el.querySelectorAll('.opt')[e.a].classList.add('ok');if(k!==e.a)b.classList.add('ko');after(k===e.a,e.o[e.a],e.listen||!e.say?null:e.say,e.l)})}
+      el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(el.querySelector('.opt.ok'))return;const k=+b.dataset.k;el.querySelectorAll('.opt')[e.a].classList.add('ok');if(k!==e.a)b.classList.add('ko');after(k===e.a,e.o[e.a],e.listen||!e.say?null:e.say,e.l,e.e)})}
     else{const words=e.ans.split(' ');let sh=shuffle(words.map((w,k)=>k));if(words.length>1)while(sh.every((v,k)=>v===k))sh=shuffle(sh);const pick=[];
       const render=()=>{el.querySelector('#built').textContent=pick.map(k=>words[k]).join(' ')||'…';el.querySelectorAll('[data-w]').forEach(b=>b.style.visibility=pick.includes(+b.dataset.w)?'hidden':'visible')};
       el.innerHTML=head()+`<h3 style="margin:10px 0">Remets la phrase dans l'ordre</h3><div class="muted small">« ${esc(e.fr)} »</div><div class="big say" id="built" style="min-height:40px;margin:10px 0;font-size:20px">…</div><div style="display:flex;flex-wrap:wrap;gap:8px">${sh.map(k=>`<button class="iconbtn" data-w="${k}">${esc(words[k])}</button>`).join('')}</div><div class="row"><button class="btn ghost" id="clr">Effacer</button><button class="btn" id="chk">Vérifier</button></div><div id="dx"></div>`;
@@ -73,21 +74,21 @@ window.drill=drill;function drill(el,exs,opts){let i=0,score=0;
       el.querySelector('#chk').onclick=()=>{if(el.querySelector('#dn'))return;const got=pick.map(k=>words[k]).join(' ');const ok=got===e.ans;el.querySelector('#chk').disabled=true;el.querySelector('#clr').disabled=true;after(ok,e.ans,e.ans,e.l)};}}
   draw()}
 
-window.practiceLesson=function(c,l,j){const lv=NOC.lessons[l];const items=lv[j].items;const pool=lv.flatMap(x=>x.items);const exs=exercises(c,items,pool,8);
+window.practiceLesson=function(c,l,j){const lv=NOC.lessons[l];const items=lv[j].items;const pool=lv.flatMap(x=>x.items);const exs=shuffle(exercises(c,items,pool,10).concat(gqs(c,l,j)));
   V().innerHTML=`<button class="back" onclick="openLesson('${c}','${l}',${j})">‹ Leçon</button><div class="card" id="dz"></div>`;
   drill($('#dz'),exs,{end:(s,n)=>{const ok=s/n>=PASS_LESSON;const first=ok&&!done(c,l).includes(j);const chBefore=chapters(c,l);if(ok)markDone(c,l,j);if(first)addXP(20);const newCh=chapters(c,l)>chBefore;
-    $('#dz').innerHTML=`<h2>${s} / ${n}</h2>${ok?`<div class="letter" style="font-size:19px">Leçon validée.${first?' +20 🥀':''}</div>${newCh?`<div class="expl">📖 Un nouveau chapitre de « ${esc(NOC.livres[K(c,l)].titre)} » s'est débloqué.</div><button class="btn gold" onclick="readLivre('${K(c,l)}')">Lire le chapitre</button>`:''}`:`<div class="muted">Il faut 70 % pour valider. Relis les phrases à voix haute, puis retente : tu y es presque.</div><button class="btn" onclick="practiceLesson('${c}','${l}',${j})">Recommencer</button>`}<button class="btn ghost" onclick="R.course('${c}')">Retour au parcours</button>`}})};
+    $('#dz').innerHTML=`<h2>${s} / ${n}</h2>${ok?`<div class="letter" style="font-size:19px">Leçon validée.${first?' +20 🥀':''}</div>${newCh?`<div class="expl">📖 Un nouveau chapitre de « ${esc(NOC.livres[K(c,l)].titre)} » s'est débloqué.</div><button class="btn gold" onclick="readLivre('${K(c,l)}')">Lire le chapitre</button>`:''}`:`<div class="muted">Il faut 80 % (10 sur 12) pour valider. Relis le point clé et les phrases à voix haute, puis retente : tu y es presque.</div><button class="btn" onclick="practiceLesson('${c}','${l}',${j})">Recommencer</button>`}<button class="btn ghost" onclick="R.course('${c}')">Retour au parcours</button>`}})};
 
 /* ---------- Leçon cyber ---------- */
 function cyCourseLesson(c,l,j){const les=lessonsOf(c,l);const x=les[j];
-  V().innerHTML=`<button class="back" onclick="R.course('cy')">‹ Cybersécurité</button><div class="card"><div class="chip">${lvlName(c,l)} · leçon ${j+1} · ${x.m} min</div><h2>${esc(x.t)}</h2>${x.x.map(p=>`<p>${p}</p>`).join('')}</div><div class="card" id="cq"><h3>3 questions pour valider</h3><div class="muted small">2 bonnes réponses sur 3 pour valider la leçon.</div><button class="btn" id="go">C'est parti</button></div>`;
+  V().innerHTML=`<button class="back" onclick="R.course('cy')">‹ Cybersécurité</button><div class="card"><div class="chip">${lvlName(c,l)} · leçon ${j+1} · ${x.m} min</div><h2>${esc(x.t)}</h2>${x.x.map(p=>`<p>${p}</p>`).join('')}</div><div class="card" id="cq"><h3>3 questions pour valider</h3><div class="muted small">3 bonnes réponses sur 3 pour valider la leçon (80 % requis).</div><button class="btn" id="go">C'est parti</button></div>`;
   $('#go').onclick=()=>{const qs=x.qz.map(q=>{const o=shuffle(q.o.map((t,k)=>k));return{type:'qcm',q:q.q,o:o.map(k=>q.o[k]),a:o.indexOf(q.a)}});
-    drill($('#cq'),qs,{label:'Question',end:(s,n)=>{const ok=s>=2;const first=ok&&!done(c,l).includes(j);const chBefore=chapters(c,l);if(ok)markDone(c,l,j);if(first)addXP(20);const newCh=chapters(c,l)>chBefore;
+    drill($('#cq'),qs,{label:'Question',end:(s,n)=>{const ok=s/n>=PASS_LESSON;const first=ok&&!done(c,l).includes(j);const chBefore=chapters(c,l);if(ok)markDone(c,l,j);if(first)addXP(20);const newCh=chapters(c,l)>chBefore;
       $('#cq').innerHTML=`<h3>${s} / ${n}</h3>${ok?`<div class="muted">Leçon validée.${first?' +20 🥀':''}</div>${newCh?`<div class="expl">📖 Un nouveau chapitre de « ${esc(NOC.livres[K(c,l)].titre)} » s'est débloqué.</div><button class="btn gold" onclick="readLivre('${K(c,l)}')">Lire le chapitre</button>`:''}${j+1<les.length?`<button class="btn" onclick="openLesson('${c}','${l}',${j+1})">Leçon suivante</button>`:''}`:`<div class="muted">Relis la leçon, puis retente.</div><button class="btn" onclick="openLesson('${c}','${l}',${j})">Relire</button>`}<button class="btn ghost" onclick="R.course('cy')">Retour au parcours</button>`}})}}
 
 /* ---------- Examen ---------- */
 window.startExam=function(c,l){if(examToday(c,l)&&!examOK(c,l))return;S.parc.exam[K(c,l)]=Object.assign(S.parc.exam[K(c,l)]||{},{last:today()});save();
-  let exs;if(COURSES[c].lang){const pool=NOC.lessons[l].flatMap(x=>x.items);exs=exercises(c,shuffle(pool).slice(0,EXAM_N),pool,EXAM_N)}
+  let exs;if(COURSES[c].lang){const pool=NOC.lessons[l].flatMap(x=>x.items);exs=shuffle(exercises(c,shuffle(pool).slice(0,11),pool,11).concat(shuffle(gqs(c,l)).slice(0,4)))}
   else{const qz=lessonsOf(c,l).flatMap(x=>x.qz);exs=shuffle(qz).slice(0,EXAM_N).map(q=>{const o=shuffle(q.o.map((t,k)=>k));return{type:'qcm',q:q.q,o:o.map(k=>q.o[k]),a:o.indexOf(q.a)}})}
   const need=Math.ceil(exs.length*PASS_EXAM);
   V().innerHTML=`<div class="chip">Examen · ${COURSES[c].n} · ${lvlName(c,l)}</div><h2 style="font-size:26px">L'épreuve finale</h2><div class="muted small">${need} bonnes réponses sur ${exs.length} pour réussir. Une seule tentative aujourd'hui.</div><div class="card" id="ez"></div>`;
