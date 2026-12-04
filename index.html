@@ -218,7 +218,7 @@ function backBtn(to='learn',lbl='Retour'){return `<button class="back" onclick="
 const PRENOM='Fabienne';
 function letterText(){const r=rng(dayNum()*7+3);return NOC.lettres[Math.floor(r()*NOC.lettres.length)]}
 function showSeal(){const w=document.createElement('div');w.className='seal-wrap';w.innerHTML=`<div class="muted small" style="letter-spacing:2px;text-transform:uppercase;margin-bottom:22px">Une lettre pour toi</div><div class="envelope"><button class="seal" id="sealBtn">N</button></div><div class="muted small" style="margin-top:22px">Brise le sceau</div>`;document.body.appendChild(w);
-  $('#sealBtn').onclick=e=>{e.target.classList.add('broken');S.sealed=today();save();setTimeout(()=>{addXP(15);toast('Le sceau est brisé : +15 roses')},700);setTimeout(()=>{w.style.transition='opacity .4s';w.style.opacity=0;setTimeout(()=>w.remove(),400)},450)}}
+  $('#sealBtn').onclick=e=>{e.target.classList.add('broken');S.sealed=today();save();setTimeout(()=>{addXP(15);toast('Le sceau est brisé : +15 roses')},700);setTimeout(()=>{w.style.transition='opacity .4s';w.style.opacity=0;setTimeout(()=>{w.remove();popTexte()},400)},450)}}
 R.home=function(){
   const d=dayRec();const {r,n}=rangOf(S.xp);const pct=n?Math.round((S.xp-r[0])/(n[0]-r[0])*100):100;
   const due=dueCards().length;
@@ -228,11 +228,9 @@ R.home=function(){
   <div class="card"><div class="chip">${new Date().toLocaleDateString('fr-BE',{weekday:'long',day:'numeric',month:'long'})}</div>
    <div class="letter">${salut} ${PRENOM},<br>${esc(letterText())}</div>
    <div class="fleuron">❦</div></div>
-  ${texteDuJour()}
   <div class="card"><h3>Ta lettre du jour</h3><div class="muted small">Environ 15 minutes. Chaque mission rapporte des roses, et +40 quand tout est fait.</div>
    ${items.map(([k,t,s,v])=>`<div class="check ${d[k]?'done':''}"><div class="dot">${d[k]?'✓':''}</div><div class="lbl"><b>${t}</b><div class="small muted">${s}</div></div><button onclick="go('${v}')">${d[k]?'Revoir':'Ouvrir'}</button></div>`).join('')}
   </div>
-  ${notifCard()}
   <div class="card"><h3>⚡ Envie de roses ?</h3><div class="muted small">Défis express de 1 minute : langues, nutrition, culture, cyber. +4 🥀 par bonne réponse.</div><button class="btn" onclick="go('defis')">Lancer un défi</button></div>
   ${due?`<div class="card"><h3>📜 ${due} carte${due>1?'s':''} à réviser</h3><div class="muted small">Ce que tu as appris revient juste avant que tu l'oublies.</div><button class="btn gold" onclick="go('carnet')">Ouvrir le Carnet</button></div>`:''}
   <div class="card"><div class="row" style="align-items:center"><div><div class="muted small">Ton rang</div><div class="rank">${r[1]}</div></div><div style="text-align:right"><div class="muted small">Série</div><div class="rank">${S.streak.last===today()||S.streak.last===addDays(today(),-1)?S.streak.n:0} 🕯️</div></div></div>
@@ -549,33 +547,19 @@ function forceLock(ti){const T=NOC.tomes[ti];const o=S.kai.prog[T.id]||0;const n
     $('#fz').innerHTML=html}})}
 
 
-/* ===================== Notifications du soir ===================== */
-const VAPID_PUB='BPVQ2A21a1FZRUFAHGlNpv6mtQpd_t9LQmGv1UrBYRp4TOV7IwPaRBNlDrMpLl8WQjkU-iBGAYtRXTpj6HzTM-c';
-function b64u(s){const p='='.repeat((4-s.length%4)%4);const r=atob((s+p).replace(/-/g,'+').replace(/_/g,'/'));return Uint8Array.from([...r].map(c=>c.charCodeAt(0)))}
-function isIOS(){return /iphone|ipad|ipod/i.test(navigator.userAgent)}
-function standalone(){return matchMedia('(display-mode: standalone)').matches||navigator.standalone===true}
-function notifCard(){if(S.pushCode)return '';const ok='serviceWorker' in navigator&&'PushManager' in window;
-  if(isIOS()&&!standalone())return `<div class="card"><h3>🔔 Un mot de Kai chaque soir</h3><div class="muted small">Sur iPhone, ouvre d'abord Nocturne depuis son icône sur l'écran d'accueil, puis reviens ici.</div></div>`;
-  if(!ok)return '';
-  return `<div class="card"><h3>🔔 Un mot de Kai chaque soir</h3><div class="muted small">Une petite phrase vers 19 h pour te rappeler qu'on t'attend. Une seule par jour.</div><button class="btn gold" onclick="enableNotif()">Activer les notifications</button></div>`}
-async function enableNotif(){try{const p=await Notification.requestPermission();if(p!=='granted'){toast('Notifications refusées. Tu peux les autoriser dans les réglages du téléphone.');return}
-  const reg=await navigator.serviceWorker.ready;let sub=await reg.pushManager.getSubscription();if(!sub)sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64u(VAPID_PUB)});
-  S.pushCode=btoa(JSON.stringify(sub));save();reg.showNotification('Kai',{body:'Je sais maintenant comment te trouver.',icon:'icon-192.png'});showPushCode()}catch(e){toast('Activation impossible : '+e.message)}}
-function showPushCode(){V().innerHTML=`<div class="card"><h2>🔔 Presque fini</h2><p>Envoie ce code à João (par WhatsApp par exemple). Il le colle une seule fois de son côté, et les mots de Kai arriveront chaque soir.</p><textarea readonly style="width:100%;height:120px;background:var(--bg2);color:var(--muted);border:1px solid var(--line);border-radius:10px;font-size:11px;padding:8px">${S.pushCode}</textarea><button class="btn" id="cp">Copier le code</button>${navigator.share?'<button class="btn ghost" id="sh">Partager</button>':''}<button class="btn ghost" onclick="go('home')">Retour</button></div>`;
-  $('#cp').onclick=()=>{navigator.clipboard.writeText(S.pushCode).then(()=>toast('Code copié')).catch(()=>{const t=V().querySelector('textarea');t.select();document.execCommand('copy');toast('Code copié')})};
-  const s=$('#sh');if(s)s.onclick=()=>navigator.share({text:S.pushCode}).catch(()=>{})}
-
-
-/* ===================== Texte du jour ===================== */
-function texteDuJour(){const T=NOC.textes[dayNum()%NOC.textes.length];const d=dayRec();
-  return `<div class="card"><div class="chip">Le texte du jour</div><h3>${esc(T.t)}</h3><div class="letter" style="font-size:19px">${esc(T.x)}</div><div class="muted small" style="margin-top:8px">Micro-récit original Nocturne</div>${d.r_texte?`<div class="muted small" style="margin-top:6px">✓ Lu · +5 🥀</div>`:`<button class="btn ghost" onclick="dayRec().r_texte=1;addXP(5);go('home')">Lu · +5 🥀</button>`}</div>`}
+/* ===================== Texte du jour (pop-up à l'ouverture) ===================== */
+function popTexte(){if(document.querySelector('.txtpop'))return;const T=NOC.textes[dayNum()%NOC.textes.length];const d=dayRec();
+  const w=document.createElement('div');w.className='seal-wrap txtpop';w.style.background='rgba(8,6,9,.92)';
+  w.innerHTML=`<div class="card" style="max-width:420px;width:100%;text-align:left;animation:rv .6s ease-out"><div class="chip">Le texte du jour</div><h3>${esc(T.t)}</h3><div class="letter" style="font-size:20px;margin:6px 0 4px">${esc(T.x)}</div><div class="fleuron">❦</div><button class="btn" id="txok">${d.r_texte?'Fermer':'Lu · +5 🥀'}</button></div>`;
+  document.body.appendChild(w);const close=()=>{w.style.transition='opacity .3s';w.style.opacity=0;setTimeout(()=>w.remove(),300)};
+  $('#txok').onclick=()=>{if(!d.r_texte){d.r_texte=1;save();addXP(5)}close()};w.onclick=e=>{if(e.target===w)close()}}
 
 /* ===================== Easter egg ===================== */
 $('#brand').onclick=()=>{S.eggs=(S.eggs||0)+1;save();if(S.eggs%7===0){const m=['Tu as trouvé la porte dérobée. L\'Organisation t\'observe… avec bienveillance. +7 🥀','Sept coups frappés à minuit : un Devil\'s Son t\'ouvre. +7 🥀','Captive de ce bouton ? On te comprend. +7 🥀'];toast(m[(S.eggs/7-1)%m.length]);addXP(7)}};
 
 /* ===================== Démarrage ===================== */
 try{speechSynthesis&&speechSynthesis.getVoices()}catch(e){}
-hdr();go('home');
+hdr();go('home');if(S.sealed===today())setTimeout(popTexte,300);
 try{if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
 </script>
 </body>
