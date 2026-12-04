@@ -174,6 +174,9 @@ nav.bar button.on svg{filter:drop-shadow(0 0 6px rgba(226,200,145,.55))}
 .musbtn{margin-left:auto;margin-right:12px;width:36px;height:36px;border-radius:50%;border:1px solid rgba(194,163,107,.35);background:radial-gradient(circle at 40% 35%,#2a121a,#120a0e);color:var(--muted);font-size:17px;display:flex;align-items:center;justify-content:center}
 .musbtn.on{color:var(--gold2);box-shadow:0 0 14px -2px rgba(226,200,145,.5);animation:mpulse 3s ease-in-out infinite}
 @keyframes mpulse{50%{box-shadow:0 0 20px 0 rgba(226,200,145,.6)}}
+.snakefx{position:fixed;inset:0;width:100vw;height:100vh;z-index:44;pointer-events:none;filter:drop-shadow(0 4px 6px rgba(0,0,0,.7))}
+.sk-t{animation:tongue .25s steps(2) infinite}
+@keyframes tongue{50%{opacity:0}}
 /* Puzzle */
 .pz{display:grid;gap:3px;margin:12px auto;max-width:360px;aspect-ratio:1;transition:gap .5s}
 .pz button{border:0;border-radius:4px;background-repeat:no-repeat;outline:2px solid transparent;transition:outline .2s}
@@ -630,7 +633,7 @@ $('#brand').onclick=()=>{S.eggs=(S.eggs||0)+1;save();if(S.eggs%7===0){const m=['
 
 /* ===================== Démarrage ===================== */
 try{speechSynthesis&&speechSynthesis.getVoices()}catch(e){}
-hdr();go('home');if(S.sealed===today())setTimeout(popTexte,300);
+hdr();go('home');if(S.sealed===today())setTimeout(()=>popTexte(),300);
 try{if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
 </script>
 <script src="parcours.js"></script>
