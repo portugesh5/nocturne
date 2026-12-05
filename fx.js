@@ -14,7 +14,8 @@ const _fg=window.floatGain;if(_fg)window.floatGain=function(n){_fg(n);if(n>=20)p
 
 /* --- Le serpent noir : traverse l'écran à chaque changement, s'échappe de la lettre --- */
 let lastSnake=0;
-window.snake=function(o){if(RM)return;o=o||{};const now=Date.now();if(!o.force&&now-lastSnake<1800)return;lastSnake=now;
+window.snake=function(o){return; // désactivé à la demande de Fabienne
+o=o||{};const now=Date.now();if(!o.force&&now-lastSnake<1800)return;lastSnake=now;
   const W=innerWidth,H=innerHeight,NS='http://www.w3.org/2000/svg';let d;
   if(o.escape){const cx=W/2,cy=H*.45,dir=Math.random()<.5?1:-1;d=`M${cx} ${cy} C ${cx+dir*60} ${cy-70}, ${cx+dir*140} ${cy+60}, ${cx+dir*W*.38} ${cy-20} S ${cx+dir*W*.55} ${cy+H*.25}, ${cx+dir*(W*.75)} ${cy+H*.18} S ${cx+dir*W} ${cy-60}, ${cx+dir*(W+160)} ${cy-30}`}
   else{const y=H*(.25+Math.random()*.5),a=30+Math.random()*30,ltr=Math.random()<.5;const x0=ltr?-180:W+180,x1=ltr?W+180:-180;const seg=6;let p=`M${x0} ${y}`;for(let i=1;i<=seg;i++){const x=x0+(x1-x0)*i/seg,yy=y+(i%2?a:-a);const cxp=x0+(x1-x0)*(i-.5)/seg;p+=` Q ${cxp} ${yy}, ${x} ${y}`}d=p}
