@@ -5,8 +5,8 @@
 let ctx=null,master=null,verb=null,timers=[],on=false;
 const N=n=>440*Math.pow(2,(n-69)/12); // note MIDI -> Hz
 // Progression : Am, F, Dm, E (la couleur « dark romance »), puis Am, C, G, E
-const CHORDS=[[69,72,76],[65,69,72],[62,65,69],[64,68,71],[69,72,76],[60,64,67],[67,71,74],[64,68,71]];
-const MELO=[81,84,86,88,91,93,96,88,84]; // la mineur pentatonique, octave haute
+const CHORDS=[[69,76,81],[65,72,77],[64,71,76],[62,69,74],[69,76,81],[65,72,79],[64,71,76],[71,76,83]];
+const MELO=[76,77,81,83,84,88,89,93,95]; // la mineur pentatonique, octave haute
 function impulse(sec){const r=ctx.sampleRate,l=r*sec,b=ctx.createBuffer(2,l,r);for(let c=0;c<2;c++){const d=b.getChannelData(c);for(let i=0;i<l;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/l,2.6)}return b}
 function setup(){ctx=new (window.AudioContext||window.webkitAudioContext)();master=ctx.createGain();master.gain.value=0;const comp=ctx.createDynamicsCompressor();comp.threshold.value=-20;comp.ratio.value=4;master.connect(comp);comp.connect(ctx.destination);
   verb=ctx.createConvolver();verb.buffer=impulse(4.5);const vg=ctx.createGain();vg.gain.value=.7;verb.connect(vg);vg.connect(master)}

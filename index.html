@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Nocturne</title>
-<meta name="theme-color" content="#0c0a0d">
+<title>Hanami</title>
+<meta name="theme-color" content="#fbf6f3">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0c0a0d;--bg2:#141016;--card:#19141a;--card2:#211a22;--line:#2e252d;--wine:#7a1628;--wine2:#a3243a;--gold:#c2a36b;--gold2:#e2c891;--text:#ece4dc;--muted:#9d9097;--ok:#6f9a76;--ko:#c4505f;--serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;--sans:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+:root{--bg:#fbf6f3;--bg2:#f5ebe8;--card:#ffffff;--card2:#fffbfa;--line:#efdfdc;--wine:#d9738c;--wine2:#e992a6;--gold:#c0718a;--gold2:#a4506c;--text:#3e3439;--muted:#8f8188;--ok:#7aa572;--ko:#d46a6a;--serif:'Shippori Mincho','Hiragino Mincho ProN',Georgia,serif;--sans:'Zen Maru Gothic',system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.5}
 body{min-height:100vh;background:radial-gradient(120% 60% at 50% -10%,#2a0e16 0%,var(--bg) 60%) fixed}
@@ -218,19 +218,111 @@ a{color:var(--gold2)}
 .lockfx{animation:lf .7s}@keyframes lf{0%{transform:scale(1)}40%{transform:scale(1.25) rotate(-8deg)}100%{transform:scale(1)}}
 nav.bar button{min-width:56px;padding:4px 6px}
 
+
+/* ====== Thème Hanami (zen, sakura) ====== */
+body{background:linear-gradient(180deg,#fdf2f2 0%,#fbf6f3 40%,#f8f3ee 100%) fixed;color:var(--text)}
+body::before{opacity:.05}
+body::after{inset:auto 0 0 0;height:42vh;animation:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 160' preserveAspectRatio='none'%3E%3Cpath d='M0 160 L0 120 L120 40 L160 60 L200 20 L260 80 L300 60 L400 120 L400 160Z' fill='%23e9d8dd' opacity='.45'/%3E%3Cpath d='M180 34 L200 20 L220 34 L210 38 L200 30 L190 38Z' fill='%23fff'/%3E%3Cpath d='M0 160 L0 140 Q100 110 200 135 T400 128 L400 160Z' fill='%23e3ead9' opacity='.5'/%3E%3C/svg%3E") bottom/100% 100% no-repeat}
+.top{background:linear-gradient(#fbf6f3 70%,transparent)}
+.top::after{background:linear-gradient(90deg,transparent,rgba(217,115,140,.35),transparent)}
+.brand{color:var(--gold2);text-shadow:none;letter-spacing:3px}
+.brand .kj{font-size:15px;color:var(--wine);letter-spacing:1px;margin-left:4px}
+nav.bar{background:rgba(255,251,250,.95);border-top:1px solid var(--line)}
+nav.bar button.on{color:var(--gold2)}
+nav.bar button.on::before{background:linear-gradient(90deg,transparent,var(--wine),transparent);box-shadow:0 0 8px rgba(217,115,140,.5)}
+nav.bar button.on svg{filter:none}
+.card{background:#fff;border-color:var(--line);box-shadow:0 8px 24px -16px rgba(164,80,108,.35)}
+.card::after{border-color:rgba(217,115,140,.08)}
+.card::before{background:linear-gradient(90deg,transparent,rgba(217,115,140,.35),transparent)}
+.chip{color:var(--gold2);border-color:#f0c9d3;background:#fff5f7}
+.fleuron{color:var(--wine)}
+.btn{background:linear-gradient(180deg,#eb9db0,#d9738c);border-color:#d9738c;color:#fff}
+.btn.ghost{background:#fff;border-color:var(--line);color:var(--text)}
+.btn.gold{background:#fff7f9;border-color:#e9a3b5;color:var(--gold2);box-shadow:none}
+.tile{background:linear-gradient(160deg,#fff,#fff7f8);border-color:var(--line)}
+.tile .ic{background:radial-gradient(circle at 40% 35%,#fff,#fde6ec);border-color:#f1c3cf;box-shadow:0 4px 12px -6px rgba(217,115,140,.5)}
+.tile::after{background:radial-gradient(circle,rgba(233,146,166,.16),transparent 70%)}
+.opt{background:#fff;border-color:var(--line);color:var(--text)}
+.opt.ok{background:#eef6ea;border-color:var(--ok)}
+.opt.ko{background:#fbecec;border-color:var(--ko)}
+.expl{color:#5a4d53;border-left-color:var(--wine)}
+.letter{color:#4a3d43}
+.letter::first-letter{color:var(--wine);text-shadow:none}
+.epi{color:#a4808e}
+.say{color:var(--gold2)}
+.toast{background:#fff;border-color:var(--wine2);color:var(--gold2);box-shadow:0 10px 30px -12px rgba(164,80,108,.4)}
+.gain{background:#fff;border-color:#f1c3cf;color:var(--gold2)}
+.prog{background:#f3e7e6;box-shadow:none}
+.prog i{background:linear-gradient(90deg,#f2b3c2,#d9738c);box-shadow:none}
+.check{border-color:var(--line)}
+.check .dot{border-color:var(--wine)}
+.check.done .dot{background:var(--wine);box-shadow:none;color:#fff}
+.check button{color:var(--gold2);border-color:var(--line)}
+.iconbtn{background:#fff;border-color:var(--line);color:var(--text)}
+.tabs button{background:#fff;border-color:var(--line);color:var(--text)}
+.tabs button.on{border-color:var(--wine);color:var(--gold2);background:#fff5f7}
+.rank{color:var(--gold2)}
+input.ans{background:#fff;border-color:var(--wine2);color:var(--text)}
+.seal-wrap{background:rgba(251,246,243,.97)}
+.envelope{background:linear-gradient(160deg,#fff,#f7eee9);border-color:#ecd9d6;box-shadow:0 20px 50px -20px rgba(164,80,108,.35)}
+.envelope:before{background:linear-gradient(to bottom right,transparent 49.5%,#ecd9d6 50%,transparent 50.5%),linear-gradient(to bottom left,transparent 49.5%,#ecd9d6 50%,transparent 50.5%)}
+.seal{background:radial-gradient(circle at 35% 30%,#f4a8b9,#d9738c 60%,#b9566f);color:#fff;font-family:var(--serif);font-size:40px}
+@keyframes sealglow{50%{box-shadow:0 4px 14px rgba(0,0,0,.15),0 0 28px rgba(233,146,166,.7)}}
+.sdk{border-color:var(--wine)}
+.sdk div{background:#fff;color:var(--text)}
+.sdk div.g{color:var(--gold2)}.sdk div.u{color:#5d7fa6}
+.sdk div.sel{background:#fde4ea}.sdk div.same{background:#fdf1f4}
+.sdk div.br{border-right-color:var(--wine)}.sdk div.bb{border-bottom-color:var(--wine)}
+.pad button{background:#fff;border-color:var(--line);color:var(--text)}
+.mem button{background:radial-gradient(circle at 50% 40%,#fff,#fde6ec);border-color:#f1c3cf}
+.mem button .b{color:var(--wine);opacity:.7}
+.mem button.up{background:#fff}
+.cw div.c{background:#fff;color:var(--text);border:1px solid #ecd9d6}
+.cw div.c.hl{background:#fde4ea}
+.cw div sup{color:var(--wine)}
+.words button{background:#fff;border-color:var(--line);color:var(--text)}
+.library,.shelf{display:none}
+.curtain{background:radial-gradient(circle at 50% 45%,rgba(255,250,248,.97),rgba(251,240,240,.99))}
+.curtain .ct{color:var(--gold2);text-shadow:none}.curtain .cs{color:#a4808e}.curtain .cfl{color:var(--wine)}
+.musbtn{background:#fff;border-color:#f1c3cf;color:var(--muted)}
+.musbtn.on{color:var(--gold2);box-shadow:0 0 12px -2px rgba(233,146,166,.6)}
+.petal{background:radial-gradient(circle at 30% 30%,#ffd9e2,#f29bb1)}
+#embers i{width:9px;height:11px;border-radius:70% 0 70% 0;background:radial-gradient(circle at 30% 30%,#ffe3ea,#f4a9bb);box-shadow:none;top:-20px;bottom:auto;animation-name:fallpetal}
+@keyframes fallpetal{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(var(--dx),110vh) rotate(420deg);opacity:.2}}
+#view > h2::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 12'%3E%3Cpath d='M0 6 H62 M88 6 H150' stroke='%23d9738c' stroke-opacity='.5' stroke-width='1'/%3E%3Cg fill='%23e992a6'%3E%3Ccircle cx='75' cy='3' r='2.6'/%3E%3Ccircle cx='78.5' cy='5.6' r='2.6'/%3E%3Ccircle cx='77' cy='9.4' r='2.6'/%3E%3Ccircle cx='73' cy='9.4' r='2.6'/%3E%3Ccircle cx='71.5' cy='5.6' r='2.6'/%3E%3C/g%3E%3Ccircle cx='75' cy='6.5' r='1.2' fill='%23fff'/%3E%3C/svg%3E") no-repeat}
+h1,h2,h3{color:#3a2f34}
+/* Voyage, tampons, omikuji */
+.route{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:14px 0}
+.stop{width:30px;height:30px;border-radius:50%;border:1.5px dashed #e3c3cc;background:#fff;color:var(--muted);font-size:11px;position:relative;padding:0}
+.stop .dot{display:none}
+.stop.ok{background:#f4a9bb;border:1.5px solid #d9738c;color:#fff}
+.stop.next{border:2px solid var(--wine);color:var(--gold2);box-shadow:0 0 0 4px #fde4ea;animation:mpulse 2.4s infinite}
+.stampgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
+.stampcell{background:#fffdfb;border:1px solid var(--line);border-radius:14px;padding:8px 4px;display:flex;flex-direction:column;align-items:center;gap:2px}
+.stampcell span{font-size:11px;color:var(--muted);text-align:center}
+.stamp-in{display:flex;justify-content:center;margin:8px 0;animation:thump .6s cubic-bezier(.2,1.6,.4,1)}
+@keyframes thump{0%{transform:scale(1.8);opacity:0}60%{transform:scale(.95);opacity:1}100%{transform:scale(1)}}
+.omi{max-width:300px;width:100%;background:#fffdf8;border:1px solid #ecd9d6;border-top:10px solid #d9738c;border-radius:6px;padding:20px 18px;text-align:center;box-shadow:0 20px 50px -20px rgba(164,80,108,.45);animation:unroll .7s ease-out}
+@keyframes unroll{from{transform:scaleY(.1);opacity:0}to{transform:none;opacity:1}}
+.omi-top{font-size:12px;letter-spacing:2px;color:var(--muted)}
+.omi-f{font-family:var(--serif);font-size:54px;color:#c0394f;line-height:1.1;margin-top:6px}
+.omi-fl{font-size:13px;color:var(--gold2);margin-bottom:12px}
+.omi-t{font-family:var(--serif);font-size:20px;line-height:1.4}
+.omi-a{font-size:13px;color:var(--muted);margin-top:6px}
+.omi-m{font-size:14px;margin-top:8px;color:#5a4d53}
 </style>
 </head>
 <body>
 <div class="top">
-  <div class="brand" id="brand">Nocturne<small id="rangTop"></small></div>
-  <div class="petals"><b id="xp">0</b> 🥀<br><span id="streakTop"></span></div>
+  <div class="brand" id="brand">Hanami <span class="kj">花見</span><small id="rangTop"></small></div>
+  <div class="petals"><b id="xp">0</b> 🌸<br><span id="streakTop"></span></div>
 </div>
 <main id="view"></main>
 <nav class="bar">
-  <button data-go="home"><svg viewBox="0 0 24 24"><path d="M3 7l9 6 9-6M3 7v11h18V7M3 7h18"/></svg>Lettre</button>
+  <button data-go="home"><svg viewBox="0 0 24 24"><path d="M12 4c1.5 2.5 1.5 4 0 6-1.5-2-1.5-3.5 0-6zM12 10c2.6-.8 4.3-.2 5.5 1.6-2.4.9-4.2.4-5.5-1.6zM12 10c-2.6-.8-4.3-.2-5.5 1.6 2.4.9 4.2.4 5.5-1.6zM12 10v10M8 20h8"/></svg>Accueil</button>
   <button data-go="learn"><svg viewBox="0 0 24 24"><path d="M4 5h7a3 3 0 013 3v11a2 2 0 00-2-2H4zM20 5h-5a3 3 0 00-3 3v11a2 2 0 012-2h6z"/></svg>Apprendre</button>
   <button data-go="games"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 12h16M12 4v16"/></svg>Jeux</button>
-  <button data-go="kai"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3M12 14v2"/></svg>Kai</button>
+  <button data-go="voyage"><svg viewBox="0 0 24 24"><path d="M3 6c4 1.2 14 1.2 18 0M5 9.5h14M7 9.5V21M17 9.5V21M12 9.5v3"/></svg>Voyage</button>
   <button data-go="carnet"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"/></svg>Carnet</button>
 </nav>
 <div class="toast" id="toast"></div>
@@ -239,6 +331,7 @@ nav.bar button{min-width:56px;padding:4px 6px}
 <script src="courses.js"></script>
 <script src="cursus2.js"></script>
 <script src="cursus3.js"></script>
+<script src="hanami.js"></script>
 <script>
 "use strict";
 /* ===================== État ===================== */
@@ -263,12 +356,12 @@ function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','
 function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),2400)}
 function dayRec(){return S.days[today()]||(S.days[today()]={})}
 function rangOf(xp){let r=NOC.rangs[0],n=null;for(let i=0;i<NOC.rangs.length;i++){if(xp>=NOC.rangs[i][0]){r=NOC.rangs[i];n=NOC.rangs[i+1]||null}}return{r,n}}
-function addXP(n){const before=rangOf(S.xp).r[1];S.xp+=n;const after=rangOf(S.xp).r[1];save();hdr();if(n>0)floatGain(n);if(after!==before)setTimeout(()=>toast('Nouveau rang : '+after+' 🥀'),500)}
-function floatGain(n){const e=document.createElement('div');e.className='gain';e.textContent='+'+n+' 🥀';document.body.appendChild(e);setTimeout(()=>e.remove(),1400)}
+function addXP(n){const before=rangOf(S.xp).r[1];S.xp+=n;const after=rangOf(S.xp).r[1];save();hdr();if(n>0)floatGain(n);if(after!==before)setTimeout(()=>toast('Nouveau rang : '+after+' 🌸'),500)}
+function floatGain(n){const e=document.createElement('div');e.className='gain';e.textContent='+'+n+' 🌸';document.body.appendChild(e);setTimeout(()=>e.remove(),1400)}
 function mission(k){const d=dayRec();if(d[k])return;d[k]=true;
-  const t=today();if(S.streak.last!==t){S.streak.n=(S.streak.last===addDays(t,-1))?S.streak.n+1:1;S.streak.last=t;S.streak.best=Math.max(S.streak.best,S.streak.n);const sb=Math.min(50,5*S.streak.n);setTimeout(()=>{addXP(sb);toast('Bonus de série : '+S.streak.n+' nuit'+(S.streak.n>1?'s':'')+' 🕯️ +'+sb)},1500)}
-  addXP(15);if(['nut','cul','lang','mem'].every(x=>d[x])&&!d.all){d.all=true;addXP(40);setTimeout(()=>window.petals&&petals(24),400);setTimeout(()=>toast('Lettre du jour accomplie. Une rose noire de plus 🥀'),900)}save()}
-function hdr(){$('#xp').textContent=S.xp-((S.kai&&S.kai.spent)||0);$('#rangTop').textContent=rangOf(S.xp).r[1];const live=S.streak.last===today()||S.streak.last===addDays(today(),-1);$('#streakTop').textContent=(live&&S.streak.n?S.streak.n:0)+' nuit'+((live&&S.streak.n>1)?'s':'')+' 🕯️'}
+  const t=today();if(S.streak.last!==t){S.streak.n=(S.streak.last===addDays(t,-1))?S.streak.n+1:1;S.streak.last=t;S.streak.best=Math.max(S.streak.best,S.streak.n);const sb=Math.min(50,5*S.streak.n);setTimeout(()=>{addXP(sb);toast('Bonus de série : '+S.streak.n+' jour'+(S.streak.n>1?'s':'')+' 🌸 +'+sb)},1500)}
+  addXP(15);if(['nut','cul','lang','mem'].every(x=>d[x])&&!d.all){d.all=true;addXP(40);setTimeout(()=>window.petals&&petals(24),400);setTimeout(()=>{toast('Journée accomplie. Un tampon t\'attend 📮');setTimeout(()=>window.bonusStamp&&bonusStamp(1,'Journée accomplie'),1800)},900)}save()}
+function hdr(){$('#xp').textContent=S.xp-((S.kai&&S.kai.spent)||0);$('#rangTop').textContent=rangOf(S.xp).r[1];const live=S.streak.last===today()||S.streak.last===addDays(today(),-1);$('#streakTop').textContent=(live&&S.streak.n?S.streak.n:0)+' jour'+((live&&S.streak.n>1)?'s':'')+' 🌸'}
 function norm(s){return s.normalize('NFD').replace(/[̀-ͯ]/g,'').toUpperCase().replace(/[^A-Z]/g,'')}
 
 /* ===================== Carnet (répétition espacée) ===================== */
@@ -279,15 +372,15 @@ function gradeCard(id,ok){const c=S.cards[id];if(!c)return;if(ok){c.b=Math.min(c
 
 /* ===================== Navigation ===================== */
 const R={};let cur='home';
-function go(v,arg){cur=v;document.querySelectorAll('nav.bar button').forEach(b=>b.classList.toggle('on',b.dataset.go===({home:'home',carnet:'carnet',games:'games',kai:'kai'}[v]||((['sudoku','memory','puzzle','cw'].includes(v))?'games':'learn'))));window.scrollTo(0,0);(R[v]||R.home)(arg);hdr();if(S.sealed===today())setTimeout(luckyRose,1500)}
+function go(v,arg){cur=v;document.querySelectorAll('nav.bar button').forEach(b=>b.classList.toggle('on',b.dataset.go===({home:'home',carnet:'carnet',games:'games',kai:'kai',voyage:'voyage',collection:'voyage',sagesse:'voyage'}[v]||((['sudoku','memory','puzzle','cw'].includes(v))?'games':'learn'))));window.scrollTo(0,0);(R[v]||R.home)(arg);hdr();if(S.sealed===today())setTimeout(luckyRose,1500)}
 document.querySelectorAll('nav.bar button').forEach(b=>b.onclick=()=>go(b.dataset.go));
 function backBtn(to='learn',lbl='Retour'){return `<button class="back" onclick="go('${to}')">‹ ${lbl}</button>`}
 
 /* ===================== Accueil : lettre du jour ===================== */
 const PRENOM='Fabienne';
 function letterText(){const r=rng(dayNum()*7+3);return NOC.lettres[Math.floor(r()*NOC.lettres.length)]}
-function showSeal(){const w=document.createElement('div');w.className='seal-wrap';w.innerHTML=`<div class="muted small" style="letter-spacing:2px;text-transform:uppercase;margin-bottom:22px">Une lettre pour toi</div><div class="envelope"><button class="seal" id="sealBtn">N</button></div><div class="muted small" style="margin-top:22px">Brise le sceau</div>`;document.body.appendChild(w);
-  $('#sealBtn').onclick=e=>{e.target.classList.add('broken');S.sealed=today();save();setTimeout(()=>{addXP(15);toast('Le sceau est brisé : +15 roses')},700);setTimeout(()=>{w.style.transition='opacity .4s';w.style.opacity=0;setTimeout(()=>{w.remove();popTexte()},400)},450)}}
+function showSeal(){const w=document.createElement('div');w.className='seal-wrap';w.innerHTML=`<div class="muted small" style="letter-spacing:2px;text-transform:uppercase;margin-bottom:22px">Ta journée t'attend</div><div class="envelope"><button class="seal" id="sealBtn">花</button></div><div class="muted small" style="margin-top:22px">Touche le sceau</div>`;document.body.appendChild(w);
+  $('#sealBtn').onclick=e=>{e.target.classList.add('broken');S.sealed=today();save();setTimeout(()=>{addXP(15);toast('Bienvenue : +15 pétales 🌸')},700);setTimeout(()=>{w.style.transition='opacity .4s';w.style.opacity=0;setTimeout(()=>{w.remove();popTexte()},400)},450)}}
 R.home=function(){
   const d=dayRec();const {r,n}=rangOf(S.xp);const pct=n?Math.round((S.xp-r[0])/(n[0]-r[0])*100):100;
   const due=dueCards().length;
@@ -298,20 +391,21 @@ R.home=function(){
    <div class="letter">${salut} ${PRENOM},<br>${esc(letterText())}</div>
    <div class="fleuron">❦</div></div>
   ${window.motClaude?motClaude():''}
-  <div class="card"><h3>Ta lettre du jour</h3><div class="muted small">Environ 15 minutes. Chaque mission rapporte des roses, et +40 quand tout est fait.</div>
+  <div class="card"><h3>Ta lettre du jour</h3><div class="muted small">Environ 15 minutes. Chaque mission rapporte des pétales, +40 et un tampon quand tout est fait.</div>
    ${items.map(([k,t,s,v])=>`<div class="check ${d[k]?'done':''}"><div class="dot">${d[k]?'✓':''}</div><div class="lbl"><b>${t}</b><div class="small muted">${s}</div></div><button onclick="go('${v}')">${d[k]?'Revoir':'Ouvrir'}</button></div>`).join('')}
   </div>
-  <div class="card"><h3>🎓 Ton parcours d'apprentissage</h3><div class="muted small">Chaque leçon réussie débloque un chapitre d'un livre inédit. Le dénouement se gagne à l'examen.</div><button class="btn gold" onclick="go('parcours')">Continuer</button></div>
-  <div class="card"><h3>⚡ Envie de roses ?</h3><div class="muted small">Défis express de 1 minute : langues, nutrition, culture, cyber. +4 🥀 par bonne réponse.</div><button class="btn" onclick="go('defis')">Lancer un défi</button></div>
+  <div class="card"><h3>🎓 Ton parcours d'apprentissage</h3><div class="muted small">Chaque leçon réussie te fait tirer un omikuji. Chaque examen réussi t'offre un billet de train 🎫 pour ton voyage.</div><button class="btn gold" onclick="go('parcours')">Continuer</button></div>
+  <div class="grid2"><button class="tile" onclick="go('curio')"><div class="ic">✨</div><div><b>Curiosités</b><span>7 choses étonnantes du jour</span></div></button><button class="tile" onclick="go('voyage')"><div class="ic">🗾</div><div><b>Le voyage</b><span>${(S.hn&&S.hn.v)||0}/20 étapes</span></div></button></div>
+  <div class="card"><h3>⚡ Envie de pétales ?</h3><div class="muted small">Défis express d'une minute : langues, nutrition, culture, cyber. +4 🌸 par bonne réponse.</div><button class="btn" onclick="go('defis')">Lancer un défi</button></div>
   ${due?`<div class="card"><h3>📜 ${due} carte${due>1?'s':''} à réviser</h3><div class="muted small">Ce que tu as appris revient juste avant que tu l'oublies.</div><button class="btn gold" onclick="go('carnet')">Ouvrir le Carnet</button></div>`:''}
-  <div class="card"><div class="row" style="align-items:center"><div><div class="muted small">Ton rang</div><div class="rank">${r[1]}</div></div><div style="text-align:right"><div class="muted small">Série</div><div class="rank">${S.streak.last===today()||S.streak.last===addDays(today(),-1)?S.streak.n:0} 🕯️</div></div></div>
-   <div class="prog"><i style="width:${pct}%"></i></div><div class="muted small">${n?(n[0]-S.xp)+' roses avant « '+n[1]+' »':'Rang ultime atteint. Respect.'} · record de série : ${S.streak.best}</div></div>`;
+  <div class="card"><div class="row" style="align-items:center"><div><div class="muted small">Ton rang</div><div class="rank">${r[1]}</div></div><div style="text-align:right"><div class="muted small">Série</div><div class="rank">${S.streak.last===today()||S.streak.last===addDays(today(),-1)?S.streak.n:0} 🌸</div></div></div>
+   <div class="prog"><i style="width:${pct}%"></i></div><div class="muted small">${n?(n[0]-S.xp)+' pétales avant « '+n[1]+' »':'Rang ultime atteint. Respect.'} · record de série : ${S.streak.best}</div></div>`;
   if(S.sealed!==today())showSeal();
 };
 
 /* ===================== Apprendre ===================== */
 R.learn=function(){const d=dayRec();
-  const T=[['parcours','🎓','Mes parcours','Niveaux, examens, livres'],['defis','⚡','Défis express','Gagner des roses vite'],['nut','🌿','Corps & nutrition','Devenir experte de ton corps'],['mem','🗝️','Mémoire','Techniques et exercices'],['cul','📜','Culture générale','10 faits par jour'],['lang','🕯️','Langues','EN · NL · FR à l\'oral'],['cyber','🛡️','Cybersécurité','Découverte, de zéro'],['carnet','🥀','Carnet','Révisions espacées']];
+  const T=[['parcours','🎓','Mes parcours','Niveaux, examens, omikuji'],['curio','✨','Curiosités','7 fun facts par jour'],['defis','⚡','Défis express','Gagner des pétales vite'],['nut','🌿','Corps & nutrition','Devenir experte de ton corps'],['mem','🗝️','Mémoire','Techniques et exercices'],['cul','📜','Culture générale','10 faits par jour'],['lang','🌸','Langues','EN · NL · FR à l\'oral'],['cyber','🛡️','Cybersécurité','Découverte, de zéro'],['carnet','🌸','Carnet','Révisions espacées']];
   V().innerHTML=`<h2 style="font-size:30px;margin:6px 0 2px">Apprendre</h2><div class="muted small">Choisis ton chapitre.</div>
   <div class="grid2">${T.map(([v,i,t,s])=>`<button class="tile ${d[v]?'done':''}" onclick="go('${v}')"><div class="ic">${i}</div><div><b>${t}</b><span>${d[v]?'✓ fait aujourd\'hui':s}</span></div></button>`).join('')}</div>`};
 
@@ -385,7 +479,7 @@ R.mem=function(){const T=NOC.memoire[dayNum()%NOC.memoire.length];const due=dueC
   V().innerHTML=`${backBtn()}<h2 style="font-size:30px">Mémoire</h2><div class="muted small">On ne « manque » pas de mémoire : on l'entraîne.</div>
   <div class="card"><div class="chip">Technique du jour</div><h3>${esc(T.t)}</h3><p>${esc(T.x)}</p><div class="expl">À essayer : ${esc(T.d)}</div>${readBtn('tech')}<button class="btn ghost" id="allT">Toutes les techniques</button></div>
   <div class="grid2">
-   <button class="tile" id="exW"><div class="ic">🕯️</div><div><b>Liste de mots</b><span>10 mots, 45 secondes</span></div></button>
+   <button class="tile" id="exW"><div class="ic">🌸</div><div><b>Liste de mots</b><span>10 mots, 45 secondes</span></div></button>
    <button class="tile" id="exD"><div class="ic">🔢</div><div><b>Chiffres</b><span>Record : ${S.games.bestDigits||0} chiffres</span></div></button>
   </div>
   <button class="btn gold" onclick="go('carnet')">Carnet : ${due} carte${due>1?'s':''} à réviser</button>`;
@@ -442,11 +536,11 @@ function cyOrient(){let i=0;const sc={G:0,D:0,O:0,H:0};
 
 /* ===================== Jeux ===================== */
 R.games=function(){const w=S.games.wins;
-  V().innerHTML=`<h2 style="font-size:30px;margin:6px 0 2px">Le salon de jeux</h2><div class="muted small">Parties illimitées : chaque victoire rapporte des roses, autant de fois que tu veux.</div><div class="card small" style="padding:10px 14px"><div class="row"><div>🥀 Memory <b>26 à 36</b></div><div>🥀 Puzzle <b>26 à 40</b></div></div><div class="row" style="margin-top:4px"><div>🥀 Sudoku <b>30 à 50</b></div><div>🥀 Mots croisés <b>40</b></div></div></div>
+  V().innerHTML=`<h2 style="font-size:30px;margin:6px 0 2px">Le salon de jeux</h2><div class="muted small">Parties illimitées : chaque victoire rapporte des pétales, autant de fois que tu veux.</div><div class="card small" style="padding:10px 14px"><div class="row"><div>🌸 Memory <b>26 à 36</b></div><div>🌸 Puzzle <b>26 à 40</b></div></div><div class="row" style="margin-top:4px"><div>🌸 Sudoku <b>30 à 50</b></div><div>🌸 Mots croisés <b>40</b></div></div></div>
   <div class="grid2">
    <button class="tile" onclick="go('sudoku')"><div class="ic">🔢</div><div><b>Sudoku</b><span>${w.sudoku} gagné${w.sudoku>1?'s':''}</span></div></button>
    <button class="tile" onclick="go('cw')"><div class="ic">✒️</div><div><b>Mots croisés</b><span>${w.cw} grille${w.cw>1?'s':''}</span></div></button>
-   <button class="tile" onclick="go('memory')"><div class="ic">🥀</div><div><b>Memory</b><span>${w.memory} partie${w.memory>1?'s':''}</span></div></button>
+   <button class="tile" onclick="go('memory')"><div class="ic">🌸</div><div><b>Memory</b><span>${w.memory} partie${w.memory>1?'s':''}</span></div></button>
    <button class="tile" onclick="go('puzzle')"><div class="ic">🧩</div><div><b>Puzzle</b><span>${w.puzzle||0} terminé${(w.puzzle||0)>1?'s':''}</span></div></button>
   </div>`};
 function win(k,xp,msg){S.games.wins[k]=(S.games.wins[k]||0)+1;addXP(xp*2);save();toast(msg)}
@@ -473,18 +567,18 @@ function sdkDraw(){const g=S.games.sudoku;const selV=g.sel>=0?g.cur[g.sel]:0;
   $('#chk').onclick=()=>{g.check=!g.check;sdkDraw()};$('#new').onclick=()=>{S.games.sudoku=null;save();R.sudoku()}}
 
 /* ---- Memory ---- */
-R.memory=function(lv){const sym=['🥀','🗝️','🕯️','🖤','🍷','🌙','🦇','📜','💍','🗡️'];const pairs=lv===2?10:8;
+R.memory=function(lv){const sym=['🌸','🍵','🎐','🏯','⛩️','🗻','🍡','🎎','🎏','🍙'];const pairs=lv===2?10:8;
   const deck=shuffle(sym.slice(0,pairs).flatMap(s=>[s,s]));let open=[],found=0,moves=0,lock=false;
-  V().innerHTML=`${backBtn('games','Jeux')}<div class="row" style="align-items:center"><h2 style="font-size:28px">Memory</h2><div class="muted small" style="text-align:right" id="mv">0 coups</div></div><div class="tabs"><button class="${lv===2?'':'on'}" onclick="R.memory(1)">8 paires</button><button class="${lv===2?'on':''}" onclick="R.memory(2)">10 paires</button></div><div class="mem" style="${pairs===10?'grid-template-columns:repeat(5,1fr)':''}">${deck.map((s,i)=>`<button data-i="${i}"><span class="b">N</span></button>`).join('')}</div>`;
+  V().innerHTML=`${backBtn('games','Jeux')}<div class="row" style="align-items:center"><h2 style="font-size:28px">Memory</h2><div class="muted small" style="text-align:right" id="mv">0 coups</div></div><div class="tabs"><button class="${lv===2?'':'on'}" onclick="R.memory(1)">8 paires</button><button class="${lv===2?'on':''}" onclick="R.memory(2)">10 paires</button></div><div class="mem" style="${pairs===10?'grid-template-columns:repeat(5,1fr)':''}">${deck.map((s,i)=>`<button data-i="${i}"><span class="b">花</span></button>`).join('')}</div>`;
   V().querySelectorAll('.mem button').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(lock||b.classList.contains('up')||b.classList.contains('found'))return;b.classList.add('up');b.innerHTML=deck[i];open.push(b);
-    if(open.length===2){moves++;$('#mv').textContent=moves+' coups';const[a,c]=open;if(deck[+a.dataset.i]===deck[+c.dataset.i]){a.classList.add('found');c.classList.add('found');open=[];found++;if(found===pairs)setTimeout(()=>{win('memory',pairs===10?18:13,'Toutes les paires en '+moves+' coups 🥀');V().querySelector('.mem').insertAdjacentHTML('afterend',`<button class="btn" onclick="R.memory(${lv||1})">Rejouer · +${pairs===10?36:26} 🥀</button>`)},300)}
-      else{lock=true;setTimeout(()=>{[a,c].forEach(x=>{x.classList.remove('up');x.innerHTML='<span class="b">N</span>'});open=[];lock=false},800)}}})};
+    if(open.length===2){moves++;$('#mv').textContent=moves+' coups';const[a,c]=open;if(deck[+a.dataset.i]===deck[+c.dataset.i]){a.classList.add('found');c.classList.add('found');open=[];found++;if(found===pairs)setTimeout(()=>{win('memory',pairs===10?18:13,'Toutes les paires en '+moves+' coups 🌸');V().querySelector('.mem').insertAdjacentHTML('afterend',`<button class="btn" onclick="R.memory(${lv||1})">Rejouer · +${pairs===10?36:26} 🌸</button>`)},300)}
+      else{lock=true;setTimeout(()=>{[a,c].forEach(x=>{x.classList.remove('up');x.innerHTML='<span class="b">花</span>'});open=[];lock=false},800)}}})};
 
 /* ---- Puzzle (échange de pièces) ---- */
 const SCENES=[
-{n:"Le château sous la lune",svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><defs><radialGradient id="s" cx="50%" cy="30%" r="80%"><stop offset="0" stop-color="#5a1a2c"/><stop offset="1" stop-color="#0c0a0d"/></radialGradient></defs><rect width="300" height="300" fill="url(#s)"/><circle cx="215" cy="80" r="42" fill="#efe4d8"/><circle cx="232" cy="70" r="40" fill="#3d1220" opacity=".55"/><g fill="#c2a36b" opacity=".8"><circle cx="40" cy="40" r="1.6"/><circle cx="90" cy="70" r="1.2"/><circle cx="140" cy="30" r="1.5"/><circle cx="270" cy="150" r="1.2"/><circle cx="60" cy="120" r="1"/></g><path d="M0 300 V230 Q60 205 120 225 T300 215 V300Z" fill="#1d1318"/><g fill="#0b080a"><rect x="70" y="150" width="34" height="100"/><path d="M66 150 L87 112 L108 150Z"/><rect x="104" y="185" width="90" height="65"/><rect x="190" y="130" width="36" height="120"/><path d="M186 130 L208 88 L230 130Z"/><rect x="120" y="165" width="20" height="25"/><rect x="155" y="165" width="20" height="25"/></g><g fill="#e2c891"><rect x="82" y="175" width="8" height="12" rx="4"/><rect x="202" y="155" width="8" height="12" rx="4"/><rect x="146" y="215" width="10" height="35" rx="5"/></g><path d="M20 90 q8 -6 16 0 q8 -6 16 0" stroke="#0b080a" stroke-width="3" fill="none"/><path d="M250 190 q6 -5 12 0 q6 -5 12 0" stroke="#0b080a" stroke-width="2.5" fill="none"/></svg>`},
-{n:"La rose et la bougie",svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><rect width="300" height="300" fill="#140e12"/><circle cx="150" cy="130" r="120" fill="#3a1220" opacity=".6"/><rect x="190" y="150" width="34" height="110" rx="4" fill="#efe4d8"/><path d="M207 150 q-12 -22 0 -42 q12 20 0 42Z" fill="#e2c891"/><circle cx="207" cy="135" r="40" fill="#e2c891" opacity=".12"/><path d="M110 270 C112 220,118 190,120 150" stroke="#3d5a3a" stroke-width="5" fill="none"/><path d="M116 215 q-30 -10 -38 -30 q30 0 38 30Z" fill="#3d5a3a"/><g fill="#7a1628"><circle cx="120" cy="120" r="34"/></g><g fill="none" stroke="#a3243a" stroke-width="5"><path d="M120 92 q22 6 18 28 q-6 18 -24 14 q-14 -6 -8 -20 q6 -10 16 -4"/><path d="M92 112 q4 -20 26 -22"/><path d="M98 140 q20 16 42 -4"/></g><rect x="0" y="262" width="300" height="38" fill="#0b080a"/><text x="60" y="292" font-size="26">🗝️</text></svg>`},
-{n:"Le serpent noir",svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><rect width="300" height="300" fill="#1a1016"/><circle cx="150" cy="150" r="135" fill="none" stroke="#c2a36b" stroke-width="3"/><circle cx="150" cy="150" r="125" fill="#2a1219"/><g transform="translate(50 20) scale(1)"><g fill="none" stroke-linecap="round"><path d="M104 46 C165 52,168 100,100 108 C34 116,36 166,100 172 C152 178,154 222,112 238" stroke="#c2a36b" stroke-width="19"/><path d="M104 46 C165 52,168 100,100 108 C34 116,36 166,100 172 C152 178,154 222,112 238" stroke="#0b090b" stroke-width="14"/></g><ellipse cx="94" cy="40" rx="20" ry="13" transform="rotate(-18 94 40)" fill="#0b090b" stroke="#c2a36b" stroke-width="2.5"/><circle cx="86" cy="36" r="2.6" fill="#a3243a"/></g><circle cx="150" cy="140" r="16" fill="#a3243a"/></svg>`}
+{n:"Le Fuji au lever du soleil",svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde4e4"/><stop offset="1" stop-color="#fff6ea"/></linearGradient></defs><rect width="300" height="300" fill="url(#sk)"/><circle cx="210" cy="90" r="42" fill="#e8687c"/><path d="M20 230 L150 90 L280 230Z" fill="#7d93b8"/><path d="M118 125 L150 90 L182 125 L170 132 L158 122 L150 134 L140 122 L130 132Z" fill="#ffffff"/><path d="M0 230 Q75 210 150 228 T300 222 V300 H0Z" fill="#a9c2a1"/><path d="M0 260 Q80 245 160 262 T300 255 V300 H0Z" fill="#8bab83"/><g fill="#f4a6b8"><circle cx="40" cy="250" r="6"/><circle cx="52" cy="244" r="5"/><circle cx="260" cy="262" r="6"/><circle cx="248" cy="256" r="5"/></g></svg>`},
+{n:"Le torii et le cerisier",svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><rect width="300" height="300" fill="#fff4f2"/><rect y="200" width="300" height="100" fill="#cfe0e8"/><path d="M0 205 H300" stroke="#b9d0db" stroke-width="3"/><g fill="#d0451b"><rect x="70" y="80" width="160" height="14" rx="4"/><rect x="85" y="108" width="130" height="10"/><rect x="95" y="92" width="14" height="140"/><rect x="191" y="92" width="14" height="140"/><rect x="143" y="94" width="12" height="16"/></g><path d="M60 80 Q150 62 240 80" stroke="#2f2a2a" stroke-width="6" fill="none"/><path d="M300 0 C250 40 240 70 260 120" stroke="#6b4a3a" stroke-width="7" fill="none"/><g fill="#f6b3c4"><circle cx="262" cy="40" r="14"/><circle cx="240" cy="62" r="12"/><circle cx="270" cy="90" r="13"/><circle cx="285" cy="20" r="12"/><circle cx="248" cy="100" r="9"/></g><g fill="#f6b3c4" opacity=".8"><circle cx="120" cy="160" r="3"/><circle cx="170" cy="140" r="2.5"/><circle cx="60" cy="150" r="2.5"/></g></svg>`},
+{n:"La pagode sous la lune",svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><rect width="300" height="300" fill="#2f3a5a"/><circle cx="80" cy="80" r="36" fill="#fff4d6"/><g fill="#1f2540"><rect x="138" y="90" width="24" height="170"/><path d="M110 120 H190 L175 108 H125Z"/><path d="M104 160 H196 L180 146 H120Z"/><path d="M98 200 H202 L184 184 H116Z"/><path d="M92 240 H208 L188 222 H112Z"/><path d="M150 60 V92" stroke="#1f2540" stroke-width="4"/></g><path d="M0 262 H300 V300 H0Z" fill="#1a2035"/><g fill="#f6b3c4"><circle cx="230" cy="70" r="3"/><circle cx="250" cy="120" r="2.5"/><circle cx="210" cy="160" r="2.5"/><circle cx="40" cy="190" r="3"/></g></svg>`}
 ];
 R.puzzle=function(n){n=n||3;const sc=S.games.scene=((S.games.scene||0))%SCENES.length;const scene=SCENES[sc];const url='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(scene.svg);
   let t=shuffle([...Array(n*n).keys()]);while(t.every((v,i)=>v===i))t=shuffle(t);let sel=-1,moves=0;
@@ -494,7 +588,7 @@ R.puzzle=function(n){n=n||3;const sc=S.games.scene=((S.games.scene||0))%SCENES.l
     <div class="pz" style="grid-template-columns:repeat(${n},1fr);${done?'gap:0':''}">${t.map((v,i)=>`<button data-i="${i}" class="${i===sel?'sel':''} ${v===i&&!done?'ok':''}" style="background-image:url('${url}');background-size:${n*100}% ${n*100}%;background-position:${(v%n)/(n-1)*100}% ${Math.floor(v/n)/(n-1)*100}%"></button>`).join('')}</div>
     <div class="row"><button class="btn ghost" id="peek">Voir le modèle</button><button class="btn ghost" id="nxt">Autre image</button></div><div id="model"></div>`;
     V().querySelectorAll('.pz button').forEach(b=>b.onclick=()=>{if(t.every((v,i)=>v===i))return;const i=+b.dataset.i;if(sel<0){sel=i;draw();return}if(sel===i){sel=-1;draw();return}[t[sel],t[i]]=[t[i],t[sel]];sel=-1;moves++;draw();
-      if(t.every((v,k)=>v===k))setTimeout(()=>{win('puzzle',n===4?20:13,'Puzzle terminé en '+moves+' coups 🖼️');S.games.scene=(sc+1)%SCENES.length;save();V().querySelector('.pz').insertAdjacentHTML('afterend',`<button class="btn" onclick="R.puzzle(${n})">Image suivante · +${n===4?40:26} 🥀</button>`)},300)});
+      if(t.every((v,k)=>v===k))setTimeout(()=>{win('puzzle',n===4?20:13,'Puzzle terminé en '+moves+' coups 🖼️');S.games.scene=(sc+1)%SCENES.length;save();V().querySelector('.pz').insertAdjacentHTML('afterend',`<button class="btn" onclick="R.puzzle(${n})">Image suivante · +${n===4?40:26} 🌸</button>`)},300)});
     $('#peek').onclick=()=>{const m=$('#model');m.innerHTML=m.innerHTML?'':`<img src="${url}" style="width:50%;display:block;margin:10px auto;border-radius:10px;border:1px solid var(--line)">`};
     $('#nxt').onclick=()=>{S.games.scene=(sc+1)%SCENES.length;save();R.puzzle(n)}}
   draw()};
@@ -535,12 +629,12 @@ R.cw=function(){if(!S.games.cw){S.games.cw=cwBuild();save()}const g=S.games.cw;l
 
 /* ===================== Kai & tomes ===================== */
 function rosesDispo(){return S.xp-(S.kai.spent||0)}
-const SNAKE=`<svg viewBox="0 0 200 260" class="snake"><g fill="none" stroke-linecap="round"><path d="M104 46 C165 52,168 100,100 108 C34 116,36 166,100 172 C152 178,154 222,112 238" stroke="#c2a36b" stroke-width="19"/><path d="M104 46 C165 52,168 100,100 108 C34 116,36 166,100 172 C152 178,154 222,112 238" stroke="#0b090b" stroke-width="14"/><path d="M104 46 C165 52,168 100,100 108 C34 116,36 166,100 172 C152 178,154 222,112 238" stroke="#2b2328" stroke-width="5" stroke-dasharray="3 7"/></g><path d="M112 238 L104 252" stroke="#0b090b" stroke-width="6" stroke-linecap="round"/><ellipse cx="94" cy="40" rx="20" ry="13" transform="rotate(-18 94 40)" fill="#0b090b" stroke="#c2a36b" stroke-width="2.5"/><circle cx="86" cy="36" r="2.6" fill="#a3243a"/><path d="M75 46 l-12 4 m12 -4 l-11 -2" stroke="#a3243a" stroke-width="2" stroke-linecap="round"/><text x="100" y="152" text-anchor="middle" font-size="40">🥀</text></svg>`;
+const SNAKE=`<svg viewBox="0 0 200 260" class="snake"><g fill="none" stroke-linecap="round"><path d="M104 46 C165 52,168 100,100 108 C34 116,36 166,100 172 C152 178,154 222,112 238" stroke="#c2a36b" stroke-width="19"/><path d="M104 46 C165 52,168 100,100 108 C34 116,36 166,100 172 C152 178,154 222,112 238" stroke="#0b090b" stroke-width="14"/><path d="M104 46 C165 52,168 100,100 108 C34 116,36 166,100 172 C152 178,154 222,112 238" stroke="#2b2328" stroke-width="5" stroke-dasharray="3 7"/></g><path d="M112 238 L104 252" stroke="#0b090b" stroke-width="6" stroke-linecap="round"/><ellipse cx="94" cy="40" rx="20" ry="13" transform="rotate(-18 94 40)" fill="#0b090b" stroke="#c2a36b" stroke-width="2.5"/><circle cx="86" cy="36" r="2.6" fill="#a3243a"/><path d="M75 46 l-12 4 m12 -4 l-11 -2" stroke="#a3243a" stroke-width="2" stroke-linecap="round"/><text x="100" y="152" text-anchor="middle" font-size="40">🌸</text></svg>`;
 const WINGS=`<svg viewBox="0 0 200 160" class="snake"><g fill="#0b090b" stroke="#c2a36b" stroke-width="2"><path d="M98 80 C70 40,30 30,6 40 C30 50,20 62,8 70 C32 72,26 86,14 96 C40 94,44 104,40 116 C66 104,86 100,98 92Z"/><path d="M102 80 C130 40,170 30,194 40 C170 50,180 62,192 70 C168 72,174 86,186 96 C160 94,156 104,160 116 C134 104,114 100,102 92Z"/></g><circle cx="100" cy="86" r="9" fill="#7a1628" stroke="#c2a36b" stroke-width="2"/></svg>`;
-const FALAISE=`<svg viewBox="0 0 360 240" class="snake" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="fs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0e18"/><stop offset=".7" stop-color="#0f0a0e"/></linearGradient><linearGradient id="fm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2330"/><stop offset="1" stop-color="#07090c"/></linearGradient></defs><rect width="360" height="240" fill="url(#fs)"/><circle cx="270" cy="58" r="30" fill="#efe4d8" opacity=".92"/><circle cx="270" cy="58" r="60" fill="#efe4d8" opacity=".06"/><g fill="#c2a36b" opacity=".7"><circle cx="40" cy="30" r="1.2"/><circle cx="120" cy="18" r="1"/><circle cx="200" cy="40" r="1.3"/><circle cx="330" cy="120" r="1"/></g><rect y="168" width="360" height="72" fill="url(#fm)"/><path d="M0 182 q30 -8 60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke="#efe4d8" stroke-opacity=".25" fill="none"/><path d="M0 200 q30 -6 60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke="#efe4d8" stroke-opacity=".12" fill="none"/><path d="M0 60 L120 60 L150 70 L162 100 L150 130 L168 160 L160 240 L0 240Z" fill="#0a0709"/><path d="M120 60 L150 70 L162 100" stroke="#3b2f36" stroke-width="2" fill="none"/><g class="fall"><text x="0" y="0" font-size="22">🥀</text></g><path d="M150 236 q10 -14 22 -4 q8 -12 20 0" stroke="#efe4d8" stroke-opacity=".5" fill="none"/></svg>`;
-const CAGE=`<svg viewBox="0 0 200 240" class="snake"><g fill="none" stroke="#c2a36b" stroke-width="3"><path d="M100 20 v14"/><circle cx="100" cy="14" r="7"/><path d="M40 90 Q100 20 160 90"/><path d="M40 90 V210 H160 V90"/><path d="M60 62 V210 M80 46 V210 M100 40 V210 M120 46 V210 M140 62 V210"/><path d="M36 210 H164" stroke-width="6"/></g><text x="100" y="168" text-anchor="middle" font-size="44">🥀</text></svg>`;
+const FALAISE=`<svg viewBox="0 0 360 240" class="snake" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="fs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0e18"/><stop offset=".7" stop-color="#0f0a0e"/></linearGradient><linearGradient id="fm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2330"/><stop offset="1" stop-color="#07090c"/></linearGradient></defs><rect width="360" height="240" fill="url(#fs)"/><circle cx="270" cy="58" r="30" fill="#efe4d8" opacity=".92"/><circle cx="270" cy="58" r="60" fill="#efe4d8" opacity=".06"/><g fill="#c2a36b" opacity=".7"><circle cx="40" cy="30" r="1.2"/><circle cx="120" cy="18" r="1"/><circle cx="200" cy="40" r="1.3"/><circle cx="330" cy="120" r="1"/></g><rect y="168" width="360" height="72" fill="url(#fm)"/><path d="M0 182 q30 -8 60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke="#efe4d8" stroke-opacity=".25" fill="none"/><path d="M0 200 q30 -6 60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke="#efe4d8" stroke-opacity=".12" fill="none"/><path d="M0 60 L120 60 L150 70 L162 100 L150 130 L168 160 L160 240 L0 240Z" fill="#0a0709"/><path d="M120 60 L150 70 L162 100" stroke="#3b2f36" stroke-width="2" fill="none"/><g class="fall"><text x="0" y="0" font-size="22">🌸</text></g><path d="M150 236 q10 -14 22 -4 q8 -12 20 0" stroke="#efe4d8" stroke-opacity=".5" fill="none"/></svg>`;
+const CAGE=`<svg viewBox="0 0 200 240" class="snake"><g fill="none" stroke="#c2a36b" stroke-width="3"><path d="M100 20 v14"/><circle cx="100" cy="14" r="7"/><path d="M40 90 Q100 20 160 90"/><path d="M40 90 V210 H160 V90"/><path d="M60 62 V210 M80 46 V210 M100 40 V210 M120 46 V210 M140 62 V210"/><path d="M36 210 H164" stroke-width="6"/></g><text x="100" y="168" text-anchor="middle" font-size="44">🌸</text></svg>`;
 const FAUX=`<svg viewBox="0 0 200 240" class="snake"><path d="M70 228 L132 26" stroke="#c2a36b" stroke-width="7" stroke-linecap="round"/><path d="M70 228 L132 26" stroke="#0b090b" stroke-width="3" stroke-linecap="round"/><path d="M128 36 C 80 20, 34 40, 18 82 C 52 56, 92 52, 124 60 Z" fill="#0b090b" stroke="#c2a36b" stroke-width="2.5"/><circle cx="150" cy="190" r="22" fill="none" stroke="#efe4d8" stroke-opacity=".25"/><text x="150" y="200" text-anchor="middle" font-size="24" opacity=".8">❄</text></svg>`;
-const CROWN=`<svg viewBox="0 0 200 200" class="snake"><path d="M30 140 L40 60 L75 100 L100 40 L125 100 L160 60 L170 140 Z" fill="#0b090b" stroke="#c2a36b" stroke-width="3" stroke-linejoin="round"/><rect x="30" y="140" width="140" height="22" fill="#7a1628" stroke="#c2a36b" stroke-width="3"/><circle cx="40" cy="58" r="7" fill="#a3243a"/><circle cx="100" cy="38" r="8" fill="#a3243a"/><circle cx="160" cy="58" r="7" fill="#a3243a"/><text x="100" y="128" text-anchor="middle" font-size="30">🥀</text></svg>`;
+const CROWN=`<svg viewBox="0 0 200 200" class="snake"><path d="M30 140 L40 60 L75 100 L100 40 L125 100 L160 60 L170 140 Z" fill="#0b090b" stroke="#c2a36b" stroke-width="3" stroke-linejoin="round"/><rect x="30" y="140" width="140" height="22" fill="#7a1628" stroke="#c2a36b" stroke-width="3"/><circle cx="40" cy="58" r="7" fill="#a3243a"/><circle cx="100" cy="38" r="8" fill="#a3243a"/><circle cx="160" cy="58" r="7" fill="#a3243a"/><text x="100" y="128" text-anchor="middle" font-size="30">🌸</text></svg>`;
 const EMB={serpent:()=>SNAKE,ailes:()=>WINGS,cage:()=>CAGE,faux:()=>FAUX,couronne:()=>CROWN};
 function unitOf(T){return T.unit||'Verrou'}
 function tomeIdx(){if(S.kai.tome==null){S.kai.tome=0;S.kai.prog=S.kai.prog||{lk1:S.kai.open||0}}return S.kai.tome}
@@ -549,11 +643,11 @@ R.kai=function(fx){const ti=tomeIdx();const T=NOC.tomes[ti];const o=S.kai.prog[T
   ${T.scene?`<div class="card" style="padding:0;overflow:hidden"><div style="aspect-ratio:1.5">${FALAISE}</div><div class="letter" style="padding:14px 16px;font-size:19px">${esc(T.phrase)}</div></div>`:T.phrase?`<div class="card"><div class="letter" style="font-size:19px">${esc(T.phrase)}</div></div>`:''}
   <div class="tabs" style="overflow-x:auto">${NOC.tomes.map((t,i)=>{const ok=i===0||(S.kai.prog[NOC.tomes[i-1].id]||0)>=NOC.tomes[i-1].verrous.length;return`<button class="${i===ti?'on':''}" ${ok?`onclick="S.kai.tome=${i};save();R.kai()"`:'disabled style="opacity:.35"'}>${ok?'':'🔒 '}${i+1}</button>`}).join('')}</div>
   <div class="door ${free?'free':''}">${free?`<div class="reveal">${emb}</div>`:`<div class="ghost">${emb}</div><div class="bars">${'<i></i>'.repeat(7)}</div><div class="locks">${T.verrous.map((v,i)=>`<div class="lk ${i<o?'open':''} ${i===o?'next':''} ${fx&&i===o-1?'lockfx':''}">${i<o?'✕':'🔒'}</div>`).join('')}</div>`}</div>
-  <div class="card" style="text-align:center">${free?`<h3>${esc(T.done||'Tome terminé')}</h3><div class="muted small">${esc(T.fin)}</div>${hasNext?`<button class="btn" onclick="S.kai.tome=${ti+1};save();R.kai()">Ouvrir le tome suivant</button>`:`<div class="muted small" style="margin-top:8px">À venir : ${NOC.tomesAVenir.map(esc).join(' · ')}</div>`}`:`<div class="muted small">${unitOf(T)} ${o+1} / 7</div>${nx.tzl?`<div class="chip" style="margin-top:8px">Ce qui t'attend</div><div class="letter" style="font-size:18px;margin:2px 0 12px;text-align:left">${esc(nx.tzl)}</div>`:nx.tz?`<div class="letter" style="font-size:18px;margin:4px 0 10px">«&nbsp;${esc(nx.tz)}&nbsp;»</div>`:''}<div class="rank">${nx.cout} 🥀</div><div class="muted small">Tu as ${dispo} rose${dispo>1?'s':''} à offrir</div><div class="prog"><i style="width:${Math.min(100,dispo/nx.cout*100)}%"></i></div><button class="btn" id="offer" ${dispo<nx.cout?'disabled':''}>${dispo<nx.cout?'Encore '+(nx.cout-dispo)+' roses à gagner':'Offrir '+nx.cout+' roses'}</button><div class="fleuron" style="margin:10px 0 0">ou</div>${forceBtn(T,o)}`}</div>
+  <div class="card" style="text-align:center">${free?`<h3>${esc(T.done||'Tome terminé')}</h3><div class="muted small">${esc(T.fin)}</div>${hasNext?`<button class="btn" onclick="S.kai.tome=${ti+1};save();R.kai()">Ouvrir le tome suivant</button>`:`<div class="muted small" style="margin-top:8px">À venir : ${NOC.tomesAVenir.map(esc).join(' · ')}</div>`}`:`<div class="muted small">${unitOf(T)} ${o+1} / 7</div>${nx.tzl?`<div class="chip" style="margin-top:8px">Ce qui t'attend</div><div class="letter" style="font-size:18px;margin:2px 0 12px;text-align:left">${esc(nx.tzl)}</div>`:nx.tz?`<div class="letter" style="font-size:18px;margin:4px 0 10px">«&nbsp;${esc(nx.tz)}&nbsp;»</div>`:''}<div class="rank">${nx.cout} 🌸</div><div class="muted small">Tu as ${dispo} rose${dispo>1?'s':''} à offrir</div><div class="prog"><i style="width:${Math.min(100,dispo/nx.cout*100)}%"></i></div><button class="btn" id="offer" ${dispo<nx.cout?'disabled':''}>${dispo<nx.cout?'Encore '+(nx.cout-dispo)+' roses à gagner':'Offrir '+nx.cout+' roses'}</button><div class="fleuron" style="margin:10px 0 0">ou</div>${forceBtn(T,o)}`}</div>
   ${o?`<div class="card"><h3>Le récit</h3>${T.verrous.slice(0,o).map(v=>`<div class="chap"><b>${esc(v.t)}</b>${esc(v.x)}</div>`).reverse().join('')}</div>`:''}
   <button class="btn gold" id="lib">📚 Ma bibliothèque · ${NOC.tomes.filter(t=>(S.kai.prog[t.id]||0)>=7).length} tome${NOC.tomes.filter(t=>(S.kai.prog[t.id]||0)>=7).length>1?'s':''}</button>
   <div class="muted small" style="text-align:center;margin:8px 0 16px">Offrir des roses ne fait pas baisser ton rang.</div>`;
-  const b=$('#offer');if(b)b.onclick=()=>{if(rosesDispo()<nx.cout)return;S.kai.spent=(S.kai.spent||0)+nx.cout;S.kai.prog[T.id]=o+1;save();hdr();toast(o+1>=7?(T.done+' 🥀'):(unitOf(T)+' franchi…'));R.kai(true);if(o+1>=7)setTimeout(()=>shelve(ti),2200)};
+  const b=$('#offer');if(b)b.onclick=()=>{if(rosesDispo()<nx.cout)return;S.kai.spent=(S.kai.spent||0)+nx.cout;S.kai.prog[T.id]=o+1;save();hdr();toast(o+1>=7?(T.done+' 🌸'):(unitOf(T)+' franchi…'));R.kai(true);if(o+1>=7)setTimeout(()=>shelve(ti),2200)};
   const lb=$('#lib');if(lb)lb.onclick=()=>R.biblio();const fb=$('#force');if(fb)fb.onclick=()=>forceLock(ti)};
 
 
@@ -571,11 +665,11 @@ function readTome(i){const t=NOC.tomes[i];
   V().innerHTML=`<button class="back" onclick="R.biblio()">‹ Bibliothèque</button><div class="card"><div class="chip">${esc(t.serie)}</div><h2>${esc(t.titre)}</h2><p class="muted">${esc(t.intro)}</p>${t.phrase?`<div class="letter" style="font-size:19px;margin:10px 0">${esc(t.phrase)}</div>`:''}<div class="fleuron">❦</div>${t.verrous.map(v=>`<div class="chap"><b>${esc(v.t)}</b>${esc(v.x)}</div>`).join('')}<div class="fleuron">❦</div><div class="letter" style="font-size:19px">${esc(t.fin)}</div></div>`;window.scrollTo(0,0);nav('kai')}
 
 
-/* ===================== Roses faciles ===================== */
-function readBtn(k){const d=dayRec();return d['r_'+k]?`<div class="muted small" style="margin-top:8px">✓ Lu aujourd'hui · +5 🥀</div>`:`<button class="btn ghost" onclick="dayRec()['r_${k}']=1;addXP(5);this.outerHTML='<div class=&quot;muted small&quot; style=&quot;margin-top:8px&quot;>✓ Lu aujourd\\'hui · +5 🥀</div>'">J'ai lu · +5 🥀</button>`}
+/* ===================== Pétales faciles ===================== */
+function readBtn(k){const d=dayRec();return d['r_'+k]?`<div class="muted small" style="margin-top:8px">✓ Lu aujourd'hui · +5 🌸</div>`:`<button class="btn ghost" onclick="dayRec()['r_${k}']=1;addXP(5);this.outerHTML='<div class=&quot;muted small&quot; style=&quot;margin-top:8px&quot;>✓ Lu aujourd\\'hui · +5 🌸</div>'">J'ai lu · +5 🌸</button>`}
 function luckyRose(){const d=dayRec();if((d.lucky||0)>=3||document.querySelector('.lucky'))return;if(Math.random()>.35)return;
-  const e=document.createElement('button');e.className='lucky';e.textContent='🥀';e.style.left=(10+Math.random()*70)+'vw';e.style.top=(25+Math.random()*45)+'vh';
-  e.onclick=()=>{const n=10+Math.floor(Math.random()*21);d.lucky=(d.lucky||0)+1;save();addXP(n);toast('Une rose égarée… +'+n+' 🥀');e.remove()};document.body.appendChild(e);setTimeout(()=>e.remove(),9000)}
+  const e=document.createElement('button');e.className='lucky';e.textContent='🌸';e.style.left=(10+Math.random()*70)+'vw';e.style.top=(25+Math.random()*45)+'vh';
+  e.onclick=()=>{const n=10+Math.floor(Math.random()*21);d.lucky=(d.lucky||0)+1;save();addXP(n);toast('Un pétale porte-bonheur… +'+n+' 🌸');e.remove()};document.body.appendChild(e);setTimeout(()=>e.remove(),9000)}
 
 /* ===================== Défis express ===================== */
 function pick(a,n,ex){return shuffle(a.filter(x=>!ex||!ex.includes(x))).slice(0,n)}
@@ -598,12 +692,12 @@ const DEFIS=[
  ['mix','🎲','Le grand mélange','Un peu de tout',()=>[()=>qLang('en'),()=>qLang('nl'),qFR,qNut,qCul,qCyber][Math.floor(Math.random()*6)]()]
 ];
 R.defis=function(){const d=dayRec();const n=d.defis||0;
-  V().innerHTML=`${backBtn()}<h2 style="font-size:30px">Défis express</h2><div class="muted small">5 questions en 1 minute. +4 🥀 par bonne réponse, +10 si sans faute. Autant que tu veux.</div>
+  V().innerHTML=`${backBtn()}<h2 style="font-size:30px">Défis express</h2><div class="muted small">5 questions en 1 minute. +4 🌸 par bonne réponse, +10 si sans faute. Autant que tu veux.</div>
   <div class="card" style="text-align:center"><div class="muted small">Défis réussis aujourd'hui</div><div class="rank">${n} ⚡</div><div class="muted small">${n<3?'Le 3e défi du jour rapporte +20 bonus':'Bonus du jour obtenu ✓'}</div></div>
   <div class="grid2">${DEFIS.map(([k,i,t,s])=>`<button class="tile" onclick="runDefi('${k}')"><div class="ic">${i}</div><div><b>${t}</b><span>${s}</span></div></button>`).join('')}</div>`};
 function runDefi(k){const D=DEFIS.find(x=>x[0]===k);const qs=[];const seen=new Set();let g=0;while(qs.length<5&&g++<40){const q=D[4]();if(!q||seen.has(q.q))continue;seen.add(q.q);qs.push(q)}
   V().innerHTML=`<button class="back" onclick="go('defis')">‹ Défis</button><div class="card" id="dz"></div>`;
-  quiz($('#dz'),qs,{onAnswer:(q,ok)=>{if(ok)addXP(4);if(q.say)speak(q.say,LANGS[q.l].v)},end:s=>{const d=dayRec();if(s===5)addXP(10);if(s>=3){d.defis=(d.defis||0)+1;if(d.defis===3)setTimeout(()=>{addXP(20);toast('3 défis aujourd\'hui : +20 bonus ⚡')},600)}save();
+  quiz($('#dz'),qs,{onAnswer:(q,ok)=>{if(ok)addXP(4);if(q.say)speak(q.say,LANGS[q.l].v)},end:s=>{const d=dayRec();if(s===5)addXP(10);if(s>=3){d.defis=(d.defis||0)+1;if(d.defis===3)setTimeout(()=>{addXP(20);toast('3 défis aujourd\'hui : +20 bonus ⚡');setTimeout(()=>window.omikuji&&omikuji(),1200)},600)}save();
     $('#dz').innerHTML=`<h3>${s} / 5</h3><div class="muted">${s===5?'Sans faute ! +10 bonus.':s>=3?'Défi réussi.':'Presque. Les bonnes réponses restent, retente !'}</div><button class="btn" onclick="runDefi('${k}')">Rejouer</button><button class="btn ghost" onclick="go('defis')">Autres défis</button>`}})}
 
 
@@ -611,7 +705,7 @@ function runDefi(k){const D=DEFIS.find(x=>x[0]===k);const qs=[];const seen=new S
 const FORCE_MAX=2;
 function forceN(o){return 5+o}
 function forceBtn(T,o){const d=dayRec();const used=(d.force||0);const n=forceN(o);
-  return used>=FORCE_MAX?`<div class="muted small">Tu as tenté ta chance ${FORCE_MAX} fois aujourd'hui. Reviens demain pour forcer un verrou.</div>`:`<button class="btn gold" id="force">🗝️ Forcer le verrou par le savoir</button><div class="muted small" style="margin-top:6px">${n} questions variées. 80 % : il s'ouvre sans rien payer. 50 à 79 % : +50 🥀. ${FORCE_MAX-used} essai${FORCE_MAX-used>1?'s':''} restant${FORCE_MAX-used>1?'s':''} aujourd'hui.</div>`}
+  return used>=FORCE_MAX?`<div class="muted small">Tu as tenté ta chance ${FORCE_MAX} fois aujourd'hui. Reviens demain pour forcer un verrou.</div>`:`<button class="btn gold" id="force">🗝️ Forcer le verrou par le savoir</button><div class="muted small" style="margin-top:6px">${n} questions variées. 80 % : il s'ouvre sans rien payer. 50 à 79 % : +50 🌸. ${FORCE_MAX-used} essai${FORCE_MAX-used>1?'s':''} restant${FORCE_MAX-used>1?'s':''} aujourd'hui.</div>`}
 function forceLock(ti){const T=NOC.tomes[ti];const o=S.kai.prog[T.id]||0;const n=forceN(o);const d=dayRec();if((d.force||0)>=FORCE_MAX)return;d.force=(d.force||0)+1;save();
   const gens=[()=>qLang('en'),()=>qLang('nl'),qFR,qNut,qNut,qCul,qCul,qCyber,qMem];const qs=[];const seen=new Set();let g=0;while(qs.length<n&&g++<200){const q=gens[Math.floor(Math.random()*gens.length)]();if(!q||seen.has(q.q))continue;seen.add(q.q);qs.push(q)}
   V().innerHTML=`<div class="chip">${esc(T.serie)} · ${unitOf(T)} ${o+1}</div><h2 style="font-size:26px">Forcer le verrou</h2><div class="muted small">Il te faut ${Math.ceil(n*.8)} bonnes réponses sur ${n}.</div><div class="card" id="fz"></div>`;
@@ -624,14 +718,14 @@ function forceLock(ti){const T=NOC.tomes[ti];const o=S.kai.prog[T.id]||0;const n
 
 
 /* ===================== Texte du jour (pop-up à l'ouverture) ===================== */
-function popTexte(){if(document.querySelector('.txtpop'))return;const T=NOC.textes[dayNum()%NOC.textes.length];const d=dayRec();
+function popTexte(){if(document.querySelector('.txtpop'))return;const P=NOC.sagesse[(dayNum()*7)%NOC.sagesse.length];const T={t:'Le proverbe du jour',x:P.t+' ('+P.a+')'};const d=dayRec();
   const w=document.createElement('div');w.className='seal-wrap txtpop';w.style.background='rgba(8,6,9,.92)';
-  w.innerHTML=`<div class="card" style="max-width:420px;width:100%;text-align:left;animation:rv .6s ease-out"><div class="chip">Le texte du jour</div><h3>${esc(T.t)}</h3><div class="letter" style="font-size:20px;margin:6px 0 4px">${esc(T.x)}</div><div class="fleuron">❦</div><button class="btn" id="txok">${d.r_texte?'Fermer':'Lu · +5 🥀'}</button></div>`;
+  w.innerHTML=`<div class="card" style="max-width:420px;width:100%;text-align:left;animation:rv .6s ease-out"><div class="chip">一日一言 · Une pensée pour aujourd'hui</div><h3>${esc(T.t)}</h3><div class="letter" style="font-size:20px;margin:6px 0 4px">${esc(T.x)}</div><div class="fleuron">❦</div><button class="btn" id="txok">${d.r_texte?'Fermer':'Lu · +5 🌸'}</button></div>`;
   document.body.appendChild(w);const close=()=>{w.style.transition='opacity .3s';w.style.opacity=0;setTimeout(()=>w.remove(),300)};
   $('#txok').onclick=()=>{if(!d.r_texte){d.r_texte=1;save();addXP(5)}close()};w.onclick=e=>{if(e.target===w)close()}}
 
 /* ===================== Easter egg ===================== */
-$('#brand').onclick=()=>{S.eggs=(S.eggs||0)+1;save();if(S.eggs%7===0){const m=['Tu as trouvé la porte dérobée. L\'Organisation t\'observe… avec bienveillance. +7 🥀','Sept coups frappés à minuit : un Devil\'s Son t\'ouvre. +7 🥀','Captive de ce bouton ? On te comprend. +7 🥀'];toast(m[(S.eggs/7-1)%m.length]);addXP(7)}};
+$('#brand').onclick=()=>{S.eggs=(S.eggs||0)+1;save();if(S.eggs%7===0){const m=['Tu as trouvé le jardin secret. +7 🌸','Sept pétales pour sept touches. +7 🌸','La curiosité est récompensée ici. +7 🌸'];toast(m[(S.eggs/7-1)%m.length]);addXP(7)}};
 
 /* ===================== Démarrage ===================== */
 try{speechSynthesis&&speechSynthesis.getVoices()}catch(e){}
@@ -641,6 +735,7 @@ try{if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serv
 <script src="parcours.js"></script>
 <script src="fx.js"></script>
 <script src="nsync.js"></script>
+<script src="voyage.js"></script>
 <script src="music.js"></script>
 </body>
 </html>
