@@ -1,4 +1,5 @@
 {
+  "id": "./",
   "name": "Hanami",
   "short_name": "Hanami",
   "description": "Un espace zen pour apprendre, chaque jour",
@@ -28,5 +29,9 @@
       "type": "image/png",
       "purpose": "maskable"
     }
+  ],
+  "display_override": [
+    "standalone",
+    "minimal-ui"
   ]
 }

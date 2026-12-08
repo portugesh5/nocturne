@@ -4,10 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Hanami</title>
-<meta name="theme-color" content="#fbf6f3">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbf6f3">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1a1418">
+<meta name="description" content="Hanami, un espace zen pour apprendre un peu chaque jour.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
-<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-512.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -310,6 +312,33 @@ h1,h2,h3{color:#3a2f34}
 .omi-t{font-family:var(--serif);font-size:20px;line-height:1.4}
 .omi-a{font-size:13px;color:var(--muted);margin-top:6px}
 .omi-m{font-size:14px;margin-top:8px;color:#5a4d53}
+/* ====== Yozakura : mode sombre automatique (cerisiers de nuit) ====== */
+:root{color-scheme:light dark}
+.check button{min-height:40px;min-width:64px}
+.stop{width:36px;height:36px;font-size:12px}
+@media (prefers-color-scheme:dark){
+:root{--bg:#1a1418;--bg2:#221a1f;--card:#251c22;--card2:#2b2128;--line:#3d2e37;--wine:#e88aa2;--wine2:#f0a5b8;--gold:#e29bb0;--gold2:#f2b6c6;--text:#f1e6ea;--muted:#b3a1aa;--ok:#8fc287;--ko:#e58585}
+body{background:linear-gradient(180deg,#221720 0%,#1a1418 45%,#151114 100%) fixed}
+body::after{opacity:.25}
+.top{background:linear-gradient(#1a1418 70%,transparent)}
+nav.bar{background:rgba(26,20,24,.94)}
+h1,h2,h3{color:#f6e9ee}
+.card,.opt,.iconbtn,.tabs button,input.ans,.pad button,.words button,.toast,.gain,.btn.ghost,.sdk div,.cw div.c,.mem button.up,.musbtn,.stop{background:var(--card);color:var(--text)}
+.card{box-shadow:0 8px 24px -16px rgba(0,0,0,.6)}
+.chip,.tabs button.on,.btn.gold{background:#3a2530;border-color:#6b4253}
+.tile{background:linear-gradient(160deg,#2a1f26,#241b21)}
+.tile .ic,.mem button{background:radial-gradient(circle at 40% 35%,#3a2a33,#4a2c3a);border-color:#6b4253}
+.opt.ok{background:#22331f}.opt.ko{background:#3a2020}
+.expl,.letter,.omi-m{color:#e3d2d9}.epi,.curtain .cs{color:#c39fae}
+.prog{background:#33262e}
+.seal-wrap{background:rgba(26,20,24,.97)}
+.envelope{background:linear-gradient(160deg,#2b2128,#231a20);border-color:#4a3540}
+.curtain{background:radial-gradient(circle at 50% 45%,rgba(37,28,34,.97),rgba(22,17,20,.99))}
+.sdk div.sel,.cw div.c.hl{background:#4a2c3a}.sdk div.same{background:#33242c}
+.stampcell{background:var(--card2)}
+.omi{background:#2b2128;border-color:#4a3540}
+.stop.next{box-shadow:0 0 0 4px #4a2c3a}
+}
 </style>
 </head>
 <body>
