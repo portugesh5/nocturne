@@ -297,6 +297,7 @@ R.home=function(){
   <div class="card"><div class="chip">${new Date().toLocaleDateString('fr-BE',{weekday:'long',day:'numeric',month:'long'})}</div>
    <div class="letter">${salut} ${PRENOM},<br>${esc(letterText())}</div>
    <div class="fleuron">❦</div></div>
+  ${window.motClaude?motClaude():''}
   <div class="card"><h3>Ta lettre du jour</h3><div class="muted small">Environ 15 minutes. Chaque mission rapporte des roses, et +40 quand tout est fait.</div>
    ${items.map(([k,t,s,v])=>`<div class="check ${d[k]?'done':''}"><div class="dot">${d[k]?'✓':''}</div><div class="lbl"><b>${t}</b><div class="small muted">${s}</div></div><button onclick="go('${v}')">${d[k]?'Revoir':'Ouvrir'}</button></div>`).join('')}
   </div>
@@ -639,6 +640,7 @@ try{if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serv
 </script>
 <script src="parcours.js"></script>
 <script src="fx.js"></script>
+<script src="nsync.js"></script>
 <script src="music.js"></script>
 </body>
 </html>
