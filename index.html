@@ -238,6 +238,7 @@ nav.bar button{min-width:56px;padding:4px 6px}
 <script src="tomes2.js"></script>
 <script src="courses.js"></script>
 <script src="cursus2.js"></script>
+<script src="cursus3.js"></script>
 <script>
 "use strict";
 /* ===================== État ===================== */
@@ -408,7 +409,7 @@ function exDigits(){let len=4,lives=2;
 
 /* ===================== Carnet ===================== */
 R.carnet=function(){const ids=shuffle(dueCards()).slice(0,20);const tot=Object.keys(S.cards).length;
-  V().innerHTML=`<h2 style="font-size:30px;margin:6px 0 2px">Le Carnet</h2><div class="muted small">${tot} carte${tot>1?'s':''} au total. Elles reviennent à J+1, J+3, J+7, J+14, J+30.</div><div class="card" id="cz"></div>`;
+  V().innerHTML=`<h2 style="font-size:30px;margin:6px 0 2px">Le Carnet</h2><div class="muted small">${tot} carte${tot>1?'s':''} au total. Elles reviennent à J+1, J+3, J+7, J+14, J+30.</div><div class="card" id="cz"></div><div class="grid2"><button class="tile" onclick="weakReview()"><div class="ic">🩸</div><div><b>Points faibles</b><span>${(S.weak||[]).length} à retravailler</span></div></button><button class="tile" onclick="monBilan()"><div class="ic">📜</div><div><b>Mon bilan</b><span>À envoyer à João</span></div></button></div>`;
   const el=$('#cz');if(!ids.length){el.innerHTML=`<h3>Rien à réviser aujourd'hui ✓</h3><div class="muted small">Le Carnet se remplit tout seul : erreurs de nutrition, faits de culture G, phrases « à revoir ».</div>`;return}
   let k=0,good=0;
   function next(){if(k>=ids.length){mission('mem');addXP(good*3);el.innerHTML=`<h3>Révision terminée</h3><div class="muted">${good} / ${ids.length} retrouvées. Ce qui a résisté reviendra demain.</div>`;return}
