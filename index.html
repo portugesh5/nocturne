@@ -339,6 +339,31 @@ h1,h2,h3{color:#f6e9ee}
 .omi{background:#2b2128;border-color:#4a3540}
 .stop.next{box-shadow:0 0 0 4px #4a2c3a}
 }
+/* Jeux : sudoku moderne, memory animé, chrono */
+.sdk div{position:relative;transition:background .15s}
+.sdk div.peer{background:color-mix(in srgb,var(--wine) 9%,var(--card))}
+.sdk div.same{background:color-mix(in srgb,var(--wine) 24%,var(--card))}
+.sdk div.sel{background:color-mix(in srgb,var(--wine) 38%,var(--card))}
+.sdk div.u{color:color-mix(in srgb,#5d7fa6 75%,var(--text))}
+.sdk div.err,.sdk div.u.err{color:var(--ko);background:color-mix(in srgb,var(--ko) 16%,var(--card))}
+.sdk .nt{position:absolute;inset:1px;display:grid;grid-template-columns:repeat(3,1fr);font:600 min(2.5vw,10px)/1 var(--sans);color:var(--muted)}
+.sdk .nt i{font-style:normal;display:flex;align-items:center;justify-content:center}
+.pad button{position:relative;min-height:48px}
+.pad button small{position:absolute;right:5px;bottom:2px;font:600 9px var(--sans);color:var(--muted)}
+.pad button:disabled{opacity:.3}
+.pad2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}
+.pad2 button{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:14px}
+.pad2 button.on{border-color:var(--wine);color:var(--gold2);background:color-mix(in srgb,var(--wine) 14%,var(--card))}
+.pad2 button:disabled{opacity:.4}
+.mem button{perspective:600px}
+.mem button.up{animation:mflip .28s ease-out}
+.mem button.found{animation:mpop .35s ease-out}
+@keyframes mflip{from{transform:rotateY(90deg)}to{transform:none}}
+@keyframes mpop{50%{transform:scale(1.12)}}
+.chrono{display:flex;align-items:center;gap:10px;margin:6px 2px 10px}.chrono .prog{flex:1;margin:0}.chrono span{font-size:12px;color:var(--muted);min-width:34px;text-align:right}
+.chrono .prog i{transition:width .25s linear}
+.cw div.c{cursor:pointer}
+@media (prefers-reduced-motion:reduce){.mem button.up,.mem button.found{animation:none}}
 </style>
 </head>
 <body>
@@ -566,11 +591,11 @@ function cyOrient(){let i=0;const sc={G:0,D:0,O:0,H:0};
 
 /* ===================== Jeux ===================== */
 R.games=function(){const w=S.games.wins;
-  V().innerHTML=`<h2 style="font-size:30px;margin:6px 0 2px">Le salon de jeux</h2><div class="muted small">Parties illimitées : chaque victoire rapporte des pétales, autant de fois que tu veux.</div><div class="card small" style="padding:10px 14px"><div class="row"><div>🌸 Memory <b>26 à 36</b></div><div>⚡ Défis <b>4 / bonne réponse</b></div></div><div class="row" style="margin-top:4px"><div>🌸 Sudoku <b>30 à 50</b></div><div>🌸 Mots croisés <b>40</b></div></div></div>
+  V().innerHTML=`<h2 style="font-size:30px;margin:6px 0 2px">Le salon de jeux</h2><div class="muted small">Parties illimitées : chaque victoire rapporte des pétales, autant de fois que tu veux.</div><div class="card small" style="padding:10px 14px"><div class="row"><div>🌸 Memory <b>26 à 36</b></div><div>⚡ Défis <b>4 / bonne réponse</b>, +5 si &lt; 1 min</div></div><div class="row" style="margin-top:4px"><div>🌸 Sudoku <b>30 à 50</b></div><div>🌸 Mots croisés <b>40</b></div></div></div>
   <div class="grid2">
-   <button class="tile" onclick="go('sudoku')"><div class="ic">🔢</div><div><b>Sudoku</b><span>${w.sudoku} gagné${w.sudoku>1?'s':''}</span></div></button>
+   <button class="tile" onclick="go('sudoku')"><div class="ic">🔢</div><div><b>Sudoku</b><span>${w.sudoku} gagné${w.sudoku>1?'s':''}${(()=>{const b=bestOf(),l=[3,2,1].find(l=>b['sdk'+l]);return l?' · ⏱ '+fmtT(b['sdk'+l]):''})()}</span></div></button>
    <button class="tile" onclick="go('cw')"><div class="ic">✒️</div><div><b>Mots croisés</b><span>${w.cw} grille${w.cw>1?'s':''}</span></div></button>
-   <button class="tile" onclick="go('memory')"><div class="ic">🌸</div><div><b>Memory</b><span>${w.memory} partie${w.memory>1?'s':''}</span></div></button>
+   <button class="tile" onclick="go('memory')"><div class="ic">🌸</div><div><b>Memory</b><span>${w.memory} partie${w.memory>1?'s':''}${bestOf().mem8?' · record '+bestOf().mem8:''}</span></div></button>
    <button class="tile" onclick="go('defis')"><div class="ic">⚡</div><div><b>Défis express</b><span>1 minute chrono</span></div></button>
   </div>`};
 function win(k,xp,msg){S.games.wins[k]=(S.games.wins[k]||0)+1;addXP(xp*2);save();toast(msg)}
@@ -586,22 +611,42 @@ R.sudoku=function(){const g=S.games.sudoku;
   if(!g){V().innerHTML=`${backBtn('games','Jeux')}<h2 style="font-size:30px">Sudoku</h2><div class="card"><h3>Choisis ta difficulté</h3><button class="btn ghost" onclick="sdkStart(1)">Facile</button><button class="btn ghost" onclick="sdkStart(2)">Moyen</button><button class="btn" onclick="sdkStart(3)">Diabolique</button></div>`;return}
   sdkDraw()};
 function sdkStart(lv){V().innerHTML='<div class="card"><h3>La grille se prépare…</h3></div>';setTimeout(()=>{S.games.sudoku=sdkNew(lv);save();sdkDraw()},30)}
-function sdkDraw(){const g=S.games.sudoku;const selV=g.sel>=0?g.cur[g.sel]:0;
-  V().innerHTML=`${backBtn('games','Jeux')}<div class="row" style="align-items:center"><h2 style="font-size:28px">Sudoku</h2><div class="muted small" style="text-align:right">${['','Facile','Moyen','Diabolique'][g.lv]}</div></div>
-  <div class="sdk">${g.cur.map((v,i)=>{const r=Math.floor(i/9),c=i%9;const cl=[g.puz[i]?'g':'u',i===g.sel?'sel':'',(selV&&v===selV&&i!==g.sel)?'same':'',(v&&!g.puz[i]&&v!==g.sol[i]&&g.check)?'err':'',(c===2||c===5)?'br':'',(r===2||r===5)?'bb':''].join(' ');return`<div class="${cl}" data-i="${i}">${v||''}</div>`}).join('')}</div>
-  <div class="pad">${[1,2,3,4,5,6,7,8,9].map(n=>`<button data-n="${n}">${n}</button>`).join('')}<button data-n="0">⌫</button></div>
+function fmtT(t){t=Math.round(t||0);return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')}
+function bestOf(){return S.games.best=S.games.best||{}}
+function sdkDraw(){const g=S.games.sudoku;g.notes=g.notes||Array(81).fill(0);g.hist=g.hist||[];g.el=g.el||0;
+  const sr=g.sel>=0?Math.floor(g.sel/9):-1,sc=g.sel>=0?g.sel%9:-1,box=(r,c)=>Math.floor(r/3)*3+Math.floor(c/3),sb=g.sel>=0?box(sr,sc):-1;
+  const selV=g.sel>=0?g.cur[g.sel]:0;const cnt=Array(10).fill(0);g.cur.forEach(v=>cnt[v]++);const bt=bestOf()['sdk'+g.lv];
+  V().innerHTML=`${backBtn('games','Jeux')}<div class="row" style="align-items:center"><h2 style="font-size:28px">Sudoku</h2><div class="muted small" style="text-align:right">${['','Facile','Moyen','Diabolique'][g.lv]} · ⏱ <span id="sdkT">${fmtT(g.el)}</span>${bt?`<br>Record ${fmtT(bt)}`:''}</div></div>
+  <div class="sdk" role="grid" aria-label="Grille de sudoku">${g.cur.map((v,i)=>{const r=Math.floor(i/9),c=i%9;const peer=g.sel>=0&&i!==g.sel&&(r===sr||c===sc||box(r,c)===sb);const cl=[g.puz[i]?'g':'u',peer?'peer':'',i===g.sel?'sel':'',(selV&&v===selV&&i!==g.sel)?'same':'',(v&&!g.puz[i]&&v!==g.sol[i]&&g.check)?'err':'',(c===2||c===5)?'br':'',(r===2||r===5)?'bb':''].join(' ');
+    const m=g.notes[i];return`<div class="${cl}" data-i="${i}">${v||(m?`<span class="nt">${[1,2,3,4,5,6,7,8,9].map(n=>`<i>${m>>n&1?n:''}</i>`).join('')}</span>`:'')}</div>`}).join('')}</div>
+  <div class="pad">${[1,2,3,4,5,6,7,8,9].map(n=>`<button data-n="${n}" ${cnt[n]>=9?'disabled':''}>${n}<small>${9-cnt[n]||''}</small></button>`).join('')}<button data-n="0" aria-label="Effacer">⌫</button></div>
+  <div class="pad2"><button class="${g.pen?'on':''}" id="pen">✏️ Notes ${g.pen?'activées':''}</button><button id="undo" ${g.hist.length?'':'disabled'}>↶ Annuler</button></div>
   <div class="row"><button class="btn ghost" id="chk">${g.check?'Masquer erreurs':'Voir erreurs'}</button><button class="btn ghost" id="new">Nouvelle grille</button></div>`;
   V().querySelectorAll('.sdk div').forEach(d=>d.onclick=()=>{g.sel=+d.dataset.i;sdkDraw()});
-  V().querySelectorAll('.pad button').forEach(b=>b.onclick=()=>{if(g.sel<0||g.puz[g.sel])return;g.cur[g.sel]=+b.dataset.n;save();
-    if(g.cur.every((v,i)=>v===g.sol[i])){win('sudoku',10+g.lv*5,'Grille résolue. Esprit affûté comme une lame 🗡️');S.games.sudoku=null;save();R.sudoku();return}sdkDraw()});
+  V().querySelectorAll('.pad button').forEach(b=>b.onclick=()=>sdkInput(+b.dataset.n));
+  $('#pen').onclick=()=>{g.pen=!g.pen;sdkDraw()};
+  $('#undo').onclick=()=>{const h=g.hist.pop();if(!h)return;g.cur[h.i]=h.v;g.notes=h.m;g.sel=h.i;save();sdkDraw()};
   $('#chk').onclick=()=>{g.check=!g.check;sdkDraw()};$('#new').onclick=()=>{S.games.sudoku=null;save();R.sudoku()}}
+function sdkInput(n){const g=S.games.sudoku;if(!g||g.sel<0||g.puz[g.sel])return;const i=g.sel;
+  g.hist.push({i,v:g.cur[i],m:g.notes.slice()});if(g.hist.length>60)g.hist.shift();
+  if(g.pen&&n>0&&!g.cur[i]){g.notes[i]^=1<<n}
+  else{g.cur[i]=n;g.notes[i]=0;if(n){const r=Math.floor(i/9),c=i%9;for(let k=0;k<81;k++){const r2=Math.floor(k/9),c2=k%9;if(r2===r||c2===c||(Math.floor(r2/3)===Math.floor(r/3)&&Math.floor(c2/3)===Math.floor(c/3)))g.notes[k]&=~(1<<n)}}}
+  save();
+  if(g.cur.every((v,k)=>v===g.sol[k])){const b=bestOf(),key='sdk'+g.lv,rec=!b[key]||g.el<b[key];if(rec)b[key]=g.el;
+    win('sudoku',10+g.lv*5,`Grille résolue en ${fmtT(g.el)}${rec?' : nouveau record ⏱':''}. Esprit affûté comme une lame 🗡️`);S.games.sudoku=null;save();R.sudoku();return}
+  sdkDraw()}
+setInterval(()=>{if(cur!=='sudoku'||document.hidden)return;const g=S.games&&S.games.sudoku,e=document.getElementById('sdkT');if(!g||!e)return;g.el=(g.el||0)+1;e.textContent=fmtT(g.el);if(g.el%15===0)save()},1000);
+document.addEventListener('keydown',e=>{if(cur!=='sudoku'||!S.games.sudoku||/INPUT|TEXTAREA/.test(e.target.tagName))return;const g=S.games.sudoku;
+  if(/^[1-9]$/.test(e.key)){sdkInput(+e.key);e.preventDefault()}else if(e.key==='Backspace'||e.key==='Delete'||e.key==='0'){sdkInput(0);e.preventDefault()}
+  else if(e.key==='n'||e.key==='N'){g.pen=!g.pen;sdkDraw()}
+  else{const mv={ArrowUp:-9,ArrowDown:9,ArrowLeft:-1,ArrowRight:1}[e.key];if(mv){g.sel=g.sel<0?40:(g.sel+mv+81)%81;sdkDraw();e.preventDefault()}}});
 
 /* ---- Memory ---- */
 R.memory=function(lv){const sym=['🌸','🍵','🎐','🏯','⛩️','🗻','🍡','🎎','🎏','🍙'];const pairs=lv===2?10:8;
-  const deck=shuffle(sym.slice(0,pairs).flatMap(s=>[s,s]));let open=[],found=0,moves=0,lock=false;
-  V().innerHTML=`${backBtn('games','Jeux')}<div class="row" style="align-items:center"><h2 style="font-size:28px">Memory</h2><div class="muted small" style="text-align:right" id="mv">0 coups</div></div><div class="tabs"><button class="${lv===2?'':'on'}" onclick="R.memory(1)">8 paires</button><button class="${lv===2?'on':''}" onclick="R.memory(2)">10 paires</button></div><div class="mem" style="${pairs===10?'grid-template-columns:repeat(5,1fr)':''}">${deck.map((s,i)=>`<button data-i="${i}"><span class="b">花</span></button>`).join('')}</div>`;
+  const deck=shuffle(sym.slice(0,pairs).flatMap(s=>[s,s]));let open=[],found=0,moves=0,lock=false;const t0=Date.now(),rk='mem'+pairs,rb=bestOf()[rk];
+  V().innerHTML=`${backBtn('games','Jeux')}<div class="row" style="align-items:center"><h2 style="font-size:28px">Memory</h2><div class="muted small" style="text-align:right"><span id="mv">0 coups</span>${rb?`<br>Record ${rb} coups`:''}</div></div><div class="tabs"><button class="${lv===2?'':'on'}" onclick="R.memory(1)">8 paires</button><button class="${lv===2?'on':''}" onclick="R.memory(2)">10 paires</button></div><div class="mem" style="${pairs===10?'grid-template-columns:repeat(5,1fr)':''}">${deck.map((s,i)=>`<button data-i="${i}"><span class="b">花</span></button>`).join('')}</div>`;
   V().querySelectorAll('.mem button').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(lock||b.classList.contains('up')||b.classList.contains('found'))return;b.classList.add('up');b.innerHTML=deck[i];open.push(b);
-    if(open.length===2){moves++;$('#mv').textContent=moves+' coups';const[a,c]=open;if(deck[+a.dataset.i]===deck[+c.dataset.i]){a.classList.add('found');c.classList.add('found');open=[];found++;if(found===pairs)setTimeout(()=>{win('memory',pairs===10?18:13,'Toutes les paires en '+moves+' coups 🌸');V().querySelector('.mem').insertAdjacentHTML('afterend',`<button class="btn" onclick="R.memory(${lv||1})">Rejouer · +${pairs===10?36:26} 🌸</button>`)},300)}
+    if(open.length===2){moves++;$('#mv').textContent=moves+' coups';const[a,c]=open;if(deck[+a.dataset.i]===deck[+c.dataset.i]){a.classList.add('found');c.classList.add('found');open=[];found++;if(found===pairs)setTimeout(()=>{const b=bestOf(),rec=!b[rk]||moves<b[rk];if(rec)b[rk]=moves;win('memory',pairs===10?18:13,'Toutes les paires en '+moves+' coups et '+fmtT((Date.now()-t0)/1000)+(rec?' : nouveau record !':' 🌸'));V().querySelector('.mem').insertAdjacentHTML('afterend',`<button class="btn" onclick="R.memory(${lv||1})">Rejouer · +${pairs===10?36:26} 🌸</button>`)},300)}
       else{lock=true;setTimeout(()=>{[a,c].forEach(x=>{x.classList.remove('up');x.innerHTML='<span class="b">花</span>'});open=[];lock=false},800)}}})};
 
 /* ---- Puzzle (échange de pièces) ---- */
@@ -629,7 +674,7 @@ function cwBuild(){for(let att=0;att<40;att++){const pool=shuffle(NOC.mots.filte
 R.cw=function(){if(!S.games.cw){S.games.cw=cwBuild();save()}const g=S.games.cw;let selW=-1;
   function cells(){const m={};g.words.forEach((p,wi)=>{for(let k=0;k<p.w.length;k++){const key=(p.r+(p.d?k:0))+','+(p.c+(p.d?0:k));m[key]=m[key]||{l:p.w[k],ws:[],show:false};m[key].ws.push(wi);if(g.found.includes(wi))m[key].show=true;if(k===0)m[key].num=p.num}});return m}
   function draw(){const m=cells();const cs=Math.min(34,Math.floor((Math.min(window.innerWidth,640)-40-(g.W-1)*2)/g.W));
-    let html='';for(let r=0;r<g.H;r++)for(let c=0;c<g.W;c++){const x=m[r+','+c];html+=x?`<div class="c ${selW>=0&&x.ws.includes(selW)?'hl':''}" data-w="${x.ws[0]}">${x.num?`<sup>${x.num}</sup>`:''}${x.show?x.l:''}</div>`:'<div></div>'}
+    let html='';for(let r=0;r<g.H;r++)for(let c=0;c<g.W;c++){const x=m[r+','+c];html+=x?`<div class="c ${selW>=0&&x.ws.includes(selW)?'hl':''}" data-w="${x.ws.filter(w=>!g.found.includes(w)).join(',')}">${x.num?`<sup>${x.num}</sup>`:''}${x.show?x.l:''}</div>`:'<div></div>'}
     const list=d=>g.words.map((p,i)=>[p,i]).filter(([p])=>p.d===d).sort((a,b)=>a[0].num-b[0].num).map(([p,i])=>`<button class="clue ${g.found.includes(i)?'ok':''} ${i===selW?'on':''}" data-i="${i}"><b>${p.num}.</b> ${esc(p.clue)} <span class="muted">(${p.w.length})</span></button>`).join('');
     V().innerHTML=`${backBtn('games','Jeux')}<div class="row" style="align-items:center"><h2 style="font-size:28px">Mots croisés</h2><div class="muted small" style="text-align:right">${g.found.length} / ${g.words.length}</div></div>
     <div class="cw" style="grid-template-columns:repeat(${g.W},${cs}px)">${html}</div>
@@ -637,7 +682,7 @@ R.cw=function(){if(!S.games.cw){S.games.cw=cwBuild();save()}const g=S.games.cw;l
     <div class="card"><h3>Horizontal</h3>${list(0)}<h3 style="margin-top:12px">Vertical</h3>${list(1)}</div>
     <button class="btn ghost" id="newcw">Nouvelle grille</button>`;
     V().querySelectorAll('.clue').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(g.found.includes(i))return;selW=i;draw();const a=$('#ans');a.focus();window.scrollTo({top:0,behavior:'smooth'})});
-    V().querySelectorAll('.cw .c').forEach(b=>b.onclick=()=>{const i=+b.dataset.w;if(g.found.includes(i))return;selW=i;draw();$('#ans').focus()});
+    V().querySelectorAll('.cw .c').forEach(b=>b.onclick=()=>{const ws=b.dataset.w?b.dataset.w.split(',').map(Number):[];if(!ws.length)return;const i=ws.length>1&&ws[0]===selW?ws[1]:ws[0];selW=i;draw();$('#ans').focus()});
     $('#newcw').onclick=()=>{S.games.cw=cwBuild();save();R.cw()};
     if(selW>=0){const a=$('#ans');const w=g.words[selW].w;let hints=0;
       const ok=()=>{if(norm(a.value)===w){g.found.push(selW);selW=-1;save();if(g.found.length===g.words.length){win('cw',20,'Grille complète. Plume d\'or ✒️');S.games.cw=null;save();V().innerHTML=`${backBtn('games','Jeux')}<div class="card"><h2>Grille complète ✒️</h2><button class="btn" onclick="R.cw()">Nouvelle grille</button></div>`;return}draw()}else{a.classList.remove('shake');void a.offsetWidth;a.classList.add('shake')}};
@@ -715,9 +760,10 @@ R.defis=function(){const d=dayRec();const n=d.defis||0;
   <div class="card" style="text-align:center"><div class="muted small">Défis réussis aujourd'hui</div><div class="rank">${n} ⚡</div><div class="muted small">${n<3?'Le 3e défi du jour rapporte +20 bonus':'Bonus du jour obtenu ✓'}</div></div>
   <div class="grid2">${DEFIS.map(([k,i,t,s])=>`<button class="tile" onclick="runDefi('${k}')"><div class="ic">${i}</div><div><b>${t}</b><span>${s}</span></div></button>`).join('')}</div>`};
 function runDefi(k){const D=DEFIS.find(x=>x[0]===k);const qs=[];const seen=new Set();let g=0;while(qs.length<5&&g++<40){const q=D[4]();if(!q||seen.has(q.q))continue;seen.add(q.q);qs.push(q)}
-  V().innerHTML=`<button class="back" onclick="go('defis')">‹ Défis</button><div class="card" id="dz"></div>`;
-  quiz($('#dz'),qs,{onAnswer:(q,ok)=>{if(ok)addXP(4);if(q.say)speak(q.say,LANGS[q.l].v)},end:s=>{const d=dayRec();if(s===5)addXP(10);if(s>=3){d.defis=(d.defis||0)+1;if(d.defis===3)setTimeout(()=>{addXP(20);toast('3 défis aujourd\'hui : +20 bonus ⚡');setTimeout(()=>window.omikuji&&omikuji(),1200)},600)}save();
-    $('#dz').innerHTML=`<h3>${s} / 5</h3><div class="muted">${s===5?'Sans faute ! +10 bonus.':s>=3?'Défi réussi.':'Presque. Les bonnes réponses restent, retente !'}</div><button class="btn" onclick="runDefi('${k}')">Rejouer</button><button class="btn ghost" onclick="go('defis')">Autres défis</button>`}})}
+  V().innerHTML=`<button class="back" onclick="go('defis')">‹ Défis</button><div class="chrono"><div class="prog"><i id="dch" style="width:100%"></i></div><span id="dcs">60 s</span></div><div class="card" id="dz"></div>`;
+  const t0=Date.now();const ci=setInterval(()=>{const b=$('#dch'),l=$('#dcs');if(!b){clearInterval(ci);return}const r=Math.max(0,60-(Date.now()-t0)/1000);b.style.width=(r/60*100)+'%';l.textContent=Math.ceil(r)+' s';if(!r){clearInterval(ci);l.textContent='Temps écoulé, finis tranquille'}},250);
+  quiz($('#dz'),qs,{onAnswer:(q,ok)=>{if(ok)addXP(4);if(q.say)speak(q.say,LANGS[q.l].v)},end:s=>{clearInterval(ci);const sec=Math.round((Date.now()-t0)/1000),fast=sec<=60&&s>=3;if(fast)addXP(5);const d=dayRec();if(s===5)addXP(10);if(s>=3){d.defis=(d.defis||0)+1;if(d.defis===3)setTimeout(()=>{addXP(20);toast('3 défis aujourd\'hui : +20 bonus ⚡');setTimeout(()=>window.omikuji&&omikuji(),1200)},600)}save();
+    $('#dz').innerHTML=`<h3>${s} / 5 · ⏱ ${sec} s</h3><div class="muted">${s===5?'Sans faute ! +10 bonus.':s>=3?'Défi réussi.':'Presque. Les bonnes réponses restent, retente !'}${fast?' Éclair : +5 🌸 pour moins d\'une minute.':''}</div><button class="btn" onclick="runDefi('${k}')">Rejouer</button><button class="btn ghost" onclick="go('defis')">Autres défis</button>`}})}
 
 
 /* ===================== Forcer un verrou par le savoir ===================== */
