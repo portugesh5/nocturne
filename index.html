@@ -391,6 +391,7 @@ R.home=function(){
    <div class="letter">${salut} ${PRENOM},<br>${esc(letterText())}</div>
    <div class="fleuron">❦</div></div>
   ${window.motClaude?motClaude():''}
+  ${window.planCard?planCard(true):''}
   <div class="card"><h3>Ta lettre du jour</h3><div class="muted small">Environ 15 minutes. Chaque mission rapporte des pétales, +40 et un tampon quand tout est fait.</div>
    ${items.map(([k,t,s,v])=>`<div class="check ${d[k]?'done':''}"><div class="dot">${d[k]?'✓':''}</div><div class="lbl"><b>${t}</b><div class="small muted">${s}</div></div><button onclick="go('${v}')">${d[k]?'Revoir':'Ouvrir'}</button></div>`).join('')}
   </div>
@@ -405,7 +406,7 @@ R.home=function(){
 
 /* ===================== Apprendre ===================== */
 R.learn=function(){const d=dayRec();
-  const T=[['parcours','🎓','Mes parcours','Niveaux, examens, omikuji'],['curio','✨','Curiosités','7 fun facts par jour'],['defis','⚡','Défis express','Gagner des pétales vite'],['nut','🌿','Corps & nutrition','Devenir experte de ton corps'],['mem','🗝️','Mémoire','Techniques et exercices'],['cul','📜','Culture générale','10 faits par jour'],['lang','🌸','Langues','EN · NL · FR à l\'oral'],['cyber','🛡️','Cybersécurité','Découverte, de zéro'],['carnet','🌸','Carnet','Révisions espacées']];
+  const T=[['parcours','🎓','Mes parcours','Niveaux, examens, omikuji'],['coach','📈','Mon évolution','Ton niveau et ton plan'],['curio','✨','Curiosités','7 fun facts par jour'],['defis','⚡','Défis express','Gagner des pétales vite'],['nut','🌿','Corps & nutrition','Devenir experte de ton corps'],['mem','🗝️','Mémoire','Techniques et exercices'],['cul','📜','Culture générale','10 faits par jour'],['lang','🌸','Langues','EN · NL · FR à l\'oral'],['cyber','🛡️','Cybersécurité','Découverte, de zéro'],['carnet','🌸','Carnet','Révisions espacées']];
   V().innerHTML=`<h2 style="font-size:30px;margin:6px 0 2px">Apprendre</h2><div class="muted small">Choisis ton chapitre.</div>
   <div class="grid2">${T.map(([v,i,t,s])=>`<button class="tile ${d[v]?'done':''}" onclick="go('${v}')"><div class="ic">${i}</div><div><b>${t}</b><span>${d[v]?'✓ fait aujourd\'hui':s}</span></div></button>`).join('')}</div>`};
 
@@ -536,12 +537,12 @@ function cyOrient(){let i=0;const sc={G:0,D:0,O:0,H:0};
 
 /* ===================== Jeux ===================== */
 R.games=function(){const w=S.games.wins;
-  V().innerHTML=`<h2 style="font-size:30px;margin:6px 0 2px">Le salon de jeux</h2><div class="muted small">Parties illimitées : chaque victoire rapporte des pétales, autant de fois que tu veux.</div><div class="card small" style="padding:10px 14px"><div class="row"><div>🌸 Memory <b>26 à 36</b></div><div>🌸 Puzzle <b>26 à 40</b></div></div><div class="row" style="margin-top:4px"><div>🌸 Sudoku <b>30 à 50</b></div><div>🌸 Mots croisés <b>40</b></div></div></div>
+  V().innerHTML=`<h2 style="font-size:30px;margin:6px 0 2px">Le salon de jeux</h2><div class="muted small">Parties illimitées : chaque victoire rapporte des pétales, autant de fois que tu veux.</div><div class="card small" style="padding:10px 14px"><div class="row"><div>🌸 Memory <b>26 à 36</b></div><div>⚡ Défis <b>4 / bonne réponse</b></div></div><div class="row" style="margin-top:4px"><div>🌸 Sudoku <b>30 à 50</b></div><div>🌸 Mots croisés <b>40</b></div></div></div>
   <div class="grid2">
    <button class="tile" onclick="go('sudoku')"><div class="ic">🔢</div><div><b>Sudoku</b><span>${w.sudoku} gagné${w.sudoku>1?'s':''}</span></div></button>
    <button class="tile" onclick="go('cw')"><div class="ic">✒️</div><div><b>Mots croisés</b><span>${w.cw} grille${w.cw>1?'s':''}</span></div></button>
    <button class="tile" onclick="go('memory')"><div class="ic">🌸</div><div><b>Memory</b><span>${w.memory} partie${w.memory>1?'s':''}</span></div></button>
-   <button class="tile" onclick="go('puzzle')"><div class="ic">🧩</div><div><b>Puzzle</b><span>${w.puzzle||0} terminé${(w.puzzle||0)>1?'s':''}</span></div></button>
+   <button class="tile" onclick="go('defis')"><div class="ic">⚡</div><div><b>Défis express</b><span>1 minute chrono</span></div></button>
   </div>`};
 function win(k,xp,msg){S.games.wins[k]=(S.games.wins[k]||0)+1;addXP(xp*2);save();toast(msg)}
 
@@ -580,18 +581,7 @@ const SCENES=[
 {n:"Le torii et le cerisier",svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><rect width="300" height="300" fill="#fff4f2"/><rect y="200" width="300" height="100" fill="#cfe0e8"/><path d="M0 205 H300" stroke="#b9d0db" stroke-width="3"/><g fill="#d0451b"><rect x="70" y="80" width="160" height="14" rx="4"/><rect x="85" y="108" width="130" height="10"/><rect x="95" y="92" width="14" height="140"/><rect x="191" y="92" width="14" height="140"/><rect x="143" y="94" width="12" height="16"/></g><path d="M60 80 Q150 62 240 80" stroke="#2f2a2a" stroke-width="6" fill="none"/><path d="M300 0 C250 40 240 70 260 120" stroke="#6b4a3a" stroke-width="7" fill="none"/><g fill="#f6b3c4"><circle cx="262" cy="40" r="14"/><circle cx="240" cy="62" r="12"/><circle cx="270" cy="90" r="13"/><circle cx="285" cy="20" r="12"/><circle cx="248" cy="100" r="9"/></g><g fill="#f6b3c4" opacity=".8"><circle cx="120" cy="160" r="3"/><circle cx="170" cy="140" r="2.5"/><circle cx="60" cy="150" r="2.5"/></g></svg>`},
 {n:"La pagode sous la lune",svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><rect width="300" height="300" fill="#2f3a5a"/><circle cx="80" cy="80" r="36" fill="#fff4d6"/><g fill="#1f2540"><rect x="138" y="90" width="24" height="170"/><path d="M110 120 H190 L175 108 H125Z"/><path d="M104 160 H196 L180 146 H120Z"/><path d="M98 200 H202 L184 184 H116Z"/><path d="M92 240 H208 L188 222 H112Z"/><path d="M150 60 V92" stroke="#1f2540" stroke-width="4"/></g><path d="M0 262 H300 V300 H0Z" fill="#1a2035"/><g fill="#f6b3c4"><circle cx="230" cy="70" r="3"/><circle cx="250" cy="120" r="2.5"/><circle cx="210" cy="160" r="2.5"/><circle cx="40" cy="190" r="3"/></g></svg>`}
 ];
-R.puzzle=function(n){n=n||3;const sc=S.games.scene=((S.games.scene||0))%SCENES.length;const scene=SCENES[sc];const url='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(scene.svg);
-  let t=shuffle([...Array(n*n).keys()]);while(t.every((v,i)=>v===i))t=shuffle(t);let sel=-1,moves=0;
-  function draw(){const done=t.every((v,i)=>v===i);
-    V().innerHTML=`${backBtn('games','Jeux')}<div class="row" style="align-items:center"><h2 style="font-size:28px">Puzzle</h2><div class="muted small" style="text-align:right">${moves} coups</div></div><div class="muted small">« ${esc(scene.n)} ». Touche deux pièces pour les échanger. Les pièces bien placées s'illuminent.</div>
-    <div class="tabs"><button class="${n===3?'on':''}" onclick="R.puzzle(3)">9 pièces</button><button class="${n===4?'on':''}" onclick="R.puzzle(4)">16 pièces</button></div>
-    <div class="pz" style="grid-template-columns:repeat(${n},1fr);${done?'gap:0':''}">${t.map((v,i)=>`<button data-i="${i}" class="${i===sel?'sel':''} ${v===i&&!done?'ok':''}" style="background-image:url('${url}');background-size:${n*100}% ${n*100}%;background-position:${(v%n)/(n-1)*100}% ${Math.floor(v/n)/(n-1)*100}%"></button>`).join('')}</div>
-    <div class="row"><button class="btn ghost" id="peek">Voir le modèle</button><button class="btn ghost" id="nxt">Autre image</button></div><div id="model"></div>`;
-    V().querySelectorAll('.pz button').forEach(b=>b.onclick=()=>{if(t.every((v,i)=>v===i))return;const i=+b.dataset.i;if(sel<0){sel=i;draw();return}if(sel===i){sel=-1;draw();return}[t[sel],t[i]]=[t[i],t[sel]];sel=-1;moves++;draw();
-      if(t.every((v,k)=>v===k))setTimeout(()=>{win('puzzle',n===4?20:13,'Puzzle terminé en '+moves+' coups 🖼️');S.games.scene=(sc+1)%SCENES.length;save();V().querySelector('.pz').insertAdjacentHTML('afterend',`<button class="btn" onclick="R.puzzle(${n})">Image suivante · +${n===4?40:26} 🌸</button>`)},300)});
-    $('#peek').onclick=()=>{const m=$('#model');m.innerHTML=m.innerHTML?'':`<img src="${url}" style="width:50%;display:block;margin:10px auto;border-radius:10px;border:1px solid var(--line)">`};
-    $('#nxt').onclick=()=>{S.games.scene=(sc+1)%SCENES.length;save();R.puzzle(n)}}
-  draw()};
+R.puzzle=function(){go('games')};
 
 /* ---- Mots croisés (générés) ---- */
 function cwBuild(){for(let att=0;att<40;att++){const pool=shuffle(NOC.mots.filter(m=>m[0].length<=10));const grid={};const placed=[];
@@ -736,6 +726,7 @@ try{if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serv
 <script src="fx.js"></script>
 <script src="nsync.js"></script>
 <script src="voyage.js"></script>
+<script src="coach.js"></script>
 <script src="music.js"></script>
 </body>
 </html>
