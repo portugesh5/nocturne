@@ -42,7 +42,7 @@ window.omikuji=function(){const all=NOC.sagesse;const fresh=all.map((x,i)=>i).fi
 R.voyage=function(){const v=H().v,V0=NOC.voyage;const done=v>=V0.length;const nx=V0[v];const c=done?0:COST(v);const d=dispo();
   V().innerHTML=`<h2 style="font-size:30px;margin:6px 0 2px">Le voyage</h2><div class="muted small">De Tokyo à Hokkaidō, vingt étapes. Chacune t'offre un lieu, une spécialité, une curiosité… et son tampon.</div>
   <div class="route">${V0.map((s,i)=>`<button class="stop ${i<v?'ok':''} ${i===v?'next':''}" onclick="${i<v?`voyStop(${i})`:''}"><span class="dot"></span><span class="sn">${i+1}</span></button>`).join('')}</div>
-  ${done?`<div class="card" style="text-align:center"><h3>Voyage accompli 🗾</h3><div class="muted">Tu as traversé tout le Japon. Ton carnet est plein de souvenirs.</div></div>`:
+  ${done?`<div class="card" style="text-align:center"><h3>Voyage accompli 🗾</h3><div class="muted">Tu as traversé tout le Japon. Ton carnet est plein de souvenirs.</div></div>${koreaCard()}`:
   `<div class="card" style="text-align:center"><div class="chip">Prochaine étape · ${v+1}/20</div><h3>${esc(nx.n)}</h3><div style="opacity:.35;margin:6px auto;width:110px">${stampSVG(Object.assign({id:'v'+v},nx),110)}</div>
    <div class="rank">${c} 🌸</div><div class="muted small">Tu as ${d} pétale${d>1?'s':''}${H().tk?` · ${H().tk} billet${H().tk>1?'s':''} de train 🎫`:''}</div><div class="prog"><i style="width:${Math.min(100,d/c*100)}%"></i></div>
    <button class="btn" id="vgo" ${d<c?'disabled':''}>${d<c?'Encore '+(c-d)+' pétales':'Partir pour '+esc(nx.n.split(' · ')[0])}</button>
@@ -50,11 +50,23 @@ R.voyage=function(){const v=H().v,V0=NOC.voyage;const done=v>=V0.length;const nx
   <div class="grid2"><button class="tile" onclick="go('collection')"><div class="ic">📮</div><div><b>Mon carnet</b><span>${Object.keys(H().st).length+v} tampons</span></div></button><button class="tile" onclick="go('sagesse')"><div class="ic">🎴</div><div><b>Omikuji</b><span>${Object.keys(H().om).length}/${NOC.sagesse.length} sagesses</span></div></button></div>
   <div class="card" style="text-align:center"><h3>🎁 Pochette surprise</h3><div class="muted small">Un tampon bonus au hasard : Japon fun, sciences, Belgique, gourmandises, nature zen… et quelques-uns plus sombres.</div><button class="btn ghost" id="poch" ${d<POCHETTE?'disabled':''}>Ouvrir · ${POCHETTE} 🌸</button></div>
   ${v?`<div class="card"><h3>Étapes visitées</h3>${V0.slice(0,v).map((s,i)=>`<div class="check done" style="cursor:pointer" onclick="voyStop(${i})"><div class="dot">✓</div><div class="lbl">${i+1}. ${esc(s.n)}</div></div>`).reverse().join('')}</div>`:''}`;
-  const arrive=()=>{H().v=v+1;save();voyStop(v,true);setTimeout(()=>R.voyage(),50)};
+  const arrive=()=>{H().v=v+1;save();voyStop(v,true);setTimeout(()=>R.voyage(),50);if(H().v>=NOC.voyage.length)setTimeout(koreaTeaser,1500)};
   const g=$('#vgo');if(g)g.onclick=()=>{if(dispo()<c)return;spend(c);arrive()};
   const t=$('#vtk');if(t)t.onclick=()=>{H().tk--;save();arrive()};
   const p=$('#poch');if(p)p.onclick=()=>{if(dispo()<POCHETTE)return;spend(POCHETTE);bonusStamp(1,'Pochette surprise');setTimeout(()=>R.voyage(),50)}};
 window.voyStop=function(i,fresh){const s=NOC.voyage[i];stampMoment(Object.assign({id:'v'+i},s),fresh?`Étape ${i+1} · tu es arrivée !`:`Étape ${i+1}`,`${esc(s.d)}<div class="expl" style="text-align:left;margin-top:10px">🍱 <b>Spécialité</b> : ${esc(s.sp)}<br>✨ <b>Le savais-tu ?</b> ${esc(s.f)}</div>`)};
+
+/* ---------- Teasing : la suite du voyage, la Corée ---------- */
+const KO={id:'ko-teaser',n:'Séoul · bientôt',k:'한국',i:'🌺',col:'#3d5a8c'};
+function koreaCard(){return `<div class="card ko-card" style="text-align:center"><div class="chip" style="color:#3d5a8c;border-color:#c9d6ea;background:#f3f6fb">Prochaine destination</div>
+  <div style="opacity:.9">${stampSVG(KO,120)}</div><h3>안녕, la Corée 🇰🇷</h3>
+  <div class="muted">Un nouveau pays, un nouveau carnet. Ton appli changera d'habit : bleu nuit, mugunghwa et palais de Séoul. De nouvelles récompenses t'y attendent.</div>
+  <div class="expl" style="text-align:left;margin-top:10px">🎐 Le savais-tu ? La fleur nationale de la Corée, le mugunghwa, s'appelle « la fleur qui ne fane jamais » : un arbuste peut fleurir chaque jour pendant plus de trois mois.</div>
+  <div class="small muted" style="margin-top:8px">Les préparatifs sont en cours… ✈️</div></div>`}
+function koreaTeaser(){if(H().ko)return;H().ko=today();save();const w=document.createElement('div');w.className='seal-wrap hn-pop';
+  w.innerHTML=`<div style="max-width:380px;width:100%">${koreaCard()}<button class="btn" id="kok">J'ai hâte</button></div>`;document.body.appendChild(w);
+  if(window.petals)petals(30);$('#kok').onclick=()=>{w.style.transition='opacity .3s';w.style.opacity=0;setTimeout(()=>w.remove(),300)}}
+window.koreaTeaser=koreaTeaser;
 
 /* ---------- Le carnet de tampons ---------- */
 R.collection=function(tab){tab=tab||'voyage';const tabs=[['voyage','Voyage','#c0505f']].concat(NOC.series.map(s=>[s.id,s.n,s.col]));
