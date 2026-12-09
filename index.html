@@ -176,7 +176,6 @@ nav.bar button.on svg{filter:drop-shadow(0 0 6px rgba(226,200,145,.55))}
 .musbtn{margin-left:auto;margin-right:12px;width:36px;height:36px;border-radius:50%;border:1px solid rgba(194,163,107,.35);background:radial-gradient(circle at 40% 35%,#2a121a,#120a0e);color:var(--muted);font-size:17px;display:flex;align-items:center;justify-content:center}
 .musbtn.on{color:var(--gold2);box-shadow:0 0 14px -2px rgba(226,200,145,.5);animation:mpulse 3s ease-in-out infinite}
 @keyframes mpulse{50%{box-shadow:0 0 20px 0 rgba(226,200,145,.6)}}
-.snakefx{position:fixed;inset:0;width:100vw;height:100vh;z-index:44;pointer-events:none;filter:drop-shadow(0 4px 6px rgba(0,0,0,.7))}
 .sk-t{animation:tongue .25s steps(2) infinite}
 @keyframes tongue{50%{opacity:0}}
 /* Puzzle */
@@ -205,19 +204,8 @@ input.ans{width:100%;background:var(--bg2);border:1px solid var(--gold);border-r
 .words button.ok{border-color:var(--ok)}.words button.ko{border-color:var(--ko)}.words button.miss{border-style:dashed;border-color:var(--ok)}
 .rank{font-family:var(--serif);font-size:20px;color:var(--gold2)}
 a{color:var(--gold2)}
-/* Kai */
-.door{position:relative;margin:14px auto;width:min(78vw,300px);aspect-ratio:.72;border-radius:140px 140px 10px 10px;background:linear-gradient(90deg,#1a1316,#2a2024 50%,#1a1316);border:2px solid #4a3a2a;box-shadow:inset 0 0 40px rgba(0,0,0,.8),0 0 40px rgba(122,22,40,.25);overflow:hidden}
-.door.free{background:radial-gradient(circle at 50% 60%,#3a1520,#0c0a0d 70%);border-color:var(--gold)}
-.door .bars{position:absolute;inset:0;display:flex;justify-content:space-evenly}
-.door .bars i{width:5px;background:linear-gradient(#3b3238,#56484f,#3b3238);opacity:.85}
-.door .locks{position:absolute;left:0;right:0;top:18%;bottom:8%;display:flex;flex-direction:column;justify-content:space-between;align-items:center}
-.door .lk{width:46px;height:30px;border-radius:7px;background:linear-gradient(#5a4a3c,#2c241e);border:1px solid #7a6650;display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--gold2);box-shadow:0 2px 6px rgba(0,0,0,.6);transition:all .6s}
-.door .lk.open{background:none;border:1px dashed rgba(194,163,107,.35);box-shadow:none;color:var(--wine2)}
-.door .lk.next{border-color:var(--gold);box-shadow:0 0 12px rgba(226,200,145,.45)}
-.door .ghost{position:absolute;inset:14% 12%;opacity:.16}.door .reveal{position:absolute;inset:10% 10%;animation:rv 1.4s ease-out}.snake{width:100%;height:100%}@keyframes rv{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:scale(1)}}
 .chap{border-left:2px solid var(--wine2);padding:6px 12px;margin:10px 0;font-family:var(--serif);font-size:19px;font-style:italic;line-height:1.4}
 .chap b{display:block;font-style:normal;font-size:14px;font-family:var(--sans);color:var(--gold);letter-spacing:.5px;text-transform:uppercase;margin-bottom:2px}
-.lockfx{animation:lf .7s}@keyframes lf{0%{transform:scale(1)}40%{transform:scale(1.25) rotate(-8deg)}100%{transform:scale(1)}}
 nav.bar button{min-width:56px;padding:4px 6px}
 
 
@@ -381,7 +369,6 @@ h1,h2,h3{color:#f6e9ee}
 </nav>
 <div class="toast" id="toast"></div>
 <script src="content.js"></script>
-<script src="tomes2.js"></script>
 <script src="courses.js"></script>
 <script src="cursus2.js"></script>
 <script src="cursus3.js"></script>
@@ -426,7 +413,7 @@ function gradeCard(id,ok){const c=S.cards[id];if(!c)return;if(ok){c.b=Math.min(c
 
 /* ===================== Navigation ===================== */
 const R={};let cur='home';
-function go(v,arg){cur=v;document.querySelectorAll('nav.bar button').forEach(b=>b.classList.toggle('on',b.dataset.go===({home:'home',carnet:'carnet',games:'games',kai:'kai',voyage:'voyage',collection:'voyage',sagesse:'voyage'}[v]||((['sudoku','memory','puzzle','cw'].includes(v))?'games':'learn'))));window.scrollTo(0,0);(R[v]||R.home)(arg);hdr();if(S.sealed===today())setTimeout(luckyRose,1500)}
+function go(v,arg){cur=v;document.querySelectorAll('nav.bar button').forEach(b=>b.classList.toggle('on',b.dataset.go===({home:'home',carnet:'carnet',games:'games',voyage:'voyage',collection:'voyage',sagesse:'voyage'}[v]||((['sudoku','memory','puzzle','cw'].includes(v))?'games':'learn'))));window.scrollTo(0,0);(R[v]||R.home)(arg);hdr();if(S.sealed===today())setTimeout(luckyRose,1500)}
 document.querySelectorAll('nav.bar button').forEach(b=>b.onclick=()=>go(b.dataset.go));
 function backBtn(to='learn',lbl='Retour'){return `<button class="back" onclick="go('${to}')">‹ ${lbl}</button>`}
 
@@ -691,44 +678,6 @@ R.cw=function(){if(!S.games.cw){S.games.cw=cwBuild();save()}const g=S.games.cw;l
   draw()};
 
 
-/* ===================== Kai & tomes ===================== */
-function rosesDispo(){return S.xp-(S.kai.spent||0)}
-const SNAKE=`<svg viewBox="0 0 200 260" class="snake"><g fill="none" stroke-linecap="round"><path d="M104 46 C165 52,168 100,100 108 C34 116,36 166,100 172 C152 178,154 222,112 238" stroke="#c2a36b" stroke-width="19"/><path d="M104 46 C165 52,168 100,100 108 C34 116,36 166,100 172 C152 178,154 222,112 238" stroke="#0b090b" stroke-width="14"/><path d="M104 46 C165 52,168 100,100 108 C34 116,36 166,100 172 C152 178,154 222,112 238" stroke="#2b2328" stroke-width="5" stroke-dasharray="3 7"/></g><path d="M112 238 L104 252" stroke="#0b090b" stroke-width="6" stroke-linecap="round"/><ellipse cx="94" cy="40" rx="20" ry="13" transform="rotate(-18 94 40)" fill="#0b090b" stroke="#c2a36b" stroke-width="2.5"/><circle cx="86" cy="36" r="2.6" fill="#a3243a"/><path d="M75 46 l-12 4 m12 -4 l-11 -2" stroke="#a3243a" stroke-width="2" stroke-linecap="round"/><text x="100" y="152" text-anchor="middle" font-size="40">🌸</text></svg>`;
-const WINGS=`<svg viewBox="0 0 200 160" class="snake"><g fill="#0b090b" stroke="#c2a36b" stroke-width="2"><path d="M98 80 C70 40,30 30,6 40 C30 50,20 62,8 70 C32 72,26 86,14 96 C40 94,44 104,40 116 C66 104,86 100,98 92Z"/><path d="M102 80 C130 40,170 30,194 40 C170 50,180 62,192 70 C168 72,174 86,186 96 C160 94,156 104,160 116 C134 104,114 100,102 92Z"/></g><circle cx="100" cy="86" r="9" fill="#7a1628" stroke="#c2a36b" stroke-width="2"/></svg>`;
-const FALAISE=`<svg viewBox="0 0 360 240" class="snake" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="fs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0e18"/><stop offset=".7" stop-color="#0f0a0e"/></linearGradient><linearGradient id="fm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2330"/><stop offset="1" stop-color="#07090c"/></linearGradient></defs><rect width="360" height="240" fill="url(#fs)"/><circle cx="270" cy="58" r="30" fill="#efe4d8" opacity=".92"/><circle cx="270" cy="58" r="60" fill="#efe4d8" opacity=".06"/><g fill="#c2a36b" opacity=".7"><circle cx="40" cy="30" r="1.2"/><circle cx="120" cy="18" r="1"/><circle cx="200" cy="40" r="1.3"/><circle cx="330" cy="120" r="1"/></g><rect y="168" width="360" height="72" fill="url(#fm)"/><path d="M0 182 q30 -8 60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke="#efe4d8" stroke-opacity=".25" fill="none"/><path d="M0 200 q30 -6 60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke="#efe4d8" stroke-opacity=".12" fill="none"/><path d="M0 60 L120 60 L150 70 L162 100 L150 130 L168 160 L160 240 L0 240Z" fill="#0a0709"/><path d="M120 60 L150 70 L162 100" stroke="#3b2f36" stroke-width="2" fill="none"/><g class="fall"><text x="0" y="0" font-size="22">🌸</text></g><path d="M150 236 q10 -14 22 -4 q8 -12 20 0" stroke="#efe4d8" stroke-opacity=".5" fill="none"/></svg>`;
-const CAGE=`<svg viewBox="0 0 200 240" class="snake"><g fill="none" stroke="#c2a36b" stroke-width="3"><path d="M100 20 v14"/><circle cx="100" cy="14" r="7"/><path d="M40 90 Q100 20 160 90"/><path d="M40 90 V210 H160 V90"/><path d="M60 62 V210 M80 46 V210 M100 40 V210 M120 46 V210 M140 62 V210"/><path d="M36 210 H164" stroke-width="6"/></g><text x="100" y="168" text-anchor="middle" font-size="44">🌸</text></svg>`;
-const FAUX=`<svg viewBox="0 0 200 240" class="snake"><path d="M70 228 L132 26" stroke="#c2a36b" stroke-width="7" stroke-linecap="round"/><path d="M70 228 L132 26" stroke="#0b090b" stroke-width="3" stroke-linecap="round"/><path d="M128 36 C 80 20, 34 40, 18 82 C 52 56, 92 52, 124 60 Z" fill="#0b090b" stroke="#c2a36b" stroke-width="2.5"/><circle cx="150" cy="190" r="22" fill="none" stroke="#efe4d8" stroke-opacity=".25"/><text x="150" y="200" text-anchor="middle" font-size="24" opacity=".8">❄</text></svg>`;
-const CROWN=`<svg viewBox="0 0 200 200" class="snake"><path d="M30 140 L40 60 L75 100 L100 40 L125 100 L160 60 L170 140 Z" fill="#0b090b" stroke="#c2a36b" stroke-width="3" stroke-linejoin="round"/><rect x="30" y="140" width="140" height="22" fill="#7a1628" stroke="#c2a36b" stroke-width="3"/><circle cx="40" cy="58" r="7" fill="#a3243a"/><circle cx="100" cy="38" r="8" fill="#a3243a"/><circle cx="160" cy="58" r="7" fill="#a3243a"/><text x="100" y="128" text-anchor="middle" font-size="30">🌸</text></svg>`;
-const EMB={serpent:()=>SNAKE,ailes:()=>WINGS,cage:()=>CAGE,faux:()=>FAUX,couronne:()=>CROWN};
-function unitOf(T){return T.unit||'Verrou'}
-function tomeIdx(){if(S.kai.tome==null){S.kai.tome=0;S.kai.prog=S.kai.prog||{lk1:S.kai.open||0}}return S.kai.tome}
-R.kai=function(fx){const ti=tomeIdx();const T=NOC.tomes[ti];const o=S.kai.prog[T.id]||0;const free=o>=T.verrous.length;const nx=T.verrous[o];const dispo=rosesDispo();const emb=(EMB[T.embleme]||EMB.serpent)();const hasNext=ti+1<NOC.tomes.length;
-  V().innerHTML=`<div class="chip">${esc(T.serie)}</div><h2 style="font-size:28px;margin:0 0 2px">${esc(T.titre)}</h2><div class="muted small">${esc(T.intro)}</div>
-  ${T.scene?`<div class="card" style="padding:0;overflow:hidden"><div style="aspect-ratio:1.5">${FALAISE}</div><div class="letter" style="padding:14px 16px;font-size:19px">${esc(T.phrase)}</div></div>`:T.phrase?`<div class="card"><div class="letter" style="font-size:19px">${esc(T.phrase)}</div></div>`:''}
-  <div class="tabs" style="overflow-x:auto">${NOC.tomes.map((t,i)=>{const ok=i===0||(S.kai.prog[NOC.tomes[i-1].id]||0)>=NOC.tomes[i-1].verrous.length;return`<button class="${i===ti?'on':''}" ${ok?`onclick="S.kai.tome=${i};save();R.kai()"`:'disabled style="opacity:.35"'}>${ok?'':'🔒 '}${i+1}</button>`}).join('')}</div>
-  <div class="door ${free?'free':''}">${free?`<div class="reveal">${emb}</div>`:`<div class="ghost">${emb}</div><div class="bars">${'<i></i>'.repeat(7)}</div><div class="locks">${T.verrous.map((v,i)=>`<div class="lk ${i<o?'open':''} ${i===o?'next':''} ${fx&&i===o-1?'lockfx':''}">${i<o?'✕':'🔒'}</div>`).join('')}</div>`}</div>
-  <div class="card" style="text-align:center">${free?`<h3>${esc(T.done||'Tome terminé')}</h3><div class="muted small">${esc(T.fin)}</div>${hasNext?`<button class="btn" onclick="S.kai.tome=${ti+1};save();R.kai()">Ouvrir le tome suivant</button>`:`<div class="muted small" style="margin-top:8px">À venir : ${NOC.tomesAVenir.map(esc).join(' · ')}</div>`}`:`<div class="muted small">${unitOf(T)} ${o+1} / 7</div>${nx.tzl?`<div class="chip" style="margin-top:8px">Ce qui t'attend</div><div class="letter" style="font-size:18px;margin:2px 0 12px;text-align:left">${esc(nx.tzl)}</div>`:nx.tz?`<div class="letter" style="font-size:18px;margin:4px 0 10px">«&nbsp;${esc(nx.tz)}&nbsp;»</div>`:''}<div class="rank">${nx.cout} 🌸</div><div class="muted small">Tu as ${dispo} rose${dispo>1?'s':''} à offrir</div><div class="prog"><i style="width:${Math.min(100,dispo/nx.cout*100)}%"></i></div><button class="btn" id="offer" ${dispo<nx.cout?'disabled':''}>${dispo<nx.cout?'Encore '+(nx.cout-dispo)+' roses à gagner':'Offrir '+nx.cout+' roses'}</button><div class="fleuron" style="margin:10px 0 0">ou</div>${forceBtn(T,o)}`}</div>
-  ${o?`<div class="card"><h3>Le récit</h3>${T.verrous.slice(0,o).map(v=>`<div class="chap"><b>${esc(v.t)}</b>${esc(v.x)}</div>`).reverse().join('')}</div>`:''}
-  <button class="btn gold" id="lib">📚 Ma bibliothèque · ${NOC.tomes.filter(t=>(S.kai.prog[t.id]||0)>=7).length} tome${NOC.tomes.filter(t=>(S.kai.prog[t.id]||0)>=7).length>1?'s':''}</button>
-  <div class="muted small" style="text-align:center;margin:8px 0 16px">Offrir des roses ne fait pas baisser ton rang.</div>`;
-  const b=$('#offer');if(b)b.onclick=()=>{if(rosesDispo()<nx.cout)return;S.kai.spent=(S.kai.spent||0)+nx.cout;S.kai.prog[T.id]=o+1;save();hdr();toast(o+1>=7?(T.done+' 🌸'):(unitOf(T)+' franchi…'));R.kai(true);if(o+1>=7)setTimeout(()=>shelve(ti),2200)};
-  const lb=$('#lib');if(lb)lb.onclick=()=>R.biblio();const fb=$('#force');if(fb)fb.onclick=()=>forceLock(ti)};
-
-
-/* ===================== Bibliothèque ===================== */
-const SPINE={"Lakestone":["#6e1423","#3a0c14"],"The Devil's Sons":["#17141a","#050406"],"Captive":["#5a4a26","#2a210f"],"Le Fils de la Mort":["#2b3340","#10141b"],"Nocturne":["#4a1838","#1e0816"]};
-function spine(t,i,anim){const c=SPINE[t.serie]||["#3a2a2a","#1a1010"];const done=(S.kai.prog[t.id]||0)>=7;
-  return done?`<button class="book ${anim?'slidein':''}" onclick="readTome(${i})" style="background:linear-gradient(90deg,${c[1]},${c[0]} 30%,${c[0]} 70%,${c[1]})"><span class="bt">${esc(t.serie)}</span><span class="bn">${esc(t.titre.split('·')[0].trim())}</span><span class="be">${({ailes:'✦',cage:'♛',faux:'❄',couronne:'♕'})[t.embleme]||'❦'}</span></button>`:`<div class="book empty"><span>${i+1}</span></div>`}
-function shelfHTML(anim){const T=NOC.tomes;const all=T.map((t,i)=>spine(t,i,anim===i)).concat(NOC.tomesAVenir.map(()=>'<div class="book empty"><span>?</span></div>'));let out='';for(let k=0;k<all.length;k+=5)out+=`<div class="shelf">${all.slice(k,k+5).join('')}</div>`;return out}
-R.biblio=function(anim){tomeIdx();V().innerHTML=`<button class="back" onclick="go('kai')">‹ Retour</button><h2 style="font-size:30px">Ma bibliothèque</h2><div class="muted small">Chaque tome terminé rejoint l'étagère. Touche un livre pour le relire.</div><div class="library">${shelfHTML(anim)}</div>${window.livresShelf?livresShelf():''}`;nav('kai')};
-function nav(k){document.querySelectorAll('nav.bar button').forEach(b=>b.classList.toggle('on',b.dataset.go===k))}
-function shelve(i){S.kai.shelved=S.kai.shelved||{};const t=NOC.tomes[i];if(S.kai.shelved[t.id])return;S.kai.shelved[t.id]=1;save();
-  const w=document.createElement('div');w.className='seal-wrap';w.style.background='#0c0a0d';w.innerHTML=`<div class="muted small" style="letter-spacing:2px;text-transform:uppercase;margin-bottom:10px">Tome terminé</div><div class="flybook" style="background:linear-gradient(90deg,${(SPINE[t.serie]||['#3a2a2a','#1a1010'])[1]},${(SPINE[t.serie]||['#3a2a2a'])[0]})"><span>${esc(t.serie)}</span><b>${esc(t.titre)}</b><i>${({ailes:'✦',cage:'♛',faux:'❄',couronne:'♕'})[t.embleme]||'❦'}</i></div><div class="library" style="width:100%;max-width:420px;margin-top:20px;transform:scale(.8)">${shelfHTML(-1)}</div><div class="letter" style="margin-top:18px;font-size:19px">Il rejoint ta bibliothèque.</div><button class="btn gold" id="seeLib" style="max-width:280px">Voir ma bibliothèque</button>`;
-  document.body.appendChild(w);$('#seeLib').onclick=()=>{w.remove();R.biblio(i)};}
-function readTome(i){const t=NOC.tomes[i];
-  V().innerHTML=`<button class="back" onclick="R.biblio()">‹ Bibliothèque</button><div class="card"><div class="chip">${esc(t.serie)}</div><h2>${esc(t.titre)}</h2><p class="muted">${esc(t.intro)}</p>${t.phrase?`<div class="letter" style="font-size:19px;margin:10px 0">${esc(t.phrase)}</div>`:''}<div class="fleuron">❦</div>${t.verrous.map(v=>`<div class="chap"><b>${esc(v.t)}</b>${esc(v.x)}</div>`).join('')}<div class="fleuron">❦</div><div class="letter" style="font-size:19px">${esc(t.fin)}</div></div>`;window.scrollTo(0,0);nav('kai')}
-
-
 /* ===================== Pétales faciles ===================== */
 function readBtn(k){const d=dayRec();return d['r_'+k]?`<div class="muted small" style="margin-top:8px">✓ Lu aujourd'hui · +5 🌸</div>`:`<button class="btn ghost" onclick="dayRec()['r_${k}']=1;addXP(5);this.outerHTML='<div class=&quot;muted small&quot; style=&quot;margin-top:8px&quot;>✓ Lu aujourd\\'hui · +5 🌸</div>'">J'ai lu · +5 🌸</button>`}
 function luckyRose(){const d=dayRec();if((d.lucky||0)>=3||document.querySelector('.lucky'))return;if(Math.random()>.35)return;
@@ -766,22 +715,6 @@ function runDefi(k){const D=DEFIS.find(x=>x[0]===k);const qs=[];const seen=new S
     $('#dz').innerHTML=`<h3>${s} / 5 · ⏱ ${sec} s</h3><div class="muted">${s===5?'Sans faute ! +10 bonus.':s>=3?'Défi réussi.':'Presque. Les bonnes réponses restent, retente !'}${fast?' Éclair : +5 🌸 pour moins d\'une minute.':''}</div><button class="btn" onclick="runDefi('${k}')">Rejouer</button><button class="btn ghost" onclick="go('defis')">Autres défis</button>`}})}
 
 
-/* ===================== Forcer un verrou par le savoir ===================== */
-const FORCE_MAX=2;
-function forceN(o){return 5+o}
-function forceBtn(T,o){const d=dayRec();const used=(d.force||0);const n=forceN(o);
-  return used>=FORCE_MAX?`<div class="muted small">Tu as tenté ta chance ${FORCE_MAX} fois aujourd'hui. Reviens demain pour forcer un verrou.</div>`:`<button class="btn gold" id="force">🗝️ Forcer le verrou par le savoir</button><div class="muted small" style="margin-top:6px">${n} questions variées. 80 % : il s'ouvre sans rien payer. 50 à 79 % : +50 🌸. ${FORCE_MAX-used} essai${FORCE_MAX-used>1?'s':''} restant${FORCE_MAX-used>1?'s':''} aujourd'hui.</div>`}
-function forceLock(ti){const T=NOC.tomes[ti];const o=S.kai.prog[T.id]||0;const n=forceN(o);const d=dayRec();if((d.force||0)>=FORCE_MAX)return;d.force=(d.force||0)+1;save();
-  const gens=[()=>qLang('en'),()=>qLang('nl'),qFR,qNut,qNut,qCul,qCul,qCyber,qMem];const qs=[];const seen=new Set();let g=0;while(qs.length<n&&g++<200){const q=gens[Math.floor(Math.random()*gens.length)]();if(!q||seen.has(q.q))continue;seen.add(q.q);qs.push(q)}
-  V().innerHTML=`<div class="chip">${esc(T.serie)} · ${unitOf(T)} ${o+1}</div><h2 style="font-size:26px">Forcer le verrou</h2><div class="muted small">Il te faut ${Math.ceil(n*.8)} bonnes réponses sur ${n}.</div><div class="card" id="fz"></div>`;
-  quiz($('#fz'),qs,{onAnswer:(q,ok)=>{if(q.say)speak(q.say,LANGS[q.l].v)},end:s=>{const p=s/n;let html;
-    if(p>=.8){S.kai.prog[T.id]=o+1;save();html=`<h2>${s} / ${n}</h2><div class="letter" style="font-size:19px">Le verrou cède sous ton savoir. Pas une seule rose dépensée.</div><button class="btn" onclick="R.kai(true)">Voir ce qui s'est ouvert</button>`;
-      if(o+1>=7)setTimeout(()=>shelve(ti),2600)}
-    else if(p>=.5){addXP(50);html=`<h2>${s} / ${n}</h2><div class="muted">Le verrou résiste, mais il a bougé. Tu gagnes 50 roses pour ta peine.</div><button class="btn" onclick="R.kai()">Retour à la porte</button>`}
-    else{html=`<h2>${s} / ${n}</h2><div class="muted">Le verrou n'a pas frémi cette fois. Les Défis express sont un bon entraînement avant de retenter.</div><button class="btn ghost" onclick="go('defis')">S'entraîner</button><button class="btn" onclick="R.kai()">Retour à la porte</button>`}
-    $('#fz').innerHTML=html}})}
-
-
 /* ===================== Texte du jour (pop-up à l'ouverture) ===================== */
 function popTexte(){if(document.querySelector('.txtpop'))return;const P=NOC.sagesse[(dayNum()*7)%NOC.sagesse.length];const T={t:'Le proverbe du jour',x:P.t+' ('+P.a+')'};const d=dayRec();
   const w=document.createElement('div');w.className='seal-wrap txtpop';w.style.background='rgba(8,6,9,.92)';
@@ -802,6 +735,5 @@ try{if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serv
 <script src="nsync.js"></script>
 <script src="voyage.js"></script>
 <script src="coach.js"></script>
-<script src="music.js"></script>
 </body>
 </html>
