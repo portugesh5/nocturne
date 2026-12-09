@@ -115,9 +115,8 @@ window.ficheRecap=function(c,l){const les=lessonsOf(c,l);if(!les)return;const t=
     :`<div class="card"><h3>${j+1}. ${esc(x.t)}</h3>${x.x.map(s=>`<div class="fact" style="padding:6px 0">${s}</div>`).join('')}</div>`).join('')}`};
 
 /* ---------- Mon bilan : résumé à partager avec João ---------- */
-window.monBilan=function(){const lines=[];const pr=(S.kai&&S.kai.prog)||{};
+window.monBilan=function(){const lines=[];
   Object.keys(COURSES).forEach(c=>{levels(c).forEach(l=>{const les=lessonsOf(c,l);if(!les)return;const d=done(c,l).length;if(!d&&!examOK(c,l))return;lines.push(`${COURSES[c].n} ${l} : ${d}/${les.length} leçons${examOK(c,l)?' · examen ✓':''}`)})});
-  const tomes=NOC.tomes.filter(t=>pr[t.id]).map(t=>`${t.id}:${pr[t.id]}/7`).join(' ');
   const nutOk=Object.keys(S.nut.ok||{}).length;const cards=Object.keys(S.cards||{}).length;
   const txt=`Bilan Hanami · ${today()}\nPétales gagnés : ${S.xp} · rang ${rangOf(S.xp).r[1]} · série ${S.streak.n} (record ${S.streak.best})\n${lines.length?lines.join('\n'):'Parcours : pas encore commencés'}\nVoyage : ${(S.hn&&S.hn.v)||0}/20 étapes · ${Object.keys((S.hn&&S.hn.st)||{}).length} tampons bonus · ${Object.keys((S.hn&&S.hn.om)||{}).length} omikuji\nCulture G : ${S.cul.idx}/${NOC.culture.length} faits vus · Nutrition du jour : ${nutOk}/${NOC.nutrition.length} notions\nCarnet : ${cards} cartes · Points faibles : ${(S.weak||[]).length}\nJeux : ${Object.entries(S.games.wins).map(([k,v])=>k+' '+v).join(', ')}`;
   V().innerHTML=`<button class="back" onclick="go('carnet')">‹ Carnet</button><h2 style="font-size:28px">Mon bilan</h2><div class="muted small">Envoie-le à João : Claude s'en servira pour préparer la suite à ton rythme.</div><div class="card"><pre style="white-space:pre-wrap;font-family:var(--sans);font-size:13px;margin:0;color:#d9cfc6">${esc(txt)}</pre></div><button class="btn" id="shb">Envoyer à João</button><button class="btn ghost" id="cpb">Copier</button>${window.syncPanel?syncPanel():''}`;

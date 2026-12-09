@@ -326,98 +326,8 @@ NOC.mots = [
 ["ROSE","Fleur des amours, parfois noire"],["CORBEAU","Oiseau noir de mauvais augure"],["BOUGIE","Éclaire un dîner aux chandelles"],["MIROIR","Il ne ment jamais à la reine"],["SERMENT","Promesse solennelle"],["VELOURS","Tissu doux et profond"],["MINUIT","Douze coups pour Cendrillon"],["LUNE","Astre des nuits"],["MASQUE","On le porte au bal vénitien"],["CHATEAU","Demeure à tourelles"],["POISON","Arme de la Marquise de Brinvilliers"],["SECRET","Ce qu'on garde pour soi"],["DESIR","Envie ardente"],["ORAGE","Éclairs et tonnerre"],["CENDRE","Reste d'un feu"],["ENCRE","On écrit des lettres avec"],["PLUME","Sert à écrire, ou à voler"],["CALICE","Coupe sacrée"],["BRUME","Brouillard léger"],["OMBRE","Elle suit tes pas au soleil"],["NUIT","Le contraire du jour"],["VAMPIRE","Dracula en est un"],["LOUP","Il hurle à la lune"],["SABLIER","Mesure le temps qui s'écoule"],["DENTELLE","Tissu ajouré, spécialité de Bruges"],["BRUGES","Venise du Nord"],["GAND","Ville de l'Agneau mystique"],["LIEGE","Cité ardente"],["NAMUR","Capitale de la Wallonie"],["MEUSE","Fleuve de Namur et Liège"],["ESCAUT","Fleuve d'Anvers"],["ATOMIUM","Symbole de l'Expo 58"],["MAGRITTE","Peintre de la pipe"],["HORTA","Architecte Art nouveau"],["SAX","Inventeur dinantais"],["TINTIN","Reporter à la houppe"],["GAUFRE","Spécialité de Liège"],["PRALINE","Chocolat fourré belge"],["FRITE","Se mange en cornet"],["PROTEINE","Macronutriment bâtisseur"],["FIBRE","Nourrit le microbiote"],["FER","Minéral du sang"],["CALCIUM","Minéral des os"],["INSULINE","Fait baisser la glycémie"],["LEPTINE","Hormone de satiété"],["GHRELINE","Hormone de la faim"],["IODE","Indispensable à la thyroïde"],["ZINC","Minéral de l'immunité"],["EAU","60 % du corps"],["SOMMEIL","Consolide la mémoire"],["MEMOIRE","On la travaille ici"],["CERVEAU","Consomme 20 % de l'énergie"],["RAPPEL","Le ... actif ancre les souvenirs"],["PALAIS","... de mémoire, technique des champions"],["PHISHING","Hameçonnage, en anglais"],["PAREFEU","Filtre le trafic réseau"],["VIRUS","Programme malveillant qui se propage"],["CODE","Secret à plusieurs chiffres"],["CLE","Ouvre une serrure ou un chiffrement"],["LETTRE","On la cachette à la cire"],["CIRE","Sert à sceller une lettre"],["SCEAU","Marque de cire"],["RUBAN","Noue un cadeau"],["PARFUM","Fragrance"],["VIOLON","Instrument à cordes et archet"],["OPERA","Le Fantôme y hante"],["VENISE","Ville du carnaval masqué"],["VERONE","Ville de Roméo"],["BAL","Soirée dansante"],["VALSE","Danse à trois temps"],["DUEL","Combat d'honneur à l'aube"],["EPEE","Arme de duel"],["COURONNE","Se pose sur la tête des rois"],["REINE","Épouse du roi"],["DESTIN","Fatalité"],["ETOILE","Brille la nuit"],["AURORE","Lever du jour"],["SOUPIR","Expiration amoureuse"],["REGARD","Il en dit long"],["FRISSON","Tremblement d'émotion"],["CAPTIVE","Prisonnière, ou titre culte de Sarah Rivens"],["ORGANISATION","Le clan secret de Lakestone"]
 ];
 
-/* ============ Ambiance : petites phrases du jour (clins d'œil) ============ */
-NOC.lettres = [
-"Chaque nuit a ses secrets. Le tien aujourd'hui : dix minutes rien que pour toi.",
-"L'Organisation a rendu son verdict : tu es prête pour la leçon du jour.",
-"Même les héros les plus sombres révisent leurs fiches. Le Carnet t'attend.",
-"Les Devil's Sons ont une règle : on ne laisse personne derrière. Pas même une question ratée.",
-"Captive de tes progrès ? C'est le seul enfermement toléré ici.",
-"Une rose noire pour chaque jour tenu. Ton bouquet grandit.",
-"Le fils de la Mort lui-même ne viendrait pas à bout de ta série.",
-"Ce soir, la lune est pleine de questions. Sauras-tu y répondre ?",
-"Dans l'ombre, la mémoire se forge. Une révision à la fois.",
-"Kai ne pardonne pas l'oubli. Le Carnet non plus, mais lui t'aide à t'en souvenir.",
-"Le savoir est la plus élégante des armes. Aiguise-la.",
-"Aucun mystère ne résiste longtemps à une femme curieuse.",
-"Dix faits, cinq questions, un peu de néerlandais. Rien d'impossible pour une reine.",
-"Velours, encre et minuit : tout est prêt pour toi.",
-"Lakestone n'a jamais eu de recrue aussi assidue.",
-"Les plus belles histoires commencent par une page tournée. Tourne celle du jour.",
-"Un sceau brisé, une lettre ouverte, un esprit plus vif qu'hier.",
-"Ton cerveau adore les rendez-vous réguliers. Celui-ci en est un.",
-"Le danger, ici, c'est seulement de devenir incollable.",
-"Ce que tu apprends ce soir, tu le garderas demain. Promis, scellé à la cire."
-];
-NOC.rangs = [[0,"Inconnue"],[60,"Initiée"],[180,"Confidente"],[400,"Stratège"],[750,"Membre de l'Organisation"],[1300,"Reine de la Nuit"],[2200,"Légende de Lakestone"]];
+/* Petites phrases du jour et rangs : définis dans hanami.js */
 
-/* ============ KAI & LES TOMES : des verrous à ouvrir avec des roses (textes originaux, clins d'œil) ============ */
-NOC.tomes = [
-{id:"lk1",serie:"Lakestone",titre:"Tome 1 · La porte de fer",embleme:"serpent",
-intro:"Quelque part sous Ewing, derrière une porte de fer marquée d'un serpent noir, la Cure retient Kai. Sept verrous. Chacun ne cède qu'à des roses gagnées à la sueur de ton esprit.",
-verrous:[
-{cout:30,t:"Le premier verrou",x:"Le métal grince. De l'autre côté, un silence qui écoute. Puis une voix basse, éraillée de n'avoir parlé à personne depuis longtemps : « Tu n'aurais pas dû venir. » Il ne dit pas de partir."},
-{cout:60,t:"Le deuxième verrou",x:"Il compte tes pas, il l'avoue. Il connaît déjà ton rythme, ta façon d'hésiter devant la porte. « La Cure efface tout, dit-il. Les noms, les visages. Le tien, ils n'ont pas réussi. »"},
-{cout:100,t:"Le troisième verrou",tz:"Une chaîne va tomber. Et pour la première fois depuis longtemps, il va rire.",x:"Une chaîne tombe au sol. Il rit, un son qui a oublié comment on fait. « Des roses. Tu ouvres une prison avec des roses. » Il a l'air de trouver ça insupportablement beau."},
-{cout:150,t:"Le quatrième verrou",tz:"Par la fente, tu vas enfin apercevoir quelque chose de lui. Quelque chose qui mord.",x:"Par la fente, tu aperçois un avant-bras couvert d'encre. Un serpent noir s'y enroule jusqu'au poignet. « Il ne mord que ceux qui le méritent », dit-il en remarquant ton regard."},
-{cout:220,t:"Le cinquième verrou",tzl:"Tu poses la main sur le métal froid. De l'autre côté, il ne bouge plus, il retient son souffle. Toi aussi. Tu sais que la porte va céder d'un doigt, assez pour qu'une rose passe, assez pour que vos mains se frôlent pour la première fois. Ce qu'il fera de cette rose dira tout de lui. Et ce que tu verras dans la fente, tu ne pourras plus l'oublier.",tz:"La porte va s'entrouvrir. Juste assez pour une rose. Que va-t-il en faire ?",x:"La porte s'entrouvre d'un doigt. Assez pour qu'une rose passe. Il la prend avec une prudence absurde pour un homme comme lui, comme si c'était la chose la plus fragile qu'il ait jamais tenue."},
-{cout:300,t:"Le sixième verrou",tzl:"Il parle plus bas maintenant, comme si les murs écoutaient. « Il y a des choses que tu dois savoir avant d'aller plus loin. Sur ceux qui me croient mort. Sur ce qu'ils feront s'ils apprennent que tu existes. » Un silence. « Après ça, tu ne pourras plus faire semblant de ne pas savoir. » Tu as encore le choix de partir. Tu ne bouges pas.",tz:"Il va te révéler qui le croit mort. Et pourquoi te le dire est dangereux.",x:"« L'Organisation me croit mort. La Cure me croit à elle. Toi seule sais où je suis. » Une pause. « C'est une très mauvaise idée de me libérer, tu sais. » Tu poses une rose de plus contre le dernier verrou."},
-{cout:400,t:"Le septième verrou",tzl:"Un seul verrou. Rien que du métal entre toi et lui. Tu entends les chaînes glisser au sol, une à une, comme s'il se préparait. Depuis le premier jour, tu te demandes à quoi il ressemble vraiment, ce qu'il dira, ce qu'il fera quand plus rien ne vous séparera. Ce soir, tu vas le savoir. Et quelque chose te dit que rien, après, ne sera plus jamais comme avant.",tz:"Plus qu'un verrou. Derrière, un homme qui n'a jamais demandé la permission. Es-tu prête ?",x:"Le dernier verrou cède dans un bruit de fin du monde. Il sort de l'ombre, tatoué jusqu'aux phalanges, le regard de quelqu'un qui n'a jamais demandé la permission. Il ne te remercie pas, ce n'est pas son genre. « Maintenant, je te dois tout. Et je paie toujours mes dettes. »"}
-],
-fin:"Kai est libre. Il t'a laissé sa marque : le serpent noir. Mais à Ewing, la nuit ne dort jamais…"},
-{id:"lk2",serie:"Lakestone",titre:"Tome 2 · Les ombres d'Ewing",embleme:"serpent",scene:"falaise",
-phrase:"Les falaises gardent les corps. Elles n'ont jamais su garder les hommes qui refusent de mourir.",
-intro:"Huit mois ont passé. Kai a disparu de nouveau, et Ewing compte ses morts. Sept indices mènent à lui. Chacun se paie en roses.",
-verrous:[
-{cout:60,t:"Premier indice",tz:"Quelqu'un a laissé quelque chose devant ta porte. Quelqu'un qui connaît ton adresse.",x:"Sur le pas de ta porte, une rose noire. Pas de mot. Il n'en a jamais eu besoin."},
-{cout:100,t:"Deuxième indice",tz:"Un témoin a vu un homme au bras tatoué. Il refuse d'en dire plus… pour l'instant.",x:"Un témoin parle d'un homme au bras tatoué, vu près des docks à l'heure où même les chats se cachent. Il payait en liquide et ne souriait pas."},
-{cout:150,t:"Troisième indice",tz:"Sur un mur du vieux quartier, la peinture est encore fraîche.",x:"Le serpent noir est peint sur un mur du vieux quartier, encore frais. Ce n'est pas une signature. C'est un avertissement, pour les autres."},
-{cout:200,t:"Quatrième indice",tz:"Ton téléphone va vibrer. Numéro masqué.",x:"Ton téléphone vibre, numéro masqué. Une seule phrase : « Arrête de me chercher. » Tu souris : s'il écrit, c'est qu'il regarde."},
-{cout:280,t:"Cinquième indice",tzl:"Tu étales les dossiers des victimes sur la table de la cuisine. Les dates, les lieux, les blessures. Plus tu les regardes, plus quelque chose cloche. Ce n'est pas sa méthode. Ce n'est pas son rythme. Quelqu'un porte son ombre comme un costume, et ce quelqu'un sait que tu cherches. Si tu as raison, Kai n'est pas le chasseur. Il est l'appât.",tz:"Et si ce n'était pas lui qui tuait à Ewing ?",x:"Les morts d'Ewing ont tous un point commun, et ce n'est pas lui. Quelqu'un d'autre utilise son ombre. Il te faut le prouver avant l'Organisation."},
-{cout:360,t:"Sixième indice",tzl:"L'église est fermée depuis des années, pourtant la porte n'est pas verrouillée. Une odeur de cire chaude flotte dans la nef. Quelqu'un était là, il y a peu, et a voulu que tu le saches. Au fond, près de l'autel, tu distingues des lettres fraîchement gravées dans le bois d'un banc. Tu t'approches. Ton cœur sait déjà quel nom tu vas lire.",tz:"Une bougie brûle dans une église où personne n'entre plus. Ton prénom y est gravé.",x:"Dans une église désaffectée, une bougie allumée et ton prénom gravé dans le bois du banc. Il était là. Il y a une heure à peine."},
-{cout:460,t:"Septième indice",tzl:"La pluie tombe si fort qu'on n'entend plus la ville. L'escalier de service mène au toit, et chaque marche te rapproche de la seule personne qui pourrait te faire du mal et que tu n'arrives pas à craindre. Huit mois de silence. Huit mois de questions. En haut, une silhouette t'attend, immobile sous l'orage. Il a peur. Tu vas comprendre pourquoi.",tz:"Il t'attend. Il sait que tu vas venir. Il a peur, et ce n'est pas de la Cure.",x:"Il t'attend sur le toit, sous la pluie, comme s'il savait que tu viendrais exactement maintenant. « Tu es la seule personne au monde capable de me retrouver. C'est ça qui me fait peur. »"}
-],
-fin:"Les ombres d'Ewing reculent. Kai reste à tes côtés, pour l'instant. Mais au bout de la rue, un moteur tourne depuis une heure. Une autre famille t'a repérée, et elle ne laisse jamais partir ceux qu'elle adopte…"},
-{id:"ds1",serie:"The Devil's Sons",titre:"Tome 1 · L'initiation",embleme:"ailes",
-phrase:"On n'entre pas chez eux par hasard. On y entre parce qu'ailleurs, plus personne ne vous attendait.",
-intro:"Un gang. Une famille. Pour porter leurs couleurs, il faut passer sept épreuves. Les roses sont la seule monnaie qu'ils respectent.",
-verrous:[
-{cout:80,t:"Première épreuve",tz:"Six regards. Aucun sourire. Tiendras-tu une semaine ?",x:"Le garage sent l'huile et le cuir. Six regards se tournent vers toi, aucun n'est accueillant. « Elle tiendra pas une semaine », lâche quelqu'un. Tu restes."},
-{cout:130,t:"Deuxième épreuve",tz:"Ils vont te confier un secret. Juste pour voir.",x:"On te confie un secret, pour voir si tu sais te taire. Trois jours plus tard, il n'est sorti nulle part. Un hochement de tête : c'est tout, mais c'est beaucoup."},
-{cout:190,t:"Troisième épreuve",tz:"Ce soir, les moteurs hurlent. Garderas-tu les yeux ouverts ?",x:"Course de nuit, moteurs hurlants, la ville comme une traînée de lumière. Tu ne fermes pas les yeux une seule fois."},
-{cout:260,t:"Quatrième épreuve",tz:"Un rival menace l'un des leurs. Ils vont découvrir que ta tête vaut plus que leurs poings.",x:"Un rival menace l'un des leurs. Tu trouves la faille dans son histoire avant tout le monde. Ta tête vaut mieux que bien des poings."},
-{cout:340,t:"Cinquième épreuve",tzl:"Le garage se vide d'un coup, sans un mot, comme sur un signal que tu n'as pas vu. Il ne reste que lui, appuyé contre une moto, les ailes noires tatouées sur la nuque. Il te regarde longtemps, comme on jauge une recrue ou une menace. Il va te poser une seule question. De ta réponse dépend tout le reste. Tu ne sais pas encore laquelle.",tz:"Le chef veut te parler. Seul à seul.",x:"Le chef te regarde longtemps, un tatouage d'ailes noires sur la nuque. « Ici, on ne demande pas d'où tu viens. On demande si tu restes. »"},
-{cout:430,t:"Sixième épreuve",tzl:"Ce soir, quelque chose va mal tourner. Tu le sens à la façon dont ils évitent ton regard, à la tension dans leurs épaules. Tu vas tomber, c'est presque certain. Mais la vraie épreuve n'est pas là. Elle est dans ce qui se passera après, quand tu seras à terre et que tu sauras enfin qui, parmi eux, tend la main. Et qui ne le fait pas.",tz:"Tu vas tomber. La vraie question : qui te relèvera ?",x:"Tu tombes, ils te relèvent. Tu comprends enfin : ce n'était pas un test de force, c'était un test de loyauté. Dans les deux sens."},
-{cout:540,t:"Septième épreuve",tzl:"Ils t'attendent tous, cette fois. Le garage est éclairé comme pour une fête, mais personne ne sourit. Sur l'établi, quelque chose est plié avec un soin qui ne leur ressemble pas. Tu as traversé six épreuves, perdu un peu de toi, gagné bien plus. Il en reste une. La dernière. Celle qui fait de toi l'une des leurs, pour toujours, ou qui te ferme leur porte à jamais.",tz:"Quelque chose en cuir t'attend, plié avec soin. Il porte des ailes noires.",x:"Un blouson de cuir posé sur tes épaules, les ailes noires dans le dos. Personne ne fait de discours. Ce soir, tu fais partie de la famille. Pour toujours."}
-],
-fin:"Tu portes leurs couleurs. Cette nuit-là, sur ton téléphone, un seul message d'un inconnu : « Ils ne t'ont pas tout dit sur eux. » La suite s'écrit bientôt…"}
-];
-NOC.tomesAVenir = ["The Devil's Sons · Tome 2","The Devil's Sons · Tome 3","Captive · Tome 1"];
-
-/* ============ TEXTE DU JOUR : micro-récits originaux (inspirés de l'ambiance dark romance) ============ */
-NOC.textes = [
-{t:"La rose sur le rebord",x:"Chaque matin, une rose noire sur le rebord de sa fenêtre. Jamais de mot, jamais de trace de pas dans la neige. Elle aurait dû avoir peur. Elle a seulement commencé à laisser la fenêtre entrouverte."},
-{t:"La règle",x:"« Je n'ai qu'une règle, dit-il. Ne jamais me mentir. » Elle sourit. « Et toi ? » Il hésita une seconde de trop. C'est cette seconde-là qu'elle garda en mémoire."},
-{t:"Minuit moins une",x:"Il arrivait toujours à minuit moins une, comme s'il voulait lui laisser une dernière minute pour fermer la porte. Elle ne l'avait jamais fermée."},
-{t:"L'encre",x:"Il avait sur le poignet un tatouage qu'il couvrait toujours de sa manche. Le jour où il la laissa le voir, elle comprit que c'était plus intime qu'un baiser."},
-{t:"Le prix",x:"« Tout a un prix », dit-il. « Même moi ? » Il la regarda longtemps. « Toi, tu es la seule chose que je n'ai jamais pu acheter. »"},
-{t:"La falaise",x:"Le vent emportait leurs mots avant qu'ils ne se touchent. Alors il se pencha, tout près, et le reste n'eut plus besoin de mots."},
-{t:"Le garage",x:"Ça sentait l'huile, le cuir et la pluie. Ils étaient six à la regarder comme une intruse. Un seul baissa les yeux. C'est celui-là qu'elle surveilla toute la soirée."},
-{t:"La dette",x:"« Tu m'as sauvé la vie. » « Tu ne me dois rien. » Il secoua la tête lentement. « Je paie toujours mes dettes. Même celles qu'on refuse. »"},
-{t:"La lettre brûlée",x:"Elle avait écrit tout ce qu'elle n'osait pas lui dire, puis jeté la lettre au feu. Le lendemain, il cita la dernière phrase mot pour mot."},
-{t:"Le silence",x:"Il ne parlait presque pas. Mais quand elle rentrait tard, la lumière du porche était toujours allumée."},
-{t:"Le bal",x:"Derrière les masques, tout le monde se ressemblait. Elle le reconnut pourtant à sa façon de ne jamais tourner le dos à une porte."},
-{t:"Le nom",x:"Personne ne connaissait son vrai nom. Le soir où il le lui murmura, elle comprit qu'elle venait de recevoir une arme. Ou une clé."},
-{t:"La cicatrice",x:"Elle effleura la cicatrice sur sa clavicule. Il se raidit, puis la laissa faire. « Personne n'a jamais osé », dit-il. « Personne n'a jamais demandé », répondit-elle."},
-{t:"Le blouson",x:"Il posa son blouson sur ses épaules sans un mot. Il était trop grand, il sentait la nuit et la moto. Elle ne le lui rendit jamais."},
-{t:"L'orage",x:"Il détestait les orages. Elle le découvrit une nuit de juillet, en le trouvant assis dans le noir, le dos contre la porte de sa chambre. Comme un gardien."},
-{t:"Les règles du jeu",x:"« Tu perds, tu me dois une réponse sincère. » Elle perdit exprès. Il le savait. Il posa quand même la question."},
-{t:"La photo",x:"Dans son portefeuille, une seule photo, cornée, délavée. La sienne. Prise de loin, le jour de leur première rencontre."},
-{t:"Le choix",x:"« Pars, dit-il. Tant que tu le peux encore. » Elle s'assit à côté de lui sur les marches. Il ne répéta pas la phrase."},
-{t:"Le café",x:"Il ne savait pas dire « je tiens à toi ». Alors chaque matin, un café l'attendait, exactement comme elle l'aimait. Il n'avait jamais demandé comment elle le prenait."},
-{t:"La promesse",x:"« Promets-moi de ne jamais devenir comme moi. » Elle prit sa main. « Promets-moi de redevenir un peu comme avant. »"},
-{t:"La porte",x:"Elle frappa trois coups. De l'autre côté, un rire bas, presque doux. « Tu es la seule à frapper. Les autres enfoncent. »"}
-];
 
 /* ============ Ajouts (déc. 2026) : culture G, textes du jour, mots croisés ============ */
 NOC.culture.push(
@@ -470,26 +380,5 @@ NOC.culture.push(
 {c:"Langue",t:"« Vendetta » signifie « vengeance » en italien.",q:"Que signifie « vendetta » ?",a:"Vengeance",w:["Pardon","Famille"]},
 {c:"Langue",t:"Le mot « ombudsman » (médiateur) vient du suédois : la Suède a créé la fonction en 1809.",q:"De quelle langue vient le mot « ombudsman » ?",a:"Du suédois",w:["De l'anglais","Du néerlandais"]},
 {c:"Monde moderne",t:"Le premier SMS de l'histoire a été envoyé en 1992. Il disait « Merry Christmas ».",q:"En quelle année le premier SMS a-t-il été envoyé ?",a:"1992",w:["1985","2001"]}
-);
-NOC.textes.push(
-{t:"Le parfum",x:"Elle avait changé de parfum. Il ne dit rien pendant tout le dîner. Au moment de partir, il se pencha à son oreille : « Remets l'ancien. Celui-là, je ne le reconnais pas, et je déteste ne pas te reconnaître. »"},
-{t:"Le dernier verre",x:"« Un dernier verre ? » demanda-t-il. Elle savait que ce n'était jamais le dernier, ni jamais seulement un verre. Elle posa quand même son manteau sur la chaise."},
-{t:"La ceinture",x:"Dans la voiture, il se pencha vers elle. Elle retint son souffle. Il boucla sa ceinture, lentement, sans la quitter des yeux. « Je préfère que tu arrives entière. » Elle mit trois rues à se remettre à respirer."},
-{t:"La porte du bureau",x:"Elle entra sans frapper. Il ne leva pas les yeux de son dossier. « Ferme la porte. » Elle la ferma. « À clé. » Elle hésita une seconde, puis tourna la clé."},
-{t:"Le message",x:"« Tu es rentrée ? » Trois mots, chaque soir, à 23 h. Jamais un de plus. Le soir où elle oublia de répondre, on frappa à sa porte à 23 h 20."},
-{t:"Le gant",x:"Il ôta son gant de cuir pour lui serrer la main. Personne ne l'avait jamais vu faire ça. Le lendemain, tout le monde parlait d'elle."},
-{t:"La pluie",x:"Il pleuvait trop pour marcher, pas assez pour se séparer. Ils restèrent sous le porche, épaule contre épaule, à regarder une averse qui n'en finissait pas. Ni l'un ni l'autre n'avait envie qu'elle s'arrête."},
-{t:"La cravate",x:"Elle lui défit sa cravate d'un seul geste. Il la regarda faire sans bouger, puis dit, d'une voix plus basse que d'habitude : « Tu sais que je ne laisse personne faire ça. » « Je sais. »"},
-{t:"L'avertissement",x:"« Ne tombe pas amoureuse de moi. » Il le disait comme on donne un conseil. Elle répondit en souriant : « Trop tard. » Il ne lui avait jamais paru aussi désarmé."},
-{t:"Le manteau",x:"Elle grelottait sur le quai. Sans un mot, il posa son manteau sur ses épaules. Il garda les mains sur le col un instant de trop. Elle ne rendit jamais le manteau. Il ne le réclama jamais."},
-{t:"Le regard",x:"Il ne lui parlait presque pas en public. Mais dans une salle pleine, c'était toujours elle qu'il regardait en premier. Et elle avait appris à lire ce regard mieux que n'importe quelle phrase."},
-{t:"La dispute",x:"Ils se disputèrent si fort que les voisins frappèrent au mur. Puis le silence. Puis un rire, à moitié étouffé. Les voisins ne comprirent jamais comment ça s'était terminé. Eux, si."},
-{t:"La lettre",x:"Il ne savait pas dire les choses. Alors il les écrivit, une seule fois, sur une feuille pliée en quatre glissée dans sa poche. Elle la garde encore, sous l'oreiller."},
-{t:"La danse",x:"Il ne dansait jamais. Ce soir-là, il traversa la salle, lui prit la main, et l'entraîna au milieu de la piste. « Juste une. » Ils ne s'arrêtèrent qu'à la fermeture."},
-{t:"La cicatrice",x:"« Comment tu t'es fait ça ? » Il haussa les épaules. « En protégeant quelqu'un. » « Qui ? » Il la regarda longtemps. « Quelqu'un que je ne connaissais pas encore. »"},
-{t:"Le silence",x:"Elle n'avait pas besoin qu'il parle. Le soir, il posait simplement sa main à plat dans son dos, entre ses omoplates. C'était sa façon de dire : je suis là, rien ne t'arrivera."},
-{t:"La confidence",x:"« Personne ne sait ça de moi. » Elle hocha la tête. « Et maintenant, je dois faire quoi de ce secret ? » Il sourit. « Le garder. Comme tu me gardes, moi. »"},
-{t:"Le matin",x:"Il partait toujours avant l'aube. Ce matin-là, elle se réveilla et il était encore là, appuyé sur un coude, à la regarder dormir. « Je voulais voir à quoi ressemblait un matin avec toi. »"},
-{t:"La promesse muette",x:"Il ne lui avait jamais promis de rester. Mais il avait laissé une brosse à dents, puis une chemise, puis un livre à moitié lu sur sa table de nuit. Elle comprit que c'était sa façon à lui de promettre."}
 );
 NOC.mots.push(["DIAMANT","Il brille dans les parois du conteneur"],["ANVERS","Port belge du diamant"],["CONTENEUR","Boîte d'acier sur les quais"],["LONDRES","Ville de l'Héritier"],["HERITIER","Il reprendra la famille"],["BAGUE","Elle scelle une promesse au doigt"],["CHEF","Il règne sur la brigade"],["BRIGADE","L'équipe en cuisine"],["CICATRICE","Trace d'une vieille blessure"],["TATOUAGE","Encre sous la peau"],["LEUCINE","Acide aminé du muscle"],["MAGNESIUM","Minéral aux 300 réactions"],["GLYCOGENE","Réserve de sucre du foie"],["SATIETE","Sensation d'être rassasiée"],["CORTISOL","Hormone du stress"],["MICROBIOTE","Les bactéries de l'intestin"],["OUBLI","Ce que combat le Carnet"],["RANCON","Ce qu'exige le rançongiciel"],["SAUVEGARDE","Copie de secours"],["CHIFFRER","Rendre illisible sans la clé"],["OMBUDSMAN","Médiateur, mot suédois"],["PLAINTE","On la dépose quand ça ne va pas"],["BEFFROI","Tour de Gand ou de Bruges"],["CANAL","Voie d'eau de Bruges"],["DETTE","Kai la paie toujours"],["CORBEAU","Poème d'Edgar Allan Poe"],["KLIMT","Peintre du Baiser"]);
