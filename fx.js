@@ -5,7 +5,7 @@ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const view=document.getElementById('view');
 
 /* --- Pétales qui tombent doucement en fond (id historique #embers) --- */
-if(!RM){const em=document.createElement('div');em.id='embers';for(let i=0;i<14;i++){const s=document.createElement('i');s.style.left=(Math.random()*100)+'vw';s.style.animationDelay=(-Math.random()*18)+'s';s.style.animationDuration=(14+Math.random()*12)+'s';s.style.setProperty('--dx',(Math.random()*60-30)+'px');s.style.opacity=(.25+Math.random()*.5).toFixed(2);em.appendChild(s)}document.body.prepend(em)}
+if(!RM){const em=document.createElement('div');em.id='embers';for(let i=0;i<7;i++){const s=document.createElement('i');s.style.left=(Math.random()*100)+'vw';s.style.animationDelay=(-Math.random()*18)+'s';s.style.animationDuration=(14+Math.random()*12)+'s';s.style.setProperty('--dx',(Math.random()*60-30)+'px');s.style.opacity=(.25+Math.random()*.5).toFixed(2);em.appendChild(s)}document.body.prepend(em)}
 
 /* --- Pétales (récompenses) --- */
 window.petals=function(n){if(RM)return;n=n||10;for(let i=0;i<n;i++){const p=document.createElement('div');p.className='petal';p.style.left=(Math.random()*96)+'vw';p.style.animationDelay=(Math.random()*.6)+'s';p.style.animationDuration=(2.4+Math.random()*1.6)+'s';p.style.setProperty('--r',(Math.random()*540-270)+'deg');p.style.setProperty('--dx',(Math.random()*120-60)+'px');document.body.appendChild(p);setTimeout(()=>p.remove(),4800)}};
