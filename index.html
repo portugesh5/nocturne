@@ -8,8 +8,9 @@
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1a1418">
 <meta name="description" content="Hanami, un espace zen pour apprendre un peu chaque jour.">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon-192.png">
-<link rel="apple-touch-icon" href="icon-512.png">
+<link rel="icon" href="hn-icon-192.png">
+<link rel="preload" as="image" href="img/logo.webp">
+<link rel="apple-touch-icon" href="hn-icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -344,11 +345,51 @@ h1,h2,h3{color:#f6e9ee}
 .chrono .prog i{transition:width .25s linear}
 .cw div.c{cursor:pointer}
 @media (prefers-reduced-motion:reduce){.mem button.up,.mem button.found{animation:none}}
+
+/* ====== Ouverture & identité (illustrations) ====== */
+#splash{position:fixed;inset:0;z-index:60;overflow:hidden;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:opacity .6s ease,transform .7s ease}
+#splash.sp-out{opacity:0;transform:scale(1.04);pointer-events:none}
+.sp-bg{position:absolute;inset:0;background:#f7efe6 center/cover no-repeat}
+.sp-day .sp-bg{background-image:url(img/splash-day.webp)}
+.sp-night .sp-bg{background-color:#1b2440;background-image:url(img/splash-night.webp)}
+.sp-bg{animation:spzoom 3s ease-out both}@keyframes spzoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+.sp-snow{position:absolute;inset:0;pointer-events:none}
+.sp-snow i{position:absolute;top:-30px;border-radius:80% 0 80% 0;background:radial-gradient(circle at 30% 30%,#fff1f4,#f4a9bb 70%,#e48aa1);animation:spfall linear infinite,spsway ease-in-out infinite alternate}
+@keyframes spfall{from{transform:translate(0,-5vh) rotate(0)}to{transform:translate(var(--dx),110vh) rotate(540deg)}}
+@keyframes spsway{from{margin-left:-18px}to{margin-left:18px}}
+.sp-mid{position:relative;text-align:center;margin-top:-12vh}
+.sp-logo{width:min(38vw,170px);height:auto;filter:drop-shadow(0 10px 24px rgba(164,80,108,.28));animation:spstamp .7s cubic-bezier(.2,1.6,.4,1) .25s both}
+@keyframes spstamp{0%{transform:scale(1.7) rotate(-8deg);opacity:0}60%{opacity:1}100%{transform:none;opacity:1}}
+.sp-name{font-family:var(--serif);font-size:46px;letter-spacing:8px;color:#a4506c;margin-top:14px;padding-left:8px;animation:spup .8s ease .75s both}
+.sp-kj{font-size:13px;letter-spacing:3px;color:#8f6f7c;margin-top:2px;animation:spup .8s ease 1s both}
+@keyframes spup{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.sp-night .sp-name{color:#fbe6ec;text-shadow:0 2px 18px rgba(0,0,0,.55)}.sp-night .sp-kj{color:#e7c9d3;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.sp-night .sp-logo{filter:drop-shadow(0 0 26px rgba(255,214,170,.35))}
+.brand-logo{width:30px;height:30px;vertical-align:-5px;margin-right:8px}
+.sp-night .sp-mid{margin-top:8vh}
+.letter::first-letter{float:none;font-size:1.45em;line-height:1;margin:0 1px 0 0;font-style:normal}
+/* Enveloppe du matin */
+.seal-wrap.hn-env{background:rgba(250,245,236,.97)}
+.env-t{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:18px}
+.env-box{position:relative;width:min(84vw,340px);animation:envin .6s cubic-bezier(.2,1.2,.4,1) both}
+@keyframes envin{from{opacity:0;transform:translateY(24px) scale(.94)}to{opacity:1;transform:none}}
+.env-img{display:block;width:100%;height:auto;filter:drop-shadow(0 18px 30px rgba(120,80,60,.18))}
+.env-box.open .env-img{animation:envpop .5s ease both}@keyframes envpop{from{transform:scale(.96);opacity:.4}to{transform:none;opacity:1}}
+.env-seal{position:absolute;left:50%;top:51%;width:31%;aspect-ratio:1;transform:translate(-50%,-50%);background:none;border:0;padding:0;animation:sealbeat 2.2s ease-in-out infinite}
+.env-seal img{width:100%;height:auto;display:block;filter:drop-shadow(0 4px 8px rgba(160,60,90,.3))}
+@keyframes sealbeat{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.06)}}
+.env-seal.broken{animation:sealbreak .9s ease forwards;width:40%}
+@keyframes sealbreak{0%{transform:translate(-50%,-50%) scale(1.1)}40%{opacity:1}100%{transform:translate(-50%,-62%) scale(1.25);opacity:0}}
+.env-h{margin-top:18px;font-size:13px;color:var(--muted)}
+@media (prefers-color-scheme:dark){.seal-wrap.hn-env{background:rgba(20,22,38,.96)}.env-t,.env-h{color:#cdb8c2}.env-img{filter:drop-shadow(0 18px 40px rgba(0,0,0,.5))}}
+@media (prefers-reduced-motion:reduce){.sp-bg,.sp-logo,.sp-name,.sp-kj,.env-box,.env-seal{animation:none!important}}
 </style>
 </head>
 <body>
+<div id="splash" aria-hidden="true"><div class="sp-bg"></div><div class="sp-snow"></div>
+  <div class="sp-mid"><img class="sp-logo" src="img/logo.webp" alt=""><div class="sp-name">Hanami</div><div class="sp-kj">花見 · un peu chaque jour</div></div></div>
 <div class="top">
-  <div class="brand" id="brand">Hanami <span class="kj">花見</span><small id="rangTop"></small></div>
+  <div class="brand" id="brand"><img class="brand-logo" src="img/logo.webp" alt="">Hanami <span class="kj">花見</span><small id="rangTop"></small></div>
   <div class="petals"><b id="xp">0</b> 🌸<br><span id="streakTop"></span></div>
 </div>
 <main id="view"></main>
@@ -365,6 +406,7 @@ h1,h2,h3{color:#f6e9ee}
 <script src="cursus2.js"></script>
 <script src="cursus3.js"></script>
 <script src="hanami.js"></script>
+<script src="ouverture.js"></script>
 <script>
 "use strict";
 /* ===================== État ===================== */
@@ -412,8 +454,13 @@ function backBtn(to='learn',lbl='Retour'){return `<button class="back" onclick="
 /* ===================== Accueil : lettre du jour ===================== */
 const PRENOM='Fabienne';
 function letterText(){const r=rng(dayNum()*7+3);return NOC.lettres[Math.floor(r()*NOC.lettres.length)]}
-function showSeal(){const w=document.createElement('div');w.className='seal-wrap';w.innerHTML=`<div class="muted small" style="letter-spacing:2px;text-transform:uppercase;margin-bottom:22px">Ta journée t'attend</div><div class="envelope"><button class="seal" id="sealBtn">花</button></div><div class="muted small" style="margin-top:22px">Touche le sceau</div>`;document.body.appendChild(w);
-  $('#sealBtn').onclick=e=>{e.target.classList.add('broken');S.sealed=today();save();setTimeout(()=>{addXP(15);toast('Bienvenue : +15 pétales 🌸')},700);setTimeout(()=>{w.style.transition='opacity .4s';w.style.opacity=0;setTimeout(()=>{w.remove();popTexte()},400)},450)}}
+function showSeal(){const w=document.createElement('div');w.className='seal-wrap hn-env';
+  w.innerHTML=`<div class="env-t">Ta journée t'attend</div><div class="env-box"><img class="env-img" src="img/env-closed.webp" alt=""><button class="env-seal" id="sealBtn" aria-label="Briser le sceau"><img src="img/seal.webp" alt=""></button></div><div class="env-h">Touche le sceau</div>`;document.body.appendChild(w);
+  $('#sealBtn').onclick=()=>{const b=$('#sealBtn');if(b.dataset.on)return;b.dataset.on=1;try{navigator.vibrate&&navigator.vibrate(12)}catch(e){}
+    b.innerHTML='<img src="img/seal-broken.webp" alt="">';b.classList.add('broken');S.sealed=today();save();
+    setTimeout(()=>{w.querySelector('.env-img').src='img/env-open.webp';w.querySelector('.env-box').classList.add('open');window.petals&&petals(14)},420);
+    setTimeout(()=>{addXP(15);toast('Bienvenue : +15 pétales 🌸')},900);
+    setTimeout(()=>{w.style.transition='opacity .5s';w.style.opacity=0;setTimeout(()=>{w.remove();popTexte()},500)},1500)}}
 R.home=function(){
   const d=dayRec();const {r,n}=rangOf(S.xp);const pct=n?Math.round((S.xp-r[0])/(n[0]-r[0])*100):100;
   const due=dueCards().length;
