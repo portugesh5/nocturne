@@ -95,7 +95,8 @@ function krUnlock(){if(unlocked()||!jpDone())return;
   document.body.appendChild(w);try{navigator.vibrate&&navigator.vibrate([20,80,20,80,40])}catch(e){}
   if(window.petals){petals(30);setTimeout(()=>petals(20),1200)}
   w.querySelector('#krgo').onclick=()=>{shut(w);go('voyage')}}
-window.koreaTeaser=krUnlock;
+const whenFree=f=>{const t=()=>document.querySelector('.seal-wrap,.hn-env,#splash:not(.sp-out)')?setTimeout(t,800):f();t()};
+window.koreaTeaser=()=>whenFree(krUnlock);
 window.koreaCard=function(){return unlocked()?`<div class="card" style="text-align:center"><h3>La Corée t'attend 🇰🇷</h3><button class="btn" onclick="hnDest('kr')">Reprendre mon voyage en Corée</button></div>`:
   `<div class="card" style="text-align:center"><h3>Une nouvelle destination 🇰🇷</h3><button class="btn" onclick="koreaTeaser()">Découvrir</button></div>`};
 
@@ -119,9 +120,9 @@ function krVoyage(){const k=KR(),v=k.v,V0=NOC.coree,done=v>=V0.length,nx=V0[v],c
   <div class="grid2"><button class="tile" onclick="go('collection');setTimeout(()=>R.collection('kr'),30)"><div class="ic">📮</div><div><b>Mon carnet</b><span>${v} tampons de Corée</span></div></button><button class="tile" onclick="go('sagesse')"><div class="ic">🎴</div><div><b>Omikuji</b><span>${Object.keys(H().om).length}/${NOC.sagesse.length} sagesses</span></div></button></div>
   ${v?`<div class="card"><h3>Étapes visitées</h3>${V0.slice(0,v).map((s,i)=>`<div class="check done" style="cursor:pointer" onclick="krStop(${i})"><div class="dot">✓</div><div class="lbl">${i+1}. ${esc(s.n)} <span class="muted small">· ${esc(s.w[0])}</span></div></div>`).reverse().join('')}</div>`:''}
   ${worldCard()}`;
-  const arrive=()=>{k.v=v+1;if(k.v>=V0.length)k.fin=today();save();krStop(v,true);setTimeout(()=>R.voyage(),50);if(k.v>=V0.length)setTimeout(krDone,1800)};
-  const g=$('#kgo');if(g)g.onclick=()=>{if(dispo()<c)return;spend(c);arrive()};
-  const t=$('#ktk');if(t)t.onclick=()=>{H().tk--;save();arrive()}}
+  let go1=0;const arrive=()=>{if(go1++)return;k.v=v+1;if(k.v>=V0.length)k.fin=today();save();krStop(v,true);setTimeout(()=>R.voyage(),50);if(k.v>=V0.length)setTimeout(()=>whenFree(krDone),1800)};
+  const g=$('#kgo');if(g)g.onclick=()=>{if(go1||dispo()<c)return;spend(c);arrive()};
+  const t=$('#ktk');if(t)t.onclick=()=>{if(go1||!H().tk)return;H().tk--;save();arrive()}}
 const vy=R.voyage;R.voyage=function(){if(inKr())return krVoyage();const r=vy.apply(this,arguments);try{
   const h=view.querySelector('h2');if(unlocked()&&h)h.insertAdjacentHTML('beforebegin',tabs());
   const left=NOC.voyage.length-H().v;
@@ -140,6 +141,6 @@ const hm=R.home;R.home=function(){const r=hm.apply(this,arguments);try{if(unlock
   const h=view.querySelector('h2,.card');if(h)h.insertAdjacentHTML('beforebegin',`<button class="card krhome" onclick="hnDest('kr');go('voyage')">${img('kr-billet','krt-img')}<div><b>Ton billet pour Séoul t'attend 🇰🇷</b><div class="muted small">Ta première étape en Corée est offerte.</div></div></button>`)}}catch(e){}return r};
 
 /* ---------- Japon déjà fini avant cette mise à jour : on annonce la Corée ---------- */
-if(jpDone()&&!unlocked()){const wait=()=>{if(document.querySelector('.seal-wrap,.hn-env,#splash:not(.sp-out)'))return setTimeout(wait,1500);krUnlock()};setTimeout(wait,2500)}
+if(jpDone()&&!unlocked())setTimeout(()=>whenFree(krUnlock),2500);
 dress();if(inKr()&&document.body.dataset.scr==='voyage')R.voyage();
 })();

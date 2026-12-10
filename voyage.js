@@ -52,9 +52,9 @@ R.voyage=function(){const v=H().v,V0=NOC.voyage;const done=v>=V0.length;const nx
   <div class="grid2"><button class="tile" onclick="go('collection')"><div class="ic">📮</div><div><b>Mon carnet</b><span>${Object.keys(H().st).length+v} tampons</span></div></button><button class="tile" onclick="go('sagesse')"><div class="ic">🎴</div><div><b>Omikuji</b><span>${Object.keys(H().om).length}/${NOC.sagesse.length} sagesses</span></div></button></div>
   <div class="card" style="text-align:center"><h3>🎁 Pochette surprise</h3><div class="muted small">Un tampon bonus au hasard : Japon fun, sciences, Belgique, gourmandises, nature zen… et quelques-uns plus sombres.</div><button class="btn ghost" id="poch" ${d<POCHETTE?'disabled':''}>Ouvrir · ${POCHETTE} 🌸</button></div>
   ${v?`<div class="card"><h3>Étapes visitées</h3>${V0.slice(0,v).map((s,i)=>`<div class="check done" style="cursor:pointer" onclick="voyStop(${i})"><div class="dot">✓</div><div class="lbl">${i+1}. ${esc(s.n)}</div></div>`).reverse().join('')}</div>`:''}`;
-  const arrive=()=>{H().v=v+1;save();voyStop(v,true);setTimeout(()=>R.voyage(),50);if(H().v>=NOC.voyage.length)setTimeout(()=>window.koreaTeaser(),1500)};
-  const g=$('#vgo');if(g)g.onclick=()=>{if(dispo()<c)return;spend(c);arrive()};
-  const t=$('#vtk');if(t)t.onclick=()=>{H().tk--;save();arrive()};
+  let go1=0;const arrive=()=>{if(go1++)return;H().v=v+1;save();voyStop(v,true);setTimeout(()=>R.voyage(),50);if(H().v>=NOC.voyage.length)setTimeout(()=>window.koreaTeaser(),1500)};
+  const g=$('#vgo');if(g)g.onclick=()=>{if(go1||dispo()<c)return;spend(c);arrive()};
+  const t=$('#vtk');if(t)t.onclick=()=>{if(go1||!H().tk)return;H().tk--;save();arrive()};
   const p=$('#poch');if(p)p.onclick=()=>{if(dispo()<POCHETTE)return;spend(POCHETTE);bonusStamp(1,'Pochette surprise');setTimeout(()=>R.voyage(),50)}};
 window.voyStop=function(i,fresh){const s=NOC.voyage[i];stampMoment(Object.assign({id:'v'+i},s),fresh?`Étape ${i+1} · tu es arrivée !`:`Étape ${i+1}`,`<img class="pcard" src="img/pc-${i}.webp" alt="Carte postale : ${esc(s.n)}" decoding="async">${esc(s.d)}<div class="expl" style="text-align:left;margin-top:10px">🍱 <b>Spécialité</b> : ${esc(s.sp)}<br>✨ <b>Le savais-tu ?</b> ${esc(s.f)}</div>`)};
 
