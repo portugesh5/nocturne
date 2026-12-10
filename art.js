@@ -27,7 +27,7 @@ const pt=document.querySelector('.petals');if(pt)pt.innerHTML=pt.innerHTML.repla
 const h0=window.hdr;window.hdr=function(){const r=h0.apply(this,arguments);try{const e=document.getElementById('streakTop');const live=S.streak.last===today();e.innerHTML=esc(e.textContent.replace(' 🌸',''))+' '+img(live?'obj-lanterne-on':'obj-lanterne','hic')}catch(x){}return r};hdr();
 
 /* ---- Tampons dessinés ---- */
-const HAS=new Set('neko ramen shink jihan origami daruma pi phi fibo zero inf prime atom gaufre choco frites bd sax mochi matcha dora taiya specu sakuramochi koi bambou grue lune momiji lotus rosen cle sceau bougie lettre'.split(' '));
+const HAS=new Set('kado kagami hatsu chunny neko ramen shink jihan origami daruma pi phi fibo zero inf prime atom gaufre choco frites bd sax mochi matcha dora taiya specu sakuramochi koi bambou grue lune momiji lotus rosen cle sceau bougie lettre'.split(' '));
 function sd(s){let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))|0;return Math.abs(h)}
 const sv=window.stampSVG;
 window.stampSVG=function(o,size){size=size||96;const m=/^v(\d+)$/.exec(o.id||'');const f=m?'st-v'+m[1]:HAS.has(o.id)?'st-'+o.id:null;if(!f)return sv(o,size);
@@ -47,6 +47,8 @@ const view=document.getElementById('view');new MutationObserver(()=>deco(view)).
 
 /* ---- Accueil : branche du jour et médaille de rang ---- */
 const home=R.home;R.home=function(){const r=home.apply(this,arguments);try{
+  if(window.nyOn&&nyOn()&&!view.querySelector('.nycard')){const ny=(NOC.series.find(x=>x.id==='ny')||{st:[]}).st,got=ny.filter(x=>S.hn&&S.hn.st&&S.hn.st[x.id]).length;
+    const h=view.querySelector('h2,.card');if(h)h.insertAdjacentHTML('beforebegin',`<div class="card nycard"><div class="nyrow">${ny.map(x=>`<img class="${S.hn&&S.hn.st&&S.hn.st[x.id]?'':'nyoff'}" src="img/st-${x.id}.webp" alt="${esc(x.n)}">`).join('')}</div><b>あけましておめでとう · Bonne année !</b><div class="muted small">Jusqu'au 7 janvier, 4 tampons du Nouvel An se cachent dans tes récompenses : ${got}/4 trouvés.</div></div>`)}
   const d=dayRec();const n=['nut','cul','lang','mem'].filter(k=>d[k]).length;
   const lc=[...view.querySelectorAll('.card h3')].find(h=>/lettre du jour/i.test(h.textContent));
   if(lc){const c=lc.closest('.card');c.classList.add('has-branch');c.insertAdjacentHTML('afterbegin',img('obj-branche-'+[0,1,2,2,3][n],'branch'+(n===4?' full':''),'Branche du jour'))}

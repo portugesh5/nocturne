@@ -194,6 +194,12 @@ NOC.series=[
  {id:"cle",n:"Clé ancienne",k:"鍵",i:"🗝️",r:2,t:"Certaines portes s'ouvrent avec une clé. D'autres, avec la bonne phrase."},
  {id:"sceau",n:"Sceau de cire",k:"封",i:"📜",r:3,t:"Autrefois, le sceau prouvait qu'une lettre n'avait pas été ouverte en route."},
  {id:"bougie",n:"Chandelle",k:"燭",i:"🕯️",r:1,t:"Les lettres d'amour les plus célèbres ont souvent été écrites à la lueur d'une bougie."},
- {id:"lettre",n:"Lettre secrète",k:"文",i:"✉️",r:3,t:"Une encre au jus de citron reste invisible… jusqu'à ce qu'on approche la feuille d'une flamme."}]}
+ {id:"lettre",n:"Lettre secrète",k:"文",i:"✉️",r:3,t:"Une encre au jus de citron reste invisible… jusqu'à ce qu'on approche la feuille d'une flamme."}]},
+{id:"ny",n:"Nouvel An",col:"#c8463c",win:["12-28","01-07"],st:[
+ {id:"kado",n:"Kadomatsu",k:"門松",i:"🎍",r:1,t:"Bambou et pin posés par paire devant la porte : ils accueillent le dieu de la nouvelle année dans la maison."},
+ {id:"kagami",n:"Kagami mochi",k:"鏡餅",i:"🍊",r:1,t:"Deux mochi ronds empilés, un petit agrume dessus : on les casse et on les mange vers le 11 janvier, c'est le kagami biraki."},
+ {id:"hatsu",n:"Hatsuhinode",k:"初日の出",i:"🌅",r:2,t:"Le premier lever de soleil de l'année : beaucoup de Japonais se lèvent tôt le 1er janvier pour le regarder, au bord de la mer ou en montagne."},
+ {id:"chunny",n:"Chun du Nouvel An",k:"破魔矢",i:"🏹",r:3,t:"Chun tient un hamaya, la flèche porte-bonheur qu'on achète au sanctuaire au Nouvel An pour éloigner le malheur toute l'année."},
+]},
 ];
 })();

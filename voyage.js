@@ -25,7 +25,9 @@ function stampMoment(st,title,body,extra){const w=document.createElement('div');
   document.body.appendChild(w);$('#hnok').onclick=()=>{w.style.transition='opacity .3s';w.style.opacity=0;setTimeout(()=>w.remove(),300)};if(window.petals)setTimeout(()=>petals(12),500)}
 
 /* ---------- Tampons bonus ---------- */
-function allBonus(){return NOC.series.flatMap(s=>s.st.map(x=>Object.assign({col:s.col,serie:s.n,sid:s.id},x)))}
+function nyOn(d){d=d||new Date();const md=String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');return md>='12-28'||md<='01-07'}
+window.nyOn=nyOn;
+function allBonus(){const ny=nyOn();const ser=NOC.series.filter(s=>!s.win||ny);const nyl=ny?(NOC.series.find(s=>s.id==='ny')||{st:[]}).st.filter(x=>!H().st[x.id]):[];if(nyl.length&&Math.random()<.6)return nyl.map(x=>Object.assign({col:'#c8463c',serie:'Nouvel An',sid:'ny'},x));return ser.flatMap(s=>s.st.map(x=>Object.assign({col:s.col,serie:s.n,sid:s.id},x)))}
 window.bonusStamp=function(minR,why){minR=minR||1;const pool=allBonus().filter(x=>x.r>=minR);const roll=Math.random();const want=roll<.1?3:roll<.4?2:1;
   let cand=pool.filter(x=>x.r===Math.max(want,minR));if(!cand.length)cand=pool;const st=cand[Math.floor(Math.random()*cand.length)];
   const dup=H().st[st.id];H().st[st.id]=(H().st[st.id]||0)+1;save();if(dup)addXP(10);
@@ -54,7 +56,7 @@ R.voyage=function(){const v=H().v,V0=NOC.voyage;const done=v>=V0.length;const nx
   const g=$('#vgo');if(g)g.onclick=()=>{if(dispo()<c)return;spend(c);arrive()};
   const t=$('#vtk');if(t)t.onclick=()=>{H().tk--;save();arrive()};
   const p=$('#poch');if(p)p.onclick=()=>{if(dispo()<POCHETTE)return;spend(POCHETTE);bonusStamp(1,'Pochette surprise');setTimeout(()=>R.voyage(),50)}};
-window.voyStop=function(i,fresh){const s=NOC.voyage[i];stampMoment(Object.assign({id:'v'+i},s),fresh?`Étape ${i+1} · tu es arrivée !`:`Étape ${i+1}`,`${esc(s.d)}<div class="expl" style="text-align:left;margin-top:10px">🍱 <b>Spécialité</b> : ${esc(s.sp)}<br>✨ <b>Le savais-tu ?</b> ${esc(s.f)}</div>`)};
+window.voyStop=function(i,fresh){const s=NOC.voyage[i];stampMoment(Object.assign({id:'v'+i},s),fresh?`Étape ${i+1} · tu es arrivée !`:`Étape ${i+1}`,`<img class="pcard" src="img/pc-${i}.webp" alt="Carte postale : ${esc(s.n)}" decoding="async">${esc(s.d)}<div class="expl" style="text-align:left;margin-top:10px">🍱 <b>Spécialité</b> : ${esc(s.sp)}<br>✨ <b>Le savais-tu ?</b> ${esc(s.f)}</div>`)};
 
 /* ---------- Teasing : la suite du voyage, la Corée ---------- */
 const KO={id:'ko-teaser',n:'Séoul · bientôt',k:'한국',i:'🌺',col:'#3d5a8c'};
