@@ -781,7 +781,7 @@ const SCENES=[
 R.puzzle=function(){go('games')};
 
 /* ---- Mots croisés (générés) ---- */
-function cwBuild(){for(let att=0;att<40;att++){const pool=shuffle(NOC.mots.filter(m=>m[0].length<=10));const grid={};const placed=[];
+function cwBuild(mk){for(let att=0;att<40;att++){const pool=(mk?mk():shuffle(NOC.mots)).filter(m=>m[0].length<=10);const grid={};const placed=[];
     const get=(r,c)=>grid[r+','+c];
     function fits(w,r,c,d){let inter=0;const dr=d?1:0,dc=d?0:1;if(get(r-dr,c-dc)||get(r+dr*w.length,c+dc*w.length))return-1;
       for(let k=0;k<w.length;k++){const rr=r+dr*k,cc=c+dc*k,g=get(rr,cc);if(g){if(g!==w[k])return-1;inter++}else{if(get(rr+dc,cc+dr)||get(rr-dc,cc-dr))return-1}}return inter}
@@ -878,5 +878,6 @@ try{if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serv
 <script src="coach.js"></script>
 <script src="chun.js"></script>
 <script src="art.js"></script>
+<script src="jardin.js"></script>
 </body>
 </html>

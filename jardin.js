@@ -1,0 +1,67 @@
+// Hanami : le jardin vivant. Contenu qui grandit chaque jour (Claude en ajoute au passage quotidien).
+// Mots croisés à thème : chaque grille a un thème, tiré à tour de rôle, avec quelques mots du stock général en renfort.
+// Format : {id, n (nom affiché), k (petit kanji), mots:[["MOT SANS ACCENT", "définition"], ...]} ; mots de 3 à 10 lettres.
+"use strict";
+NOC.cwThemes=[
+{id:"japon",n:"Japon",k:"日",mots:[
+ ["SAKURA","Fleur de cerisier qu'on admire au printemps"],["KIMONO","Vêtement traditionnel à larges manches"],["SUSHI","Riz vinaigré et poisson cru"],["TORII","Portail rouge d'un sanctuaire"],["FUJI","Plus haut sommet du pays"],["KYOTO","Ancienne capitale aux mille temples"],["HAIKU","Poème court en trois vers"],["ORIGAMI","L'art de plier le papier"],["SAMOURAI","Guerrier au sabre"],["GEISHA","Artiste en kimono de Gion"],["BENTO","Boîte repas compartimentée"],["TSUNAMI","Vague géante venue de la mer"],["MANGA","Bande dessinée qui se lit de droite à gauche"],["ONSEN","Bain d'eau chaude naturelle"],["TATAMI","Natte en paille de riz"],["SHOGUN","Chef militaire du Japon d'autrefois"]]},
+{id:"cuisine",n:"En cuisine",k:"食",mots:[
+ ["CREPE","Fine galette de la Chandeleur"],["FOUET","Pour monter les blancs en neige"],["CANNELLE","Épice en bâton, parfum de Noël"],["SOUFFLE","Il retombe si on ouvre le four trop tôt"],["RISOTTO","Riz crémeux à l'italienne"],["VANILLE","Gousse d'une orchidée"],["BASILIC","Herbe du pesto"],["GAUFRE","Belge, de Liège ou de Bruxelles"],["MOUTARDE","Elle monte au nez"],["RAMEN","Bol de nouilles en bouillon"],["CARAMEL","Sucre fondu qui dore"],["SPECULOOS","Biscuit à la cassonade de la Saint-Nicolas"],["OMELETTE","On ne la fait pas sans casser des œufs"],["CITRON","Agrume jaune et acide"],["TAJINE","Plat mijoté au couvercle conique"]]},
+{id:"belgique",n:"Belgique",k:"白",mots:[
+ ["BRUXELLES","Capitale de l'Europe"],["ATOMIUM","Neuf boules d'acier géantes"],["TINTIN","Reporter à la houppe"],["GAND","Ville des comtes et des Floralies"],["BRUGES","Venise du Nord"],["LIEGE","Cité ardente sur la Meuse"],["PRALINE","Chocolat fourré inventé à Bruxelles"],["FRITES","Cuites deux fois, servies en cornet"],["MANNEKEN","Petit bonhomme qui fait pipi"],["ARDENNES","Forêts et collines du sud"],["MEUSE","Fleuve de Namur et Liège"],["SAXOPHONE","Instrument inventé par Adolphe Sax"],["SCHTROUMPF","Petit être bleu de Peyo"],["ANVERS","Port et capitale du diamant"],["CHICON","Endive, en Belgique"]]},
+{id:"nature",n:"Au jardin",k:"花",mots:[
+ ["ABEILLE","Elle butine et fait le miel"],["LAVANDE","Fleur violette de Provence"],["PIVOINE","Grosse fleur ronde de mai"],["HERISSON","Petit mammifère piquant qui mange les limaces"],["ROSEE","Gouttes du petit matin"],["TULIPE","Fleur emblème des Pays-Bas"],["ERABLE","Arbre aux feuilles rouges en automne"],["PAPILLON","Il sort de sa chrysalide"],["LUCIOLE","Insecte qui brille la nuit"],["MOUSSE","Tapis vert à l'ombre"],["BAMBOU","Il pousse de plus d'un mètre par jour"],["GLYCINE","Grappes mauves sur la pergola"],["COCCINELLE","Rouge à points noirs"],["JASMIN","Fleur blanche très parfumée"],["ARROSOIR","Pour donner à boire aux plantes"]]},
+{id:"voyage",n:"En voyage",k:"旅",mots:[
+ ["VALISE","On la boucle avant de partir"],["PASSEPORT","Carnet pour passer les frontières"],["BOUSSOLE","Son aiguille montre le nord"],["ESCALE","Arrêt en cours de route"],["TRAIN","Il roule sur des rails"],["CARTE","Pour ne pas se perdre"],["SOUVENIR","On le ramène dans ses bagages"],["HOTEL","On y dort loin de chez soi"],["PLAGE","Sable et vagues"],["TAMPON","Il marque une étape dans le carnet"],["CROISIERE","Voyage en bateau d'escale en escale"],["DECALAGE","Horaire, il fatigue après un long vol"],["AVENTURE","Ce qu'on vit hors des sentiers battus"],["ROUTE","On la prend pour partir"]]},
+{id:"corps",n:"Corps & bien-être",k:"体",mots:[
+ ["FIBRES","On en trouve dans les légumes et le pain complet"],["PROTEINE","Bâtit les muscles"],["SOMMEIL","Sept à neuf heures par nuit pour un adulte"],["CALCIUM","Minéral des os"],["RESPIRER","Lentement, pour se calmer"],["YOGA","Postures et souffle"],["MARCHE","Activité simple, idéale chaque jour"],["HYDRATER","Boire assez d'eau"],["FER","Minéral des lentilles et des épinards"],["VITAMINE","La C est dans les agrumes"],["MUSCLE","Il travaille quand on bouge"],["ETIREMENT","Pour assouplir après l'effort"],["SOURIRE","Il fait du bien à qui le donne"],["ENERGIE","Elle vient de ce qu'on mange"]]},
+{id:"mots",n:"Les mots",k:"言",mots:[
+ ["SYNONYME","Mot de même sens"],["VERBE","Il se conjugue"],["ACCENT","Aigu, grave ou circonflexe"],["RIME","Sons qui se répondent en fin de vers"],["DICTEE","Exercice où l'on écrit ce qu'on entend"],["VIRGULE","Petite pause dans la phrase"],["ADJECTIF","Il qualifie le nom"],["PROVERBE","Petite phrase de sagesse populaire"],["ROMAN","Long récit de fiction"],["POEME","Texte en vers"],["ALPHABET","De A à Z"],["ANAGRAMME","CHIEN en est une de NICHE"],["LETTRE","On la cachette avec un sceau"],["CONTE","Il était une fois"]]},
+{id:"sciences",n:"Ciel & sciences",k:"星",mots:[
+ ["LUNE","Satellite de la Terre"],["ETOILE","Le Soleil en est une"],["COMETE","Astre à longue queue"],["SATURNE","Planète aux anneaux"],["ARCENCIEL","Sept couleurs après la pluie"],["ATOME","Brique de la matière"],["AIMANT","Il attire le fer"],["ECLIPSE","La Lune cache le Soleil"],["VOLCAN","Il crache de la lave"],["ORBITE","Trajet d'une planète autour du Soleil"],["GALAXIE","Notre Voie lactée en est une"],["GRAVITE","Elle fait tomber la pomme"],["PRISME","Il décompose la lumière"],["AURORE","Boréale, elle danse dans le ciel du Nord"]]}
+];
+
+// Curiosités en plus (7 par jour, ces nouvelles s'ajoutent à la rotation)
+NOC.curiosites.push(
+{c:"Nature",t:"Un escargot peut dormir jusqu'à trois ans quand il fait trop sec : il s'enferme dans sa coquille et attend la pluie."},
+{c:"Japon",t:"Au Japon, on vend des pastèques carrées : elles poussent dans une boîte en verre et sont surtout décoratives."},
+{c:"Corps",t:"Ton cœur bat environ 100 000 fois par jour, sans que tu y penses une seule fois."},
+{c:"Animaux",t:"Les vaches ont des meilleures amies : séparées d'elles, elles montrent des signes de stress."},
+{c:"Espace",t:"Sur Mars, les couchers de soleil sont bleutés, à cause de la fine poussière de son atmosphère."},
+{c:"Belgique",t:"Le saxophone a été inventé par un Belge, Adolphe Sax, né à Dinant en 1814."},
+{c:"Nature",t:"Le bambou est l'une des plantes qui poussent le plus vite au monde : certaines espèces gagnent près d'un mètre en une journée."},
+{c:"Corps",t:"Ton nez peut distinguer un nombre énorme d'odeurs différentes, bien plus que ce que tu pourrais nommer."},
+{c:"Animaux",t:"Les pieuvres ont trois cœurs et un sang bleu."},
+{c:"Japon",t:"Le Japon compte plus de 6 800 îles, mais quatre grandes îles rassemblent presque toute la population."},
+{c:"Histoire",t:"Les Romains utilisaient de l'urine pour blanchir le linge : l'ammoniaque qu'elle contient nettoie."},
+{c:"Langues",t:"Le mot « kiosque » vient du turc, et « bizarre » de l'italien, où il voulait dire « coléreux »."},
+{c:"Animaux",t:"Un colibri bat des ailes si vite qu'il peut voler sur place, et même en marche arrière."},
+{c:"Nature",t:"Un seul arbre adulte peut perdre des centaines de litres d'eau par jour par ses feuilles, en été."}
+);
+
+// Culture générale en plus (10 par jour, avec le quiz du lendemain)
+NOC.culture.push(
+{c:"Japon",t:"Le Japon s'appelle Nihon ou Nippon en japonais, ce qui signifie « l'origine du soleil ».",q:"Que signifie Nihon, le nom japonais du Japon ?",a:"L'origine du soleil",w:["La terre des îles","Le pays des fleurs"]},
+{c:"Belgique",t:"L'Atomium a été construit pour l'Exposition universelle de Bruxelles de 1958. Il représente un cristal de fer agrandi 165 milliards de fois.",q:"Pour quel événement l'Atomium a-t-il été construit ?",a:"L'Expo universelle de 1958",w:["Les JO de 1920","Le centenaire de la Belgique"]},
+{c:"Sciences",t:"La lumière du Soleil met environ 8 minutes pour arriver jusqu'à la Terre.",q:"Combien de temps met la lumière du Soleil pour atteindre la Terre ?",a:"Environ 8 minutes",w:["Environ 8 secondes","Environ 8 heures"]},
+{c:"Art",t:"La Joconde, peinte par Léonard de Vinci, est exposée au Louvre, à Paris.",q:"Dans quel musée se trouve la Joconde ?",a:"Le Louvre",w:["Le musée d'Orsay","Les Offices"]},
+{c:"Géographie",t:"Le Nil et l'Amazone se disputent le titre de plus long fleuve du monde, selon la façon de mesurer leur source.",q:"Quels fleuves se disputent le titre de plus long du monde ?",a:"Le Nil et l'Amazone",w:["Le Danube et le Rhin","Le Mississippi et la Volga"]},
+{c:"Animaux",t:"La baleine bleue est le plus grand animal ayant jamais existé, plus grande que les plus grands dinosaures.",q:"Quel est le plus grand animal ayant jamais existé ?",a:"La baleine bleue",w:["Le diplodocus","Le requin-baleine"]},
+{c:"Histoire",t:"L'imprimerie à caractères mobiles a été développée en Europe par Gutenberg vers 1450.",q:"Qui a développé l'imprimerie en Europe vers 1450 ?",a:"Gutenberg",w:["Léonard de Vinci","Galilée"]},
+{c:"Japon",t:"Le shinkansen, train à grande vitesse japonais, a été inauguré en 1964, juste avant les Jeux olympiques de Tokyo.",q:"En quelle année le shinkansen a-t-il été inauguré ?",a:"1964",w:["1984","1945"]},
+{c:"Corps",t:"Le corps humain adulte compte 206 os ; un bébé en a davantage, qui se soudent en grandissant.",q:"Combien d'os compte un adulte ?",a:"206",w:["156","306"]},
+{c:"Belgique",t:"Les Schtroumpfs ont été créés en 1958 par le dessinateur belge Peyo.",q:"Qui a créé les Schtroumpfs ?",a:"Peyo",w:["Hergé","Franquin"]}
+);
+
+// Mots croisés à thème : remplace le tirage, en gardant la même grille et le même jeu
+(function(){
+const base=window.cwBuild;if(!base)return;
+const SOMBRE=/(noir|sang|mort|tomb|poignard|corbeau|cercueil|vampire|crime)/i;
+window.cwBuild=function(){
+  const T=NOC.cwThemes;S.games.cwT=((S.games.cwT==null?-1:S.games.cwT)+1)%T.length;const th=T[S.games.cwT];
+  const filler=NOC.mots.filter(m=>!SOMBRE.test(m[1]));
+  // Les mots du thème d'abord, quelques mots du stock général en renfort
+  const g=base(()=>shuffle(th.mots).concat(shuffle(filler).slice(0,30)));
+  if(g){g.theme=th.n;g.k=th.k}return g};
+const rc=R.cw;R.cw=function(){const r=rc.apply(this,arguments);try{const g=S.games.cw;const h=V().querySelector('h2');if(g&&g.theme&&h&&!V().querySelector('.cwtheme'))(h.closest('.row')||h).insertAdjacentHTML('afterend',`<div class="chip cwtheme" style="margin:4px 0 8px">${esc(g.k)} Thème : ${esc(g.theme)}</div>`)}catch(e){}return r};
+})();

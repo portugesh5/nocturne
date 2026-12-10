@@ -1,0 +1,29 @@
+# Hanami : règles pour Claude (développeur et mainteneur)
+
+Hanami (花見) est l'appli de Fabienne : un jardin zen où elle apprend un peu chaque jour (nutrition, culture générale, langues EN/NL, mémoire, cyber) et joue (sudoku, memory, mots croisés), avec un voyage au Japon et des tampons à collectionner. João l'a commandée ; Claude la construit et la fait VIVRE.
+
+## Cap
+- Vivante : Fabienne ne doit jamais « avoir fait le tour ». Chaque jour apporte du nouveau, et le contenu évolue avec ce qu'elle a appris.
+- Fun d'abord : surprenant, doux, jamais scolaire ni moralisateur. Ton : tutoiement, chaleureux, français, pas de tirets longs.
+- Thème Hanami (sakura, zen, Japon). Plus rien de « dark romance » ni de Lakestone (retiré le 2026-12-10).
+
+## Architecture
+- PWA statique, aucun build, servie par GitHub Pages depuis `main` (dépôt portugesh5/nocturne). Lien : https://portugesh5.github.io/nocturne/
+- Ordre des scripts : content.js, courses.js, cursus2.js, cursus3.js, hanami.js, ouverture.js, script inline (S, R, go, quiz, mission, addXP, hdr, showSeal, cwBuild…), parcours.js, fx.js, nsync.js, voyage.js, coach.js, chun.js, art.js, jardin.js.
+- État : localStorage `nocturne_v1` (objet `S`). Ne jamais changer la clé ni la forme de `S` sans migration : c'est la progression de Fabienne.
+- Synchro : nsync.js écrit `journal.json` dans le dépôt PRIVÉ portugesh5/nocturne-data (jeton GitHub sur son téléphone). Sur un nouveau téléphone, coller le même jeton dans Carnet › Mon bilan rapatrie la progression (la plus riche gagne).
+- Illustrations dans `img/` (webp), branchées par art.js ; mascotte Chun (chun.js). Thème jour par défaut, nuit au choix (`html.night`, `localStorage.hn_theme`).
+- Après toute modification JS/CSS : incrémenter `CACHE` dans sw.js (hanami-vN).
+
+## Contenu (où ajouter)
+- `jardin.js` : le jardin vivant, c'est ICI qu'on ajoute au quotidien.
+  - `NOC.cwThemes` : mots croisés à thème (rotation à chaque grille). Mots en MAJUSCULES sans accent, 3 à 10 lettres, définitions courtes et amusantes. Ajouter des mots aux thèmes et de nouveaux thèmes (ex. « Ce que tu as appris » avec le vocabulaire des leçons qu'elle a réussies).
+  - `NOC.curiosites.push(...)` {c, t} : 7 par jour en rotation.
+  - `NOC.culture.push(...)` {c, t, q, a, w:[2 leurres]} : 10 par jour, quiz le lendemain.
+- `content.js` / `hanami.js` : contenus de base (nutrition, phrases, mots, sagesse, voyage, séries de tampons).
+- Faits VÉRIFIÉS (recherche web en cas de doute), rien de médical personnalisé, pas de doublon (chercher avant d'ajouter).
+
+## Règles
+- Ne rien supprimer de ce qu'elle a gagné. Ne jamais modifier journal.json (écrit par l'appli).
+- Avant de pousser : `node --check` sur chaque JS modifié ; si Playwright est là, ouvrir l'appli (vrai toucher sur le sceau de la lettre, pas de `force`) et vérifier zéro erreur de page.
+- Commits courts en français sur `main`.
