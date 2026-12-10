@@ -483,6 +483,63 @@ html.night .letter::first-letter{color:var(--wine2)}
 .pcard{display:block;width:100%;max-width:340px;margin:0 auto 12px;border-radius:6px;box-shadow:0 6px 18px rgba(80,30,40,.22);transform:rotate(-1.5deg);animation:pcin .8s cubic-bezier(.2,1.3,.4,1)}
 @keyframes pcin{from{transform:translateY(30px) rotate(-8deg);opacity:0}}
 .nycard{text-align:center}.nyrow{display:flex;gap:6px;justify-content:center;margin-bottom:6px}.nyrow img{width:22%;border-radius:6px}.nyrow img.nyoff{filter:grayscale(1) opacity(.45)}
+
+/* ---- Corée (coree.js) ---- */
+body.kr .sp-day .sp-bg{background-image:url(img/kr-splash-day.webp)}
+body.kr .sp-night .sp-bg{background-image:url(img/kr-splash-night.webp)}
+.krchip{color:#3f7262;border-color:#c5ddd4;background:#f1f8f5}
+.stimg.kr b{color:#3f6b5c;bottom:6%;font-family:'Noto Sans KR',var(--sans)}
+body.kr .pin.ok{background:#5e9a86}
+body.kr .pin.next{color:#3f7262;border-color:#3f7262}
+.kmap{aspect-ratio:1/1.26}
+.kmap .jin{transform:translateY(-22.5%)}
+.kmap .jtrain{width:44px}
+.desttabs{display:flex;gap:8px;margin:6px 0 4px}
+.desttabs button{flex:1;padding:9px 6px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);font:600 14px var(--sans)}
+.desttabs button.on{background:var(--wine);border-color:var(--wine);color:#fff}
+body.kr .desttabs button.on{background:#5e9a86;border-color:#5e9a86}
+.desttabs small{opacity:.75;font-size:11px;margin-left:3px}
+.krword{display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 10px;margin-top:10px;padding:10px 12px;border-radius:14px;background:#f1f8f5;border:1px dashed #a9cbbf;text-align:left}
+.krword .kw-h{font-size:24px;color:#2f5f50;font-weight:700}
+.krword .kw-r{grid-column:1;font-style:italic;color:#4f7a6b;font-size:13px}
+.krword .kw-f{grid-column:1;font-size:14px}
+.krword .kw-say{grid-column:2;grid-row:1/4;width:44px;height:44px;border-radius:50%;border:1px solid #a9cbbf;background:#fff;font-size:20px}
+.krtease{display:flex;align-items:center;gap:12px}
+.krt-img{width:58px;flex:0 0 58px}
+.krtease .krt-img{filter:grayscale(.6);opacity:.8}
+button.krhome{display:flex;align-items:center;gap:12px;width:100%;text-align:left;font:inherit;color:inherit;border-color:#a9cbbf}
+.krcere{padding:0}
+.krc{position:relative;width:100%;height:100%;overflow:auto;display:flex;align-items:flex-end;justify-content:center}
+.krc-bg{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;animation:krzoom 9s ease-out both}
+@keyframes krzoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+.krc-in{position:relative;margin:38vh 14px 18px;max-width:380px;width:100%;text-align:center;background:rgba(255,253,250,.93);border-radius:22px;padding:18px 16px;box-shadow:0 12px 40px -12px rgba(0,0,0,.45);animation:pcin .9s .4s cubic-bezier(.2,1.3,.4,1) both}
+.krc-k{font-size:38px;font-weight:700;color:#3f7262;letter-spacing:4px;margin:4px 0 0}
+.krc-chun{width:84px;display:block;margin:4px auto}
+.wcard .wmap{position:relative;overflow:hidden;border-radius:14px;aspect-ratio:1/.56;margin-top:8px;background:#f3efe4}
+.win{position:absolute;width:200%;left:-80%;top:0;transform:translateY(-26%)}
+.wbg{display:block;width:100%}
+.wroute{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.wroute path{fill:none;stroke:#b9a7a0;stroke-width:.25;stroke-dasharray:.6 .6}
+.wroute path.on{stroke:#d9738c;stroke-width:.35}
+.wpin{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;pointer-events:none}
+.wpin i{font-style:normal;width:24px;height:24px;border-radius:50%;background:#fff;border:2px solid #d9738c;display:flex;align-items:center;justify-content:center;font-size:13px;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+.wpin.ok i{background:#fde9ee}
+.wpin.cur i{border-color:#c9485f;animation:sealbeat 1.8s ease-in-out infinite}
+.wpin.lock i{border-style:dashed;border-color:#b9a7a0;color:#8f8188}
+.wpin b{position:absolute;top:100%;white-space:nowrap;font:700 10px var(--sans);color:#5a4a4f;background:rgba(255,255,255,.8);border-radius:6px;padding:0 4px;margin-top:2px}
+.wpin.tr b{top:auto;bottom:100%;left:40%}
+.wpin.bl b{right:40%}
+.wplane{position:absolute;font-size:18px;transform:translate(-120%,-140%) rotate(-10deg);animation:wfly 3s ease-in-out infinite}
+@keyframes wfly{50%{transform:translate(-120%,-170%) rotate(-4deg)}}
+html.night .krc-in{background:rgba(34,28,34,.94)}
+html.night .krword{background:#1f2a27;border-color:#3d5b51}
+html.night .krword .kw-h{color:#9fd1c0}
+html.night .krword .kw-say{background:#2a2228}
+html.night .wpin b{background:rgba(30,24,28,.8);color:#e8dde0}
+@media (prefers-reduced-motion:reduce){.krc-bg,.wplane,.wpin.cur i{animation:none}}
+.seal-wrap.hn-pop{overflow-y:auto;-webkit-overflow-scrolling:touch;padding:20px 16px}
+.seal-wrap.hn-pop>*{margin-top:auto!important;margin-bottom:auto!important;flex-shrink:0}
+.seal-wrap.hn-pop .pcard{max-width:300px}
 </style>
 </head>
 <body>
@@ -882,5 +939,6 @@ try{if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serv
 <script src="chun.js"></script>
 <script src="art.js"></script>
 <script src="jardin.js"></script>
+<script src="coree.js"></script>
 </body>
 </html>

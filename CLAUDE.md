@@ -23,6 +23,11 @@ Hanami (花見) est l'appli de Fabienne : un jardin zen où elle apprend un peu 
 - `content.js` / `hanami.js` : contenus de base (nutrition, phrases, mots, sagesse, voyage, séries de tampons).
 - Faits VÉRIFIÉS (recherche web en cas de doute), rien de médical personnalisé, pas de doublon (chercher avant d'ajouter).
 
+## Destinations du voyage
+- Japon : `NOC.voyage` (hanami.js), 20 étapes, `S.hn.v`.
+- Corée : `coree.js` (`NOC.coree`, 20 étapes avec spécialité, fait vérifié et mot coréen `w`). Débloquée automatiquement à la fin du Japon (cérémonie, billet offert). État `S.hn.kr` {v, d, fin}, choix `S.hn.dest` ('jp'|'kr'). En mode Corée : décors `kr-bg-*`, bandeau `kr-saison-*`, ouverture `kr-splash-*`, memory `kr-carte-*`, tampons `kr-st-N`, cartes postales `kr-pc-N`. Carte du monde (`monde.webp`) en bas du voyage.
+- Destination suivante : un nouveau pack d'images (prompts K20 « emblèmes ») + un fichier comme coree.js, et un point de plus dans `WORLD`.
+
 ## Règles
 - Ne rien supprimer de ce qu'elle a gagné. Ne jamais modifier journal.json (écrit par l'appli).
 - Avant de pousser : `node --check` sur chaque JS modifié ; si Playwright est là, ouvrir l'appli (vrai toucher sur le sceau de la lettre, pas de `force`) et vérifier zéro erreur de page.
