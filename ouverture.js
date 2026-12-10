@@ -4,7 +4,7 @@
 const sp=document.getElementById('splash');if(!sp)return;
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const h=new Date().getHours();
-const night=matchMedia('(prefers-color-scheme: dark)').matches||h>=19||h<6;
+const night=document.documentElement.classList.contains('night')||h>=20||h<6;
 sp.classList.add(night?'sp-night':'sp-day');
 // Une seule fois par lancement de l'appli
 let seen=false;try{seen=sessionStorage.getItem('hn_splash')==='1';sessionStorage.setItem('hn_splash','1')}catch(e){}

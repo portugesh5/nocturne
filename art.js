@@ -53,7 +53,11 @@ const home=R.home;R.home=function(){const r=home.apply(this,arguments);try{
   const rk=view.querySelector('.card .rank');if(rk){const c=rk.closest('.card');const i=Math.max(0,NOC.rangs.findIndex(x=>x[1]===rangOf(S.xp).r[1]));
     c.insertAdjacentHTML('afterbegin',`<div class="medals">${NOC.rangs.map((x,j)=>img(j<=i?'rang-'+j:'rang-lock',j===i?'cur':'',x[1])).join('')}</div>`);
     rk.insertAdjacentHTML('beforebegin',img('rang-'+i,'rmedal'))}
+  const night=document.documentElement.classList.contains('night');
+  view.insertAdjacentHTML('beforeend',`<button class="btn ghost themebtn" onclick="hnTheme()">${night?'☀️ Revenir au thème jour':'🌙 Passer au thème nuit'}</button>`);
 }catch(e){}return r};
+window.hnTheme=function(){const h=document.documentElement;const n=!h.classList.contains('night');h.classList.toggle('night',n);try{localStorage.setItem('hn_theme',n?'night':'day')}catch(e){}
+  const m=document.querySelector('meta[name=theme-color]');if(m)m.content=n?'#1a1418':'#fbf6f3';R.home()};
 
 /* ---- Passage de rang : grand coup de tampon ---- */
 window.hanko=function(main,stamp,title,sub){const w=document.createElement('div');w.className='seal-wrap hn-hanko';
@@ -76,4 +80,6 @@ const vs=window.voyStop;if(vs)window.voyStop=function(i,fresh){const r=vs.apply(
 /* ---- Omikuji et parcours : un peu de décor ---- */
 const sg=R.sagesse;if(sg)R.sagesse=function(){const r=sg.apply(this,arguments);const h=view.querySelector('h2');if(h)h.insertAdjacentHTML('beforebegin',img('obj-arbre','hd-art'));return r};
 const pc=R.parcours;if(pc)R.parcours=function(){const r=pc.apply(this,arguments);const h=view.querySelector('h2');if(h&&!view.querySelector('.hd-art'))h.insertAdjacentHTML('beforebegin',img('chun-pinceau','hd-art'));return r};
+// L'accueil a été affiché avant le chargement des illustrations : on le redessine
+if(document.body.dataset.scr==='home'||typeof cur!=='undefined'&&cur==='home')R.home();
 })();

@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Hanami</title>
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbf6f3">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1a1418">
+<meta name="theme-color" content="#fbf6f3">
+<script>try{if(localStorage.getItem("hn_theme")==="night"){document.documentElement.classList.add("night");document.querySelector('meta[name=theme-color]').content="#1a1418"}}catch(e){}</script>
 <meta name="description" content="Hanami, un espace zen pour apprendre un peu chaque jour.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="hn-icon-192.png">
@@ -14,9 +14,9 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@400;500&family=Klee+One:wght@400;600&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fbf6f3;--bg2:#f5ebe8;--card:#ffffff;--card2:#fffbfa;--line:#efdfdc;--wine:#d9738c;--wine2:#e992a6;--gold:#c0718a;--gold2:#a4506c;--text:#3e3439;--muted:#8f8188;--ok:#7aa572;--ko:#d46a6a;--serif:'Shippori Mincho','Hiragino Mincho ProN',Georgia,serif;--sans:'Zen Maru Gothic',system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+:root{--bg:#fbf6f3;--bg2:#f5ebe8;--card:#ffffff;--card2:#fffbfa;--line:#efdfdc;--wine:#d9738c;--wine2:#e992a6;--gold:#c0718a;--gold2:#a4506c;--text:#3e3439;--muted:#8f8188;--ok:#7aa572;--ko:#d46a6a;--serif:'Kiwi Maru','Zen Maru Gothic','Hiragino Maru Gothic ProN',serif;--hand:'Klee One','Kiwi Maru',serif;--sans:'Zen Maru Gothic',system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.5}
 body{min-height:100vh;background:radial-gradient(120% 60% at 50% -10%,#2a0e16 0%,var(--bg) 60%) fixed}
@@ -297,29 +297,32 @@ h1,h2,h3{color:#3a2f34}
 :root{color-scheme:light dark}
 .check button{min-height:40px;min-width:64px}
 .stop{width:36px;height:36px;font-size:12px}
-@media (prefers-color-scheme:dark){
-:root{--bg:#1a1418;--bg2:#221a1f;--card:#251c22;--card2:#2b2128;--line:#3d2e37;--wine:#e88aa2;--wine2:#f0a5b8;--gold:#e29bb0;--gold2:#f2b6c6;--text:#f1e6ea;--muted:#b3a1aa;--ok:#8fc287;--ko:#e58585}
-body{background:linear-gradient(180deg,#221720 0%,#1a1418 45%,#151114 100%) fixed}
-body::after{opacity:.25}
-.top{background:linear-gradient(#1a1418 70%,transparent)}
-nav.bar{background:rgba(26,20,24,.94)}
-h1,h2,h3{color:#f6e9ee}
-.card,.opt,.iconbtn,.tabs button,input.ans,.pad button,.words button,.toast,.gain,.btn.ghost,.sdk div,.cw div.c,.mem button.up,.musbtn,.stop{background:var(--card);color:var(--text)}
-.card{box-shadow:0 8px 24px -16px rgba(0,0,0,.6)}
-.chip,.tabs button.on,.btn.gold{background:#3a2530;border-color:#6b4253}
-.tile{background:linear-gradient(160deg,#2a1f26,#241b21)}
-.tile .ic,.mem button{background:radial-gradient(circle at 40% 35%,#3a2a33,#4a2c3a);border-color:#6b4253}
-.opt.ok{background:#22331f}.opt.ko{background:#3a2020}
-.expl,.letter,.omi-m{color:#e3d2d9}.epi,.curtain .cs{color:#c39fae}
-.prog{background:#33262e}
-.seal-wrap{background:rgba(26,20,24,.97)}
-.envelope{background:linear-gradient(160deg,#2b2128,#231a20);border-color:#4a3540}
-.curtain{background:radial-gradient(circle at 50% 45%,rgba(37,28,34,.97),rgba(22,17,20,.99))}
-.sdk div.sel,.cw div.c.hl{background:#4a2c3a}.sdk div.same{background:#33242c}
-.stampcell{background:var(--card2)}
-.omi{background:#2b2128;border-color:#4a3540}
-.stop.next{box-shadow:0 0 0 4px #4a2c3a}
-}
+html.night{--bg:#1a1418;--bg2:#221a1f;--card:#251c22;--card2:#2b2128;--line:#3d2e37;--wine:#e88aa2;--wine2:#f0a5b8;--gold:#e29bb0;--gold2:#f2b6c6;--text:#f1e6ea;--muted:#b3a1aa;--ok:#8fc287;--ko:#e58585}
+html.night body{background:linear-gradient(180deg,#221720 0%,#1a1418 45%,#151114 100%) fixed}
+html.night body::after{opacity:.25}
+html.night .top{background:linear-gradient(#1a1418 70%,transparent)}
+html.night nav.bar{background:rgba(26,20,24,.94)}
+html.night h1,html.night h2,html.night h3{color:#f6e9ee}
+html.night .card,html.night .opt,html.night .iconbtn,html.night .tabs button,html.night input.ans,html.night .pad button,html.night .words button,html.night .toast,html.night .gain,html.night .btn.ghost,html.night .sdk div,html.night .cw div.c,html.night .mem button.up,html.night .musbtn,html.night .stop{background:var(--card);color:var(--text)}
+html.night .card{box-shadow:0 8px 24px -16px rgba(0,0,0,.6)}
+html.night .chip,html.night .tabs button.on,html.night .btn.gold{background:#3a2530;border-color:#6b4253}
+html.night .tile{background:linear-gradient(160deg,#2a1f26,#241b21)}
+html.night .tile .ic,html.night .mem button{background:radial-gradient(circle at 40% 35%,#3a2a33,#4a2c3a);border-color:#6b4253}
+html.night .opt.ok{background:#22331f}
+html.night .opt.ko{background:#3a2020}
+html.night .expl,html.night .letter,html.night .omi-m{color:#e3d2d9}
+html.night .epi,html.night .curtain .cs{color:#c39fae}
+html.night .prog{background:#33262e}
+html.night .seal-wrap{background:rgba(26,20,24,.97)}
+html.night .envelope{background:linear-gradient(160deg,#2b2128,#231a20);border-color:#4a3540}
+html.night .curtain{background:radial-gradient(circle at 50% 45%,rgba(37,28,34,.97),rgba(22,17,20,.99))}
+html.night .sdk div.sel,html.night .cw div.c.hl{background:#4a2c3a}
+html.night .sdk div.same{background:#33242c}
+html.night .stampcell{background:var(--card2)}
+html.night .omi{background:#2b2128;border-color:#4a3540}
+html.night .stop.next{box-shadow:0 0 0 4px #4a2c3a}
+
+
 /* Jeux : sudoku moderne, memory animé, chrono */
 .sdk div{position:relative;transition:background .15s}
 .sdk div.peer{background:color-mix(in srgb,var(--wine) 9%,var(--card))}
@@ -381,7 +384,10 @@ h1,h2,h3{color:#f6e9ee}
 .env-seal.broken{animation:sealbreak .9s ease forwards;width:40%}
 @keyframes sealbreak{0%{transform:translate(-50%,-50%) scale(1.1)}40%{opacity:1}100%{transform:translate(-50%,-62%) scale(1.25);opacity:0}}
 .env-h{margin-top:18px;font-size:13px;color:var(--muted)}
-@media (prefers-color-scheme:dark){.seal-wrap.hn-env{background:rgba(20,22,38,.96)}.env-t,.env-h{color:#cdb8c2}.env-img{filter:drop-shadow(0 18px 40px rgba(0,0,0,.5))}}
+html.night .seal-wrap.hn-env{background:rgba(20,22,38,.96)}
+html.night .env-t,html.night .env-h{color:#cdb8c2}
+html.night .env-img{filter:drop-shadow(0 18px 40px rgba(0,0,0,.5))}
+
 @media (prefers-reduced-motion:reduce){.sp-bg,.sp-logo,.sp-name,.sp-kj,.env-box,.env-seal{animation:none!important}}
 
 /* ====== Chun ====== */
@@ -397,7 +403,8 @@ h1,h2,h3{color:#f6e9ee}
 .chun-fete{position:fixed;inset:0;z-index:55;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(251,246,243,.86);font-family:var(--serif);font-size:28px;color:var(--gold2);animation:spup .4s ease both;transition:opacity .5s}
 .chun-fete img{width:min(52vw,230px);height:auto;animation:chunhop .8s cubic-bezier(.3,1.6,.5,1) .1s both}
 .chun-fete.out{opacity:0}
-@media (prefers-color-scheme:dark){.chun-fete{background:rgba(26,20,24,.88)}}
+html.night .chun-fete{background:rgba(26,20,24,.88)}
+
 @media (prefers-reduced-motion:reduce){.chun-home,.chun-fete img,.chun-scroll{animation:none!important}}
 
 /* ===== Illustrations (art.js) ===== */
@@ -426,6 +433,7 @@ nav.bar button.on .navic{opacity:1;filter:none;transform:translateY(-2px) scale(
 .medals img{width:30px;height:30px;object-fit:contain;opacity:.9}
 .medals img.cur{transform:scale(1.25)}
 .rmedal{display:block;width:86px;margin:2px auto 0}
+.themebtn{margin:18px auto 8px;max-width:260px;display:block;font-size:14px}
 .hd-art{display:block;width:110px;margin:0 auto -6px}
 .jmap{position:relative;margin:12px -4px;border-radius:18px;overflow:hidden;box-shadow:0 8px 24px -12px rgba(120,40,60,.45)}
 .jmap{aspect-ratio:1/1.12}
@@ -446,14 +454,29 @@ nav.bar button.on .navic{opacity:1;filter:none;transform:translateY(-2px) scale(
 .hk-s{opacity:.75;text-align:center;margin:4px 0 14px}
 @keyframes hkpop{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}
 @keyframes hkslam{0%{transform:scale(2.6) rotate(-18deg);opacity:0}70%{transform:scale(.92) rotate(-8deg);opacity:1}100%{transform:scale(1) rotate(-10deg);opacity:1}}
-@media (prefers-color-scheme: dark){
- #bgart{opacity:.16;filter:brightness(.7) saturate(.8)}
- .top .season{opacity:.22}
- .tile .ic.ica{background:radial-gradient(circle,#fff6 0,transparent 70%)!important}
- .stimg b{color:#7a1d30}
- .navic{opacity:.6;filter:grayscale(.4) brightness(1.2)}
-}
+html.night #bgart{opacity:.16;filter:brightness(.7) saturate(.8)}
+html.night .top .season{opacity:.22}
+html.night .tile .ic.ica{background:radial-gradient(circle,#fff6 0,transparent 70%)!important}
+html.night .stimg b{color:#7a1d30}
+html.night .navic{opacity:.6;filter:grayscale(.4) brightness(1.2)}
+
+
 @media (prefers-reduced-motion: reduce){.pin.next,.card .branch.full,.hk-main,.hk-stamp{animation:none}}
+
+/* ===== Écriture et bulles Hanami (fin du style Lakestone) ===== */
+h1,h2,h3,.brand,.tile b{font-weight:500;letter-spacing:.2px}
+.brand{letter-spacing:1px}
+.letter,.epi,.curtain .cs,.chap{font-family:var(--hand);font-style:normal;font-weight:600}
+.letter{font-size:20px;line-height:1.55}
+.letter::first-letter{font-family:var(--serif);font-size:1.5em;color:var(--wine)}
+.chap{border-left:0;background:#fff5f7;border-radius:16px;padding:10px 14px}
+.expl{border-left:0;background:#fff5f7;border:1px solid #f6d3dc;border-radius:16px 16px 16px 4px;padding:10px 14px;position:relative}
+.toast{width:max-content;max-width:88vw;text-align:center;border-radius:999px;padding:10px 18px 10px 40px;background:linear-gradient(135deg,#fff,#fff2f5);border:1.5px solid #f3b9c8;color:#8a3a55;font-weight:500;box-shadow:0 10px 26px -12px rgba(217,115,140,.55)}
+.toast::before{content:"";position:absolute;left:12px;top:50%;width:20px;height:20px;margin-top:-10px;background:url(img/ic-petale.webp) center/contain no-repeat}
+.gain{border-radius:999px;padding:3px 12px;border:1.5px solid #f3b9c8;font-family:var(--serif)}
+html.night .chap,html.night .expl{background:#2f2229;border-color:#5a3a48}
+html.night .toast{background:linear-gradient(135deg,#2b2128,#33242c);border-color:#6b4253;color:#f2c4d1}
+html.night .letter::first-letter{color:var(--wine2)}
 </style>
 </head>
 <body>

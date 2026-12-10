@@ -15,7 +15,7 @@ window.stampSVG=function(o,size){size=size||96;const rot=(seed(o.id||o.n)%13)-6;
   if(o.locked)return `<svg viewBox="0 0 120 120" width="${size}" height="${size}"><circle cx="60" cy="60" r="50" fill="none" stroke="#d8c8cc" stroke-width="2" stroke-dasharray="5 6"/><text x="60" y="70" text-anchor="middle" font-size="26" fill="#cdbcc1" font-family="var(--serif)">?</text></svg>`;
   return `<svg viewBox="0 0 120 120" width="${size}" height="${size}" style="transform:rotate(${rot}deg)"><defs><filter id="${fid}"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="${Math.abs(seed(o.n))%50}"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter></defs>
   <g filter="url(#${fid})" opacity=".92"><circle cx="60" cy="60" r="52" fill="${o.col}" fill-opacity=".07" stroke="${o.col}" stroke-width="4"/><circle cx="60" cy="60" r="44" fill="none" stroke="${o.col}" stroke-width="1.4"/>
-  <text x="60" y="36" text-anchor="middle" font-size="${String(o.k).length>4?10:14}" fill="${o.col}" font-family="'Shippori Mincho',serif" font-weight="700">${esc(o.k)}</text>
+  <text x="60" y="36" text-anchor="middle" font-size="${String(o.k).length>4?10:14}" fill="${o.col}" font-family="'Kiwi Maru',serif" font-weight="700">${esc(o.k)}</text>
   <text x="60" y="76" text-anchor="middle" font-size="30">${o.i}</text>
   <text x="60" y="97" text-anchor="middle" font-size="${o.n.length>14?7:8.5}" fill="${o.col}" font-family="'Zen Maru Gothic',sans-serif" font-weight="700" letter-spacing=".5">${esc(o.n.toUpperCase().slice(0,22))}</text></g></svg>`};
 
