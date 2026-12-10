@@ -551,9 +551,9 @@ function backBtn(to='learn',lbl='Retour'){return `<button class="back" onclick="
 /* ===================== Accueil : lettre du jour ===================== */
 const PRENOM='Fabienne';
 function letterText(){const r=rng(dayNum()*7+3);return NOC.lettres[Math.floor(r()*NOC.lettres.length)]}
-function showSeal(){const w=document.createElement('div');w.className='seal-wrap hn-env';
+function showSeal(){if(document.querySelector('.hn-env'))return;const w=document.createElement('div');w.className='seal-wrap hn-env';
   w.innerHTML=`<div class="env-t">Ta journée t'attend</div><div class="env-box"><img class="env-img" src="img/env-closed.webp" alt=""><button class="env-seal" id="sealBtn" aria-label="Briser le sceau"><img src="img/seal.webp" alt=""></button></div><div class="env-h">Touche le sceau</div>`;document.body.appendChild(w);
-  $('#sealBtn').onclick=()=>{const b=$('#sealBtn');if(b.dataset.on)return;b.dataset.on=1;try{navigator.vibrate&&navigator.vibrate(12)}catch(e){}
+  const sb=w.querySelector('.env-seal');sb.onclick=()=>{const b=sb;if(b.dataset.on)return;b.dataset.on=1;try{navigator.vibrate&&navigator.vibrate(12)}catch(e){}
     b.innerHTML='<img src="img/seal-broken.webp" alt="">';b.classList.add('broken');S.sealed=today();save();
     setTimeout(()=>{w.querySelector('.env-img').src='img/env-open.webp';w.querySelector('.env-box').classList.add('open');window.petals&&petals(14)},420);
     setTimeout(()=>{addXP(15);toast('Bienvenue : +15 pétales 🌸')},900);
