@@ -23,6 +23,9 @@ Hanami (花見) est l'appli de Fabienne : un jardin zen où elle apprend un peu 
 - `content.js` / `hanami.js` : contenus de base (nutrition, phrases, mots, sagesse, voyage, séries de tampons).
 - Faits VÉRIFIÉS (recherche web en cas de doute), rien de médical personnalisé, pas de doublon (chercher avant d'ajouter).
 
+## Piano
+- `piano.js` : parcours `pi` (NOC.cursus.pi, niveaux p1 Découvrir le clavier, p2 Lire et compter, p3 Premiers morceaux ; leçons {t,m,x,qz,demo}), questions avec `kb` (clavier surligné) ou `play` (écoute), son Web Audio sans fichier. « Mon petit piano » (`go('piano')`) : clavier libre + chansons à suivre (SONGS, notes `C4 D4…`). Ajouter des chansons (mélodies du domaine public, vérifiées note à note) pour la garder motivée.
+
 ## Destinations du voyage
 - Japon : `NOC.voyage` (hanami.js), 20 étapes, `S.hn.v`.
 - Corée : `coree.js` (`NOC.coree`, 20 étapes avec spécialité, fait vérifié et mot coréen `w`). Débloquée automatiquement à la fin du Japon (cérémonie, billet offert). État `S.hn.kr` {v, d, fin}, choix `S.hn.dest` ('jp'|'kr'). En mode Corée : décors `kr-bg-*`, bandeau `kr-saison-*`, ouverture `kr-splash-*`, memory `kr-carte-*`, tampons `kr-st-N`, cartes postales `kr-pc-N`. Carte du monde (`monde.webp`) en bas du voyage.
