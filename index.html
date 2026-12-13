@@ -540,6 +540,25 @@ html.night .wpin b{background:rgba(30,24,28,.8);color:#e8dde0}
 .seal-wrap.hn-pop{overflow-y:auto;-webkit-overflow-scrolling:touch;padding:20px 16px}
 .seal-wrap.hn-pop>*{margin-top:auto!important;margin-bottom:auto!important;flex-shrink:0}
 .seal-wrap.hn-pop .pcard{max-width:300px}
+
+/* ---- Piano (piano.js) ---- */
+.pkb{position:relative;height:150px;margin:10px 0 4px;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.pk{position:absolute;top:0;padding:0;border:1px solid #d9c9c6;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.pk.w{height:100%;background:linear-gradient(#fff,#fbf4f2);border-radius:0 0 8px 8px;z-index:1;display:flex;align-items:flex-end;justify-content:center}
+.pk.w i{font:600 10px var(--sans);font-style:normal;color:#9a8189;margin-bottom:8px;pointer-events:none}
+.pk.b{height:60%;background:linear-gradient(#4a3a40,#2a2026);border-color:#2a2026;border-radius:0 0 6px 6px;z-index:2}
+.pk.mid::after{content:'';position:absolute;bottom:26px;left:50%;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#d9738c}
+.pk.hi.w{background:linear-gradient(#fde3ea,#f6b8c8)}
+.pk.hi.b{background:linear-gradient(#e992a6,#c0506c)}
+.pk.down.w{background:#f3d2da}.pk.down.b{background:#7a4a5a}
+.pk.nope{animation:pknope .35s}
+@keyframes pknope{25%{transform:translateX(-3px)}75%{transform:translateX(3px)}}
+.songline{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:6px;padding:4px 2px 8px;font:600 15px var(--sans);color:var(--muted)}
+.songline span{flex:0 0 auto;padding:3px 7px;border-radius:999px}
+.songline .ok{color:#7aa572}
+.songline .cur{background:var(--wine);color:#fff}
+html.night .pk.w{background:linear-gradient(#f4ecee,#e4d6da);border-color:#8a7a80}
+html.night .pk.hi.w{background:linear-gradient(#fde3ea,#f0a0b4)}
 </style>
 </head>
 <body>
@@ -643,7 +662,7 @@ R.home=function(){
 
 /* ===================== Apprendre ===================== */
 R.learn=function(){const d=dayRec();
-  const T=[['parcours','🎓','Mes parcours','Niveaux, examens, omikuji'],['coach','📈','Mon évolution','Ton niveau et ton plan'],['curio','✨','Curiosités','7 fun facts par jour'],['defis','⚡','Défis express','Gagner des pétales vite'],['nut','🌿','Corps & nutrition','Devenir experte de ton corps'],['mem','🗝️','Mémoire','Techniques et exercices'],['cul','📜','Culture générale','10 faits par jour'],['lang','🌸','Langues','EN · NL · FR à l\'oral'],['cyber','🛡️','Cybersécurité','Découverte, de zéro'],['carnet','🌸','Carnet','Révisions espacées']];
+  const T=[['parcours','🎓','Mes parcours','Niveaux, examens, omikuji'],['coach','📈','Mon évolution','Ton niveau et ton plan'],['curio','✨','Curiosités','7 fun facts par jour'],['defis','⚡','Défis express','Gagner des pétales vite'],['nut','🌿','Corps & nutrition','Devenir experte de ton corps'],['mem','🗝️','Mémoire','Techniques et exercices'],['cul','📜','Culture générale','10 faits par jour'],['lang','🌸','Langues','EN · NL · FR à l\'oral'],['piano','🎹','Piano','Le clavier, de zéro'],['cyber','🛡️','Cybersécurité','Découverte, de zéro'],['carnet','🌸','Carnet','Révisions espacées']];
   V().innerHTML=`<h2 style="font-size:30px;margin:6px 0 2px">Apprendre</h2><div class="muted small">Choisis ton chapitre.</div>
   <div class="grid2">${T.map(([v,i,t,s])=>`<button class="tile ${d[v]?'done':''}" onclick="go('${v}')"><div class="ic">${i}</div><div><b>${t}</b><span>${d[v]?'✓ fait aujourd\'hui':s}</span></div></button>`).join('')}</div>`};
 
@@ -932,6 +951,7 @@ hdr();go('home');if(S.sealed===today())setTimeout(()=>popTexte(),300);
 try{if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
 </script>
 <script src="parcours.js"></script>
+<script src="piano.js"></script>
 <script src="fx.js"></script>
 <script src="nsync.js"></script>
 <script src="voyage.js"></script>

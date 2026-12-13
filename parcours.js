@@ -8,6 +8,7 @@ const COURSES={
  nl:{n:"Néerlandais",ic:"🇧🇪",lang:true},
  nu:{n:"Corps & nutrition",ic:"🌿",lang:false,lv:NOC.cursusLv.nu},
  me:{n:"Mémoire",ic:"🗝️",lang:false,lv:NOC.cursusLv.me},
+ pi:{n:"Piano",ic:"🎹",lang:false,lv:[["p1","Découvrir le clavier"],["p2","Lire et compter"],["p3","Premiers morceaux"]]},
  cy:{n:"Cybersécurité",ic:"🛡️",lang:false,lv:[["intro","Introduction"],["bases","Les bases"],["grc","Défense & gouvernance"]]}
 };
 function levels(c){return COURSES[c].lang?NIVEAUX.map(x=>x[0]):COURSES[c].lv.map(x=>x[0])}
@@ -49,7 +50,7 @@ window.openLesson=function(c,l,j){if(!COURSES[c].lang){cyCourseLesson(c,l,j);ret
   <div class="card"><h3>Les phrases</h3><div class="muted small">Écoute chacune, répète-la à voix haute.</div>${x.items.map((it,k)=>`<div class="fact"><div class="small muted">${esc(it[0])}</div><div class="say" style="font-size:18px">${esc(it[c==='en'?1:2])} <button class="iconbtn" style="padding:3px 8px" onclick="speak(NOC.lessons['${l}'][${j}].items[${k}][${c==='en'?1:2}],'${v}')">🔊</button></div></div>`).join('')}</div>
   <button class="btn" onclick="practiceLesson('${c}','${l}',${j})">S'entraîner · 12 exercices</button><div class="muted small" style="text-align:center;margin:6px 0 16px">80 % pour valider la leçon, débloquer la suivante et tirer un omikuji 🎴.</div>`};
 
-function gqs(c,l,idx){const G=(NOC.gq&&NOC.gq[l])||[];return (idx==null?G:[G[idx]]).filter(Boolean).flatMap(x=>x[c]||[]).map(q=>{const o=shuffle(q.o.map((t,k)=>k));return{type:'qcm',q:q.q,o:o.map(k=>q.o[k]),a:o.indexOf(q.a),e:q.e}})}
+function gqs(c,l,idx){const G=(NOC.gq&&NOC.gq[l])||[];return (idx==null?G:[G[idx]]).filter(Boolean).flatMap(x=>x[c]||[]).map(q=>{const o=shuffle(q.o.map((t,k)=>k));return{type:'qcm',q:q.q,o:o.map(k=>q.o[k]),a:o.indexOf(q.a),e:q.e,kb:q.kb,play:q.play}})}
 function exercises(c,items,pool,n){const t=c==='en'?1:2;const ex=[];const m=window.mastery?mastery(c):null;const types=m==null?['t2','f2','li','or']:m<.65?['t2','f2','t2','li']:m>=.88?['or','li','or','t2']:['t2','f2','li','or'];const src=shuffle(items);
   for(let k=0;k<n;k++){const it=src[k%src.length];const ty=types[k%4];const others=shuffle(pool.filter(p=>p!==it)).slice(0,2);
     if(ty==='or'){ex.push({type:'or',fr:it[0],ans:it[t],l:c});continue}
@@ -65,8 +66,8 @@ window.drill=drill;function drill(el,exs,opts){let i=0,score=0;
   function after(ok,ans,say,l,ex){if(ok)score++;try{const e=exs[i];if(!opts.weakReview&&e){const key=e.q||e.fr;S.weak=S.weak||[];const w=S.weak.find(x=>x.key===key);if(!ok){if(w)w.n=0;else{S.weak.push({key,ex:e,src:opts.src||'',n:0});if(S.weak.length>80)S.weak.shift()}}save()}if(opts.cid){const st=S.st=S.st||{};const o=st[opts.cid]=st[opts.cid]||{r:[],h:{}};o.r.push(ok?1:0);if(o.r.length>40)o.r.shift();const t=today();o.h[t]=o.h[t]||[0,0];o.h[t][0]+=ok?1:0;o.h[t][1]++;o.last=t;save()}if(opts.onEach)opts.onEach(e,ok)}catch(_){}el.querySelector('#dx').innerHTML=`<div class="expl">${ok?'✓ Exact.':'✗ Réponse : '+esc(ans)}${ex?' · '+esc(ex):''}${say?` <button class="iconbtn" style="padding:2px 8px" id="rs">🔊</button>`:''}</div><button class="btn" id="dn">${i+1<exs.length?'Suivant':'Voir le résultat'}</button>`;
     if(say){speak(say,LANGS[l].v);el.querySelector('#rs').onclick=()=>speak(say,LANGS[l].v)}el.querySelector('#dn').onclick=next}
   function draw(){if(i>=exs.length){opts.end(score,exs.length);if(opts.cid&&window.coachAfter){const x=document.createElement('div');x.innerHTML=coachAfter(opts.cid,score,exs.length);el.appendChild(x)}return}const e=exs[i];
-    if(e.type==='qcm'){el.innerHTML=head()+`<h3 style="margin:10px 0">${esc(e.q)}</h3>${e.listen?`<button class="iconbtn" id="pl" style="margin-bottom:6px">🔊 Réécouter</button>`:''}${e.o.map((o,k)=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}<div id="dx"></div>`;
-      if(e.listen){speak(e.say,LANGS[e.l].v);el.querySelector('#pl').onclick=()=>speak(e.say,LANGS[e.l].v)}
+    if(e.type==='qcm'){el.innerHTML=head()+`<h3 style="margin:10px 0">${esc(e.q)}</h3>${e.kb&&window.PIANO?PIANO.kbHTML(e.kb):''}${e.play&&window.PIANO?`<button class="iconbtn" id="pp" style="margin-bottom:6px">🔊 Écouter</button>`:''}${e.listen?`<button class="iconbtn" id="pl" style="margin-bottom:6px">🔊 Réécouter</button>`:''}${e.o.map((o,k)=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}<div id="dx"></div>`;
+      if(e.play&&window.PIANO){const pl=()=>PIANO.seq(e.play,650);el.querySelector('#pp').onclick=pl;setTimeout(pl,250)}if(e.listen){speak(e.say,LANGS[e.l].v);el.querySelector('#pl').onclick=()=>speak(e.say,LANGS[e.l].v)}
       el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(el.querySelector('.opt.ok'))return;const k=+b.dataset.k;el.querySelectorAll('.opt')[e.a].classList.add('ok');if(k!==e.a)b.classList.add('ko');after(k===e.a,e.o[e.a],e.listen||!e.say?null:e.say,e.l,e.e)})}
     else{const words=e.ans.split(' ');let sh=shuffle(words.map((w,k)=>k));if(words.length>1)while(sh.every((v,k)=>v===k))sh=shuffle(sh);const pick=[];
       const render=()=>{el.querySelector('#built').textContent=pick.map(k=>words[k]).join(' ')||'…';el.querySelectorAll('[data-w]').forEach(b=>b.style.visibility=pick.includes(+b.dataset.w)?'hidden':'visible')};
@@ -83,15 +84,15 @@ window.practiceLesson=function(c,l,j){const lv=NOC.lessons[l];const items=lv[j].
 
 /* ---------- Leçon cyber ---------- */
 function cyCourseLesson(c,l,j){const les=lessonsOf(c,l);const x=les[j];
-  V().innerHTML=`<button class="back" onclick="R.course('${c}')">‹ ${COURSES[c].n}</button><div class="card"><div class="chip">${lvlName(c,l)} · leçon ${j+1} · ${x.m} min</div><h2>${esc(x.t)}</h2>${x.x.map(p=>`<p>${p}</p>`).join('')}</div><div class="card" id="cq"><h3>${x.qz.length} questions pour valider</h3><div class="muted small">${Math.ceil(x.qz.length*PASS_LESSON)} bonnes réponses sur ${x.qz.length} pour valider la leçon (80 % requis).</div><button class="btn" id="go">C'est parti</button></div>`;
-  $('#go').onclick=()=>{const qs=x.qz.map(q=>{const o=shuffle(q.o.map((t,k)=>k));return{type:'qcm',q:q.q,o:o.map(k=>q.o[k]),a:o.indexOf(q.a),e:q.e}});
+  V().innerHTML=`<button class="back" onclick="R.course('${c}')">‹ ${COURSES[c].n}</button><div class="card"><div class="chip">${lvlName(c,l)} · leçon ${j+1} · ${x.m} min</div><h2>${esc(x.t)}</h2>${x.x.map(p=>`<p>${p}</p>`).join('')}${x.demo&&window.PIANO?PIANO.kbHTML(x.demo):''}</div><div class="card" id="cq"><h3>${x.qz.length} questions pour valider</h3><div class="muted small">${Math.ceil(x.qz.length*PASS_LESSON)} bonnes réponses sur ${x.qz.length} pour valider la leçon (80 % requis).</div><button class="btn" id="go">C'est parti</button></div>`;
+  $('#go').onclick=()=>{const qs=x.qz.map(q=>{const o=shuffle(q.o.map((t,k)=>k));return{type:'qcm',q:q.q,o:o.map(k=>q.o[k]),a:o.indexOf(q.a),e:q.e,kb:q.kb,play:q.play}});
     drill($('#cq'),qs,{cid:c,label:'Question',src:COURSES[c].n,end:(s,n)=>{const ok=s/n>=PASS_LESSON;const first=ok&&!done(c,l).includes(j);const chBefore=chapters(c,l);if(ok)markDone(c,l,j);if(first){addXP(20);setTimeout(()=>window.omikuji&&omikuji(),900)}const newCh=false&&chapters(c,l)>chBefore;
       $('#cq').innerHTML=`<h3>${s} / ${n}</h3>${ok?`<div class="muted">Leçon validée.${first?' +20 🌸':''}</div>${newCh?`<div class="expl">📖 Un nouveau chapitre de « ${esc(NOC.livres[K(c,l)].titre)} » s'est débloqué.</div><button class="btn gold" onclick="readLivre('${K(c,l)}')">Lire le chapitre</button>`:''}${j+1<les.length?`<button class="btn" onclick="openLesson('${c}','${l}',${j+1})">Leçon suivante</button>`:''}`:`<div class="muted">Relis la leçon, puis retente.</div><button class="btn" onclick="openLesson('${c}','${l}',${j})">Relire</button>`}<button class="btn ghost" onclick="R.course('${c}')">Retour au parcours</button>`}})}}
 
 /* ---------- Examen ---------- */
 window.startExam=function(c,l){if(examToday(c,l)&&!examOK(c,l))return;S.parc.exam[K(c,l)]=Object.assign(S.parc.exam[K(c,l)]||{},{last:today()});save();
   let exs;if(COURSES[c].lang){const pool=NOC.lessons[l].flatMap(x=>x.items);exs=shuffle(exercises(c,shuffle(pool).slice(0,11),pool,11).concat(shuffle(gqs(c,l)).slice(0,4)))}
-  else{const qz=lessonsOf(c,l).flatMap(x=>x.qz);exs=shuffle(qz).slice(0,EXAM_N).map(q=>{const o=shuffle(q.o.map((t,k)=>k));return{type:'qcm',q:q.q,o:o.map(k=>q.o[k]),a:o.indexOf(q.a),e:q.e}})}
+  else{const qz=lessonsOf(c,l).flatMap(x=>x.qz);exs=shuffle(qz).slice(0,EXAM_N).map(q=>{const o=shuffle(q.o.map((t,k)=>k));return{type:'qcm',q:q.q,o:o.map(k=>q.o[k]),a:o.indexOf(q.a),e:q.e,kb:q.kb,play:q.play}})}
   const need=Math.ceil(exs.length*PASS_EXAM);
   V().innerHTML=`<div class="chip">Examen · ${COURSES[c].n} · ${lvlName(c,l)}</div><h2 style="font-size:26px">L'épreuve finale</h2><div class="muted small">${need} bonnes réponses sur ${exs.length} pour réussir. Une seule tentative aujourd'hui.</div><div class="card" id="ez"></div>`;
   drill($('#ez'),exs,{cid:c,label:'Question',src:COURSES[c].n+' (examen)',end:(s,n)=>{const ok=s/n>=PASS_EXAM;const bk=NOC.livres[K(c,l)];
