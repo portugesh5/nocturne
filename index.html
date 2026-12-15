@@ -559,7 +559,17 @@ html.night .wpin b{background:rgba(30,24,28,.8);color:#e8dde0}
 .songline .cur{background:var(--wine);color:#fff}
 html.night .pk.w{background:linear-gradient(#f4ecee,#e4d6da);border-color:#8a7a80}
 html.night .pk.hi.w{background:linear-gradient(#fde3ea,#f0a0b4)}
-.actuhome{display:flex;gap:12px;align-items:center;width:100%;text-align:left;color:var(--text)}
+.actuhome{padding:12px}
+.actuhome-main{display:flex;gap:12px;align-items:center;width:100%;text-align:left;color:var(--text);background:none;border:0;padding:4px;font:inherit}
+.actuhome-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.actuhome-links button{flex:1 1 auto;border:1px solid var(--line);background:var(--bg2);color:var(--text);border-radius:20px;padding:8px 10px;font-size:13px;font:inherit;font-size:13px}
+.actu-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:14px 0 4px}
+.actu-tabs button{white-space:nowrap;font-size:13px;padding:9px 6px}
+.actu-xb{display:block;width:100%;margin-top:10px;border:1px dashed var(--wine2);background:transparent;color:var(--gold2);border-radius:12px;padding:10px;font:inherit;font-size:14px}
+.actu-xb.on{background:var(--bg2);border-style:solid}
+.actu-x{margin-top:8px;background:var(--bg2);border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.55}
+.actu-x p{margin:0 0 8px}
+.actu-mots div{margin:4px 0}
 .actu-ic{font-size:28px;line-height:1;flex:none}
 .actu-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--wine);margin-left:6px;vertical-align:middle}
 .actu-it summary{display:flex;gap:12px;align-items:flex-start;cursor:pointer;list-style:none}

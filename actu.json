@@ -3,7 +3,7 @@
 "editions": [
 {
 "d": "2026-12-15",
-"brief": "Une sonde chinoise vient de prélever un bout de la « quasi-lune » de la Terre, qui pourrait être un éclat de notre propre Lune.",
+"brief": "Une sonde chinoise a prélevé un bout de la « quasi-lune » de la Terre, et en Belgique, Belfius remet le virement classique par défaut pour freiner la fraude.",
 "items": [
 {
 "cat": "Espace",
@@ -20,6 +20,21 @@
 "w": [
 "La France",
 "L'Inde"
+],
+"x": "Un astéroïde, c'est un gros caillou qui tourne autour du Soleil, comme une mini-planète sans air. Celui-ci fait la taille d'une grande roue de fête foraine et voyage presque côte à côte avec la Terre. La sonde est un robot sans équipage : elle s'est posée, a ramassé un peu de poussière, et revient la déposer sur Terre dans une petite capsule.",
+"mots": [
+{
+"m": "Quasi-lune",
+"d": "un astéroïde qui semble accompagner la Terre, mais qui tourne en réalité autour du Soleil."
+},
+{
+"m": "Sonde",
+"d": "un engin spatial robotisé, sans astronaute à bord."
+},
+{
+"m": "Échantillon",
+"d": "un petit morceau prélevé pour être étudié en laboratoire."
+}
 ]
 },
 {
@@ -37,6 +52,21 @@
 "w": [
 "Des bébés élevés en aquarium",
 "Le réchauffement des océans"
+],
+"x": "L'UICN est l'organisation qui tient la « liste rouge », le grand classement mondial des espèces menacées. Il y a plusieurs marches : préoccupation mineure, quasi menacée, vulnérable, en danger, en danger critique, éteinte. Passer de « en danger » à « vulnérable », c'est remonter d'une marche : l'espèce reste fragile, mais elle va mieux.",
+"mots": [
+{
+"m": "UICN",
+"d": "Union internationale pour la conservation de la nature."
+},
+{
+"m": "Rorqual boréal",
+"d": "une grande baleine (jusqu'à environ 20 m), parmi les plus rapides."
+},
+{
+"m": "Moratoire",
+"d": "une pause décidée ensemble, ici l'arrêt de la chasse commerciale à la baleine depuis 1986."
+}
 ]
 },
 {
@@ -54,6 +84,21 @@
 "w": [
 "Environ 90",
 "Environ 9 000"
+],
+"x": "L'UNESCO protège deux sortes de trésors : les lieux (comme le Mont-Saint-Michel) et les traditions vivantes, qu'on ne peut pas toucher. Ces traditions, ce sont des fêtes, des danses, des savoir-faire ou des recettes transmis de génération en génération. Chaque année, les pays proposent les leurs et un comité choisit.",
+"mots": [
+{
+"m": "Patrimoine immatériel",
+"d": "une tradition vivante (chant, fête, artisanat), par opposition à un monument."
+},
+{
+"m": "Sauvegarde urgente",
+"d": "une liste spéciale pour les traditions qui risquent de disparaître bientôt."
+},
+{
+"m": "Belgique",
+"d": "y figure déjà, par exemple avec le carnaval de Binche."
+}
 ]
 },
 {
@@ -71,6 +116,21 @@
 "w": [
 "Un permis pour avoir un chat",
 "Une interdiction de la corrida"
+],
+"x": "Avant, au Mexique, la loi traitait surtout les animaux comme des objets qui appartiennent à quelqu'un. Les reconnaître comme « êtres sensibles », c'est dire dans la loi qu'ils ressentent la douleur et les émotions, donc qu'on doit les protéger de la maltraitance. Le pays est fédéral : chaque État avait ses règles, maintenant il y a une base commune.",
+"mots": [
+{
+"m": "Être sensible",
+"d": "un être vivant capable de ressentir douleur, peur ou plaisir."
+},
+{
+"m": "Loi générale",
+"d": "au Mexique, une loi qui fixe des règles communes à tous les États du pays."
+},
+{
+"m": "Registre",
+"d": "une liste officielle, ici pour identifier les animaux de compagnie et leurs maîtres."
+}
 ]
 },
 {
@@ -88,6 +148,319 @@
 "w": [
 "L'âge exact de la planète",
 "La température de l'eau proche"
+],
+"x": "Pour faire bouger un grain de sable, il faut un vent assez fort. Plus le grain est gros, plus il faut de vent. Les chercheurs ont donc compris qu'en regardant la taille des grains d'une dune, on peut deviner la force du vent qui l'a sculptée. Sur Mars, aucun anémomètre n'est installé partout, mais les photos des dunes, elles, existent.",
+"mots": [
+{
+"m": "Anémomètre",
+"d": "l'appareil qui mesure la vitesse du vent (souvent avec des petites coupelles qui tournent)."
+},
+{
+"m": "PNAS",
+"d": "une grande revue scientifique américaine."
+},
+{
+"m": "Grès",
+"d": "une roche faite de sable collé, qui garde la trace d'anciennes dunes."
+}
+]
+}
+],
+"be": [
+{
+"cat": "IA",
+"ic": "🤖",
+"t": "Les images faites par IA doivent maintenant porter une marque cachée",
+"s": "Depuis le 2 décembre, en Europe, les outils d'IA qui créent des textes, images, sons ou vidéos doivent y glisser un marquage détectable par une machine (filigrane invisible ou données cachées dans le fichier). Le même jour, les applis qui « déshabillent » des photos sans consentement sont devenues interdites.",
+"why": "Bientôt, ton téléphone ou ton navigateur pourra te dire si une photo ou une vidéo a été fabriquée par une IA. Et depuis août déjà, une entreprise qui publie un « deepfake » doit le signaler.",
+"x": "L'AI Act est la loi européenne sur l'intelligence artificielle. Elle s'applique par étapes, de 2025 à 2028. Cette étape-ci vise la transparence : savoir ce qui est vrai et ce qui est fabriqué.",
+"mots": [
+{
+"m": "AI Act",
+"d": "le règlement européen qui encadre l'intelligence artificielle."
+},
+{
+"m": "Deepfake",
+"d": "une fausse vidéo, photo ou voix très réaliste, fabriquée par IA."
+},
+{
+"m": "Filigrane",
+"d": "une marque discrète intégrée dans un contenu pour en prouver l'origine."
+}
+],
+"src": {
+"n": "Blog du Modérateur",
+"u": "https://www.blogdumoderateur.com/ai-act-change-2-decembre-2026-marquage-contenus-generes-ia/"
+},
+"q": "Depuis le 2 décembre, que doivent faire les outils d'IA qui créent des images ?",
+"a": "Y ajouter un marquage détectable",
+"w": [
+"Demander une carte d'identité",
+"Payer une taxe par image"
+]
+},
+{
+"cat": "IA et règles",
+"ic": "⚖️",
+"t": "L'IA qui accorde un crédit : règles strictes dès décembre 2027",
+"s": "L'Europe a repoussé les obligations pour les IA dites « à haut risque » : celles qui servent à recruter, à évaluer des élèves ou à décider d'accorder un crédit. Elles s'appliqueront à partir du 2 décembre 2027 au lieu d'août 2026.",
+"why": "Quand une banque utilise une IA pour juger une demande de crédit, elle devra prouver que l'outil est contrôlé par des humains, documenté et sans discrimination. Un an de plus pour se préparer.",
+"x": "L'AI Act classe les IA par niveau de risque. « Haut risque » veut dire que l'IA peut changer la vie de quelqu'un (un emploi, un prêt, une note). Pour celles-là, il faut un contrôle humain, des données de qualité et des traces écrites.",
+"mots": [
+{
+"m": "Haut risque",
+"d": "catégorie d'IA qui peut avoir un gros impact sur la vie des gens, donc très encadrée."
+},
+{
+"m": "Omnibus numérique",
+"d": "un paquet de simplifications des lois européennes sur le numérique, qui a décalé ces dates."
+},
+{
+"m": "Scoring",
+"d": "une note calculée pour estimer si quelqu'un remboursera un prêt."
+}
+],
+"src": {
+"n": "Banque des Territoires",
+"u": "https://www.banquedesterritoires.fr/ai-act-des-delais-supplementaires-pour-la-mise-en-conformite-des-ia-haut-risque"
+},
+"q": "À partir de quand les IA « à haut risque », comme celles qui accordent un crédit, auront-elles des règles strictes ?",
+"a": "Décembre 2027",
+"w": [
+"Janvier 2026",
+"Jamais, c'est abandonné"
+]
+},
+{
+"cat": "Robots",
+"ic": "🦾",
+"t": "5 millions de robots travaillent déjà dans les usines",
+"s": "Selon Euronews, environ cinq millions de robots sont en service dans les usines du monde. Les robots humanoïdes font le buzz, mais restent un marché minuscule à côté des bras robotisés classiques.",
+"why": "Les robots qui changent vraiment le travail aujourd'hui ne ressemblent pas à des humains : ce sont des bras qui soudent, trient et emballent. Les humanoïdes, c'est surtout pour demain.",
+"x": "Un robot industriel est le plus souvent un bras articulé fixé au sol, qui répète un geste précis des milliers de fois. Un humanoïde a deux jambes, deux bras et une tête : plus polyvalent, mais beaucoup plus cher et encore peu fiable.",
+"mots": [
+{
+"m": "Humanoïde",
+"d": "un robot qui a une forme humaine."
+},
+{
+"m": "Robot industriel",
+"d": "une machine programmable qui fait des tâches en usine."
+}
+],
+"src": {
+"n": "Euronews",
+"u": "https://fr.euronews.com/2026/09/29/cinq-millions-de-robots-travaillent-desormais-en-usine-les-humanoides-rattrapes-par-la-rea"
+},
+"q": "Combien de robots environ travaillent dans les usines du monde ?",
+"a": "5 millions",
+"w": [
+"50 000",
+"500 millions"
+]
+},
+{
+"cat": "Belgique",
+"ic": "🚗",
+"t": "Plaque d'immatriculation : on paiera à la commande dès 2027",
+"s": "À partir de 2027, en Belgique, la plaque d'immatriculation devra être payée au moment de la commande, et non plus à sa livraison.",
+"why": "Si tu changes de voiture l'an prochain, prévois de régler la plaque dès la demande d'immatriculation.",
+"x": "Quand on achète une voiture, on demande son immatriculation à la DIV (le service fédéral des véhicules). La plaque est ensuite envoyée par bpost. Jusqu'ici on la payait à la réception, ce qui changera.",
+"mots": [
+{
+"m": "DIV",
+"d": "Direction pour l'Immatriculation des Véhicules, le service qui gère les plaques."
+}
+],
+"src": {
+"n": "Econostrum",
+"u": "https://econostrum.info/belgique/?p=112476"
+},
+"q": "Qu'est-ce qui change pour les plaques d'immatriculation belges en 2027 ?",
+"a": "On paie à la commande",
+"w": [
+"Elles deviennent gratuites",
+"Elles changent de couleur"
+]
+}
+],
+"bank": [
+{
+"cat": "Fraude",
+"ic": "🛡️",
+"t": "Belfius : le virement normal redevient la règle",
+"s": "Depuis le 7 décembre, chez Belfius, un virement vers une autre banque part par défaut en mode classique, plus en instantané. Le virement instantané reste possible, mais il faut le choisir soi-même. La banque ajoute aussi « Locked Account » pour verrouiller un compte d'épargne.",
+"why": "Un virement instantané ne peut jamais être annulé. Un virement classique laisse un peu de temps aux contrôles anti-fraude : c'est précieux face aux arnaques par téléphone ou SMS.",
+"x": "Avec l'instantané, l'argent arrive en quelques secondes : pratique, mais un escroc l'a aussi en quelques secondes. Le virement classique arrive le jour ouvrable suivant, ce qui laisse une petite fenêtre pour repérer une fraude.",
+"mots": [
+{
+"m": "Virement instantané",
+"d": "un virement qui arrive en moins de 10 secondes, 24 h sur 24, sans annulation possible."
+},
+{
+"m": "Locked Account",
+"d": "une option qui bloque les sorties d'argent d'un compte d'épargne depuis l'appli."
+}
+],
+"src": {
+"n": "DH (Belga)",
+"u": "https://www.dhnet.be/dernieres-depeches/2026/12/03/le-virement-non-instantane-devient-loption-standard-chez-belfius-OHSAPHH3AJGSZAQOPUEIW2EM5U/"
+},
+"q": "Pourquoi Belfius met-elle le virement classique par défaut ?",
+"a": "Pour mieux lutter contre la fraude",
+"w": [
+"Pour gagner des frais",
+"Parce que l'instantané est interdit"
+]
+},
+{
+"cat": "Crédit",
+"ic": "📄",
+"t": "Nouvelles règles du crédit à la consommation",
+"s": "Depuis le 20 novembre, la Belgique applique la nouvelle directive européenne sur le crédit à la consommation, pour les demandes faites à partir de cette date. Même les petits crédits de moins de 200 €, qui échappaient à une partie des règles, sont désormais encadrés.",
+"why": "Les petits crédits rapides et le « payer plus tard » entrent dans le cadre : le prêteur doit mieux informer et vérifier que le client peut rembourser.",
+"x": "Un crédit à la consommation sert à acheter un bien ou un service (voiture, électroménager, voyage), pas une maison. L'Europe a revu les règles car de nouveaux crédits sont apparus en ligne, très faciles à prendre et parfois difficiles à rembourser.",
+"mots": [
+{
+"m": "Directive",
+"d": "une loi européenne que chaque pays doit recopier dans son propre droit."
+},
+{
+"m": "CCD2",
+"d": "le surnom de cette nouvelle directive (Consumer Credit Directive 2)."
+},
+{
+"m": "Solvabilité",
+"d": "la capacité d'une personne à rembourser ce qu'elle emprunte."
+}
+],
+"src": {
+"n": "Test-Achats",
+"u": "https://www.test-achats.be/famille-prive/droits-des-consommateurs/news/credit-consommation-nouvelles-regles-2026"
+},
+"q": "Depuis le 20 novembre, quels crédits sont aussi encadrés en Belgique ?",
+"a": "Les petits crédits de moins de 200 €",
+"w": [
+"Uniquement les crédits logement",
+"Les crédits entre amis"
+]
+},
+{
+"cat": "Plaintes",
+"ic": "🤝",
+"t": "Ombudsfin, le médiateur des banques, a plus de pouvoir",
+"s": "Depuis janvier 2026, Ombudsfin peut traiter davantage de types de litiges, et un juge peut lui renvoyer une affaire pour tenter une médiation. Ses avis restent non contraignants. Les plaintes pour fraude ont bondi de 102 % au premier trimestre 2026.",
+"why": "Le bon ordre pour un client mécontent : d'abord le service plaintes de la banque, puis Ombudsfin si la réponse ne convient pas. C'est gratuit.",
+"x": "Un médiateur est une personne neutre qui aide un client et une entreprise à trouver un accord sans aller au tribunal. Ombudsfin s'occupe des banques, des crédits et des placements en Belgique. Il demande toujours d'abord l'avis de la banque.",
+"mots": [
+{
+"m": "Ombudsfin",
+"d": "le service de médiation pour les services financiers en Belgique."
+},
+{
+"m": "Non contraignant",
+"d": "la banque n'est pas obligée de suivre l'avis, mais elle le fait souvent."
+},
+{
+"m": "Médiation",
+"d": "une solution à l'amiable, sans procès."
+}
+],
+"src": {
+"n": "Test-Achats",
+"u": "https://www.test-achats.be/argent/comptes-a-vue/news/recours-banques-societes-recouvrement"
+},
+"q": "Que doit faire un client avant de s'adresser à Ombudsfin ?",
+"a": "Se plaindre d'abord auprès de sa banque",
+"w": [
+"Prendre un avocat",
+"Écrire au Roi"
+]
+},
+{
+"cat": "Cash",
+"ic": "🏧",
+"t": "Un distributeur de billets garanti près de chez soi dès mi-2027",
+"s": "Le plan « cash » du gouvernement fédéral prévoit qu'à partir de la mi-2027, les banques devront garantir un distributeur à 2 km maximum en ville, 3 km en zone intermédiaire et 5 km à la campagne. Des commerçants pourront aussi installer des distributeurs dans leurs magasins.",
+"why": "Le nombre de distributeurs a fortement baissé ces dernières années. Ces distances deviennent une obligation légale, avec contrôles et sanctions.",
+"x": "Les banques belges ont regroupé leurs distributeurs (réseau Batopin) et en ont fermé beaucoup. Pour les personnes âgées ou sans voiture, retirer du cash est devenu compliqué : l'État fixe donc des distances maximales.",
+"mots": [
+{
+"m": "Batopin",
+"d": "le réseau commun de distributeurs créé par plusieurs grandes banques belges."
+},
+{
+"m": "Inspection économique",
+"d": "le service de l'État qui contrôle le respect des règles par les entreprises."
+}
+],
+"src": {
+"n": "VRT NWS",
+"u": "https://www.vrt.be/vrtnws/fr/2026/04/23/retirer-de-l-argent-liquide-redeviendra-plus-facile-des-2027-no/"
+},
+"q": "À quelle distance maximale un distributeur devra-t-il se trouver en ville dès mi-2027 ?",
+"a": "2 km",
+"w": [
+"500 m",
+"10 km"
+]
+}
+],
+"good": [
+{
+"cat": "Nature",
+"ic": "🦁",
+"t": "Le plus grand pont pour animaux du monde est ouvert",
+"s": "Le 2 décembre, près de Los Angeles, le Wallis Annenberg Wildlife Crossing a été inauguré au-dessus d'une autoroute de 10 voies. Couvert de plantes, il permet aux pumas, coyotes, cerfs, lézards et papillons de traverser sans risque. Coût : environ 114 millions de dollars, en bonne partie financés par des dons.",
+"why": "Les pumas de la région étaient coincés entre les autoroutes et risquaient de disparaître. Des gens se sont mobilisés pendant des années, et ça a marché : la preuve qu'on peut construire des villes qui laissent de la place au vivant.",
+"x": "Un écopont (ou passage à faune) est un pont recouvert de terre et de végétation, réservé aux animaux. Il relie deux morceaux de nature coupés par une route. La Belgique en a aussi, par exemple au-dessus du ring de Bruxelles (R0) en forêt de Soignes.",
+"mots": [
+{
+"m": "Écopont",
+"d": "un pont végétalisé pour que les animaux traversent une route sans danger."
+},
+{
+"m": "Puma",
+"d": "un grand félin d'Amérique, aussi appelé lion des montagnes."
+}
+],
+"src": {
+"n": "Euronews",
+"u": "https://www.euronews.com/2026/12/02/worlds-largest-wildlife-crossing-opens-in-california"
+},
+"q": "Au-dessus de quoi le plus grand pont pour animaux du monde a-t-il été construit ?",
+"a": "Une autoroute de 10 voies",
+"w": [
+"Une rivière",
+"Une voie de chemin de fer"
+]
+},
+{
+"cat": "Énergie",
+"ic": "🔋",
+"t": "Les voitures électriques ont évité 3,1 milliards de dollars de pétrole à l'Europe",
+"s": "Selon le centre de recherche Ember, les voitures électriques ont évité aux pays de l'UE environ 3,1 milliards de dollars d'importations de pétrole entre mars et août 2026. Dans le monde, cela représente environ 200 millions de barils qui n'ont pas été achetés.",
+"why": "Chaque voiture électrique rend l'Europe un peu moins dépendante des crises du pétrole à l'autre bout du monde. Le changement est déjà là, mesurable.",
+"x": "L'Europe produit très peu de pétrole : elle l'achète surtout à l'étranger. Quand les prix s'envolent à cause d'une crise, tout le monde paie plus cher. Une voiture électrique roule avec de l'électricité, de plus en plus produite chez nous (vent, soleil).",
+"mots": [
+{
+"m": "Baril",
+"d": "l'unité pour compter le pétrole, environ 159 litres."
+},
+{
+"m": "Ember",
+"d": "un centre de recherche indépendant sur l'énergie."
+}
+],
+"src": {
+"n": "Ember",
+"u": "https://ember-energy.org/latest-insights/electric-energy-security-how-evs-are-reducing-oil-import-vulnerabilities/"
+},
+"q": "Combien d'importations de pétrole les voitures électriques ont-elles évité à l'UE entre mars et août 2026 ?",
+"a": "Environ 3,1 milliards de dollars",
+"w": [
+"Environ 3 millions de dollars",
+"Environ 300 milliards de dollars"
 ]
 }
 ]
