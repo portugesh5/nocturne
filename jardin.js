@@ -4,25 +4,35 @@
 "use strict";
 NOC.cwThemes=[
 {id:"japon",n:"Japon",k:"日",mots:[
+ ["KOTO","Long instrument japonais à 13 cordes"],
  ["SAKURA","Fleur de cerisier qu'on admire au printemps"],["KIMONO","Vêtement traditionnel à larges manches"],["SUSHI","Riz vinaigré et poisson cru"],["TORII","Portail rouge d'un sanctuaire"],["FUJI","Plus haut sommet du pays"],["KYOTO","Ancienne capitale aux mille temples"],["HAIKU","Poème court en trois vers"],["ORIGAMI","L'art de plier le papier"],["SAMOURAI","Guerrier au sabre"],["GEISHA","Artiste en kimono de Gion"],["BENTO","Boîte repas compartimentée"],["TSUNAMI","Vague géante venue de la mer"],["MANGA","Bande dessinée qui se lit de droite à gauche"],["ONSEN","Bain d'eau chaude naturelle"],["TATAMI","Natte en paille de riz"],["SHOGUN","Chef militaire du Japon d'autrefois"]]},
 {id:"cuisine",n:"En cuisine",k:"食",mots:[
+ ["BUCHE","Gâteau roulé qui imite un rondin de Noël"],
  ["CREPE","Fine galette de la Chandeleur"],["FOUET","Pour monter les blancs en neige"],["CANNELLE","Épice en bâton, parfum de Noël"],["SOUFFLE","Il retombe si on ouvre le four trop tôt"],["RISOTTO","Riz crémeux à l'italienne"],["VANILLE","Gousse d'une orchidée"],["BASILIC","Herbe du pesto"],["GAUFRE","Belge, de Liège ou de Bruxelles"],["MOUTARDE","Elle monte au nez"],["RAMEN","Bol de nouilles en bouillon"],["CARAMEL","Sucre fondu qui dore"],["SPECULOOS","Biscuit à la cassonade de la Saint-Nicolas"],["OMELETTE","On ne la fait pas sans casser des œufs"],["CITRON","Agrume jaune et acide"],["TAJINE","Plat mijoté au couvercle conique"]]},
 {id:"belgique",n:"Belgique",k:"白",mots:[
  ["BRUXELLES","Capitale de l'Europe"],["ATOMIUM","Neuf boules d'acier géantes"],["TINTIN","Reporter à la houppe"],["GAND","Ville des comtes et des Floralies"],["BRUGES","Venise du Nord"],["LIEGE","Cité ardente sur la Meuse"],["PRALINE","Chocolat fourré inventé à Bruxelles"],["FRITES","Cuites deux fois, servies en cornet"],["MANNEKEN","Petit bonhomme qui fait pipi"],["ARDENNES","Forêts et collines du sud"],["MEUSE","Fleuve de Namur et Liège"],["SAXOPHONE","Instrument inventé par Adolphe Sax"],["SCHTROUMPF","Petit être bleu de Peyo"],["ANVERS","Port et capitale du diamant"],["CHICON","Endive, en Belgique"]]},
 {id:"nature",n:"Au jardin",k:"花",mots:[
+ ["HOUX","Feuilles piquantes et boules rouges de l'hiver"], ["GUI","On s'embrasse dessous au Nouvel An"],
  ["ABEILLE","Elle butine et fait le miel"],["LAVANDE","Fleur violette de Provence"],["PIVOINE","Grosse fleur ronde de mai"],["HERISSON","Petit mammifère piquant qui mange les limaces"],["ROSEE","Gouttes du petit matin"],["TULIPE","Fleur emblème des Pays-Bas"],["ERABLE","Arbre aux feuilles rouges en automne"],["PAPILLON","Il sort de sa chrysalide"],["LUCIOLE","Insecte qui brille la nuit"],["MOUSSE","Tapis vert à l'ombre"],["BAMBOU","Il pousse de plus d'un mètre par jour"],["GLYCINE","Grappes mauves sur la pergola"],["COCCINELLE","Rouge à points noirs"],["JASMIN","Fleur blanche très parfumée"],["ARROSOIR","Pour donner à boire aux plantes"]]},
 {id:"voyage",n:"En voyage",k:"旅",mots:[
+ ["TRAINEAU","Il glisse sur la neige, tiré par des chiens"],
  ["VALISE","On la boucle avant de partir"],["PASSEPORT","Carnet pour passer les frontières"],["BOUSSOLE","Son aiguille montre le nord"],["ESCALE","Arrêt en cours de route"],["TRAIN","Il roule sur des rails"],["CARTE","Pour ne pas se perdre"],["SOUVENIR","On le ramène dans ses bagages"],["HOTEL","On y dort loin de chez soi"],["PLAGE","Sable et vagues"],["TAMPON","Il marque une étape dans le carnet"],["CROISIERE","Voyage en bateau d'escale en escale"],["DECALAGE","Horaire, il fatigue après un long vol"],["AVENTURE","Ce qu'on vit hors des sentiers battus"],["ROUTE","On la prend pour partir"]]},
 {id:"corps",n:"Corps & bien-être",k:"体",mots:[
+ ["TISANE","Boisson chaude et douce du soir"],
  ["FIBRES","On en trouve dans les légumes et le pain complet"],["PROTEINE","Bâtit les muscles"],["SOMMEIL","Sept à neuf heures par nuit pour un adulte"],["CALCIUM","Minéral des os"],["RESPIRER","Lentement, pour se calmer"],["YOGA","Postures et souffle"],["MARCHE","Activité simple, idéale chaque jour"],["HYDRATER","Boire assez d'eau"],["FER","Minéral des lentilles et des épinards"],["VITAMINE","La C est dans les agrumes"],["MUSCLE","Il travaille quand on bouge"],["ETIREMENT","Pour assouplir après l'effort"],["SOURIRE","Il fait du bien à qui le donne"],["ENERGIE","Elle vient de ce qu'on mange"]]},
 {id:"mots",n:"Les mots",k:"言",mots:[
+ ["PIANO","En italien, il veut dire « doucement »"],
  ["SYNONYME","Mot de même sens"],["VERBE","Il se conjugue"],["ACCENT","Aigu, grave ou circonflexe"],["RIME","Sons qui se répondent en fin de vers"],["DICTEE","Exercice où l'on écrit ce qu'on entend"],["VIRGULE","Petite pause dans la phrase"],["ADJECTIF","Il qualifie le nom"],["PROVERBE","Petite phrase de sagesse populaire"],["ROMAN","Long récit de fiction"],["POEME","Texte en vers"],["ALPHABET","De A à Z"],["ANAGRAMME","CHIEN en est une de NICHE"],["LETTRE","On la cachette avec un sceau"],["CONTE","Il était une fois"]]},
 {id:"sciences",n:"Ciel & sciences",k:"星",mots:[
+ ["SOLSTICE","Le jour le plus court, autour du 21 décembre"],
  ["LUNE","Satellite de la Terre"],["ETOILE","Le Soleil en est une"],["COMETE","Astre à longue queue"],["SATURNE","Planète aux anneaux"],["ARCENCIEL","Sept couleurs après la pluie"],["ATOME","Brique de la matière"],["AIMANT","Il attire le fer"],["ECLIPSE","La Lune cache le Soleil"],["VOLCAN","Il crache de la lave"],["ORBITE","Trajet d'une planète autour du Soleil"],["GALAXIE","Notre Voie lactée en est une"],["GRAVITE","Elle fait tomber la pomme"],["PRISME","Il décompose la lumière"],["AURORE","Boréale, elle danse dans le ciel du Nord"]]}
 ];
 
 // Curiosités en plus (7 par jour, ces nouvelles s'ajoutent à la rotation)
 NOC.curiosites.push(
+{c:"Musique",t:"« Douce nuit » a été chantée pour la première fois le 24 décembre 1818 à Oberndorf, en Autriche, accompagnée à la guitare. On raconte que l'orgue de l'église était en panne."},
+{c:"Nature",t:"Sur un houx, seules les plantes femelles portent des boules rouges : il faut un mâle pas trop loin pour qu'elles apparaissent."},
+{c:"Animaux",t:"Chez le renne, les femelles ont aussi des bois, un cas unique chez les cervidés. Elles les gardent souvent tout l'hiver."},
 {c:"Nature",t:"Un escargot peut dormir jusqu'à trois ans quand il fait trop sec : il s'enferme dans sa coquille et attend la pluie."},
 {c:"Japon",t:"Au Japon, on vend des pastèques carrées : elles poussent dans une boîte en verre et sont surtout décoratives."},
 {c:"Corps",t:"Ton cœur bat environ 100 000 fois par jour, sans que tu y penses une seule fois."},
@@ -41,6 +51,9 @@ NOC.curiosites.push(
 
 // Culture générale en plus (10 par jour, avec le quiz du lendemain)
 NOC.culture.push(
+{c:"Musique",t:"Beethoven était presque sourd quand sa 9e symphonie, celle de l'Ode à la joie, a été jouée pour la première fois en 1824.",q:"Quel compositeur était presque sourd lors de la création de sa 9e symphonie ?",a:"Beethoven",w:["Mozart","Chopin"]},
+{c:"Sciences",t:"Le solstice d'hiver, autour du 21 décembre, est le jour le plus court de l'année dans l'hémisphère nord. Ensuite, les jours rallongent.",q:"Comment s'appelle le jour le plus court de l'année ?",a:"Le solstice d'hiver",w:["L'équinoxe de printemps","Le zénith"]},
+{c:"Traditions",t:"Le sapin de Noël décoré vient d'Alsace et d'Allemagne : une trace écrite de 1521 est conservée à Sélestat, en Alsace.",q:"Dans quelle région trouve-t-on l'une des plus anciennes traces écrites du sapin de Noël ?",a:"L'Alsace",w:["La Bretagne","La Provence"]},
 {c:"Japon",t:"Le Japon s'appelle Nihon ou Nippon en japonais, ce qui signifie « l'origine du soleil ».",q:"Que signifie Nihon, le nom japonais du Japon ?",a:"L'origine du soleil",w:["La terre des îles","Le pays des fleurs"]},
 {c:"Belgique",t:"L'Atomium a été construit pour l'Exposition universelle de Bruxelles de 1958. Il représente un cristal de fer agrandi 165 milliards de fois.",q:"Pour quel événement l'Atomium a-t-il été construit ?",a:"L'Expo universelle de 1958",w:["Les JO de 1920","Le centenaire de la Belgique"]},
 {c:"Sciences",t:"La lumière du Soleil met environ 8 minutes pour arriver jusqu'à la Terre.",q:"Combien de temps met la lumière du Soleil pour atteindre la Terre ?",a:"Environ 8 minutes",w:["Environ 8 secondes","Environ 8 heures"]},

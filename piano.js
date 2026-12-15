@@ -93,6 +93,7 @@ const SONGS=[
  {id:'ode',n:"L'Ode à la joie",d:"Beethoven, 9e symphonie.",x:'E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 E4 D4 D4 E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 D4 C4 C4'},
  {id:'jacques',n:"Frère Jacques",d:"Attention au Sol grave à la fin.",x:'C4 D4 E4 C4 C4 D4 E4 C4 E4 F4 G4 E4 F4 G4 G4 A4 G4 F4 E4 C4 G4 A4 G4 F4 E4 C4 C4 G3 C4 C4 G3 C4'},
  {id:'maman',n:"Ah ! Vous dirai-je, maman",d:"La mélodie de « Twinkle twinkle ».",x:'C4 C4 G4 G4 A4 A4 G4 F4 F4 E4 E4 D4 D4 C4 G4 G4 F4 F4 E4 E4 D4 G4 G4 F4 F4 E4 E4 D4 C4 C4 G4 G4 A4 A4 G4 F4 F4 E4 E4 D4 D4 C4'},
+ {id:'nuit',n:"Douce nuit",d:"Noël 🎄 Ta première touche noire : Fa♯.",x:'D4 E4 D4 B3 D4 E4 D4 B3 A4 A4 F#4 G4 G4 D4 E4 E4 G4 F#4 E4 D4 E4 D4 B3 E4 E4 G4 F#4 E4 D4 E4 D4 B3 A4 A4 C5 A4 F#4 G4 B4 G4 D4 B3 D4 C4 A3 G3'},
  {id:'vent',n:"Vive le vent",d:"Pour les fêtes 🎄",x:'E4 E4 E4 E4 E4 E4 E4 G4 C4 D4 E4 F4 F4 F4 F4 F4 E4 E4 E4 E4 D4 D4 E4 D4 G4'}];
 R.piano=function(){S.piano=S.piano||{songs:{}};
   V().innerHTML=`${backBtn()}<h2 style="font-size:30px">🎹 Mon petit piano</h2><div class="muted small">Touche les touches pour jouer. Le petit point marque le Do central. Monte le son du téléphone 🔊</div>
@@ -108,7 +109,7 @@ window.pianoSong=function(id){const s=SONGS.find(x=>x.id===id),N=s.x.split(' ');
     $('#sl').innerHTML=N.map((n,j)=>`<span class="${j<i?'ok':j===i?'cur':''}">${fr(n)}</span>`).join(' ');const c=$('#sl .cur');if(c)c.scrollIntoView({block:'nearest',inline:'center'})}
   kb._tap=(n,k)=>{if(i>=N.length)return;if(n===N[i]){i++;if(i>=N.length)return finish();draw()}else{miss++;k.classList.add('nope');setTimeout(()=>k.classList.remove('nope'),350)}};
   function finish(){draw();const first=!S.piano.songs[id];S.piano.songs[id]=(S.piano.songs[id]||0)+1;const d=dayRec();const gain=d.piano?0:10;d.piano=1;save();if(gain)addXP(gain);if(window.petals)petals(16);
-    $('#sl').insertAdjacentHTML('afterend',`<div class="expl">🎉 Bravo, tu as joué « ${esc(s.n)} » jusqu'au bout${miss?` (${miss} fausse${miss>1?'s':''} note${miss>1?'s':''}, c'est normal)`:', sans une fausse note'} !${gain?' +10 🌸':''}${first?'<br>Prochaine étape : la jouer sur un vrai clavier, en position de Do.':''}</div>`)}
+    $('#sl').insertAdjacentHTML('afterend',`<div class="expl">🎉 Bravo, tu as joué « ${esc(s.n)} » jusqu'au bout${miss?` (${miss} fausse${miss>1?'s':''} note${miss>1?'s':''}, c'est normal)`:', sans une fausse note'} !${gain?' +10 🌸':''}${first?'<br>Prochaine étape : la jouer sur un vrai clavier'+(/#/.test(s.x)?', le pouce de la main droite sur le Sol.':', en position de Do.'):''}</div>`)}
   $('#lis').onclick=()=>seq(N,380);$('#rst').onclick=()=>pianoSong(id);draw()};
 const rc=R.course;R.course=function(c){const r=rc.apply(this,arguments);if(c==='pi'){const h=document.querySelector('#view h2');if(h)h.insertAdjacentHTML('afterend',`<button class="btn gold" onclick="go('piano')">🎹 Mon petit piano : jouer et suivre des chansons</button>`)}return r};
 })();
