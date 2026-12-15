@@ -559,6 +559,20 @@ html.night .wpin b{background:rgba(30,24,28,.8);color:#e8dde0}
 .songline .cur{background:var(--wine);color:#fff}
 html.night .pk.w{background:linear-gradient(#f4ecee,#e4d6da);border-color:#8a7a80}
 html.night .pk.hi.w{background:linear-gradient(#fde3ea,#f0a0b4)}
+.actuhome{display:flex;gap:12px;align-items:center;width:100%;text-align:left;color:var(--text)}
+.actu-ic{font-size:28px;line-height:1;flex:none}
+.actu-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--wine);margin-left:6px;vertical-align:middle}
+.actu-it summary{display:flex;gap:12px;align-items:flex-start;cursor:pointer;list-style:none}
+.actu-it summary::-webkit-details-marker{display:none}
+.actu-it summary b{display:block;font-family:var(--serif);font-size:17px;line-height:1.3}
+.actu-it p{line-height:1.55;margin:10px 0}
+.actu-why{background:var(--bg2);border-radius:12px;padding:10px 12px;line-height:1.5;font-size:14px}
+.actu-src{display:inline-block;margin-top:8px;font-size:13px;color:var(--gold2)}
+.actu-btns{gap:8px}.actu-btns .btn{flex:1;margin-top:10px}
+.actu-done{margin-top:10px}
+.actu-brief{border-left:4px solid var(--wine)}
+.actu-arch .card{box-shadow:none}
+.actu-ad{margin:14px 0 4px;text-transform:capitalize}
 </style>
 </head>
 <body>
@@ -662,7 +676,7 @@ R.home=function(){
 
 /* ===================== Apprendre ===================== */
 R.learn=function(){const d=dayRec();
-  const T=[['parcours','🎓','Mes parcours','Niveaux, examens, omikuji'],['coach','📈','Mon évolution','Ton niveau et ton plan'],['curio','✨','Curiosités','7 fun facts par jour'],['defis','⚡','Défis express','Gagner des pétales vite'],['nut','🌿','Corps & nutrition','Devenir experte de ton corps'],['mem','🗝️','Mémoire','Techniques et exercices'],['cul','📜','Culture générale','10 faits par jour'],['lang','🌸','Langues','EN · NL · FR à l\'oral'],['piano','🎹','Piano','Le clavier, de zéro'],['cyber','🛡️','Cybersécurité','Découverte, de zéro'],['carnet','🌸','Carnet','Révisions espacées']];
+  const T=[['parcours','🎓','Mes parcours','Niveaux, examens, omikuji'],['coach','📈','Mon évolution','Ton niveau et ton plan'],['curio','✨','Curiosités','7 fun facts par jour'],['defis','⚡','Défis express','Gagner des pétales vite'],['nut','🌿','Corps & nutrition','Devenir experte de ton corps'],['mem','🗝️','Mémoire','Techniques et exercices'],['cul','📜','Culture générale','10 faits par jour'],['actu','🗞️','Le monde du jour','Actus étonnantes, vérifiées'],['lang','🌸','Langues','EN · NL · FR à l\'oral'],['piano','🎹','Piano','Le clavier, de zéro'],['cyber','🛡️','Cybersécurité','Découverte, de zéro'],['carnet','🌸','Carnet','Révisions espacées']];
   V().innerHTML=`<h2 style="font-size:30px;margin:6px 0 2px">Apprendre</h2><div class="muted small">Choisis ton chapitre.</div>
   <div class="grid2">${T.map(([v,i,t,s])=>`<button class="tile ${d[v]?'done':''}" onclick="go('${v}')"><div class="ic">${i}</div><div><b>${t}</b><span>${d[v]?'✓ fait aujourd\'hui':s}</span></div></button>`).join('')}</div>`};
 
@@ -960,5 +974,6 @@ try{if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serv
 <script src="art.js"></script>
 <script src="jardin.js"></script>
 <script src="coree.js"></script>
+<script src="actu.js"></script>
 </body>
 </html>

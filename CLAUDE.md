@@ -35,3 +35,7 @@ Hanami (花見) est l'appli de Fabienne : un jardin zen où elle apprend un peu 
 - Ne rien supprimer de ce qu'elle a gagné. Ne jamais modifier journal.json (écrit par l'appli).
 - Avant de pousser : `node --check` sur chaque JS modifié ; si Playwright est là, ouvrir l'appli (vrai toucher sur le sceau de la lettre, pas de `force`) et vérifier zéro erreur de page.
 - Commits courts en français sur `main`.
+
+## Le monde du jour (actu)
+- `actu.json` (public) : `{updated, editions:[{d, brief, items:[{cat, ic, t, s, why, src:{n,u}, q, a, w:[2 leurres]}]}]}`, la plus récente en premier, garder 14 éditions. `actu.js` : carte sur l'accueil (point non lu), écran `go('actu')`, « Je l'ignorais » +3 / « Je savais » +2, quiz de l'édition d'avant (+5 par bonne réponse, une fois). État `S.actu` {seen, r, qz}.
+- Chaque matin, 5 actus générales, étonnantes et positives ou instructives (science, espace, nature, culture, société, histoire, inventions), des 7 derniers jours, vérifiées et sourcées, résumées avec tes mots. Pas de politique clivante, pas de faits divers tristes, rien de médical personnalisé.

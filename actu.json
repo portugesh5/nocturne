@@ -1,0 +1,96 @@
+{
+"updated": "2026-12-15",
+"editions": [
+{
+"d": "2026-12-15",
+"brief": "Une sonde chinoise vient de prélever un bout de la « quasi-lune » de la Terre, qui pourrait être un éclat de notre propre Lune.",
+"items": [
+{
+"cat": "Espace",
+"ic": "🚀",
+"t": "Un morceau de la « quasi-lune » de la Terre est en route",
+"s": "Le 5 décembre, la sonde chinoise Tianwen-2 a prélevé des échantillons sur Kamoʻoalewa, un petit astéroïde qui accompagne la Terre autour du Soleil. La Chine devient le 3e pays à rapporter un bout d'astéroïde, après le Japon et les États-Unis. La capsule doit atterrir dans le désert de Gobi vers novembre 2027.",
+"why": "Kamoʻoalewa pourrait être un éclat de notre Lune, arraché par un impact il y a très longtemps. Si c'est confirmé, on aura ramené un morceau de Lune… sans aller sur la Lune.",
+"src": {
+"n": "The Planetary Society",
+"u": "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa"
+},
+"q": "Quel pays a rapporté le premier des échantillons d'astéroïde, bien avant la Chine ?",
+"a": "Le Japon",
+"w": [
+"La France",
+"L'Inde"
+]
+},
+{
+"cat": "Nature",
+"ic": "🐋",
+"t": "Bonne nouvelle pour le rorqual boréal",
+"s": "Le 3 décembre, l'UICN a fait passer le rorqual boréal de « en danger » à « vulnérable ». On compte environ 45 000 adultes, contre à peu près 15 000 au milieu des années 1970.",
+"why": "La population a triplé en 50 ans grâce à l'interdiction de la chasse commerciale. La preuve qu'une décision prise ensemble peut vraiment sauver une espèce.",
+"src": {
+"n": "Down To Earth",
+"u": "https://www.downtoearth.org.in/wildlife-biodiversity/sei-whale-rebounds-once-extinct-in-the-wild-arabian-oryx-edges-towards-recovery-iucn"
+},
+"q": "Pourquoi le rorqual boréal va-t-il mieux aujourd'hui ?",
+"a": "L'interdiction de la chasse commerciale",
+"w": [
+"Des bébés élevés en aquarium",
+"Le réchauffement des océans"
+]
+},
+{
+"cat": "Culture",
+"ic": "🎎",
+"t": "56 nouveaux trésors vivants de l'humanité",
+"s": "Réunie à Xiamen, en Chine, du 30 novembre au 5 décembre, l'UNESCO a inscrit 56 traditions sur sa liste du patrimoine culturel immatériel, plus 3 qui demandent une sauvegarde urgente. La liste compte désormais 903 éléments venus de 161 pays.",
+"why": "Le patrimoine immatériel, ce sont des savoir-faire, des fêtes, des chants ou des recettes, pas des monuments. L'Eswatini, le Lesotho, le Soudan du Sud et la Tanzanie y entrent pour la première fois.",
+"src": {
+"n": "UNESCO",
+"u": "https://ich.unesco.org/fr/actualites/21com-bilan-de-la-session-13625"
+},
+"q": "Combien d'éléments compte maintenant le patrimoine immatériel de l'UNESCO ?",
+"a": "Environ 900",
+"w": [
+"Environ 90",
+"Environ 9 000"
+]
+},
+{
+"cat": "Société",
+"ic": "🐾",
+"t": "Au Mexique, les animaux deviennent des êtres sensibles",
+"s": "Le 18 novembre, les députés mexicains ont adopté une loi nationale sur le bien-être animal, déjà votée par le Sénat en septembre. Elle reconnaît les animaux comme des êtres sensibles, crée un registre national des animaux de compagnie et prévoit de lourdes amendes.",
+"why": "Jusqu'ici, chaque État mexicain avait ses propres règles. Détail qui fait débat : la loi n'interdit ni la corrida ni les combats de coqs.",
+"src": {
+"n": "Humane World for Animals",
+"u": "https://www.humaneworld.org/es/news/mexico-passes-landmark-animal-welfare-law"
+},
+"q": "Que crée la nouvelle loi mexicaine sur les animaux ?",
+"a": "Un registre national des animaux de compagnie",
+"w": [
+"Un permis pour avoir un chat",
+"Une interdiction de la corrida"
+]
+},
+{
+"cat": "Science",
+"ic": "🏜️",
+"t": "Le sable des dunes raconte la force du vent",
+"s": "Des chercheurs de Stanford ont étudié 24 champs de dunes et 30 ans de mesures de vent (revue PNAS, 16 novembre). Résultat : la taille moyenne des grains d'une dune révèle la vitesse des vents qui l'ont formée. Ça marche sur Terre… et sur Mars.",
+"why": "Une dune devient un anémomètre naturel : des grains de 0,2 mm, c'est un vent d'environ 26 km/h. On peut même lire les vents d'il y a 3 milliards d'années dans des grès anciens.",
+"src": {
+"n": "Stanford University",
+"u": "https://news.stanford.edu/stories/2026/11/sand-dunes-wind-speed-climate-research"
+},
+"q": "Que peut-on deviner en mesurant les grains de sable d'une dune ?",
+"a": "La vitesse des vents qui l'ont formée",
+"w": [
+"L'âge exact de la planète",
+"La température de l'eau proche"
+]
+}
+]
+}
+]
+}
