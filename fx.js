@@ -4,11 +4,19 @@
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const view=document.getElementById('view');
 
+/* --- Noël : du 1er décembre au 6 janvier, flocons à la place des pétales (désactivable) --- */
+const _d=new Date(),_m=_d.getMonth()+1,_j=_d.getDate();
+window.HN_XMAS_SEASON=_m===12||(_m===1&&_j<=6);
+let _xo='';try{_xo=localStorage.getItem('hn_xmas')||''}catch(e){}
+window.HN_XMAS=window.HN_XMAS_SEASON&&_xo!=='off';
+if(window.HN_XMAS)document.body.classList.add('xmas');
+const FLK=['❄','❅','❆','✻'];
+const flake=el=>{el.textContent=FLK[Math.floor(Math.random()*FLK.length)];el.style.setProperty('--s',(10+Math.random()*12).toFixed(0)+'px')};
 /* --- Pétales qui tombent doucement en fond (id historique #embers) --- */
-if(!RM){const em=document.createElement('div');em.id='embers';for(let i=0;i<7;i++){const s=document.createElement('i');s.style.left=(Math.random()*100)+'vw';s.style.animationDelay=(-Math.random()*18)+'s';s.style.animationDuration=(14+Math.random()*12)+'s';s.style.setProperty('--dx',(Math.random()*60-30)+'px');s.style.opacity=(.25+Math.random()*.5).toFixed(2);em.appendChild(s)}document.body.prepend(em)}
+if(!RM){const em=document.createElement('div');em.id='embers';for(let i=0;i<(window.HN_XMAS?14:7);i++){const s=document.createElement('i');if(window.HN_XMAS)flake(s);s.style.left=(Math.random()*100)+'vw';s.style.animationDelay=(-Math.random()*18)+'s';s.style.animationDuration=(14+Math.random()*12)+'s';s.style.setProperty('--dx',(Math.random()*60-30)+'px');s.style.opacity=(.25+Math.random()*.5).toFixed(2);em.appendChild(s)}document.body.prepend(em)}
 
 /* --- Pétales (récompenses) --- */
-window.petals=function(n){if(RM)return;n=n||10;for(let i=0;i<n;i++){const p=document.createElement('div');p.className='petal';p.style.left=(Math.random()*96)+'vw';p.style.animationDelay=(Math.random()*.6)+'s';p.style.animationDuration=(2.4+Math.random()*1.6)+'s';p.style.setProperty('--r',(Math.random()*540-270)+'deg');p.style.setProperty('--dx',(Math.random()*120-60)+'px');document.body.appendChild(p);setTimeout(()=>p.remove(),4800)}};
+window.petals=function(n){if(RM)return;n=n||10;for(let i=0;i<n;i++){const p=document.createElement('div');p.className='petal';if(window.HN_XMAS)flake(p);p.style.left=(Math.random()*96)+'vw';p.style.animationDelay=(Math.random()*.6)+'s';p.style.animationDuration=(2.4+Math.random()*1.6)+'s';p.style.setProperty('--r',(Math.random()*540-270)+'deg');p.style.setProperty('--dx',(Math.random()*120-60)+'px');document.body.appendChild(p);setTimeout(()=>p.remove(),4800)}};
 const _fg=window.floatGain;if(_fg)window.floatGain=function(n){_fg(n);if(n>=20)petals(Math.min(18,6+Math.floor(n/10)))};
 
 

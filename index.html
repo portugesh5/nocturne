@@ -603,6 +603,17 @@ body.pf-on{overflow:hidden}
 .pf-bar #pfprev{flex:0 0 52px;font-size:22px}
 .pf-bar button.on{background:linear-gradient(180deg,#eb9db0,#d9738c);border-color:#d9738c;color:#fff;flex:1.4}
 .pf-bar button:disabled{opacity:.4}
+/* ====== Noël (body.xmas, du 1er déc. au 6 janv.) ====== */
+body.xmas #embers i,body.xmas .petal{background:none;border-radius:0;width:auto;height:auto;box-shadow:none;font-size:var(--s,14px);line-height:1;color:#8fbbe3;text-shadow:0 0 2px #fff,0 0 6px rgba(120,170,220,.55)}
+body.xmas #embers i{animation-name:fallsnow}
+body.xmas .petal{animation-name:snowburst}
+@keyframes fallsnow{0%{transform:translate(0,0) rotate(0)}25%{transform:translate(calc(var(--dx) * .6),28vh) rotate(60deg)}50%{transform:translate(calc(var(--dx) * -.4),55vh) rotate(120deg)}75%{transform:translate(var(--dx),82vh) rotate(190deg)}100%{transform:translate(calc(var(--dx) * .2),110vh) rotate(260deg);opacity:.15}}
+@keyframes snowburst{to{transform:translate(var(--dx),105vh) rotate(var(--r));opacity:.15}}
+html.night body.xmas #embers i,html.night body.xmas .petal{color:#eef6ff;text-shadow:0 0 6px rgba(200,225,255,.7)}
+body.xmas .top::after{left:10px;right:10px;bottom:-3px;height:8px;background:radial-gradient(circle,#d94a5a 0 2.4px,transparent 3px) 0 50%/36px 8px repeat-x,radial-gradient(circle,#e8b74a 0 2.4px,transparent 3px) 12px 50%/36px 8px repeat-x,radial-gradient(circle,#4f9a6a 0 2.4px,transparent 3px) 24px 50%/36px 8px repeat-x;animation:twinkle 2.6s ease-in-out infinite}
+@keyframes twinkle{50%{opacity:.55;filter:brightness(1.35)}}
+body.xmas .top::before{content:"";position:absolute;left:10px;right:10px;bottom:0;height:3px;border-top:1px solid rgba(120,90,70,.35);border-radius:0 0 50% 50%/0 0 100% 100%}
+@media (prefers-reduced-motion: reduce){body.xmas .top::after{animation:none}}
 </style>
 </head>
 <body>

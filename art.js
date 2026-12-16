@@ -56,8 +56,9 @@ const home=R.home;R.home=function(){const r=home.apply(this,arguments);try{
     c.insertAdjacentHTML('afterbegin',`<div class="medals">${NOC.rangs.map((x,j)=>img(j<=i?'rang-'+j:'rang-lock',j===i?'cur':'',x[1])).join('')}</div>`);
     rk.insertAdjacentHTML('beforebegin',img('rang-'+i,'rmedal'))}
   const night=document.documentElement.classList.contains('night');
-  view.insertAdjacentHTML('beforeend',`<button class="btn ghost themebtn" onclick="hnTheme()">${night?'☀️ Revenir au thème jour':'🌙 Passer au thème nuit'}</button>`);
+  view.insertAdjacentHTML('beforeend',`<button class="btn ghost themebtn" onclick="hnTheme()">${night?'☀️ Revenir au thème jour':'🌙 Passer au thème nuit'}</button>`+(window.HN_XMAS_SEASON?`<button class="btn ghost themebtn" onclick="hnXmas()">${window.HN_XMAS?'🌸 Remettre les pétales':'❄️ Remettre la neige de Noël'}</button>`:''));
 }catch(e){}return r};
+window.hnXmas=function(){try{localStorage.setItem('hn_xmas',window.HN_XMAS?'off':'on')}catch(e){}location.reload()};
 window.hnTheme=function(){const h=document.documentElement;const n=!h.classList.contains('night');h.classList.toggle('night',n);try{localStorage.setItem('hn_theme',n?'night':'day')}catch(e){}
   const m=document.querySelector('meta[name=theme-color]');if(m)m.content=n?'#1a1418':'#fbf6f3';R.home()};
 
