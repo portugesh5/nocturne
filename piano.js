@@ -7,8 +7,8 @@ const FR={C:'Do',D:'Ré',E:'Mi',F:'Fa',G:'Sol',A:'La',B:'Si'};
 const SEMI={C:0,D:2,E:4,F:5,G:7,A:9,B:11};
 function midi(n){const m=/^([A-G])(#?)(\d)$/.exec(n);return 12*(+m[3]+1)+SEMI[m[1]]+(m[2]?1:0)}
 function fr(n){const m=/^([A-G])(#?)/.exec(n);return FR[m[1]]+(m[2]?'♯':'')}
-let ac=null;
-function play(n,dur){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();
+let ac=null,quietUntil=0;
+function play(n,dur){quietUntil=performance.now()+((dur||1.6)*1000)+200;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();
   const f=440*Math.pow(2,(midi(n)-69)/12),t=ac.currentTime,d=dur||1.6;const g=ac.createGain();g.connect(ac.destination);
   g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.32,t+.008);g.gain.exponentialRampToValueAtTime(.12,t+.25);g.gain.exponentialRampToValueAtTime(.0008,t+d);
   [[1,'triangle',1],[2,'sine',.35],[3,'sine',.12],[4,'sine',.05]].forEach(([h,ty,a])=>{const o=ac.createOscillator(),og=ac.createGain();o.type=ty;o.frequency.value=f*h;og.gain.value=a;o.connect(og);og.connect(g);o.start(t);o.stop(t+d+.05)})}catch(e){}}
@@ -98,18 +98,61 @@ const SONGS=[
 R.piano=function(){S.piano=S.piano||{songs:{}};
   V().innerHTML=`${backBtn()}<h2 style="font-size:30px">🎹 Mon petit piano</h2><div class="muted small">Touche les touches pour jouer. Le petit point marque le Do central. Monte le son du téléphone 🔊</div>
   <div class="card">${kbHTML({from:'G3',to:'E5',id:'free'})}<div class="row" style="margin-top:8px"><button class="btn ghost" id="lab">Cacher les noms</button><button class="btn ghost" onclick="R.course('pi')">🎓 Le parcours</button></div></div>
-  <h3>Joue une chanson</h3><div class="muted small">La touche à jouer s'allume : suis-la. C'est exactement le chemin que feront tes doigts sur un vrai piano.</div>
+  <h3>Joue une chanson</h3><div class="muted small">La touche à jouer s'allume : suis-la, sans chrono. Sur un vrai piano, touche 🎤 : l'appli t'écoute et avance avec toi.</div>
   ${SONGS.map(s=>`<button class="card tile" style="width:100%;min-height:0;display:block" onclick="pianoSong('${s.id}')"><b>${S.piano.songs[s.id]?'✓ ':''}${esc(s.n)}</b><span>${esc(s.d)} · ${s.x.split(' ').length} notes</span></button>`).join('')}`;
   let on=true;$('#lab').onclick=()=>{on=!on;document.querySelectorAll('#free .pk i').forEach(i=>i.style.visibility=on?'':'hidden');$('#lab').textContent=on?'Cacher les noms':'Montrer les noms'}};
-window.pianoSong=function(id){const s=SONGS.find(x=>x.id===id),N=s.x.split(' ');let i=0,miss=0;
-  V().innerHTML=`<button class="back" onclick="go('piano')">‹ Mon petit piano</button><h2 style="font-size:26px">${esc(s.n)}</h2>
-  <div class="card"><div class="songline" id="sl"></div>${kbHTML({from:'G3',to:'E5',id:'sk'})}<div class="row" style="margin-top:8px"><button class="btn ghost" id="lis">🔊 Écouter la chanson</button><button class="btn ghost" id="rst">Recommencer</button></div></div>`;
+/* ---------- Suivre une chanson : écran « focus », tout tient sur un écran, sans chrono ----------
+   On avance en touchant la bonne touche, avec « Suivante » / barre espace / flèche, ou en jouant sur un vrai piano (micro). */
+const POS=['C4','D4','E4','F4','G4'];
+function finger(n,base){const r=range(base,'C6').filter(x=>!x.includes('#')).slice(0,5);const k=r.indexOf(n);return k<0?0:k+1}
+function songBase(N){for(const b of ['C4','G3','D4','F4','G4']){const r=range(b,'C6').filter(x=>!x.includes('#')).slice(0,5);if(N.every(n=>r.includes(n)))return b}return ''}
+let wake=null,mic=null;
+function stopAll(){try{wake&&wake.release()}catch(e){}wake=null;if(mic){mic.stop();mic=null}document.removeEventListener('keydown',onKey);const o=$('#pfocus');if(o)o.remove();document.body.classList.remove('pf-on')}
+let onKey=()=>{};
+window.pianoSong=function(id){stopAll();const s=SONGS.find(x=>x.id===id),N=s.x.split(' ');let i=0,miss=0,done=false;const base=songBase(N);
+  const el=document.createElement('div');el.id='pfocus';el.className='pfocus';document.body.appendChild(el);document.body.classList.add('pf-on');
+  el.innerHTML=`<div class="pf-top"><button class="pf-x" id="pfx" aria-label="Fermer">‹</button><div class="pf-t"><b>${esc(s.n)}</b><div class="prog"><i id="pfp"></i></div></div><button class="pf-mic" id="pfm" title="Je joue sur mon vrai piano">🎤</button></div>
+  <div class="pf-mid"><div class="pf-prev" id="pfa"></div><div class="pf-note" id="pfn"></div><div class="pf-fing" id="pff"></div><div class="pf-next" id="pfb"></div><div class="pf-msg" id="pfmsg">${base?`Pose ta main droite : le pouce sur le ${fr(base)}. Prends ton temps, il n'y a pas de chrono.`:`Prends ton temps, il n'y a pas de chrono.`}</div></div>
+  <div class="pf-kb">${kbHTML({from:'G3',to:'E5',id:'sk'})}</div>
+  <div class="pf-bar"><button id="pfprev" aria-label="Note précédente">‹</button><button id="pfhear">🔊 La note</button><button id="pfall">🎵 Tout</button><button id="pfnext" class="on">Suivante ›</button></div>`;
   const kb=$('#sk');
-  function draw(){kb.querySelectorAll('.pk').forEach(k=>k.classList.toggle('hi',k.dataset.n===N[i]));
-    $('#sl').innerHTML=N.map((n,j)=>`<span class="${j<i?'ok':j===i?'cur':''}">${fr(n)}</span>`).join(' ');const c=$('#sl .cur');if(c)c.scrollIntoView({block:'nearest',inline:'center'})}
-  kb._tap=(n,k)=>{if(i>=N.length)return;if(n===N[i]){i++;if(i>=N.length)return finish();draw()}else{miss++;k.classList.add('nope');setTimeout(()=>k.classList.remove('nope'),350)}};
-  function finish(){draw();const first=!S.piano.songs[id];S.piano.songs[id]=(S.piano.songs[id]||0)+1;const d=dayRec();const gain=d.piano?0:10;d.piano=1;save();if(gain)addXP(gain);if(window.petals)petals(16);
-    $('#sl').insertAdjacentHTML('afterend',`<div class="expl">🎉 Bravo, tu as joué « ${esc(s.n)} » jusqu'au bout${miss?` (${miss} fausse${miss>1?'s':''} note${miss>1?'s':''}, c'est normal)`:', sans une fausse note'} !${gain?' +10 🌸':''}${first?'<br>Prochaine étape : la jouer sur un vrai clavier'+(/#/.test(s.x)?', le pouce de la main droite sur le Sol.':', en position de Do.'):''}</div>`)}
-  $('#lis').onclick=()=>seq(N,380);$('#rst').onclick=()=>pianoSong(id);draw()};
+  function draw(){const n=N[i];kb.querySelectorAll('.pk').forEach(k=>k.classList.toggle('hi',!done&&k.dataset.n===n));
+    $('#pfp').style.width=(i/N.length*100)+'%';
+    $('#pfa').innerHTML=N.slice(Math.max(0,i-3),i).map(x=>`<span>${fr(x)}</span>`).join('');
+    $('#pfn').textContent=done?'🎉':fr(n);const f=!done&&base?finger(n,base):0;$('#pff').textContent=done?'':(f?`doigt ${f}`:'');
+    $('#pfb').innerHTML=done?'':N.slice(i+1,i+5).map((x,j)=>`<span style="opacity:${1-j*.18}">${fr(x)}</span>`).join('');
+    $('#pfprev').disabled=i===0||done;$('#pfnext').textContent=done?'Rejouer':'Suivante ›'}
+  function next(manual){if(done){pianoSong(id);return}i++;if(i>=N.length){finish();return}draw();if(manual&&!mic)play(N[i],.9)}
+  function prev(){if(i>0&&!done){i--;draw()}}
+  kb._tap=(n,k)=>{if(done)return;if(n===N[i])next();else{miss++;k.classList.add('nope');setTimeout(()=>k.classList.remove('nope'),350)}};
+  function finish(){done=true;i=N.length;draw();const first=!S.piano.songs[id];S.piano.songs[id]=(S.piano.songs[id]||0)+1;const d=dayRec();const gain=d.piano?0:10;d.piano=1;save();if(gain)addXP(gain);if(window.petals)petals(16);
+    $('#pfmsg').innerHTML=`Bravo, tu as joué « ${esc(s.n)} » jusqu'au bout${miss?` (${miss} fausse${miss>1?'s':''} note${miss>1?'s':''}, c'est normal)`:', sans une fausse note'} !${gain?' +10 🌸':''}${first&&!mic?`<br>Prochaine étape : sur un vrai clavier, touche 🎤 et joue, l'appli t'écoute.`:''}`}
+  onKey=e=>{if(e.key===' '||e.key==='ArrowRight'||e.key==='Enter'){e.preventDefault();next(true)}else if(e.key==='ArrowLeft'){e.preventDefault();prev()}else if(e.key==='Escape')close()};
+  document.addEventListener('keydown',onKey);
+  function close(){stopAll();go('piano')}
+  $('#pfx').onclick=close;$('#pfnext').onclick=()=>next(true);$('#pfprev').onclick=prev;$('#pfhear').onclick=()=>!done&&play(N[i]);$('#pfall').onclick=()=>seq(N,420);
+  $('#pfm').onclick=()=>{if(mic){mic.stop();mic=null;$('#pfm').classList.remove('on');$('#pfmsg').textContent='Micro coupé. Touche les notes à l\'écran ou appuie sur « Suivante ».';return}
+    $('#pfmsg').textContent='J\'active le micro… autorise-le si ton téléphone te le demande.';
+    listen(m=>{if(done)return false;const t=midi(N[i]);if(m===t||m===t-12||m===t+12){flash([N[i]]);next();return true}return false}).then(h=>{mic=h;$('#pfm').classList.add('on');$('#pfmsg').textContent='🎤 Je t\'écoute : joue la note sur ton piano, j\'avance toute seule. Pas de chrono.'}).catch(()=>{$('#pfmsg').textContent='Le micro n\'est pas disponible. Pas grave : appuie sur « Suivante » (ou la barre espace) après chaque note.'})};
+  try{navigator.wakeLock&&navigator.wakeLock.request('screen').then(w=>wake=w).catch(()=>{})}catch(e){}
+  draw()};
+
+/* Micro : reconnaît la note jouée (autocorrélation), une note = une attaque */
+function listen(cb){return navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}}).then(stream=>{
+  ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();
+  const src=ac.createMediaStreamSource(stream),an=ac.createAnalyser();an.fftSize=4096;src.connect(an);const buf=new Float32Array(an.fftSize);
+  let run=true,armed=true,floor=1,last=0,cand=-1,cnt=0;
+  function tick(){if(!run)return;an.getFloatTimeDomainData(buf);let r=0;for(const v of buf)r+=v*v;r=Math.sqrt(r/buf.length);const now=performance.now();
+    floor=Math.min(floor,r);if(r<.012||r<floor*1.6){armed=true;cand=-1;cnt=0;floor=Math.max(r,.0005)}
+    else if(armed&&now-last>180&&now>quietUntil){const f=pitch(buf,ac.sampleRate);if(f){const m=Math.round(69+12*Math.log2(f/440));if(m===cand)cnt++;else{cand=m;cnt=1}
+      if(cnt>=2&&cb(m)){armed=false;last=now;floor=r}}}
+    requestAnimationFrame(tick)}
+  tick();return{stop(){run=false;stream.getTracks().forEach(t=>t.stop());try{src.disconnect()}catch(e){}}}})}
+function pitch(b,sr){const n=b.length;let mn=Math.floor(sr/1100),mx=Math.floor(sr/70);const c=new Float32Array(mx+2);
+  for(let l=mn;l<=mx+1;l++){let s=0;for(let k=0;k<n-l;k++)s+=b[k]*b[k+l];c[l]=s}
+  let e=0;for(let k=0;k<n;k++)e+=b[k]*b[k];let best=-1,bv=0;for(let l=mn+1;l<=mx;l++){if(c[l]>c[l-1]&&c[l]>=c[l+1]&&c[l]>bv){bv=c[l];best=l}}
+  if(best<0||bv<e*.3)return 0;// premier pic assez fort (évite l'octave du dessous)
+  for(let l=mn+1;l<best;l++){if(c[l]>c[l-1]&&c[l]>=c[l+1]&&c[l]>bv*.86){best=l;break}}
+  const a=c[best-1],m=c[best],z=c[best+1],d=(a-z)/(2*(a-2*m+z))||0;return sr/(best+d)}
 const rc=R.course;R.course=function(c){const r=rc.apply(this,arguments);if(c==='pi'){const h=document.querySelector('#view h2');if(h)h.insertAdjacentHTML('afterend',`<button class="btn gold" onclick="go('piano')">🎹 Mon petit piano : jouer et suivre des chansons</button>`)}return r};
 })();

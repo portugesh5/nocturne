@@ -25,6 +25,7 @@ Hanami (花見) est l'appli de Fabienne : un jardin zen où elle apprend un peu 
 
 ## Piano
 - `piano.js` : parcours `pi` (NOC.cursus.pi, niveaux p1 Découvrir le clavier, p2 Lire et compter, p3 Premiers morceaux ; leçons {t,m,x,qz,demo}), questions avec `kb` (clavier surligné) ou `play` (écoute), son Web Audio sans fichier. « Mon petit piano » (`go('piano')`) : clavier libre + chansons à suivre (SONGS, notes `C4 D4…`). Ajouter des chansons (mélodies du domaine public, vérifiées note à note) pour la garder motivée.
+- Suivre une chanson (`pianoSong(id)`) : écran « focus » plein écran (`#pfocus`), tout tient sans scroll, aucun chrono. On avance en touchant la bonne touche, avec « Suivante » / barre espace / flèche (← pour revenir), ou avec 🎤 : le micro reconnaît la note jouée sur un vrai piano (autocorrélation, `listen`), et ignore le son de l'appli (`quietUntil`). Doigté affiché si la chanson tient dans une position de 5 doigts (`songBase`). Écran gardé allumé (wake lock).
 
 ## Destinations du voyage
 - Japon : `NOC.voyage` (hanami.js), 20 étapes, `S.hn.v`.

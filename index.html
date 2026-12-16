@@ -583,6 +583,26 @@ html.night .pk.hi.w{background:linear-gradient(#fde3ea,#f0a0b4)}
 .actu-brief{border-left:4px solid var(--wine)}
 .actu-arch .card{box-shadow:none}
 .actu-ad{margin:14px 0 4px;text-transform:capitalize}
+.pfocus{position:fixed;inset:0;z-index:900;background:var(--bg);display:flex;flex-direction:column;padding:max(10px,env(safe-area-inset-top)) max(12px,calc((100vw - 760px) / 2)) max(10px,env(safe-area-inset-bottom));height:100dvh;overflow:hidden}
+body.pf-on{overflow:hidden}
+.pf-top{display:flex;align-items:center;gap:10px}
+.pf-x,.pf-mic{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:22px;color:var(--text)}
+.pf-mic.on{background:var(--wine);border-color:var(--wine);box-shadow:0 0 0 6px rgba(217,115,140,.2);animation:pfpulse 1.6s infinite}
+@keyframes pfpulse{50%{box-shadow:0 0 0 10px rgba(217,115,140,.08)}}
+.pf-t{flex:1;min-width:0}.pf-t b{font-family:var(--serif);font-size:18px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pf-t .prog{margin:6px 0 0}
+.pf-mid{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4px}
+.pf-prev,.pf-next{display:flex;gap:10px;font:600 17px var(--sans);min-height:24px}
+.pf-prev{color:var(--ok);opacity:.8}.pf-next{color:var(--muted)}
+.pf-note{font:700 clamp(56px,15vh,110px)/1 var(--serif);color:var(--wine)}
+.pf-fing{font:600 15px var(--sans);color:var(--gold2);min-height:20px}
+.pf-msg{margin-top:8px;font-size:14px;color:var(--muted);max-width:480px;line-height:1.45}
+.pf-kb .pkb{height:clamp(120px,28vh,230px);margin:6px 0}
+.pf-kb .pk.w i{font-size:12px}
+.pf-bar{display:flex;gap:8px}
+.pf-bar button{flex:1;min-height:52px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--text);font:600 15px var(--sans)}
+.pf-bar #pfprev{flex:0 0 52px;font-size:22px}
+.pf-bar button.on{background:linear-gradient(180deg,#eb9db0,#d9738c);border-color:#d9738c;color:#fff;flex:1.4}
+.pf-bar button:disabled{opacity:.4}
 </style>
 </head>
 <body>
