@@ -4,32 +4,41 @@
 "use strict";
 NOC.cwThemes=[
 {id:"japon",n:"Japon",k:"日",mots:[
+ ["HAGOITA","Raquette porte-bonheur du Nouvel An"], ["MOCHI","Gâteau de riz gluant du Nouvel An"],
  ["KOTO","Long instrument japonais à 13 cordes"],
  ["SAKURA","Fleur de cerisier qu'on admire au printemps"],["KIMONO","Vêtement traditionnel à larges manches"],["SUSHI","Riz vinaigré et poisson cru"],["TORII","Portail rouge d'un sanctuaire"],["FUJI","Plus haut sommet du pays"],["KYOTO","Ancienne capitale aux mille temples"],["HAIKU","Poème court en trois vers"],["ORIGAMI","L'art de plier le papier"],["SAMOURAI","Guerrier au sabre"],["GEISHA","Artiste en kimono de Gion"],["BENTO","Boîte repas compartimentée"],["TSUNAMI","Vague géante venue de la mer"],["MANGA","Bande dessinée qui se lit de droite à gauche"],["ONSEN","Bain d'eau chaude naturelle"],["TATAMI","Natte en paille de riz"],["SHOGUN","Chef militaire du Japon d'autrefois"]]},
 {id:"cuisine",n:"En cuisine",k:"食",mots:[
+ ["CLEMENTINE","Petit agrume qui sent bon décembre"],
  ["BUCHE","Gâteau roulé qui imite un rondin de Noël"],
  ["CREPE","Fine galette de la Chandeleur"],["FOUET","Pour monter les blancs en neige"],["CANNELLE","Épice en bâton, parfum de Noël"],["SOUFFLE","Il retombe si on ouvre le four trop tôt"],["RISOTTO","Riz crémeux à l'italienne"],["VANILLE","Gousse d'une orchidée"],["BASILIC","Herbe du pesto"],["GAUFRE","Belge, de Liège ou de Bruxelles"],["MOUTARDE","Elle monte au nez"],["RAMEN","Bol de nouilles en bouillon"],["CARAMEL","Sucre fondu qui dore"],["SPECULOOS","Biscuit à la cassonade de la Saint-Nicolas"],["OMELETTE","On ne la fait pas sans casser des œufs"],["CITRON","Agrume jaune et acide"],["TAJINE","Plat mijoté au couvercle conique"]]},
 {id:"belgique",n:"Belgique",k:"白",mots:[
  ["BRUXELLES","Capitale de l'Europe"],["ATOMIUM","Neuf boules d'acier géantes"],["TINTIN","Reporter à la houppe"],["GAND","Ville des comtes et des Floralies"],["BRUGES","Venise du Nord"],["LIEGE","Cité ardente sur la Meuse"],["PRALINE","Chocolat fourré inventé à Bruxelles"],["FRITES","Cuites deux fois, servies en cornet"],["MANNEKEN","Petit bonhomme qui fait pipi"],["ARDENNES","Forêts et collines du sud"],["MEUSE","Fleuve de Namur et Liège"],["SAXOPHONE","Instrument inventé par Adolphe Sax"],["SCHTROUMPF","Petit être bleu de Peyo"],["ANVERS","Port et capitale du diamant"],["CHICON","Endive, en Belgique"]]},
 {id:"nature",n:"Au jardin",k:"花",mots:[
+ ["LOUTRE","Elle revient quand la rivière redevient propre"], ["GORILLE","Grand singe capable de faire la courte échelle"],
  ["HOUX","Feuilles piquantes et boules rouges de l'hiver"], ["GUI","On s'embrasse dessous au Nouvel An"],
  ["ABEILLE","Elle butine et fait le miel"],["LAVANDE","Fleur violette de Provence"],["PIVOINE","Grosse fleur ronde de mai"],["HERISSON","Petit mammifère piquant qui mange les limaces"],["ROSEE","Gouttes du petit matin"],["TULIPE","Fleur emblème des Pays-Bas"],["ERABLE","Arbre aux feuilles rouges en automne"],["PAPILLON","Il sort de sa chrysalide"],["LUCIOLE","Insecte qui brille la nuit"],["MOUSSE","Tapis vert à l'ombre"],["BAMBOU","Il pousse de plus d'un mètre par jour"],["GLYCINE","Grappes mauves sur la pergola"],["COCCINELLE","Rouge à points noirs"],["JASMIN","Fleur blanche très parfumée"],["ARROSOIR","Pour donner à boire aux plantes"]]},
 {id:"voyage",n:"En voyage",k:"旅",mots:[
+ ["CADENAS","Il garde la valise fermée, parfois avec un code"],
  ["TRAINEAU","Il glisse sur la neige, tiré par des chiens"],
  ["VALISE","On la boucle avant de partir"],["PASSEPORT","Carnet pour passer les frontières"],["BOUSSOLE","Son aiguille montre le nord"],["ESCALE","Arrêt en cours de route"],["TRAIN","Il roule sur des rails"],["CARTE","Pour ne pas se perdre"],["SOUVENIR","On le ramène dans ses bagages"],["HOTEL","On y dort loin de chez soi"],["PLAGE","Sable et vagues"],["TAMPON","Il marque une étape dans le carnet"],["CROISIERE","Voyage en bateau d'escale en escale"],["DECALAGE","Horaire, il fatigue après un long vol"],["AVENTURE","Ce qu'on vit hors des sentiers battus"],["ROUTE","On la prend pour partir"]]},
 {id:"corps",n:"Corps & bien-être",k:"体",mots:[
+ ["LENTILLE","Petite légumineuse qui épaissit la soupe"],
  ["TISANE","Boisson chaude et douce du soir"],
  ["FIBRES","On en trouve dans les légumes et le pain complet"],["PROTEINE","Bâtit les muscles"],["SOMMEIL","Sept à neuf heures par nuit pour un adulte"],["CALCIUM","Minéral des os"],["RESPIRER","Lentement, pour se calmer"],["YOGA","Postures et souffle"],["MARCHE","Activité simple, idéale chaque jour"],["HYDRATER","Boire assez d'eau"],["FER","Minéral des lentilles et des épinards"],["VITAMINE","La C est dans les agrumes"],["MUSCLE","Il travaille quand on bouge"],["ETIREMENT","Pour assouplir après l'effort"],["SOURIRE","Il fait du bien à qui le donne"],["ENERGIE","Elle vient de ce qu'on mange"]]},
 {id:"mots",n:"Les mots",k:"言",mots:[
  ["PIANO","En italien, il veut dire « doucement »"],
  ["SYNONYME","Mot de même sens"],["VERBE","Il se conjugue"],["ACCENT","Aigu, grave ou circonflexe"],["RIME","Sons qui se répondent en fin de vers"],["DICTEE","Exercice où l'on écrit ce qu'on entend"],["VIRGULE","Petite pause dans la phrase"],["ADJECTIF","Il qualifie le nom"],["PROVERBE","Petite phrase de sagesse populaire"],["ROMAN","Long récit de fiction"],["POEME","Texte en vers"],["ALPHABET","De A à Z"],["ANAGRAMME","CHIEN en est une de NICHE"],["LETTRE","On la cachette avec un sceau"],["CONTE","Il était une fois"]]},
 {id:"sciences",n:"Ciel & sciences",k:"星",mots:[
+ ["GEMINIDES","Pluie d'étoiles filantes de décembre"],
  ["SOLSTICE","Le jour le plus court, autour du 21 décembre"],
  ["LUNE","Satellite de la Terre"],["ETOILE","Le Soleil en est une"],["COMETE","Astre à longue queue"],["SATURNE","Planète aux anneaux"],["ARCENCIEL","Sept couleurs après la pluie"],["ATOME","Brique de la matière"],["AIMANT","Il attire le fer"],["ECLIPSE","La Lune cache le Soleil"],["VOLCAN","Il crache de la lave"],["ORBITE","Trajet d'une planète autour du Soleil"],["GALAXIE","Notre Voie lactée en est une"],["GRAVITE","Elle fait tomber la pomme"],["PRISME","Il décompose la lumière"],["AURORE","Boréale, elle danse dans le ciel du Nord"]]}
 ];
 
 // Curiosités en plus (7 par jour, ces nouvelles s'ajoutent à la rotation)
 NOC.curiosites.push(
+{c:"Animaux",t:"Les gorilles fredonnent et « chantonnent » en mangeant, surtout quand le repas leur plaît."},
+{c:"Nature",t:"Un flocon de neige a presque toujours six branches : c'est la forme que prennent les molécules d'eau en gelant ensemble."},
+{c:"Animaux",t:"La loutre d'Europe peut fermer ses oreilles et ses narines quand elle plonge."},
 {c:"Musique",t:"« Douce nuit » a été chantée pour la première fois le 24 décembre 1818 à Oberndorf, en Autriche, accompagnée à la guitare. On raconte que l'orgue de l'église était en panne."},
 {c:"Nature",t:"Sur un houx, seules les plantes femelles portent des boules rouges : il faut un mâle pas trop loin pour qu'elles apparaissent."},
 {c:"Animaux",t:"Chez le renne, les femelles ont aussi des bois, un cas unique chez les cervidés. Elles les gardent souvent tout l'hiver."},
@@ -51,6 +60,9 @@ NOC.curiosites.push(
 
 // Culture générale en plus (10 par jour, avec le quiz du lendemain)
 NOC.culture.push(
+{c:"Japon",t:"Le 31 décembre, beaucoup de Japonais mangent des soba, de longues nouilles de sarrasin, pour passer d'une année à l'autre : les toshikoshi soba.",q:"Quelles nouilles mange-t-on au Japon le soir du 31 décembre ?",a:"Des soba",w:["Des ramen","Des udon"]},
+{c:"Cuisine",t:"La clémentine porte le nom du frère Clément, un religieux qui l'a obtenue en Algérie vers 1900 en croisant une mandarine et une orange.",q:"D'où vient le nom de la clémentine ?",a:"D'un religieux, le frère Clément",w:["D'une reine de France","D'une ville d'Espagne"]},
+{c:"Belgique",t:"Philippe est roi des Belges depuis le 21 juillet 2013, jour de la fête nationale, après l'abdication de son père Albert II.",q:"Depuis quelle année Philippe est-il roi des Belges ?",a:"2013",w:["1993","2020"]},
 {c:"Musique",t:"Beethoven était presque sourd quand sa 9e symphonie, celle de l'Ode à la joie, a été jouée pour la première fois en 1824.",q:"Quel compositeur était presque sourd lors de la création de sa 9e symphonie ?",a:"Beethoven",w:["Mozart","Chopin"]},
 {c:"Sciences",t:"Le solstice d'hiver, autour du 21 décembre, est le jour le plus court de l'année dans l'hémisphère nord. Ensuite, les jours rallongent.",q:"Comment s'appelle le jour le plus court de l'année ?",a:"Le solstice d'hiver",w:["L'équinoxe de printemps","Le zénith"]},
 {c:"Traditions",t:"Le sapin de Noël décoré vient d'Alsace et d'Allemagne : une trace écrite de 1521 est conservée à Sélestat, en Alsace.",q:"Dans quelle région trouve-t-on l'une des plus anciennes traces écrites du sapin de Noël ?",a:"L'Alsace",w:["La Bretagne","La Provence"]},
@@ -78,3 +90,15 @@ window.cwBuild=function(){
   if(g){g.theme=th.n;g.k=th.k}return g};
 const rc=R.cw;R.cw=function(){const r=rc.apply(this,arguments);try{const g=S.games.cw;const h=V().querySelector('h2');if(g&&g.theme&&h&&!V().querySelector('.cwtheme'))(h.closest('.row')||h).insertAdjacentHTML('afterend',`<div class="chip cwtheme" style="margin:4px 0 8px">${esc(g.k)} Thème : ${esc(g.theme)}</div>`)}catch(e){}return r};
 })();
+
+// Nutrition : nouvelles questions et fiches (ajoutées à la fin pour garder les numéros de sa progression)
+NOC.nutrition.push(
+{n:1,q:"Quel aliment de l'hiver est une bonne source de vitamine D ?",o:["Le maquereau ou le saumon","La pomme","Le riz blanc","La laitue"],a:0,e:"Les poissons gras (saumon, maquereau, sardine, hareng) font partie des rares aliments riches en vitamine D, précieuse quand le soleil se fait rare."},
+{n:1,q:"La clémentine et l'orange sont surtout riches en…",o:["Vitamine C","Vitamine D","Calcium","Protéines"],a:0,e:"Deux clémentines couvrent une bonne partie des besoins du jour en vitamine C."},
+{n:2,q:"Plus un chocolat est noir, plus il contient…",o:["De cacao, et moins de sucre","De lait","De beurre","De gluten"],a:0,e:"Un chocolat à 70 % contient 70 % de produits du cacao : il reste donc moins de place pour le sucre."},
+{n:2,q:"En hiver, on a moins soif, mais le corps perd quand même de l'eau, notamment par…",o:["La respiration","Les cheveux","Les ongles","Le sommeil seul"],a:0,e:"La buée qui sort de ta bouche dans le froid, c'est de l'eau. L'air chauffé et sec des maisons en fait perdre aussi : pense à boire."},
+{n:3,q:"La choucroute crue (non pasteurisée) apporte…",o:["Des bactéries vivantes utiles","Beaucoup de protéines","De la vitamine D","Du fer en grande quantité"],a:0,e:"Comme les autres aliments fermentés crus, elle contient des bactéries lactiques vivantes. La cuisson les détruit, mais les fibres restent."},
+{n:3,q:"La curcumine du curcuma est mieux absorbée quand on ajoute…",o:["Du poivre noir","Du sucre","De l'eau froide","Du sel"],a:0,e:"La pipérine du poivre noir augmente fortement l'absorption de la curcumine. Une pincée de poivre et un peu de gras suffisent."});
+NOC.fiches.push(
+{t:"La soupe maison, championne de l'hiver",x:"Un bol de soupe de légumes, c'est de l'eau, des fibres et des vitamines d'un coup. Ajoute une poignée de lentilles corail : elles cuisent en 15 minutes et apportent des protéines.",d:"Prépare une soupe avec au moins 3 légumes différents cette semaine."},
+{t:"Les agrumes, soleil de décembre",x:"Clémentines, oranges, pamplemousses : c'est leur pleine saison. Croquer le fruit entier plutôt que boire le jus garde les fibres et rassasie mieux.",d:"Remplace un dessert sucré par deux clémentines aujourd'hui."});

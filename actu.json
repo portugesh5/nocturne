@@ -1,6 +1,358 @@
 {
-"updated": "2026-12-15",
+"updated": "2026-12-16",
 "editions": [
+{
+"d": "2026-12-16",
+"brief": "Deux gorilles ont inventé une « échelle vivante » pour attraper des feuilles, et chez BNP Paribas Fortis, les virements en ligne sont désormais plafonnés à 5 000 € par jour par défaut contre la fraude.",
+"items": [
+{
+"cat": "Animaux",
+"ic": "🦍",
+"t": "Deux gorilles font l'échelle pour attraper leur goûter",
+"s": "Au safari de Ramat Gan, en Israël, deux gorilles femelles ont été filmées en train de coopérer : l'une se met à quatre pattes, l'autre monte sur son dos pour attraper des branches à environ 4,5 m. Des chercheurs de l'université de Tel-Aviv l'ont décrit dans la revue Primates.",
+"why": "Personne ne leur a appris. Ce serait peut-être la première « échelle vivante » vraiment coopérative observée chez des primates autres que nous. Détail drôle : la fois suivante, la plus forte a tout mangé seule.",
+"x": "Les gorilles savent utiliser des outils, mais coopérer à deux pour un même but est plus rare. Ici, une clôture électrique empêchait de grimper au tronc : elles ont trouvé une autre solution, ensemble.",
+"mots": [
+{
+"m": "Primates",
+"d": "le groupe d'animaux des singes, des grands singes et des humains."
+},
+{
+"m": "Coopération",
+"d": "travailler à plusieurs pour atteindre un but commun."
+}
+],
+"src": {
+"n": "ScienceAlert",
+"u": "https://sciencealert.com/gorillas-caught-on-camera-forming-a-living-ladder-in-what-may-be-a-world-first"
+},
+"q": "Comment les deux gorilles ont-elles atteint les branches en hauteur ?",
+"a": "L'une est montée sur le dos de l'autre",
+"w": [
+"Avec une échelle en bois",
+"En lançant des pierres"
+]
+},
+{
+"cat": "Histoire",
+"ic": "🔐",
+"t": "Un cadenas à code de 1583 s'ouvre enfin",
+"s": "Ce cadenas en laiton vient de l'Ann Francis, un navire marchand qui a fait naufrage au large du pays de Galles en 1583. Des chercheurs de l'université de Cardiff l'ont scanné aux rayons X sans l'abîmer, ont trouvé le code à quatre lettres « ANCE », et il s'est ouvert pour la première fois depuis plus de 400 ans.",
+"why": "Les cadenas à code existaient déjà au 16e siècle ! Le mystère reste entier : on ignore ce qu'il protégeait et ce que veut dire « ANCE ». Il est exposé gratuitement au musée de Swansea.",
+"x": "Un micro-scanner (micro-CT) prend des centaines de radios d'un objet sous tous les angles, puis l'ordinateur reconstruit l'intérieur en 3D. On a ainsi « vu » la position des roues du cadenas sans le démonter.",
+"mots": [
+{
+"m": "Micro-CT",
+"d": "un scanner très précis, comme à l'hôpital, mais pour de petits objets."
+},
+{
+"m": "Laiton",
+"d": "un métal doré fait de cuivre et de zinc."
+}
+],
+"src": {
+"n": "Smithsonian",
+"u": "https://www.smithsonianmag.com/smart-news/this-mysterious-combination-lock-sank-in-a-1583-shipwreck-when-engineers-cracked-the-code-it-clicked-open-for-the-first-time-in-more-than-400-years-180989864/"
+},
+"q": "Quel code a ouvert le cadenas du naufrage de 1583 ?",
+"a": "ANCE",
+"w": [
+"ROSE",
+"1583"
+]
+},
+{
+"cat": "Mots",
+"ic": "📖",
+"t": "Le mot de l'année 2026 ? « Human »",
+"s": "Le dictionnaire Cambridge a choisi « human » (humain) comme mot de l'année 2026, en réponse aux inquiétudes face à l'IA. Le dictionnaire Oxford, lui, a choisi « slopaganda », de la propagande fabriquée en masse avec des contenus d'IA de mauvaise qualité.",
+"why": "Les mots de l'année sont un miroir : en 2026, ce qui a marqué les gens, c'est la place de l'IA et l'envie de rester bien humain.",
+"x": "Chaque année, les grands dictionnaires anglais regardent quels mots ont été les plus cherchés ou ont le plus progressé, et en choisissent un qui résume l'année. « Slop » veut dire « bouillie » : on l'utilise pour les contenus d'IA bâclés.",
+"mots": [
+{
+"m": "Slopaganda",
+"d": "mot-valise : « slop » (bouillie) + « propaganda »."
+},
+{
+"m": "Zeitgeist",
+"d": "mot allemand pour « l'esprit du temps », l'air d'une époque."
+}
+],
+"src": {
+"n": "Cambridge English",
+"u": "https://www.cambridgeenglish.org/news/view/human-is-the-cambridge-dictionary-word-of-the-year-2026/"
+},
+"q": "Quel mot le dictionnaire Cambridge a-t-il choisi pour 2026 ?",
+"a": "Human",
+"w": [
+"Robot",
+"Hope"
+]
+},
+{
+"cat": "Ciel",
+"ic": "🌠",
+"t": "Les Géminides, la plus belle pluie d'étoiles filantes de l'année",
+"s": "Le pic a eu lieu dans la nuit du 13 au 14 décembre, avec jusqu'à environ 50 étoiles filantes par heure sous un ciel bien noir selon la NASA. Cette année, la Lune ne gênait presque pas. On peut encore en apercevoir quelques-unes jusque vers le 17 décembre.",
+"why": "Contrairement à la plupart des pluies d'étoiles filantes, les Géminides ne viennent pas d'une comète mais d'un astéroïde, 3200 Phaéton, qui laisse derrière lui une traînée de poussières.",
+"x": "Une étoile filante n'est pas une étoile : c'est un grain de poussière qui entre dans l'atmosphère à grande vitesse et brûle en laissant une traînée de lumière. Quand la Terre traverse un nuage de ces grains, on voit une « pluie ».",
+"mots": [
+{
+"m": "Météore",
+"d": "le nom savant de l'étoile filante."
+},
+{
+"m": "Radiant",
+"d": "le point du ciel d'où les étoiles filantes semblent partir (ici, la constellation des Gémeaux)."
+}
+],
+"src": {
+"n": "NASA",
+"u": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/"
+},
+"q": "D'où viennent les poussières des Géminides ?",
+"a": "D'un astéroïde",
+"w": [
+"D'une comète",
+"De la Lune"
+]
+},
+{
+"cat": "Japon",
+"ic": "🏸",
+"t": "À Tokyo, on achète des raquettes porte-bonheur",
+"s": "Du 17 au 19 décembre, la foire Hagoita-ichi se tient près du temple Senso-ji, à Asakusa. On y vend des hagoita, des raquettes en bois décorées de personnages en relief, qui portent chance pour la nouvelle année.",
+"why": "Le hagoita servait à un jeu de volant traditionnel du Nouvel An, le hanetsuki. Aujourd'hui, les plus belles raquettes sont surtout décoratives, accrochées à la maison comme un porte-bonheur.",
+"x": "Au Japon, le Nouvel An est LA grande fête de famille, bien plus que Noël. Décembre est rempli de petites traditions pour préparer une année heureuse : grand ménage, objets porte-bonheur, plats spéciaux.",
+"mots": [
+{
+"m": "Hagoita",
+"d": "une raquette en bois, souvent très décorée."
+},
+{
+"m": "Hanetsuki",
+"d": "un jeu de volant japonais du Nouvel An, sans filet."
+}
+],
+"src": {
+"n": "Kanpai",
+"u": "https://www.kanpai.fr/voyage-japon/decembre-que-faire"
+},
+"q": "Que vend-on à la foire Hagoita-ichi de Tokyo ?",
+"a": "Des raquettes porte-bonheur",
+"w": [
+"Des sabres en bois",
+"Des lanternes rouges"
+]
+}
+],
+"be": [
+{
+"cat": "Politique",
+"ic": "🏛️",
+"t": "Le gouvernement fédéral a démissionné",
+"s": "Le 12 décembre, faute d'accord sur le budget 2027, le Premier ministre Bart De Wever a présenté la démission de son gouvernement au roi Philippe. Selon l'AFP, le roi l'a acceptée et a demandé au gouvernement de rester en place pour les affaires courantes.",
+"why": "Concrètement, l'État continue de fonctionner : salaires, pensions et services publics sont payés. Mais les grandes nouvelles décisions sont en pause tant qu'il n'y a pas de solution.",
+"x": "En Belgique, quand un gouvernement démissionne, il reste « en affaires courantes » : il gère le quotidien mais ne lance pas de grandes réformes. Sans budget voté, l'État dépense chaque mois au maximum un douzième du budget de l'année d'avant : ce sont les « douzièmes provisoires ».",
+"mots": [
+{
+"m": "Affaires courantes",
+"d": "la gestion du quotidien par un gouvernement démissionnaire."
+},
+{
+"m": "Douzièmes provisoires",
+"d": "un douzième du budget précédent autorisé chaque mois, en attendant un vrai budget."
+},
+{
+"m": "Budget",
+"d": "le plan des recettes et des dépenses de l'État pour l'année."
+}
+],
+"src": {
+"n": "La Libre (Belga)",
+"u": "https://www.lalibre.be/dernieres-depeches/2026/12/12/chute-du-gouvernement-belge-faute-daccord-sur-le-budget-AJYN36WY4ZA5NL7T46POKBLGT4/"
+},
+"q": "Pourquoi le gouvernement fédéral a-t-il démissionné le 12 décembre ?",
+"a": "Faute d'accord sur le budget 2027",
+"w": [
+"À cause d'une grève",
+"Pour des élections anticipées prévues"
+]
+},
+{
+"cat": "Énergie",
+"ic": "⚛️",
+"t": "Nucléaire : la décision avec Engie repoussée à juin 2027",
+"s": "Le gouvernement et Engie devaient s'entendre le 12 décembre sur la reprise des centrales nucléaires belges par l'État. Vu la crise politique, ils ont prolongé leur lettre d'intention jusqu'au 30 juin 2027.",
+"why": "L'avenir de l'électricité nucléaire en Belgique, et donc une partie de nos factures futures, se décidera l'an prochain.",
+"x": "Engie est l'entreprise qui exploite les centrales de Doel (près d'Anvers) et Tihange (près de Huy). Une lettre d'intention, c'est une promesse écrite de négocier, pas encore un contrat.",
+"mots": [
+{
+"m": "Lettre d'intention",
+"d": "un document où deux parties s'engagent à négocier un accord."
+},
+{
+"m": "Doel et Tihange",
+"d": "les deux sites de centrales nucléaires en Belgique."
+}
+],
+"src": {
+"n": "DH (Belga)",
+"u": "https://www.dhnet.be/dernieres-depeches/2026/12/12/prolongation-du-nucleaire-le-gouvernement-et-engie-conviennent-dune-nouvelle-date-butoir-au-30-juin-2027-3A4RVCIPJ5HRNMZGLANMY55X3A/"
+},
+"q": "Jusqu'à quand la lettre d'intention entre l'État et Engie est-elle prolongée ?",
+"a": "Le 30 juin 2027",
+"w": [
+"Le 31 décembre 2026",
+"Le 1er janvier 2030"
+]
+}
+],
+"bank": [
+{
+"cat": "Fraude",
+"ic": "🛑",
+"t": "BNP Paribas Fortis : 5 000 € par jour maximum, par défaut",
+"s": "Depuis la semaine du 8 décembre, la limite quotidienne par défaut des virements en ligne chez BNP Paribas Fortis est de 5 000 € par jour, tous comptes confondus. Si on l'augmente, il faut attendre 4 heures avant que la nouvelle limite s'active.",
+"why": "Ces 4 heures d'attente cassent la pression des escrocs, qui poussent leurs victimes à agir tout de suite. C'est l'une des mesures du plan anti-hameçonnage voulu par le ministre Rob Beenders et Febelfin.",
+"x": "Le phishing (hameçonnage), c'est un faux message ou un faux appel qui imite la banque pour voler les codes. Avec une limite plus basse et un délai, même si un fraudeur prend la main, il ne peut pas tout vider d'un coup.",
+"mots": [
+{
+"m": "Phishing",
+"d": "une arnaque par faux mail, SMS ou appel pour voler des codes ou de l'argent."
+},
+{
+"m": "Febelfin",
+"d": "la fédération des banques et institutions financières belges."
+},
+{
+"m": "Plafond",
+"d": "le montant maximum autorisé sur une période."
+}
+],
+"src": {
+"n": "BNP Paribas Fortis",
+"u": "https://www.bnpparibasfortis.be/fr/public/article/limite-virement-protection-fraude"
+},
+"q": "Combien de temps faut-il attendre chez BNP Paribas Fortis quand on augmente sa limite de virement ?",
+"a": "4 heures",
+"w": [
+"5 minutes",
+"7 jours"
+]
+},
+{
+"cat": "Fraude",
+"ic": "🧱",
+"t": "Après Belfius, Argenta renforce aussi ses protections",
+"s": "Le 9 décembre, La Libre a rapporté qu'Argenta renforce à son tour son dispositif contre les arnaques bancaires, après Belfius. Cela s'ajoute à des mesures existantes comme la vérification du nom et du numéro de compte du bénéficiaire, et un délai supplémentaire pour certaines opérations sensibles.",
+"why": "Les banques belges avancent dans le même sens : ralentir un peu certaines opérations pour laisser le temps de repérer une fraude. Des victimes de phishing réclament aussi d'être remboursées plus vite.",
+"x": "On parle de « slow banking » : quelques minutes ou heures d'attente sur des opérations à risque (gros virement, nouvelle limite), pour casser l'urgence que créent les escrocs.",
+"mots": [
+{
+"m": "Slow banking",
+"d": "ralentir volontairement certaines opérations bancaires pour plus de sécurité."
+},
+{
+"m": "Bénéficiaire",
+"d": "la personne qui reçoit l'argent d'un virement."
+}
+],
+"src": {
+"n": "La Libre",
+"u": "https://lalibre.be/economie/2026/12/09/au-tour-dargenta-de-prendre-des-mesures-anti-fraudes-ZCNFZIXJ7RHFVKQMYTCBIPX4TE"
+},
+"q": "Quelle banque a renforcé ses protections anti-arnaques après Belfius ?",
+"a": "Argenta",
+"w": [
+"La Banque nationale",
+"bpost"
+]
+},
+{
+"cat": "Règles",
+"ic": "🔎",
+"t": "Le nom du bénéficiaire est vérifié avant chaque virement",
+"s": "Depuis octobre 2025, une règle européenne oblige les banques à vérifier, avant un virement en euros, que le nom du bénéficiaire correspond bien au numéro de compte (IBAN). L'appli affiche si le nom correspond, presque, ou pas du tout.",
+"why": "Si l'appli dit « le nom ne correspond pas », c'est un vrai signal d'alarme : mieux vaut s'arrêter et vérifier avant d'envoyer l'argent.",
+"x": "Avant, la banque ne regardait que le numéro de compte, pas le nom. Un escroc pouvait donc se faire passer pour quelqu'un d'autre. C'est le règlement européen sur les virements instantanés qui a rendu ce contrôle obligatoire.",
+"mots": [
+{
+"m": "IBAN",
+"d": "le numéro de compte international, qui commence par BE en Belgique."
+},
+{
+"m": "Vérification du bénéficiaire",
+"d": "en anglais Verification of Payee (VoP), le contrôle nom + IBAN."
+}
+],
+"src": {
+"n": "Test-Achats",
+"u": "https://www.test-achats.be/argent/comptes-a-vue/presse/iban-check-nom-beneficiaire"
+},
+"q": "Que vérifie la banque avant un virement depuis octobre 2025 ?",
+"a": "Que le nom correspond au numéro de compte",
+"w": [
+"L'âge du bénéficiaire",
+"Que le montant est rond"
+]
+}
+],
+"good": [
+{
+"cat": "Nature",
+"ic": "🦦",
+"t": "Les loutres reviennent dans une rivière autrefois très polluée",
+"s": "À Kuala Lumpur, en Malaisie, des petits groupes de loutres sont désormais vus régulièrement le long de la rivière Klang, longtemps parmi les plus sales du pays. Les experts restent prudents, mais y voient un signe que les efforts de nettoyage paient.",
+"why": "Les loutres ont besoin de poissons et d'une eau assez propre pour vivre. Leur retour en pleine ville, c'est la nature qui dit merci.",
+"x": "Certains animaux sont des « indicateurs » : leur présence montre qu'un milieu va mieux. La loutre en fait partie, car elle disparaît vite quand l'eau est trop polluée.",
+"mots": [
+{
+"m": "Espèce indicatrice",
+"d": "un animal ou une plante dont la présence renseigne sur la santé d'un milieu."
+}
+],
+"src": {
+"n": "Malay Mail",
+"u": "https://www.malaymail.com/news/malaysia/2026/11/24/otters-make-a-splash-in-kls-klang-river-bringing-hope-for-cleaner-waters-and-trouble-for-fish-pond-owners/244394"
+},
+"q": "Quel animal est revenu dans la rivière Klang, à Kuala Lumpur ?",
+"a": "La loutre",
+"w": [
+"Le castor",
+"Le crocodile"
+]
+},
+{
+"cat": "Biodiversité",
+"ic": "🦋",
+"t": "92 espèces jamais vues dans les jardins d'un musée de Londres",
+"s": "Les nouveaux jardins du Natural History Museum de Londres, rouverts en 2024, ont accueilli 92 espèces jamais recensées sur place jusque-là, dont le grand paon de nuit, un papillon spectaculaire. Plus de 50 capteurs y surveillent la vie sauvage.",
+"why": "Même en plein cœur d'une capitale, un jardin bien pensé attire vite de nouveaux habitants. Un balcon fleuri ou un coin de jardin laissé un peu sauvage aide aussi.",
+"x": "Les « nouvelles espèces » ici ne sont pas inconnues de la science : elles sont simplement nouvelles pour ce jardin. Certains insectes étaient pourtant observés pour la première fois au Royaume-Uni.",
+"mots": [
+{
+"m": "Biodiversité",
+"d": "la variété de tous les êtres vivants d'un lieu."
+},
+{
+"m": "Capteur",
+"d": "un petit appareil qui enregistre des sons, des images ou des mesures en continu."
+}
+],
+"src": {
+"n": "Blooloop",
+"u": "https://blooloop.com/news/natural-history-museum-species-gardens"
+},
+"q": "Combien d'espèces nouvelles pour ce lieu ont été vues dans les jardins du Natural History Museum ?",
+"a": "92",
+"w": [
+"9",
+"920"
+]
+}
+]
+},
 {
 "d": "2026-12-15",
 "brief": "Une sonde chinoise a prélevé un bout de la « quasi-lune » de la Terre, et en Belgique, Belfius remet le virement classique par défaut pour freiner la fraude.",
