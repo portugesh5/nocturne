@@ -33,7 +33,7 @@ const img=(f,c,a)=>`<img class="${c||''}" src="${I(f)}" alt="${a||''}" loading="
 const view=document.getElementById('view');
 const KR=()=>H().kr;
 const unlocked=()=>!!KR();
-const inKr=()=>unlocked()&&H().dest!=='jp';
+const inKr=()=>unlocked()&&H().dest!=='jp'&&H().dest!=='cn';
 const jpDone=()=>H().v>=NOC.voyage.length;
 const COST=i=>120+i*15;
 const dispo=()=>S.xp-((S.kai&&S.kai.spent)||0);
@@ -45,7 +45,7 @@ const PIN=[[36,31.5],[42,30],[38.5,35.5],[44.5,34],[39,40.5],[52,31],[66,27.5],[
 /* ---------- Habillage : décors et bandeau coréens ---------- */
 const M=new Date().getMonth()+1;
 const SAISON=window.HN_SAISON||(M>=3&&M<=5?'printemps':M>=6&&M<=8?'ete':M>=9&&M<=11?'automne':'hiver');
-function dress(){const on=inKr();document.body.classList.toggle('kr',on);
+function dress(){if(H().dest==='cn'&&H().cn&&window.cnDress)return cnDress();document.body.classList.remove('cn');const on=inKr();document.body.classList.toggle('kr',on);
   const bg=document.getElementById('bgart');if(bg){const k=bg.dataset.k||'accueil';bg.style.backgroundImage=`url(${I((on?'kr-bg-':'bg-')+k)})`}
   const se=document.querySelector('.season');if(se)se.style.backgroundImage=`url(${I((on?'kr-saison-':'saison-')+SAISON)})`;
   if(on)view.querySelectorAll('img.mcard').forEach(m=>{const x=/carte-(\d+)\.webp/.exec(m.getAttribute('src')||'');if(x&&!/kr-/.test(m.src))m.src=I('kr-carte-'+x[1])})}
@@ -72,13 +72,13 @@ window.krStop=function(i,fresh){const s=NOC.coree[i];const w=document.createElem
   if(fresh&&window.chunPop)setTimeout(()=>chunPop('ticket',2200),400)};
 
 /* ---------- La carte du monde : Belgique → Japon → Corée → … ---------- */
-const WORLD=[['Belgique',47.3,41,'🏠',''],['Japon',85.2,45.4,'🗾','tr'],['Corée',80.9,46.7,'🇰🇷','bl']];
-function worldCard(){const step=!jpDone()?1:!unlocked()||KR().v<NOC.coree.length?2:3;
-  const pts=WORLD.map(([n,x,y],i)=>`<span class="wpin ${WORLD[i][4]} ${i===0||i<step?'ok':''} ${i===step?'cur':''} ${i>step?'lock':''}" style="left:${x}%;top:${y}%"><i>${i>step?'?':w2(i)}</i><b>${i>step?'???':n}</b></span>`).join('');
-  function w2(i){return WORLD[i][3]}
-  const cur=WORLD[Math.min(step,2)];
-  return `<div class="card wcard"><h3>Mon tour du monde</h3><div class="muted small">${step===1?'Première escale : le Japon. Une autre destination se cache sur la carte…':step===2?'Deux pays dans ton carnet de voyage. La Corée est ta nouvelle escale.':'Japon et Corée : deux carnets remplis ! Chun prépare déjà la suite…'}</div>
-  <div class="wmap"><div class="win">${img('monde','wbg','Carte du monde')}<svg viewBox="0 0 100 100" preserveAspectRatio="none" class="wroute"><path d="M47.3 41 Q66 30 85.2 45.4" class="${step>=1?'on':''}"/><path d="M85.2 45.4 Q83 49 80.9 46.7" class="${step>=2?'on':''}"/></svg>${pts}<span class="wplane" style="left:${cur[1]}%;top:${cur[2]}%">✈️</span></div></div></div>`}
+const WORLD=[['Belgique',47.3,41,'🏠',''],['Japon',85.2,45.4,'🗾','tr'],['Corée',80.9,46.7,'🇰🇷','bl'],['Chine',75.5,50,'🇨🇳','bl']];
+function worldCard(){const cn=H().cn;const step=!jpDone()?1:!unlocked()||KR().v<NOC.coree.length?2:!cn||cn.v<20?3:4;
+  const pts=WORLD.map(([n,x,y],i)=>`<span class="wpin ${WORLD[i][4]} ${i===0||i<step?'ok':''} ${i===step?'cur':''} ${i>step?'lock':''}" style="left:${x}%;top:${y}%"><i>${i>step?'?':WORLD[i][3]}</i><b>${i>step?'???':n}</b></span>`).join('');
+  const cur=WORLD[Math.min(step,3)];
+  const txt=['','Première escale : le Japon. Une autre destination se cache sur la carte…','Deux pays dans ton carnet de voyage. La Corée est ta nouvelle escale.','Japon, Corée… et maintenant la Chine ! Ton tour d\'Asie continue.','Japon, Corée, Chine : trois carnets remplis ! Chun prépare déjà la suite…'][step];
+  return `<div class="card wcard"><h3>Mon tour du monde</h3><div class="muted small">${txt}</div>
+  <div class="wmap"><div class="win">${img('monde','wbg','Carte du monde')}<svg viewBox="0 0 100 100" preserveAspectRatio="none" class="wroute"><path d="M47.3 41 Q66 30 85.2 45.4" class="${step>=1?'on':''}"/><path d="M85.2 45.4 Q83 49 80.9 46.7" class="${step>=2?'on':''}"/><path d="M80.9 46.7 Q78 47 75.5 50" class="${step>=3?'on':''}"/></svg>${pts}<span class="wplane" style="left:${cur[1]}%;top:${cur[2]}%">✈️</span></div></div></div>`}
 window.krWorld=worldCard;
 
 /* ---------- Cérémonie : la Corée est débloquée ---------- */
@@ -103,16 +103,18 @@ window.koreaCard=function(){return unlocked()?`<div class="card" style="text-ali
 function krDone(){const w=document.createElement('div');w.className='seal-wrap hn-pop';
   w.innerHTML=`<div class="card" style="max-width:380px;width:100%;text-align:center"><div class="chip krchip">Voyage accompli</div><div class="krc-k">수고했어요</div><div class="muted small">« soukoheosseoyo » : tu as bien travaillé !</div><h3>Tu as traversé toute la Corée 🇰🇷</h3>
   ${img('chun-plage','krc-chun','Chun à la plage')}<div class="muted">De Séoul jusqu'au sommet du Hallasan : 20 tampons céladon dans ton carnet. Chun regarde déjà la carte du monde… La prochaine destination se prépare ✈️</div><button class="btn" id="krf">Admirer mon carnet</button></div>`;
-  document.body.appendChild(w);if(window.petals)petals(30);w.querySelector('#krf').onclick=()=>{shut(w);go('collection');setTimeout(()=>R.collection('kr'),30)}}
+  document.body.appendChild(w);if(window.petals)petals(30);w.querySelector('#krf').onclick=()=>{shut(w);if(window.cnUnlock)setTimeout(()=>whenFree(cnUnlock),900);go('collection');setTimeout(()=>R.collection('kr'),30)}}
+window.hnWhenFree=whenFree;
 
 /* ---------- L'écran du voyage ---------- */
-function tabs(){return `<div class="desttabs"><button class="${inKr()?'':'on'}" onclick="hnDest('jp')">🗾 Japon <small>${Math.min(H().v,20)}/20</small></button><button class="${inKr()?'on':''}" onclick="hnDest('kr')">🇰🇷 Corée <small>${KR().v}/20</small></button></div>`}
+function tabs(){const d=H().cn&&H().dest==='cn'?'cn':inKr()?'kr':'jp';return `<div class="desttabs"><button class="${d==='jp'?'on':''}" onclick="hnDest('jp')">🗾 Japon <small>${Math.min(H().v,20)}/20</small></button><button class="${d==='kr'?'on':''}" onclick="hnDest('kr')">🇰🇷 Corée <small>${KR().v}/20</small></button>${H().cn?`<button class="${d==='cn'?'on':''}" onclick="hnDest('cn')">🇨🇳 Chine <small>${H().cn.v}/20</small></button>`:''}</div>`}
+window.hnTabs=tabs;
 function krVoyage(){const k=KR(),v=k.v,V0=NOC.coree,done=v>=V0.length,nx=V0[v],c=done?0:COST(v),d=dispo();
   const pins=PIN.map(([x,y],i)=>`<button class="pin ${i<v?'ok':''} ${i===v?'next':''}" style="left:${x}%;top:${y}%" ${i<v?`onclick="krStop(${i})"`:''} aria-label="Étape ${i+1}">${i+1}</button>`).join('');
   const cur=PIN[Math.min(v,PIN.length-1)];
   V().innerHTML=`${tabs()}<h2 style="font-size:30px;margin:6px 0 2px">Le voyage en Corée</h2><div class="muted small">De Séoul à l'île de Jeju, vingt étapes. Chacune t'offre un lieu, une spécialité, un mot de coréen… et son tampon.</div>
   <div class="jmap kmap"><div class="jin">${img('kr-carte','jbg','Carte de la Corée')}<svg class="jroute" viewBox="0 0 100 177.7" preserveAspectRatio="none"><polyline points="${PIN.map(([x,y])=>x+','+(y*1.777)).join(' ')}"/></svg>${pins}<img class="jtrain" src="${I('kr-train')}" alt="" style="left:${cur[0]}%;top:${cur[1]}%"></div><div class="jchun">${img('chun-hanbok')}</div></div>
-  ${done?`<div class="card" style="text-align:center"><h3>Tour de Corée accompli 🇰🇷</h3><div class="muted">Tu as traversé toute la Corée. La prochaine destination se prépare… ✈️</div></div>`:
+  ${done?`<div class="card" style="text-align:center"><h3>Tour de Corée accompli 🇰🇷</h3><div class="muted">Tu as traversé toute la Corée. ${H().cn?'La Chine t\'attend 🇨🇳':'La prochaine destination se dévoile… ✈️'}</div>${H().cn?'<button class="btn" onclick="hnDest(\'cn\')">Partir en Chine</button>':''}</div>`:
   `<div class="card" style="text-align:center"><div class="chip krchip">Prochaine étape · ${v+1}/20</div><h3>${esc(nx.n)}</h3><div style="opacity:.4;margin:6px auto;width:110px">${stampSVG(Object.assign({id:'k'+v},nx),110)}</div>
    <div class="rank">${c} 🌸</div><div class="muted small">Tu as ${d} pétale${d>1?'s':''}${H().tk?` · ${H().tk} billet${H().tk>1?'s':''} de train 🎫`:''}</div><div class="prog"><i style="width:${Math.min(100,d/c*100)}%"></i></div>
    <button class="btn" id="kgo" ${d<c?'disabled':''}>${d<c?'Encore '+(c-d)+' pétales':'Partir pour '+esc(nx.n.split(' · ').pop())}</button>

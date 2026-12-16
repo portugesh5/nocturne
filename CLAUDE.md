@@ -33,6 +33,9 @@ Hanami (花見) est l'appli de Fabienne : un jardin zen où elle apprend un peu 
 ## Destinations du voyage
 - Japon : `NOC.voyage` (hanami.js), 20 étapes, `S.hn.v`.
 - Corée : `coree.js` (`NOC.coree`, 20 étapes avec spécialité, fait vérifié et mot coréen `w`). Débloquée automatiquement à la fin du Japon (cérémonie, billet offert). État `S.hn.kr` {v, d, fin}, choix `S.hn.dest` ('jp'|'kr'). En mode Corée : décors `kr-bg-*`, bandeau `kr-saison-*`, ouverture `kr-splash-*`, memory `kr-carte-*`, tampons `kr-st-N`, cartes postales `kr-pc-N`. Carte du monde (`monde.webp`) en bas du voyage.
+- Chine : `chine.js` (`NOC.chine`, 20 étapes de Pékin à Hong Kong, champ `p` = n° d'image cn-pc-p / cn-st-p, mot de mandarin `w` [hanzi, pinyin, sens]). Débloquée à la fin de la Corée (`cnUnlock`). État `S.hn.cn` {v, d, fin}, `S.hn.dest`='cn', `body.cn`. Images cn-* (fonds, ouverture, carte, objets, memory cn-carte-N), Chun : chun-panda, chun-lanterne, chun-calligraphie, chun-the.
+- Routes par pays : `routes.js`. Classique (20 étapes) → 3 thèmes (`NOC.themes[jp|kr|cn]` : À table, Les mains, Nature et bien-être ; étapes {im, n, k, d, f, q, a, w}) → Expert. Finir le classique d'un pays ouvre le pays suivant ET un thème de plus dans chaque pays déjà fini (`opened(c)`). État `S.hn.th` {'jp-table': n}, annonces `S.hn.thSeen`. Expert et thèmes de la Chine : contenu À FAIRE avant que les 3 thèmes du Japon soient finis (images : prompts dans PLANCHES-VOYAGE.md). Icônes rt-*, images jt-/jm-/jn- (Japon), kt-/km-/kn- (Corée).
+- Pluies par pays (routes.js) : pl-kr-* (mugunghwa, ginkgo) et pl-cn-* (prunier, lanternes) remplacent les pétales en mode Corée/Chine, sauf en mode Noël.
 - Destination suivante : un nouveau pack d'images (prompts K20 « emblèmes ») + un fichier comme coree.js, et un point de plus dans `WORLD`.
 
 ## Règles

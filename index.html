@@ -484,6 +484,36 @@ html.night .letter::first-letter{color:var(--wine2)}
 @keyframes pcin{from{transform:translateY(30px) rotate(-8deg);opacity:0}}
 .nycard{text-align:center}.nyrow{display:flex;gap:6px;justify-content:center;margin-bottom:6px}.nyrow img{width:22%;border-radius:6px}.nyrow img.nyoff{filter:grayscale(1) opacity(.45)}
 
+/* ---- Chine (chine.js) ---- */
+body.cn .sp-day .sp-bg{background-image:url(img/cn-splash-day.webp)}
+body.cn .sp-night .sp-bg{background-image:url(img/cn-splash-night.webp)}
+.cnchip{color:#9a2a22;border-color:#ecc7bf;background:#fbf2ef}
+.cnk{font-size:.8em;color:#9a2a22;font-weight:700;margin-left:4px}
+.krc-k.cnk{font-size:38px;margin-left:0;color:#b8322a}
+.stimg.cn b{left:0;right:0;top:50%;bottom:auto;transform:translateY(-50%);color:#b8322a}
+body.cn .pin.ok{background:#b8322a}
+body.cn .pin.next{color:#9a2a22;border-color:#9a2a22}
+body.cn .desttabs button.on{background:#b8322a;border-color:#b8322a}
+.cmap{aspect-ratio:1/1.25}
+.cmap .jin{transform:translateY(-20%)}
+.cmap .jtrain{width:46px}
+.krword.cnword{background:#fbf2ef;border-color:#e2b2a8}.krword.cnword .kw-h{color:#9a2a22}.krword.cnword .kw-r{color:#a0544a}.krword.cnword .kw-say{border-color:#e2b2a8}
+/* ---- Routes et thèmes (routes.js) ---- */
+.rtcard h3{margin-bottom:2px}
+.rtrow{display:flex;align-items:center;gap:10px;width:100%;margin-top:8px;padding:8px 10px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;text-align:left}
+.rtrow span{flex:1;display:flex;flex-direction:column}.rtrow small{opacity:.7;font-size:12px}
+.rtrow i{font-style:normal;font-size:18px;opacity:.7}
+.rtrow.open{border-color:var(--wine);box-shadow:0 4px 14px -8px rgba(150,60,80,.5)}
+.rtrow.ok{opacity:.85}.rtrow.lock{opacity:.55}.rtrow.lock .rtic{filter:grayscale(.8)}
+.rtic{width:44px;height:44px;object-fit:contain;flex:0 0 44px}
+.rtkey{width:70px;display:block;margin:6px auto}
+.rtstrip{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:10px 0}
+.rtpc{aspect-ratio:1;border-radius:8px;border:1px dashed var(--line);background:var(--card);padding:0;overflow:hidden;color:var(--text);font:600 14px var(--sans)}
+.rtpc img{width:100%;height:100%;object-fit:cover;display:block}
+.rtpc.next{border:2px solid var(--wine)}
+.rtq{margin:10px 0;display:flex;flex-direction:column;gap:6px}
+.rtq .btn{margin:0}.rtq .btn:disabled{opacity:.75}.rtq .good{opacity:1!important;background:#e6f2df;border-color:#7aa572;color:#2f5a28}.rtq .bad{background:#f8e3e3;border-color:#d08080}
+#embers i[data-pl],.petal[data-pl]{background-color:transparent;background-size:contain;background-repeat:no-repeat;background-position:center;border-radius:0;box-shadow:none;width:16px;height:16px}
 /* ---- Corée (coree.js) ---- */
 body.kr .sp-day .sp-bg{background-image:url(img/kr-splash-day.webp)}
 body.kr .sp-night .sp-bg{background-image:url(img/kr-splash-night.webp)}
@@ -617,7 +647,7 @@ body.xmas .top::before{content:"";position:absolute;left:10px;right:10px;bottom:
 </style>
 </head>
 <body>
-<script>try{var _h=(JSON.parse(localStorage.getItem('nocturne_v1')||'{}').hn)||{};if(_h.kr&&_h.dest!=='jp')document.body.classList.add('kr')}catch(e){}</script><div id="splash" aria-hidden="true"><div class="sp-bg"></div><div class="sp-snow"></div>
+<script>try{var _h=(JSON.parse(localStorage.getItem('nocturne_v1')||'{}').hn)||{};if(_h.cn&&_h.dest==='cn')document.body.classList.add('cn');else if(_h.kr&&_h.dest!=='jp')document.body.classList.add('kr')}catch(e){}</script><div id="splash" aria-hidden="true"><div class="sp-bg"></div><div class="sp-snow"></div>
   <div class="sp-mid"><img class="sp-logo" src="img/logo.webp" alt=""><div class="sp-name">Hanami</div><div class="sp-kj">花見 · un peu chaque jour</div></div></div>
 <div class="top">
   <div class="brand" id="brand"><img class="brand-logo" src="img/logo.webp" alt="">Hanami <span class="kj">花見</span><small id="rangTop"></small></div>
@@ -1015,6 +1045,8 @@ try{if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serv
 <script src="art.js"></script>
 <script src="jardin.js"></script>
 <script src="coree.js"></script>
+<script src="chine.js"></script>
+<script src="routes.js"></script>
 <script src="actu.js"></script>
 </body>
 </html>
