@@ -1,6 +1,434 @@
 {
-"updated": "2026-12-16",
+"updated": "2026-12-17",
 "editions": [
+{
+"d": "2026-12-17",
+"brief": "Le Japon a choisi 嵐, « tempête », comme kanji de l'année, et une décision européenne rappelle qu'en cas d'opération non autorisée, la banque doit d'abord rembourser, puis discuter.",
+"items": [
+{
+"cat": "Histoire",
+"ic": "🏺",
+"t": "Une tombe égyptienne intacte depuis 3 500 ans",
+"s": "Près du temple de la reine Hatshepsout, à Louxor, une équipe égyptienne menée par Zahi Hawass a trouvé la tombe de Teti-Nefer, un gouverneur de la 17e dynastie. Annoncée le 12 décembre, elle contenait encore son cercueil, ses vases canopes et même du mobilier en bois.",
+"why": "Les tombes retrouvées sans avoir été pillées sont rarissimes : la plupart ont été vidées dès l'Antiquité. Tout part maintenant au Grand Musée égyptien pour une exposition.",
+"x": "Imagine une chambre fermée depuis 3 500 ans, que personne n'a ouverte. Les archéologues y trouvent les objets exactement là où on les a posés le jour de l'enterrement. Les vases canopes servaient à garder les organes du défunt, séparés de la momie.",
+"mots": [
+{
+"m": "Dynastie",
+"d": "une suite de rois ou de dirigeants d'une même famille, qui sert aussi à dater une époque."
+},
+{
+"m": "Vases canopes",
+"d": "quatre pots où les Égyptiens rangeaient les organes du défunt."
+},
+{
+"m": "Louxor",
+"d": "ville d'Égypte, l'ancienne Thèbes, pleine de temples et de tombes."
+}
+],
+"src": {
+"n": "Archaeology Magazine",
+"u": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"
+},
+"q": "Près de quel temple a-t-on trouvé la tombe de Teti-Nefer ?",
+"a": "Celui de la reine Hatshepsout",
+"w": [
+"Celui d'Abou Simbel",
+"La grande pyramide de Khéops"
+]
+},
+{
+"cat": "Japon",
+"ic": "🌀",
+"t": "Le kanji de l'année 2026 : 嵐, « tempête »",
+"s": "Le 14 décembre, au temple Kiyomizu-dera de Kyoto, le grand prêtre a calligraphié 嵐 (arashi) sur une immense feuille de papier washi. Il a récolté 45 473 voix sur 218 570 au vote national.",
+"why": "Ce mot résume l'année des Japonais : les typhons et les fortes pluies, mais aussi la fin du célèbre groupe pop Arashi. 2e place : 高, « haut, cher », à cause de la vie chère.",
+"x": "Chaque année depuis 1995, les Japonais votent pour UN caractère qui résume l'année. Le résultat est peint en direct au pinceau géant, à la télé. En 2025, c'était 熊, « ours ».",
+"mots": [
+{
+"m": "Kanji",
+"d": "un caractère d'écriture japonais venu de Chine, qui représente une idée ou un mot."
+},
+{
+"m": "Washi",
+"d": "le papier traditionnel japonais, très résistant."
+},
+{
+"m": "Arashi",
+"d": "« tempête » en japonais, et le nom d'un groupe pop très connu."
+}
+],
+"src": {
+"n": "Tokyo Weekender",
+"u": "https://www.tokyoweekender.com/japan-life/news-and-opinion/arashi-kanji-of-the-year-2026/"
+},
+"q": "Quel kanji a été choisi pour résumer 2026 au Japon ?",
+"a": "嵐, « tempête »",
+"w": [
+"熊, « ours »",
+"愛, « amour »"
+]
+},
+{
+"cat": "Espace",
+"ic": "🌠",
+"t": "Dernières étoiles filantes de l'année : les Ursides",
+"s": "Après les Géminides, une petite pluie d'étoiles filantes culmine vers le 22 décembre : les Ursides. Comptez 5 à 10 météores par heure dans un ciel bien noir.",
+"why": "Elles tombent pile au moment du solstice d'hiver, la nuit la plus longue de l'année. Cette fois, la Lune presque pleine va en cacher beaucoup : le mieux est de regarder avant l'aube, quand elle est basse.",
+"x": "Une étoile filante n'est pas une étoile : c'est un grain de poussière laissé par une comète, qui brûle en entrant dans l'air. Les Ursides semblent venir de la Petite Ourse, d'où leur nom.",
+"mots": [
+{
+"m": "Météore",
+"d": "le trait de lumière d'une poussière qui brûle dans l'atmosphère."
+},
+{
+"m": "Comète",
+"d": "une boule de glace et de poussière qui laisse une traînée derrière elle."
+},
+{
+"m": "Petite Ourse",
+"d": "la constellation qui contient l'étoile Polaire."
+}
+],
+"src": {
+"n": "EarthSky",
+"u": "https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/"
+},
+"q": "Vers quelle date culminent les Ursides en 2026 ?",
+"a": "Le 22 décembre",
+"w": [
+"Le 1er janvier",
+"Le 14 février"
+]
+},
+{
+"cat": "Préhistoire",
+"ic": "🕊️",
+"t": "Deux oiseaux sculptés il y a 40 000 ans, plus petits qu'un ongle",
+"s": "Dans la grotte de Hohle Fels, en Allemagne, des archéologues ont trouvé deux minuscules oiseaux taillés dans de l'ivoire de mammouth. Chacun mesure moins de 2,5 cm.",
+"why": "Ils comptent parmi les plus anciennes sculptures du monde. Les oiseaux sont très rares dans l'art de l'âge glaciaire, ce qui rend la trouvaille précieuse : certains l'ont appelée « la découverte de l'année ».",
+"x": "Il y a 40 000 ans, des humains comme nous chassaient le mammouth en Europe. Avec des outils en pierre, ils ont gravé de vrais petits bijoux. Talisman personnel ou symbole du groupe ? On ne sait pas encore.",
+"mots": [
+{
+"m": "Ivoire",
+"d": "la matière des défenses d'éléphant ou de mammouth."
+},
+{
+"m": "Âge glaciaire",
+"d": "une longue période très froide, où la glace couvrait une grande partie de l'Europe."
+},
+{
+"m": "Talisman",
+"d": "un objet censé porter chance ou protéger."
+}
+],
+"src": {
+"n": "Smithsonian Magazine",
+"u": "https://www.smithsonianmag.com/smart-news/archaeologists-discover-two-thumbnail-sized-bird-sculptures-carved-from-mammoth-ivory-40000-years-ago-180989239/"
+},
+"q": "En quoi sont taillés les petits oiseaux de Hohle Fels ?",
+"a": "En ivoire de mammouth",
+"w": [
+"En os de baleine",
+"En ambre"
+]
+},
+{
+"cat": "Terre",
+"ic": "🪨",
+"t": "Les plus vieilles roches d'Asie : 3,95 milliards d'années",
+"s": "Des géologues chinois ont daté des roches de la province du Hebei à environ 3,95 milliards d'années. Ce sont les plus anciennes connues en Asie.",
+"why": "La Terre a 4,5 milliards d'années. Une roche de presque 4 milliards d'années, c'est un témoin des tout premiers continents, à une époque où la vie n'existait peut-être pas encore.",
+"x": "Les roches gardent en elles des minuscules cristaux qu'on peut dater, un peu comme une horloge naturelle. Plus elles sont vieilles, plus elles racontent la jeunesse de notre planète.",
+"mots": [
+{
+"m": "Géologue",
+"d": "un scientifique qui étudie les roches et l'histoire de la Terre."
+},
+{
+"m": "Datation",
+"d": "la méthode pour connaître l'âge d'un objet ou d'une roche."
+},
+{
+"m": "Hebei",
+"d": "une province du nord de la Chine, autour de Pékin."
+}
+],
+"src": {
+"n": "CGTN",
+"u": "https://news.cgtn.com/news/2026-11-20/Oldest-known-rocks-in-Asia-discovered-in-north-China-1SemLLKBTDq/share_amp.html"
+},
+"q": "Quel âge ont les plus vieilles roches d'Asie découvertes en Chine ?",
+"a": "Environ 3,95 milliards d'années",
+"w": [
+"Environ 4 millions d'années",
+"Environ 300 000 ans"
+]
+}
+],
+"be": [
+{
+"cat": "Mobilité",
+"ic": "🚆",
+"t": "Une nouvelle gare dans le Brabant wallon : Braine-Alliance",
+"s": "Depuis le dimanche 13 décembre, la SNCB applique la 1re phase de son plan de transport 2026-2029. Nouveauté près de chez toi : la gare de Braine-Alliance, entre Braine-l'Alleud et Lillois, avec un train par heure dans chaque sens. En semaine, 4 trains S par heure relient Bruxelles et Louvain-la-Neuve.",
+"why": "Beaucoup d'horaires ont bougé, parfois de plusieurs heures. Avant un trajet habituel, un coup d'œil à l'appli SNCB évite les surprises.",
+"x": "Chaque année en décembre, la SNCB change ses horaires. Cette fois, c'est le début d'un grand plan en 3 étapes (2026, 2027, 2028) avec plus de trains tôt le matin et tard le soir.",
+"mots": [
+{
+"m": "SNCB",
+"d": "la société nationale des chemins de fer belges."
+},
+{
+"m": "Train S",
+"d": "un train de banlieue qui dessert les gares autour des grandes villes."
+},
+{
+"m": "Plan de transport",
+"d": "l'organisation de tous les trains et horaires pour plusieurs années."
+}
+],
+"src": {
+"n": "Paris Match Belgique",
+"u": "https://www.parismatch.be/lifestyle/voitures-et-mobilite/2026/12/09/la-premiere-phase-du-nouveau-plan-de-transport-de-la-sncb-entre-en-vigueur-ce-dimanche-voici-ce-que-contient-WIMVN246KREJXCVTKQJ2PV6LTQ/"
+},
+"q": "Comment s'appelle la nouvelle gare ouverte le 13 décembre ?",
+"a": "Braine-Alliance",
+"w": [
+"Waterloo-Sud",
+"Nivelles-Nord"
+]
+},
+{
+"cat": "IA",
+"ic": "🤖",
+"t": "Une entreprise belge sur deux utilise l'IA",
+"s": "Selon Statbel, 50,3 % des entreprises belges d'au moins 10 personnes utilisent au moins une technologie d'intelligence artificielle en 2026, contre 34,5 % en 2025. Chez les grandes entreprises, c'est presque 9 sur 10.",
+"why": "L'usage le plus courant est l'analyse de texte (38,5 % des entreprises) : trier des mails, résumer des documents, répondre aux clients. Autrement dit, l'IA arrive surtout dans les bureaux.",
+"x": "Il y a deux ans, c'était une entreprise sur quatre. Aujourd'hui, une sur deux. L'IA n'est plus un truc de géants de la tech : on la croise au service client, à la compta, aux RH.",
+"mots": [
+{
+"m": "Statbel",
+"d": "l'office belge de statistique."
+},
+{
+"m": "Analyse de texte",
+"d": "quand une IA lit et comprend des textes pour les trier ou les résumer."
+},
+{
+"m": "Point de pourcentage",
+"d": "l'écart entre deux pourcentages : de 34,5 % à 50,3 %, c'est +15,8 points."
+}
+],
+"src": {
+"n": "ITdaily",
+"u": "https://itdaily.com/blogs/software/belgian-companies-ai-use-statbel/"
+},
+"q": "Quelle part des entreprises belges (10 personnes et plus) utilise l'IA en 2026 ?",
+"a": "Environ la moitié",
+"w": [
+"Une sur dix",
+"Presque toutes"
+]
+},
+{
+"cat": "IA",
+"ic": "🔐",
+"t": "Ce qu'on confie à un chatbot peut changer de mains",
+"s": "L'entreprise américaine Character.AI, connue pour ses personnages qu'on fait parler avec l'IA, est en faillite depuis octobre. Sa vente pourrait inclure l'historique des conversations des utilisateurs adultes, et 42 procureurs généraux américains s'y opposent.",
+"why": "C'est un rappel simple et utile : une conversation avec une IA est stockée par une entreprise. Si elle fait faillite, ses données peuvent faire partie de ce qui est vendu.",
+"x": "Quand on tape un message à une IA, il part sur les serveurs de l'entreprise. Ce qu'elle en fait dépend de ses règles, qui peuvent changer avec un nouveau propriétaire. Le bon réflexe : ne jamais y mettre de mots de passe, de numéros de compte ou de secrets.",
+"mots": [
+{
+"m": "Chatbot",
+"d": "un programme avec lequel on discute par écrit."
+},
+{
+"m": "Faillite",
+"d": "quand une entreprise ne peut plus payer ses dettes et doit être vendue ou fermée."
+},
+{
+"m": "Données",
+"d": "les informations enregistrées sur toi : messages, nom, habitudes."
+}
+],
+"src": {
+"n": "Malwarebytes",
+"u": "https://www.malwarebytes.com/fr/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it"
+},
+"q": "Que faut-il éviter de confier à un chatbot ?",
+"a": "Ses mots de passe et numéros de compte",
+"w": [
+"Une recette de cuisine",
+"Une question de culture générale"
+]
+}
+],
+"bank": [
+{
+"cat": "Plaintes",
+"ic": "⚖️",
+"t": "Fraude : la banque rembourse d'abord, elle discute ensuite",
+"s": "Dans un arrêt du 15 octobre (affaire C-70/25), la Cour de justice de l'Union européenne a jugé qu'en cas d'opération de paiement non autorisée, la banque doit rembourser le client tout de suite, même si elle pense qu'il a été gravement négligent. Elle peut ensuite lui réclamer l'argent, si elle prouve cette négligence.",
+"why": "Test-Achats a salué l'arrêt. Attention à la limite : il ne vise pas les virements que la victime a elle-même autorisés sous l'effet d'une arnaque. En Belgique, un procès pénal contre Belfius pour un refus de remboursement est fixé au 14 octobre 2027.",
+"x": "Avant, certaines banques refusaient de rembourser en disant « vous avez donné vos codes, c'est votre faute ». Maintenant, l'ordre est clair : d'abord rendre l'argent au client, ensuite prouver la faute s'il y en a une.",
+"mots": [
+{
+"m": "CJUE",
+"d": "la Cour de justice de l'Union européenne, qui interprète les lois européennes pour tous les pays."
+},
+{
+"m": "Opération non autorisée",
+"d": "un paiement que le client n'a pas validé lui-même."
+},
+{
+"m": "Négligence grave",
+"d": "une imprudence très sérieuse, à prouver par la banque."
+}
+],
+"src": {
+"n": "Test-Achats",
+"u": "https://www.test-achats.be/argent/comptes-a-vue/presse/testachats-salue-larret-de-la-cjue"
+},
+"q": "Selon la CJUE, que doit faire la banque face à une opération non autorisée ?",
+"a": "Rembourser d'abord, discuter ensuite",
+"w": [
+"Attendre la fin de l'enquête",
+"Rembourser seulement la moitié"
+]
+},
+{
+"cat": "Crédit",
+"ic": "💳",
+"t": "Crédit à la consommation : plafonds de taux relevés d'un point",
+"s": "Depuis le 1er décembre, plusieurs taux maximums légaux des crédits à la consommation de plus de 5 000 € ont augmenté d'un point de pourcentage. Ils s'appliquent aux nouveaux contrats, et aux crédits à taux variable lors de leur révision.",
+"why": "Un plafond n'est pas un prix imposé : la banque n'est pas obligée d'augmenter son taux. Un crédit à taux fixe déjà signé ne change pas.",
+"x": "En Belgique, l'État fixe un taux maximum (le TAEG max) pour éviter les crédits trop chers. Il est revu deux fois par an, le 1er juin et le 1er décembre.",
+"mots": [
+{
+"m": "TAEG",
+"d": "le taux annuel effectif global : le vrai coût total d'un crédit, frais compris."
+},
+{
+"m": "Taux variable",
+"d": "un taux qui peut monter ou descendre pendant le crédit."
+},
+{
+"m": "Plafond",
+"d": "le maximum autorisé par la loi."
+}
+],
+"src": {
+"n": "The Brussels Times",
+"u": "https://www.brusselstimes.com/2430037/costly-consumer-credit-crypto-data-hybrid-cars-what-changes-in-belgium-on-1-december"
+},
+"q": "Combien de fois par an les taux maximums des crédits à la consommation sont-ils revus ?",
+"a": "Deux fois (1er juin et 1er décembre)",
+"w": [
+"Une fois tous les 5 ans",
+"Chaque semaine"
+]
+},
+{
+"cat": "Règles",
+"ic": "🗂️",
+"t": "Le fichier de la BNB s'étend aux comptes-titres et crypto",
+"s": "Depuis décembre, le Point de contact central (PCC) de la Banque nationale enregistre aussi les comptes-titres et les comptes de cryptoactifs. Les banques et prestataires concernés doivent les déclarer.",
+"why": "Ce n'est pas une nouvelle taxe. Le PCC sert surtout au fisc et à la justice pour savoir où une personne a des comptes, dans des cas prévus par la loi.",
+"x": "La BNB tient un grand registre qui dit « telle personne a un compte dans telle banque », sans le détail des opérations. Il couvrait déjà les comptes bancaires classiques, il ajoute maintenant les placements en titres et en cryptomonnaies.",
+"mots": [
+{
+"m": "BNB",
+"d": "la Banque nationale de Belgique."
+},
+{
+"m": "Compte-titres",
+"d": "un compte où l'on garde des actions, des obligations ou des fonds."
+},
+{
+"m": "Cryptoactif",
+"d": "une monnaie ou un actif numérique comme le bitcoin."
+}
+],
+"src": {
+"n": "Business AM",
+"u": "https://fr.businessam.be/?p=302408"
+},
+"q": "Qu'ajoute le PCC de la BNB depuis décembre ?",
+"a": "Les comptes-titres et les comptes crypto",
+"w": [
+"Les cartes de fidélité",
+"Les comptes Netflix"
+]
+}
+],
+"good": [
+{
+"cat": "Planète",
+"ic": "🌊",
+"t": "Au pays de Galles, fini les lingettes au plastique dès demain",
+"s": "Le 18 décembre, le pays de Galles devient la première nation du Royaume-Uni à interdire la vente de lingettes humides contenant du plastique, en magasin comme en ligne. L'Irlande du Nord et l'Angleterre suivront en mai 2027, l'Écosse en août 2027.",
+"why": "Ces lingettes jetées aux toilettes bouchent les égouts et finissent en microplastiques dans les rivières et sur les plages. Les remplacer par des versions sans plastique, c'est moins de déchets qui durent des siècles.",
+"x": "Beaucoup de lingettes contiennent des fibres de plastique invisibles. Elles ne se décomposent pas : elles se cassent en petits morceaux que mangent les poissons. Les lingettes médicales et réutilisables restent autorisées.",
+"mots": [
+{
+"m": "Microplastiques",
+"d": "de minuscules morceaux de plastique, souvent invisibles à l'œil nu."
+},
+{
+"m": "Biodégradable",
+"d": "qui se décompose naturellement dans la nature."
+},
+{
+"m": "Pays de Galles",
+"d": "une des quatre nations du Royaume-Uni."
+}
+],
+"src": {
+"n": "Gouvernement gallois",
+"u": "https://www.gov.wales/ban-wet-wipes-containing-plastic-guidance-businesses"
+},
+"q": "Quelle nation interdit la première les lingettes au plastique, le 18 décembre ?",
+"a": "Le pays de Galles",
+"w": [
+"L'Écosse",
+"La Belgique"
+]
+},
+{
+"cat": "Animaux",
+"ic": "🦏",
+"t": "Un bébé rhinocéros blanc est né : Mavuno",
+"s": "Le Wildlife World Zoo, en Arizona, a annoncé le 11 décembre la naissance d'un petit rhinocéros blanc, baptisé Mavuno, qui veut dire « récolte » en swahili.",
+"why": "Le rhinocéros blanc a frôlé l'extinction au début du 20e siècle. Chaque naissance dans un programme d'élevage aide à garder une population en bonne santé.",
+"x": "Il existe deux espèces en Afrique : le blanc et le noir. Le « blanc » n'est pas blanc du tout : son nom viendrait d'un mot qui désignait sa large bouche, faite pour brouter l'herbe.",
+"mots": [
+{
+"m": "Swahili",
+"d": "une langue parlée en Afrique de l'Est."
+},
+{
+"m": "Extinction",
+"d": "la disparition complète d'une espèce."
+},
+{
+"m": "Élevage de conservation",
+"d": "faire naître des animaux en zoo pour protéger leur espèce."
+}
+],
+"src": {
+"n": "KOLD News",
+"u": "https://www.kold.com/2026/12/11/wildlife-world-zoo-welcomes-baby-white-rhinoceros-mavuno/"
+},
+"q": "Que veut dire Mavuno en swahili ?",
+"a": "Récolte",
+"w": [
+"Tonnerre",
+"Petit roi"
+]
+}
+]
+},
 {
 "d": "2026-12-16",
 "brief": "Deux gorilles ont inventé une « échelle vivante » pour attraper des feuilles, et chez BNP Paribas Fortis, les virements en ligne sont désormais plafonnés à 5 000 € par jour par défaut contre la fraude.",

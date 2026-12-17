@@ -4,20 +4,24 @@
 "use strict";
 NOC.cwThemes=[
 {id:"japon",n:"Japon",k:"日",mots:[
+ ["ARASHI","Tempête, kanji de l'année 2026"], ["WASHI","Papier japonais où l'on peint le kanji de l'année"],
  ["HAGOITA","Raquette porte-bonheur du Nouvel An"], ["MOCHI","Gâteau de riz gluant du Nouvel An"],
  ["KOTO","Long instrument japonais à 13 cordes"],
  ["SAKURA","Fleur de cerisier qu'on admire au printemps"],["KIMONO","Vêtement traditionnel à larges manches"],["SUSHI","Riz vinaigré et poisson cru"],["TORII","Portail rouge d'un sanctuaire"],["FUJI","Plus haut sommet du pays"],["KYOTO","Ancienne capitale aux mille temples"],["HAIKU","Poème court en trois vers"],["ORIGAMI","L'art de plier le papier"],["SAMOURAI","Guerrier au sabre"],["GEISHA","Artiste en kimono de Gion"],["BENTO","Boîte repas compartimentée"],["TSUNAMI","Vague géante venue de la mer"],["MANGA","Bande dessinée qui se lit de droite à gauche"],["ONSEN","Bain d'eau chaude naturelle"],["TATAMI","Natte en paille de riz"],["SHOGUN","Chef militaire du Japon d'autrefois"]]},
 {id:"cuisine",n:"En cuisine",k:"食",mots:[
+ ["PAPILLOTE","Chocolat de Noël emballé dans du papier frisé"],
  ["CLEMENTINE","Petit agrume qui sent bon décembre"],
  ["BUCHE","Gâteau roulé qui imite un rondin de Noël"],
  ["CREPE","Fine galette de la Chandeleur"],["FOUET","Pour monter les blancs en neige"],["CANNELLE","Épice en bâton, parfum de Noël"],["SOUFFLE","Il retombe si on ouvre le four trop tôt"],["RISOTTO","Riz crémeux à l'italienne"],["VANILLE","Gousse d'une orchidée"],["BASILIC","Herbe du pesto"],["GAUFRE","Belge, de Liège ou de Bruxelles"],["MOUTARDE","Elle monte au nez"],["RAMEN","Bol de nouilles en bouillon"],["CARAMEL","Sucre fondu qui dore"],["SPECULOOS","Biscuit à la cassonade de la Saint-Nicolas"],["OMELETTE","On ne la fait pas sans casser des œufs"],["CITRON","Agrume jaune et acide"],["TAJINE","Plat mijoté au couvercle conique"]]},
 {id:"belgique",n:"Belgique",k:"白",mots:[
  ["BRUXELLES","Capitale de l'Europe"],["ATOMIUM","Neuf boules d'acier géantes"],["TINTIN","Reporter à la houppe"],["GAND","Ville des comtes et des Floralies"],["BRUGES","Venise du Nord"],["LIEGE","Cité ardente sur la Meuse"],["PRALINE","Chocolat fourré inventé à Bruxelles"],["FRITES","Cuites deux fois, servies en cornet"],["MANNEKEN","Petit bonhomme qui fait pipi"],["ARDENNES","Forêts et collines du sud"],["MEUSE","Fleuve de Namur et Liège"],["SAXOPHONE","Instrument inventé par Adolphe Sax"],["SCHTROUMPF","Petit être bleu de Peyo"],["ANVERS","Port et capitale du diamant"],["CHICON","Endive, en Belgique"]]},
 {id:"nature",n:"Au jardin",k:"花",mots:[
+ ["RHINO","Gros herbivore à corne, en abrégé"], ["MAMMOUTH","Géant laineux de l'âge glaciaire"],
  ["LOUTRE","Elle revient quand la rivière redevient propre"], ["GORILLE","Grand singe capable de faire la courte échelle"],
  ["HOUX","Feuilles piquantes et boules rouges de l'hiver"], ["GUI","On s'embrasse dessous au Nouvel An"],
  ["ABEILLE","Elle butine et fait le miel"],["LAVANDE","Fleur violette de Provence"],["PIVOINE","Grosse fleur ronde de mai"],["HERISSON","Petit mammifère piquant qui mange les limaces"],["ROSEE","Gouttes du petit matin"],["TULIPE","Fleur emblème des Pays-Bas"],["ERABLE","Arbre aux feuilles rouges en automne"],["PAPILLON","Il sort de sa chrysalide"],["LUCIOLE","Insecte qui brille la nuit"],["MOUSSE","Tapis vert à l'ombre"],["BAMBOU","Il pousse de plus d'un mètre par jour"],["GLYCINE","Grappes mauves sur la pergola"],["COCCINELLE","Rouge à points noirs"],["JASMIN","Fleur blanche très parfumée"],["ARROSOIR","Pour donner à boire aux plantes"]]},
 {id:"voyage",n:"En voyage",k:"旅",mots:[
+ ["GARE","Là où tu attends le train"],
  ["CADENAS","Il garde la valise fermée, parfois avec un code"],
  ["TRAINEAU","Il glisse sur la neige, tiré par des chiens"],
  ["VALISE","On la boucle avant de partir"],["PASSEPORT","Carnet pour passer les frontières"],["BOUSSOLE","Son aiguille montre le nord"],["ESCALE","Arrêt en cours de route"],["TRAIN","Il roule sur des rails"],["CARTE","Pour ne pas se perdre"],["SOUVENIR","On le ramène dans ses bagages"],["HOTEL","On y dort loin de chez soi"],["PLAGE","Sable et vagues"],["TAMPON","Il marque une étape dans le carnet"],["CROISIERE","Voyage en bateau d'escale en escale"],["DECALAGE","Horaire, il fatigue après un long vol"],["AVENTURE","Ce qu'on vit hors des sentiers battus"],["ROUTE","On la prend pour partir"]]},
@@ -26,9 +30,11 @@ NOC.cwThemes=[
  ["TISANE","Boisson chaude et douce du soir"],
  ["FIBRES","On en trouve dans les légumes et le pain complet"],["PROTEINE","Bâtit les muscles"],["SOMMEIL","Sept à neuf heures par nuit pour un adulte"],["CALCIUM","Minéral des os"],["RESPIRER","Lentement, pour se calmer"],["YOGA","Postures et souffle"],["MARCHE","Activité simple, idéale chaque jour"],["HYDRATER","Boire assez d'eau"],["FER","Minéral des lentilles et des épinards"],["VITAMINE","La C est dans les agrumes"],["MUSCLE","Il travaille quand on bouge"],["ETIREMENT","Pour assouplir après l'effort"],["SOURIRE","Il fait du bien à qui le donne"],["ENERGIE","Elle vient de ce qu'on mange"]]},
 {id:"mots",n:"Les mots",k:"言",mots:[
+ ["TEMPETE","Gros coup de vent, arashi en japonais"], ["ARNAQUE","Escroquerie, comme un faux SMS de banque"],
  ["PIANO","En italien, il veut dire « doucement »"],
  ["SYNONYME","Mot de même sens"],["VERBE","Il se conjugue"],["ACCENT","Aigu, grave ou circonflexe"],["RIME","Sons qui se répondent en fin de vers"],["DICTEE","Exercice où l'on écrit ce qu'on entend"],["VIRGULE","Petite pause dans la phrase"],["ADJECTIF","Il qualifie le nom"],["PROVERBE","Petite phrase de sagesse populaire"],["ROMAN","Long récit de fiction"],["POEME","Texte en vers"],["ALPHABET","De A à Z"],["ANAGRAMME","CHIEN en est une de NICHE"],["LETTRE","On la cachette avec un sceau"],["CONTE","Il était une fois"]]},
 {id:"sciences",n:"Ciel & sciences",k:"星",mots:[
+ ["URSIDES","Étoiles filantes du solstice d'hiver"],
  ["GEMINIDES","Pluie d'étoiles filantes de décembre"],
  ["SOLSTICE","Le jour le plus court, autour du 21 décembre"],
  ["LUNE","Satellite de la Terre"],["ETOILE","Le Soleil en est une"],["COMETE","Astre à longue queue"],["SATURNE","Planète aux anneaux"],["ARCENCIEL","Sept couleurs après la pluie"],["ATOME","Brique de la matière"],["AIMANT","Il attire le fer"],["ECLIPSE","La Lune cache le Soleil"],["VOLCAN","Il crache de la lave"],["ORBITE","Trajet d'une planète autour du Soleil"],["GALAXIE","Notre Voie lactée en est une"],["GRAVITE","Elle fait tomber la pomme"],["PRISME","Il décompose la lumière"],["AURORE","Boréale, elle danse dans le ciel du Nord"]]}
@@ -36,6 +42,9 @@ NOC.cwThemes=[
 
 // Curiosités en plus (7 par jour, ces nouvelles s'ajoutent à la rotation)
 NOC.curiosites.push(
+{c:"Animaux",t:"Le rhinocéros blanc n'est pas blanc du tout : il est gris, comme son cousin le rhinocéros noir."},
+{c:"Japon",t:"Depuis 1995, le kanji de l'année est peint en direct au pinceau géant, en décembre, au temple Kiyomizu-dera de Kyoto."},
+{c:"Ciel",t:"La plupart des étoiles filantes sont des grains de poussière pas plus gros qu'un grain de sable."},
 {c:"Animaux",t:"Les gorilles fredonnent et « chantonnent » en mangeant, surtout quand le repas leur plaît."},
 {c:"Nature",t:"Un flocon de neige a presque toujours six branches : c'est la forme que prennent les molécules d'eau en gelant ensemble."},
 {c:"Animaux",t:"La loutre d'Europe peut fermer ses oreilles et ses narines quand elle plonge."},
@@ -60,6 +69,9 @@ NOC.curiosites.push(
 
 // Culture générale en plus (10 par jour, avec le quiz du lendemain)
 NOC.culture.push(
+{c:"Histoire",t:"En 1922, l'Anglais Howard Carter découvre en Égypte la tombe presque intacte du jeune pharaon Toutânkhamon.",q:"Qui a découvert la tombe de Toutânkhamon en 1922 ?",a:"Howard Carter",w:["Champollion","Napoléon"]},
+{c:"Sciences",t:"La Terre s'est formée il y a environ 4,5 milliards d'années, en même temps que le reste du système solaire.",q:"Quel âge a la Terre, environ ?",a:"4,5 milliards d'années",w:["6 000 ans","45 millions d'années"]},
+{c:"Mots",t:"Le mot « spam » vient d'un sketch des Monty Python (1970) où le nom d'une viande en boîte, Spam, est répété sans fin, jusqu'à noyer la conversation.",q:"D'où vient le mot « spam » ?",a:"D'un sketch des Monty Python",w:["D'un virus russe","D'une loi américaine"]},
 {c:"Japon",t:"Le 31 décembre, beaucoup de Japonais mangent des soba, de longues nouilles de sarrasin, pour passer d'une année à l'autre : les toshikoshi soba.",q:"Quelles nouilles mange-t-on au Japon le soir du 31 décembre ?",a:"Des soba",w:["Des ramen","Des udon"]},
 {c:"Cuisine",t:"La clémentine porte le nom du frère Clément, un religieux qui l'a obtenue en Algérie vers 1900 en croisant une mandarine et une orange.",q:"D'où vient le nom de la clémentine ?",a:"D'un religieux, le frère Clément",w:["D'une reine de France","D'une ville d'Espagne"]},
 {c:"Belgique",t:"Philippe est roi des Belges depuis le 21 juillet 2013, jour de la fête nationale, après l'abdication de son père Albert II.",q:"Depuis quelle année Philippe est-il roi des Belges ?",a:"2013",w:["1993","2020"]},
