@@ -38,6 +38,9 @@ Hanami (花見) est l'appli de Fabienne : un jardin zen où elle apprend un peu 
 - Pluies par pays (routes.js) : pl-kr-* (mugunghwa, ginkgo) et pl-cn-* (prunier, lanternes) remplacent les pétales en mode Corée/Chine, sauf en mode Noël.
 - Destination suivante : un nouveau pack d'images (prompts K20 « emblèmes ») + un fichier comme coree.js, et un point de plus dans `WORLD`.
 
+## Gestes (motion.js)
+- `motion.js` (chargé en dernier, window.MOTION) : 10 micro-interactions génériques (squash des bascules, pastille qui glisse dans la barre du bas et `.tabs`, bouton aimanté `.btn.gold`, squelette des images, barre de progression sur le bouton qui lance un fetch, pop-ups `.txtpop` et `.hn-pop` qui s'ouvrent depuis le doigt, défilement horizontal qui penche, cœur liquide sur « Je l'ignorais », maintenir pour confirmer prêt pour une future action destructive). Réglages dans `CFG` en tête du fichier. Pas sur la lettre au sceau.
+
 ## Règles
 - Ne rien supprimer de ce qu'elle a gagné. Ne jamais modifier journal.json (écrit par l'appli).
 - Avant de pousser : `node --check` sur chaque JS modifié ; si Playwright est là, ouvrir l'appli (vrai toucher sur le sceau de la lettre, pas de `force`) et vérifier zéro erreur de page.
