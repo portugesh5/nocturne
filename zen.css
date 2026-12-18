@@ -40,3 +40,24 @@ html.night body nav.bar{background:rgba(30,22,28,.74);border-color:rgba(255,255,
 html.night body .top{background:linear-gradient(rgba(26,20,24,.85) 55%,transparent)}
 html.night body .toast,html.night body .gain{background:rgba(40,28,36,.9);color:var(--text)}
 @media (prefers-reduced-transparency:reduce){html body .card,html body .tile{background:#fff}html.night body .card,html.night body .tile{background:#2a1e25}}
+
+/* ---- Accueil épuré (accueil.js) ---- */
+html body .hm-stat{display:flex;gap:5px;flex-wrap:wrap;margin-top:12px;max-width:70%}
+html body .hm-stat span{font-size:12px;padding:4px 9px;white-space:nowrap;border-radius:999px;background:rgba(255,255,255,.55);border:1px solid rgba(217,115,140,.18)}
+html body .hm-quick{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 14px}
+html body .hm-quick button{display:flex;flex-direction:column;align-items:center;gap:3px;padding:12px 4px 10px;border-radius:20px;border:1px solid rgba(255,255,255,.6);background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 6px 18px rgba(201,72,95,.10);color:inherit;font:inherit;cursor:pointer}
+html body .hm-quick i{font-style:normal;font-size:24px;line-height:1.1}
+html body .hm-quick b{font-size:12px;font-weight:600;text-align:center;line-height:1.15}
+html body .hm-quick small{font-size:11px;opacity:.6}
+html body .hm-more{padding:0;overflow:hidden}
+html body .hm-more>summary{list-style:none;cursor:pointer;padding:16px 18px;display:flex;flex-direction:column;gap:2px;position:relative}
+html body .hm-more>summary::-webkit-details-marker{display:none}
+html body .hm-more>summary::after{content:"›";position:absolute;right:18px;top:50%;transform:translateY(-50%) rotate(90deg);font-size:22px;opacity:.5;transition:transform .25s}
+html body .hm-more[open]>summary::after{transform:translateY(-50%) rotate(-90deg)}
+html body .hm-more>summary small{opacity:.6;font-size:12.5px}
+html body .hm-in{padding:0 10px 12px}
+html body .hm-in>.card{margin:10px 0;box-shadow:none}
+html body .hm-themes{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+html body .hm-themes .themebtn{margin:8px 0 0;flex:1 1 140px;max-width:none}
+html.night body .hm-stat span{background:rgba(40,30,45,.55);border-color:rgba(255,255,255,.08)}
+html.night body .hm-quick button{background:rgba(40,30,45,.55);border-color:rgba(255,255,255,.08);box-shadow:0 6px 18px rgba(0,0,0,.25)}
