@@ -130,5 +130,53 @@ ${CFG.css || ""}`;
   function start() { counters(); mo.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeOldValue: true, attributeFilter: ["class"] }); }
   if (document.body) start(); else addEventListener("DOMContentLoaded", start);
   addEventListener("scroll", () => document.documentElement.classList.toggle("vv-scrolled", scrollY > 12), { passive: true });
+  /* ---------- v2 (2026-12-18) : ciel qui suit l'heure, jardin qui pousse, tampons qui claquent ---------- */
+  const SKYH = [[5, 9, "rgba(255,190,170,.35)", "rgba(255,215,235,.30)"], [9, 17, "rgba(255,235,220,.20)", "rgba(220,235,255,.22)"], [17, 21, "rgba(255,160,120,.35)", "rgba(220,150,200,.32)"], [21, 29, "rgba(120,130,200,.30)", "rgba(170,140,210,.28)"]];
+  const skyEl = document.createElement("div"); skyEl.className = "vv-sky";
+  function skyH() { let h = new Date().getHours(); if (h < 5) h += 24; const s = SKYH.find(x => h >= x[0] && h < x[1]) || SKYH[1]; skyEl.style.setProperty("--a", s[2]); skyEl.style.setProperty("--b", s[3]); }
+  const st2 = document.createElement("style"); st2.textContent = `
+.vv-sky{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(70% 50% at 10% 0,var(--a),transparent 70%),radial-gradient(60% 45% at 100% 30%,var(--b),transparent 70%);background-size:130% 130%;animation:vvSkyH 30s ease-in-out infinite alternate;transition:opacity 2s}
+html.night .vv-sky{opacity:.45}
+@keyframes vvSkyH{to{background-position:20% 30%,80% 0}}
+.vv-garden{position:relative;overflow:hidden;padding:12px 14px 0!important}
+.vv-garden h3{margin:0 0 2px;font-size:16px}.vv-garden p{margin:0;font-size:12.5px;opacity:.7}
+.vv-bed{display:flex;flex-wrap:wrap-reverse;align-items:flex-end;gap:2px 4px;min-height:54px;margin:8px -14px 0;padding:8px 12px 10px;background:linear-gradient(180deg,transparent,rgba(140,190,120,.25) 70%,rgba(120,170,100,.45));border-radius:0 0 16px 16px}
+.vv-fl{display:inline-block;font-size:22px;line-height:1;transform-origin:50% 100%;animation:vvSway 4s ease-in-out infinite alternate}
+.vv-fl.new{animation:vvGrow 1s cubic-bezier(.3,1.6,.5,1) both,vvSway 4s 1s ease-in-out infinite alternate}
+@keyframes vvSway{from{rotate:-4deg}to{rotate:4deg}}
+@keyframes vvGrow{from{scale:0;opacity:0}to{scale:1;opacity:1}}
+@media (prefers-reduced-motion:reduce){.vv-sky,.vv-fl{animation:none!important}}`;
+  document.head.appendChild(st2);
+  function mountSky() { const bg = document.getElementById("bgart"); if (bg && bg.parentNode) bg.after(skyEl); else document.body.prepend(skyEl); skyH(); }
+  setInterval(skyH, 10 * 60 * 1000);
+
+  const FLOWERS = ["🌸", "🌷", "🌼", "💮", "🌺", "🌻", "🪻"];
+  function lessonsDone() {
+    try { let n = 0; const P = S.parc && S.parc.les || {}; Object.values(P).forEach(a => { n += (a || []).length; }); n += Object.keys((S.cyber && S.cyber.done) || {}).length; return n; } catch (e) { return 0; }
+  }
+  function garden() {
+    const v = document.getElementById("view"); if (!v || v.querySelector(".vv-garden")) return;
+    const n = lessonsDone(); let seen = 0; try { seen = +localStorage.getItem("hn_vv_garden") || 0; } catch (e) {}
+    const show = Math.min(n, 48), fresh = Math.max(0, Math.min(show, n - seen));
+    const g = document.createElement("div"); g.className = "card vv-garden";
+    g.innerHTML = `<h3>🌱 Ton jardin</h3><p>${n ? `${n} leçon${n > 1 ? "s" : ""} réussie${n > 1 ? "s" : ""} = ${n} fleur${n > 1 ? "s" : ""}.${fresh ? ` ${fresh} nouvelle${fresh > 1 ? "s" : ""} depuis ta dernière visite !` : " Chaque leçon en fait pousser une de plus."}` : "Ta première leçon fera pousser ta première fleur."}</p>
+      <div class="vv-bed">${Array.from({ length: show }, (_, i) => `<span class="vv-fl${i >= show - fresh ? " new" : ""}" style="animation-delay:${i >= show - fresh ? (i - (show - fresh)) * .18 : 0}s,${(i % 7) * .4}s;font-size:${18 + (i * 7 % 9)}px">${FLOWERS[i * 3 % FLOWERS.length]}</span>`).join("") || '<span class="vv-fl" style="opacity:.5">🌱</span>'}${n > 48 ? `<small style="align-self:center;opacity:.7">+${n - 48}</small>` : ""}</div>`;
+    const first = v.firstElementChild; if (first && first.nextSibling) v.insertBefore(g, first.nextSibling); else v.appendChild(g);
+    try { localStorage.setItem("hn_vv_garden", String(n)); } catch (e) {}
+  }
+  try { if (typeof R !== "undefined" && R.home && !R.home._vv) { const h0 = R.home; R.home = function () { const r = h0.apply(this, arguments); try { garden(); } catch (e) {} return r; }; R.home._vv = 1; } } catch (e) {}
+
+  /* tampons : coup sec, éclaboussure d'encre */
+  function stampSlam(w) {
+    if (RM) return; const im = w.querySelector(".hk-stamp, img[src*='st-']"); if (!im) return;
+    setTimeout(() => {
+      const r = im.getBoundingClientRect(); if (!r.width) return;
+      burst(r.left + r.width / 2, r.top + r.height / 2, { n: 18, dist: 90, fall: 20, glyphs: ["●", "•", "◦"], size: 12 });
+      const box = w.querySelector(".hk-box") || w; anim(box, [{ translate: "0 0" }, { translate: "-6px 4px" }, { translate: "5px -3px" }, { translate: "-2px 1px" }, { translate: "0 0" }], { duration: 300 });
+    }, 650);
+  }
+  new MutationObserver(rs => rs.forEach(r => r.addedNodes.forEach(n => { if (n.nodeType === 1 && n.classList.contains("seal-wrap") && !n.classList.contains("hn-env")) stampSlam(n); }))).observe(document.body, { childList: true });
+  if (document.readyState === "loading") addEventListener("DOMContentLoaded", mountSky); else mountSky();
+  setTimeout(() => { if (document.getElementById("view") && document.querySelector("nav.bar button.on[data-go=home]")) garden(); }, 1200);
   window.VIVID = { burst, cascade };
 })();
