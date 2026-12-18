@@ -2,28 +2,32 @@
    Rien n'est supprimé : l'essentiel reste en haut, le reste est rangé dans « Plus pour toi » (repliable).
    Corrige aussi les boutons muets du voyage (étapes à venir, routes verrouillées). Chargé en dernier. */
 (function(){
-const has=(e,re)=>{const h=e.querySelector&&e.querySelector('h3,h2,b,.t');return re.test((h?h.textContent+' ':'')+e.textContent.trim().slice(0,40))};
+/* on ne lit QUE le titre propre de la carte (h3/h2, sinon la pastille .chip), jamais son texte libre (le mot de Claude parle souvent de « parcours ») */
+const head=e=>{const h=e.querySelector&&(e.querySelector(':scope>h3,:scope>h2')||e.querySelector(':scope>.chip')||e.querySelector('h3,h2'));return h?h.textContent:''};
+const has=(e,re)=>re.test(head(e));
 const LS='hn_home_more';
 
 function tidy(){const v=document.getElementById('view');if(!v||v.querySelector('.hm-quick'))return;
   const kids=[...v.children];if(!kids.length)return;
-  const pick=f=>kids.find(f);
-  const greet=pick(e=>e.classList.contains('has-chun'))||kids[0];
-  const lettre=pick(e=>e.classList.contains('has-branch')||has(e,/lettre du jour/i));
-  const actu=pick(e=>e.classList.contains('actuhome'));
+  const greet=kids.find(e=>e.classList.contains('has-chun'))||kids[0];
+  const mot=kids.find(e=>e.id==='motclaude');
+  const lettre=kids.find(e=>e.classList.contains('has-branch')||has(e,/lettre du jour/i));
+  const actu=kids.find(e=>e.classList.contains('actuhome'));
+  const fixed=[greet,mot,lettre,actu];
+  const pick=f=>kids.find(e=>!fixed.includes(e)&&f(e));
   const due=pick(e=>has(e,/à réviser/i));
   const plan=pick(e=>has(e,/plan du jour/i));
   const parc=pick(e=>has(e,/parcours/i));
   const tiles=pick(e=>e.classList.contains('grid2'));
   const defis=pick(e=>has(e,/envie de pétales/i));
-  const rang=pick(e=>e.querySelector&&/Ton rang/.test(e.textContent)&&e.classList.contains('card')&&e!==greet);
+  const rang=pick(e=>e.classList.contains('card')&&/Ton rang/.test(e.textContent)&&!e.classList.contains('hm-more'));
   const garden=pick(e=>e.classList.contains('vv-garden'));
   const travel=kids.filter(e=>e.classList.contains('krhome')||e.classList.contains('cnhome'));
   const themes=kids.filter(e=>e.classList.contains('themebtn'));
 
   // 1. Petite ligne rang + série dans la carte d'accueil (la carte complète reste dans « Plus »)
   try{const {r}=rangOf(S.xp);const sn=S.streak&&(S.streak.last===today()||S.streak.last===addDays(today(),-1))?S.streak.n:0;
-    greet.insertAdjacentHTML('beforeend',`<div class="hm-stat"><span>🌱 ${esc(r[1])}</span><span>🔥 Série ${sn}</span><span>🌸 ${S.xp}</span></div>`)}catch(e){}
+    greet.insertAdjacentHTML('beforeend',`<div class="hm-stat"><span>🌱 ${esc(r[1])}</span><span>🔥 Série ${sn}</span></div>`)}catch(e){}
 
   // 2. Raccourcis : une rangée de 4 au lieu de 4 cartes
   const nv=(S.hn&&S.hn.v)||0;
@@ -37,16 +41,16 @@ function tidy(){const v=document.getElementById('view');if(!v||v.querySelector('
   more.innerHTML='<summary><b>Plus pour toi</b><small>plan du jour, jardin, rang, réglages</small></summary><div class="hm-in"></div>';
   more.addEventListener('toggle',()=>localStorage.setItem(LS,more.open?'1':'0'));
   const inn=more.querySelector('.hm-in');
-  [plan,garden,parc,defis,tiles,...travel,rang].forEach(e=>{if(e)inn.appendChild(e)});
+  [plan,garden,parc,defis,tiles,rang].forEach(e=>{if(e)inn.appendChild(e)});
   if(themes.length){const t=document.createElement('div');t.className='hm-themes';themes.forEach(b=>t.appendChild(b));inn.appendChild(t)}
 
   // Ordre final : accueil, mot de Claude, révisions dues, lettre du jour, raccourcis, monde du jour, plus
-  const mot=document.getElementById('motclaude');
-  const order=[greet,mot,due,lettre,quick,actu].filter(Boolean);
+  const order=[greet,mot,due,lettre,...travel,quick,actu].filter(Boolean);
   const rest=kids.filter(e=>!order.includes(e)&&!inn.contains(e)&&e!==more&&e.isConnected&&e.parentNode===v);
   order.concat(rest,[more]).forEach(e=>v.appendChild(e));
 }
 
+window.HN_TIDY=tidy;
 const hm=R.home;R.home=function(){const r=hm.apply(this,arguments);try{tidy()}catch(e){console.error(e)}return r};
 if(document.getElementById('view')&&document.querySelector('#view .has-chun'))try{tidy()}catch(e){}
 
@@ -62,9 +66,9 @@ document.addEventListener('click',e=>{
   const row=e.target.closest('#view .rtrow:not([onclick])');
   if(row){const s=row.querySelector('small');
     if(row.classList.contains('lock'))toast('🔒 '+(s?s.textContent:'Encore caché'));
-    else{const g=document.getElementById('vgo');if(g)g.scrollIntoView({behavior:'smooth',block:'center'});else toast(s?s.textContent:'')}
+    else{const g=document.querySelector('#vgo,#kgo,#cgo,#thgo');if(g)g.scrollIntoView({behavior:'smooth',block:'center'});else toast(s?s.textContent:'')}
     return}
 },true);
 // un bouton désactivé ne reçoit pas le clic : on écoute son parent
-document.addEventListener('pointerup',e=>{const b=document.elementFromPoint(e.clientX,e.clientY);if(b&&b.matches&&b.matches('#view .btn[disabled]')&&/pétales|🌸/.test(b.textContent))toast('Gagne des pétales avec la lettre du jour ou un défi express ⚡')},true);
+document.addEventListener('pointerup',e=>{const b=document.elementFromPoint(e.clientX,e.clientY);const d=b&&b.closest&&b.closest('#view .btn[disabled]');if(d&&/pétales|🌸/.test(d.textContent))toast('Gagne des pétales avec la lettre du jour ou un défi express ⚡')},true);
 })();
