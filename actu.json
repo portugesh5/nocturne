@@ -1,6 +1,434 @@
 {
-"updated": "2026-12-17",
+"updated": "2026-12-18",
 "editions": [
+{
+"d": "2026-12-18",
+"brief": "Des lasers ont relu une inscription fantôme du Colisée, et la Banque nationale chiffre la fraude bancaire de 2025 à 369 millions d'euros, surtout des victimes poussées à faire elles-mêmes le virement.",
+"items": [
+{
+"cat": "Histoire",
+"ic": "🏛️",
+"t": "Le Colisée cachait une inscription fantôme",
+"s": "Au-dessus d'une entrée du Colisée, à Rome, il ne reste que des trous : ceux qui tenaient des lettres en bronze disparues depuis longtemps. Des chercheurs de l'université de Warwick les ont scannés au laser, au millième de millimètre près, et ont repéré 66 trous.",
+"why": "On pensait que l'inscription parlait des trésors pris à Jérusalem. Les nouveaux scans font plutôt pencher pour une rénovation de l'arène par l'empereur Domitien. Le texte exact reste un mystère.",
+"x": "Les Romains fixaient des lettres en métal sur la pierre avec de petites chevilles. Les lettres ont été volées ou fondues, mais les trous dessinent encore leur forme, comme les points d'un jeu à relier.",
+"mots": [
+{
+"m": "Colisée",
+"d": "le grand amphithéâtre de Rome, construit il y a près de 2 000 ans."
+},
+{
+"m": "Domitien",
+"d": "un empereur romain du 1er siècle."
+},
+{
+"m": "Scanner laser",
+"d": "un appareil qui mesure une surface point par point avec de la lumière."
+}
+],
+"src": {
+"n": "Archaeology Magazine",
+"u": "https://archaeology.org/news/2026/12/08/laser-scans-offer-new-look-at-roman-colosseum-inscription/"
+},
+"q": "Avec quoi a-t-on relu l'inscription fantôme du Colisée ?",
+"a": "Un scanner laser",
+"w": [
+"Un détecteur de métaux",
+"Une radio médicale"
+]
+},
+{
+"cat": "Archéologie",
+"ic": "✨",
+"t": "L'or de la légende d'El Dorado était fait par beaucoup de mains",
+"s": "En Colombie, une équipe de l'université de Cambridge a analysé des figurines en or déposées en offrande par le peuple muisca. Le métal vient de plusieurs sources et les objets montrent des niveaux de savoir-faire très différents.",
+"why": "Ces offrandes n'étaient donc pas réservées à une petite élite : beaucoup de gens y avaient accès. Les Muiscas sont à l'origine de la légende d'El Dorado, l'homme couvert d'or.",
+"x": "Les Muiscas jetaient des objets en or dans des lacs ou les enterraient pour leurs dieux. En mesurant l'or, l'argent et le cuivre dans chaque objet, on retrouve qui les a faits et d'où venait le métal.",
+"mots": [
+{
+"m": "Muisca",
+"d": "un peuple des montagnes de Colombie, avant l'arrivée des Espagnols."
+},
+{
+"m": "Offrande",
+"d": "un objet donné aux dieux."
+},
+{
+"m": "El Dorado",
+"d": "une légende d'un roi couvert de poudre d'or, qui a fait rêver les explorateurs."
+}
+],
+"src": {
+"n": "Archaeology Magazine",
+"u": "https://archaeology.org/news/2026/12/09/gold-objects-made-by-colombias-muisca-people-analyzed/"
+},
+"q": "À quelle légende est lié le peuple muisca ?",
+"a": "El Dorado",
+"w": [
+"L'Atlantide",
+"Le roi Arthur"
+]
+},
+{
+"cat": "Japon",
+"ic": "⛸️",
+"t": "Le mot de l'année au Japon : « Riku-Ryū »",
+"s": "Le grand prix des mots à la mode 2026 au Japon est allé à « Riku-Ryū », le surnom du couple de patineurs Riku Miura et Ryūichi Kihara, médaillés d'or en couple aux Jeux olympiques d'hiver de Milan-Cortina.",
+"why": "Chaque année, ce palmarès raconte ce qui a fait parler les Japonais. Cette fois, on y trouve aussi le pickleball, un sport de raquette qui explose, et la vie chère.",
+"x": "Au Japon, on adore raccourcir les noms : on prend le début de deux prénoms et on les colle. Riku + Ryū(ichi) = Riku-Ryū. C'est différent du kanji de l'année, qui est un seul caractère.",
+"mots": [
+{
+"m": "Patinage en couple",
+"d": "une épreuve où un homme et une femme patinent ensemble, avec portés et sauts."
+},
+{
+"m": "Milan-Cortina",
+"d": "les villes italiennes des Jeux olympiques d'hiver 2026."
+},
+{
+"m": "Pickleball",
+"d": "un sport de raquette entre tennis et ping-pong."
+}
+],
+"src": {
+"n": "Tokyo Weekender",
+"u": "https://www.tokyoweekender.com/japan-life/japanese-language/rikuryu-japan-2026-buzzword-list/"
+},
+"q": "Qui se cache derrière le mot « Riku-Ryū » ?",
+"a": "Un couple de patineurs olympiques",
+"w": [
+"Un robot de Tokyo",
+"Un nouveau ramen"
+]
+},
+{
+"cat": "Japon",
+"ic": "🏮",
+"t": "À Nara, une fête qui n'a pas sauté une année depuis 1136",
+"s": "Du 15 au 18 décembre, le sanctuaire Wakamiya de Kasuga, à Nara, célèbre l'On-Matsuri. Le grand jour est le 17 : une longue procession en costumes de plusieurs époques traverse la ville.",
+"why": "Cette fête existe depuis 1136, il y a presque 900 ans. On la dit l'une des plus anciennes du Japon à se tenir encore chaque année.",
+"x": "Au départ, on l'a créée pour demander aux dieux de protéger les habitants et les récoltes. On y voit aujourd'hui des danses anciennes jouées en plein air, de nuit et de jour.",
+"mots": [
+{
+"m": "Sanctuaire",
+"d": "un lieu de culte shinto, la religion traditionnelle du Japon."
+},
+{
+"m": "Procession",
+"d": "un long défilé organisé."
+},
+{
+"m": "Nara",
+"d": "l'ancienne capitale du Japon, célèbre pour ses daims en liberté."
+}
+],
+"src": {
+"n": "Nara Visitors Bureau",
+"u": "https://narashikanko.or.jp/en/spot/detail_10230.html"
+},
+"q": "Depuis quelle année se tient l'On-Matsuri de Nara ?",
+"a": "1136",
+"w": [
+"1868",
+"1995"
+]
+},
+{
+"cat": "Préhistoire",
+"ic": "🐟",
+"t": "Un poisson de pierre de 7 600 ans au bord du lac Baïkal",
+"s": "Dans une tombe du début du néolithique, près du lac Baïkal en Sibérie, des archéologues ont trouvé un petit poisson taillé dans du schiste, long de 5 cm, avec une rainure pour attacher une ligne.",
+"why": "C'est sans doute un leurre de pêche, plus ancien que ceux connus jusqu'ici dans la région. La pêche comptait tant qu'on emportait ses outils dans la tombe.",
+"x": "Un leurre imite un petit poisson pour attirer un plus gros. Les pêcheurs d'aujourd'hui en utilisent encore, en plastique coloré. Le principe a au moins 7 600 ans.",
+"mots": [
+{
+"m": "Néolithique",
+"d": "la période où les humains commencent à cultiver et à fabriquer des outils polis."
+},
+{
+"m": "Leurre",
+"d": "un faux appât qui imite une proie."
+},
+{
+"m": "Baïkal",
+"d": "le lac le plus profond du monde, en Sibérie."
+}
+],
+"src": {
+"n": "HeritageDaily",
+"u": "https://www.heritagedaily.com/2026/10/7600-year-old-stone-fish-found-in-neolithic-burial-at-lake-baikal/159680"
+},
+"q": "À quoi servait probablement le poisson de pierre du lac Baïkal ?",
+"a": "De leurre pour la pêche",
+"w": [
+"De jeton de jeu",
+"De bijou de mariage"
+]
+}
+],
+"be": [
+{
+"cat": "Règles",
+"ic": "🛡️",
+"t": "29 mesures contre la fraude en ligne",
+"s": "Le gouvernement fédéral a présenté en novembre un plan national de 29 mesures contre la fraude en ligne. Banques, opérateurs télécoms, plateformes en ligne et police doivent mieux travailler ensemble, et les banques pourront s'alerter mutuellement sur des comptes suspects.",
+"why": "Les arnaques passent souvent par un SMS, un appel ou une pub sur les réseaux sociaux avant d'arriver à la banque. Le plan veut couper la chaîne plus tôt. Il sera évalué tous les trois mois.",
+"x": "Le plan suit quatre étapes : prévenir (informer), détecter (repérer vite), intervenir (bloquer) et poursuivre (punir les fraudeurs). La justice prépare en plus son propre plan.",
+"mots": [
+{
+"m": "Fraude en ligne",
+"d": "une arnaque qui passe par internet, un SMS ou un appel."
+},
+{
+"m": "Opérateur télécom",
+"d": "une société de téléphone et d'internet, comme Proximus ou Orange."
+},
+{
+"m": "Plan d'action",
+"d": "une liste de mesures concrètes avec des responsables."
+}
+],
+"src": {
+"n": "VRT NWS",
+"u": "https://www.vrt.be/vrtnws/fr/2026/11/12/le-gouvernement-federal-lance-un-plan-d-action-contre-la-fraude/"
+},
+"q": "Combien de mesures compte le plan fédéral contre la fraude en ligne ?",
+"a": "29",
+"w": [
+"3",
+"290"
+]
+},
+{
+"cat": "IA",
+"ic": "🤖",
+"t": "L'IA supprime très peu d'emplois en Belgique, pour l'instant",
+"s": "Selon la fédération technologique Agoria, près de 4 entreprises technologiques belges sur 10 (37 %) utilisent l'IA dans leur travail, contre 27 % un an plus tôt. Et seulement 80 à 100 emplois nets auraient disparu à cause de l'IA.",
+"why": "On entend souvent que l'IA va remplacer tout le monde. Pour l'instant, en Belgique, elle change surtout la façon de travailler : elle aide, plus qu'elle ne remplace.",
+"x": "« Emplois nets », c'est le calcul : emplois perdus moins emplois créés. L'IA fait disparaître certaines tâches, mais en crée d'autres, par exemple pour la surveiller et l'utiliser.",
+"mots": [
+{
+"m": "Agoria",
+"d": "la fédération belge des entreprises technologiques."
+},
+{
+"m": "Emplois nets",
+"d": "les emplois perdus moins ceux qui sont créés."
+},
+{
+"m": "IA",
+"d": "intelligence artificielle : des programmes qui apprennent à partir d'exemples."
+}
+],
+"src": {
+"n": "DH (Belga)",
+"u": "https://www.dhnet.be/dernieres-depeches/2026/09/30/pres-de-40-des-entreprises-technologiques-belges-integrent-lia-selon-agoria-NNL5SSYJTJEQLP7MTEQRXMC6YM/"
+},
+"q": "Selon Agoria, combien d'emplois nets l'IA a-t-elle supprimés ?",
+"a": "Environ 80 à 100",
+"w": [
+"Environ 80 000",
+"Aucun chiffre n'existe"
+]
+},
+{
+"cat": "Chez toi",
+"ic": "🏡",
+"t": "Le Brabant wallon compte presque 417 000 habitants",
+"s": "Au 1er janvier 2026, le Brabant wallon comptait 416 947 habitants, un peu plus qu'un an avant. Braine-l'Alleud est la seule commune au-dessus de 40 000 habitants.",
+"why": "La province a gagné près de 20 % d'habitants depuis 2000, et le Bureau du Plan prévoit encore la plus forte hausse de Wallonie d'ici 2070.",
+"x": "Beaucoup de Bruxellois viennent s'y installer. Et dans les communes les plus chères, comme Waterloo ou Braine-l'Alleud, des jeunes partent vers des villes plus abordables comme Nivelles ou Genappe.",
+"mots": [
+{
+"m": "Province",
+"d": "un découpage de la Belgique : il y en a 10, plus Bruxelles."
+},
+{
+"m": "Bureau du Plan",
+"d": "un organisme public qui fait des prévisions pour la Belgique."
+},
+{
+"m": "Démographie",
+"d": "l'étude de la population : naissances, décès, déménagements."
+}
+],
+"src": {
+"n": "L'Avenir",
+"u": "https://www.lavenir.net/regions/brabantwallon/2026/06/15/qui-a-perdu-qui-a-gagne-des-habitants-en-brabant-wallon-R3QT75KBMZG25MWU472IYZOZWY/"
+},
+"q": "Quelle commune du Brabant wallon dépasse 40 000 habitants ?",
+"a": "Braine-l'Alleud",
+"w": [
+"Wavre",
+"Jodoigne"
+]
+}
+],
+"bank": [
+{
+"cat": "Chiffres",
+"ic": "📊",
+"t": "Fraude bancaire : 369 millions d'euros en 2025",
+"s": "La Banque nationale a publié pour la première fois ces chiffres : 586 400 opérations frauduleuses en 2025 en Belgique, pour 369 millions d'euros, soit 35 % de plus en valeur qu'en 2024.",
+"why": "70 % de l'argent des virements frauduleux vient de la « manipulation du payeur » : la victime est trompée et fait elle-même le virement. Ce cas n'est pas couvert par l'obligation de remboursement des opérations non autorisées.",
+"x": "Il y a deux grandes familles. Soit le fraudeur vole tes codes et paie à ta place (non autorisé). Soit il te convainc de payer toi-même, par un faux conseiller ou un faux proche (autorisé, mais sous la tromperie). La 2e famille coûte le plus cher.",
+"mots": [
+{
+"m": "BNB",
+"d": "la Banque nationale de Belgique."
+},
+{
+"m": "Manipulation du payeur",
+"d": "quand un escroc pousse la victime à faire elle-même le paiement."
+},
+{
+"m": "BCE",
+"d": "la Banque centrale européenne, qui a demandé ces chiffres."
+}
+],
+"src": {
+"n": "The Brussels Times",
+"u": "https://www.brusselstimes.com/2432465/fraudulent-bank-transactions-cost-belgians-e369-million-in-2025"
+},
+"q": "Quelle part de l'argent des virements frauduleux vient de la « manipulation du payeur » ?",
+"a": "Environ 70 %",
+"w": [
+"Environ 5 %",
+"Environ 25 %"
+]
+},
+{
+"cat": "Réflexe",
+"ic": "☎️",
+"t": "Fraudstop : un seul numéro en cas de doute",
+"s": "Depuis juin, les banques belges ont un numéro unique, le 078 170 170 (le même que Card Stop), joignable 24 h sur 24, pour signaler une fraude ou un doute. On peut y faire bloquer tout de suite l'accès à son appli bancaire.",
+"why": "Après un mois, il recevait déjà plus de 200 appels par jour. Test-Achats note une limite : il sert surtout à joindre les banques, pas la police ni les opérateurs.",
+"x": "Quand on se fait piéger, chaque minute compte : plus vite les accès sont bloqués, plus il y a de chances d'arrêter le virement. Un seul numéro à retenir, c'est plus simple dans la panique.",
+"mots": [
+{
+"m": "Card Stop",
+"d": "le service belge pour bloquer une carte bancaire perdue ou volée."
+},
+{
+"m": "Bloquer l'accès",
+"d": "empêcher toute connexion à l'appli ou au site de la banque."
+},
+{
+"m": "Febelfin",
+"d": "la fédération des banques belges."
+}
+],
+"src": {
+"n": "VRT NWS",
+"u": "https://www.vrt.be/vrtnws/fr/2026/06/22/les-banques-lancent-fraudstop-un-numero-unique-pour-faire-bloqu/"
+},
+"q": "Quel numéro appeler en Belgique en cas de doute sur une fraude bancaire ?",
+"a": "Le 078 170 170 (Fraudstop)",
+"w": [
+"Le 112",
+"Le 1307"
+]
+},
+{
+"cat": "Banques",
+"ic": "🧱",
+"t": "75 % des virements de phishing sont stoppés ou récupérés",
+"s": "Selon Febelfin, le secteur bancaire repère, bloque ou récupère environ 75 % des virements frauduleux issus du phishing. Le reste file souvent vers des « mules », des comptes qui font passer l'argent ailleurs.",
+"why": "Ce chiffre montre que réagir vite marche. Mais un quart de l'argent échappe encore aux banques, d'où les nouvelles limites de virement et les délais d'attente.",
+"x": "Une mule financière, c'est une personne qui prête son compte, parfois sans comprendre, pour faire transiter l'argent volé. Les banques ont un protocole pour récupérer les fonds entre elles, mais il n'est pas obligatoire.",
+"mots": [
+{
+"m": "Phishing",
+"d": "faux message qui imite la banque pour voler des codes."
+},
+{
+"m": "Mule financière",
+"d": "quelqu'un qui laisse passer de l'argent volé sur son compte."
+},
+{
+"m": "Protocole",
+"d": "une procédure convenue entre plusieurs acteurs."
+}
+],
+"src": {
+"n": "Febelfin",
+"u": "https://febelfin.be/media/pages/publicaties/2026/banken-zetten-alles-op-alles-tegen-online-fraude/ffae9f940a-1774512038/2026_efforts-phishing.pdf"
+},
+"q": "Quelle part des virements frauduleux de phishing les banques stoppent-elles ou récupèrent-elles ?",
+"a": "Environ 75 %",
+"w": [
+"Environ 10 %",
+"100 %"
+]
+}
+],
+"good": [
+{
+"cat": "Animaux",
+"ic": "🐯",
+"t": "Les tigres d'Asie : près de 70 % de plus qu'en 2010",
+"s": "Selon le WWF, l'Asie compte environ 5 700 tigres sauvages, presque 70 % de plus qu'en 2010, quand il en restait environ 3 200. Au Népal, la population a même plus que triplé.",
+"why": "C'est l'une des plus belles remontées d'une espèce menacée : la preuve que protéger les forêts et lutter contre le braconnage, ça marche. Le tigre reste quand même une espèce en danger.",
+"x": "En 2010, les 13 pays où vivent les tigres se sont promis de doubler leur nombre. Ils ont créé des réserves, des couloirs entre les forêts et formé des gardes. Le résultat se voit aujourd'hui.",
+"mots": [
+{
+"m": "Braconnage",
+"d": "la chasse illégale d'animaux protégés."
+},
+{
+"m": "Espèce en danger",
+"d": "une espèce qui risque de disparaître."
+},
+{
+"m": "Réserve",
+"d": "une zone protégée pour la nature."
+}
+],
+"src": {
+"n": "WWF",
+"u": "https://www.worldwildlife.org/news/stories/conservation-highlights-of-2026/"
+},
+"q": "Combien de tigres sauvages vivent environ en Asie selon le WWF ?",
+"a": "Environ 5 700",
+"w": [
+"Environ 570",
+"Environ 57 000"
+]
+},
+{
+"cat": "Animaux",
+"ic": "🦏",
+"t": "Namibie : le braconnage des rhinocéros au plus bas depuis plus de dix ans",
+"s": "La Namibie, qui abrite la plus grande population au monde de rhinocéros noirs, a enregistré son plus faible niveau de braconnage de rhinos depuis plus d'une décennie.",
+"why": "Le WWF l'attribue aux gardes sur le terrain, aux enquêtes, aux procès des braconniers et aux technologies de surveillance. Moins de braconnage, ce sont plus de bébés rhinos qui grandissent.",
+"x": "Le rhinocéros noir est en danger critique. Pendant des années, des braconniers l'ont tué pour sa corne, vendue très cher. Quand un pays protège bien ses animaux, les chiffres changent vite.",
+"mots": [
+{
+"m": "Namibie",
+"d": "un pays du sud-ouest de l'Afrique, avec de grands déserts."
+},
+{
+"m": "En danger critique",
+"d": "le niveau le plus grave avant la disparition dans la nature."
+},
+{
+"m": "Corne",
+"d": "la pointe sur le nez du rhinocéros, faite de kératine comme nos ongles."
+}
+],
+"src": {
+"n": "WWF",
+"u": "https://www.worldwildlife.org/news/stories/namibia-records-lowest-rhino-poaching-in-more-than-a-decade/"
+},
+"q": "Quel pays abrite la plus grande population de rhinocéros noirs ?",
+"a": "La Namibie",
+"w": [
+"Le Maroc",
+"La Norvège"
+]
+}
+]
+},
 {
 "d": "2026-12-17",
 "brief": "Le Japon a choisi 嵐, « tempête », comme kanji de l'année, et une décision européenne rappelle qu'en cas d'opération non autorisée, la banque doit d'abord rembourser, puis discuter.",

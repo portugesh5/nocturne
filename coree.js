@@ -26,6 +26,8 @@ NOC.coree=[
 {n:"Jeju · Haenyeo",k:"해녀",i:"🤿",d:"Les haenyeo sont des plongeuses qui pêchent sans bouteille, en retenant leur souffle, souvent bien après 70 ans. Leur culture est inscrite au patrimoine immatériel de l'UNESCO.",sp:"Le jeonbok-juk, une bouillie de riz aux ormeaux, les coquillages qu'elles pêchent.",f:"Elles sifflent en remontant à la surface : c'est le sumbisori, leur façon de reprendre leur souffle.",w:["할머니","halmeoni","grand-mère"]},
 {n:"Jeju · Hallasan",k:"한라산",i:"🌋",d:"Le plus haut sommet de Corée du Sud, 1 947 m : un volcan endormi qui garde un lac dans son cratère.",sp:"Les mandarines de Jeju et la hallabong, une grosse mandarine coiffée d'un petit chapeau.",f:"Le lac du cratère s'appelle Baengnokdam, « le lac du cerf blanc » : selon la légende, des immortels venaient y faire boire des cerfs blancs.",w:["꽃","kkot","fleur"]}];
 NOC.coree.forEach(s=>s.col='#4f8a78');
+// Une phrase en plus (w2), affichée sous le mot de l'étape quand elle existe.
+[["예뻐요","yeppeoyo","c'est joli"],["안녕히 계세요","annyeonghi gyeseyo","au revoir (à quelqu'un qui reste)"],["같이 가요","gachi gayo","allons-y ensemble"],["아름다워요","areumdawoyo","c'est magnifique"]].forEach((w,i)=>{if(NOC.coree[i])NOC.coree[i].w2=w});
 
 const H=()=>S.hn;
 const I=f=>`img/${f}.webp`;
@@ -64,10 +66,10 @@ window.krStop=function(i,fresh){const s=NOC.coree[i];const w=document.createElem
   w.innerHTML=`<div class="card" style="max-width:380px;width:100%;text-align:center"><div class="chip krchip">${fresh?`Étape ${i+1} · tu es arrivée !`:`Corée · étape ${i+1}`}</div><div class="stamp-in">${stampSVG(Object.assign({id:"k"+i},s),120)}</div><h3>${esc(s.n)}</h3>
   <div class="muted" style="margin:6px 0"><img class="pcard" src="${I('kr-pc-'+i)}" alt="Carte postale : ${esc(s.n)}" decoding="async">${esc(s.d)}
   <div class="expl" style="text-align:left;margin-top:10px">🍲 <b>Spécialité</b> : ${esc(s.sp)}<br>✨ <b>Le savais-tu ?</b> ${esc(s.f)}</div>
-  <div class="krword"><span class="kw-h">${esc(s.w[0])}</span><span class="kw-r">${esc(s.w[1])}</span><span class="kw-f">${esc(s.w[2])}</span><button class="kw-say" aria-label="Écouter">🔊</button></div></div>
+  <div class="krword"><span class="kw-h">${esc(s.w[0])}</span><span class="kw-r">${esc(s.w[1])}</span><span class="kw-f">${esc(s.w[2])}</span><button class="kw-say" aria-label="Écouter">🔊</button></div>${s.w2?`<div class="krword kr2"><span class="kw-h">${esc(s.w2[0])}</span><span class="kw-r">${esc(s.w2[1])}</span><span class="kw-f">🗣️ ${esc(s.w2[2])}</span><button class="kw-say" data-w="2" aria-label="Écouter la phrase">🔊</button></div>`:''}</div>
   <button class="btn" id="krok">Le coller dans mon carnet</button></div>`;
   document.body.appendChild(w);
-  w.querySelector('.kw-say').onclick=()=>{try{const u=new SpeechSynthesisUtterance(s.w[0].replace(' · ',', '));u.lang='ko-KR';u.rate=.8;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
+  w.querySelectorAll('.kw-say').forEach(b=>b.onclick=()=>{try{const u=new SpeechSynthesisUtterance((b.dataset.w?s.w2:s.w)[0].replace(' · ',', '));u.lang='ko-KR';u.rate=.8;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}});
   w.querySelector('#krok').onclick=()=>shut(w);if(window.petals)setTimeout(()=>petals(12),500);
   if(fresh&&window.chunPop)setTimeout(()=>chunPop('ticket',2200),400)};
 

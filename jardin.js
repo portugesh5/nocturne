@@ -4,6 +4,7 @@
 "use strict";
 NOC.cwThemes=[
 {id:"japon",n:"Japon",k:"日",mots:[
+ ["NARA","Ancienne capitale aux daims en liberté"],
  ["ARASHI","Tempête, kanji de l'année 2026"], ["WASHI","Papier japonais où l'on peint le kanji de l'année"],
  ["HAGOITA","Raquette porte-bonheur du Nouvel An"], ["MOCHI","Gâteau de riz gluant du Nouvel An"],
  ["KOTO","Long instrument japonais à 13 cordes"],
@@ -16,24 +17,29 @@ NOC.cwThemes=[
 {id:"belgique",n:"Belgique",k:"白",mots:[
  ["BRUXELLES","Capitale de l'Europe"],["ATOMIUM","Neuf boules d'acier géantes"],["TINTIN","Reporter à la houppe"],["GAND","Ville des comtes et des Floralies"],["BRUGES","Venise du Nord"],["LIEGE","Cité ardente sur la Meuse"],["PRALINE","Chocolat fourré inventé à Bruxelles"],["FRITES","Cuites deux fois, servies en cornet"],["MANNEKEN","Petit bonhomme qui fait pipi"],["ARDENNES","Forêts et collines du sud"],["MEUSE","Fleuve de Namur et Liège"],["SAXOPHONE","Instrument inventé par Adolphe Sax"],["SCHTROUMPF","Petit être bleu de Peyo"],["ANVERS","Port et capitale du diamant"],["CHICON","Endive, en Belgique"]]},
 {id:"nature",n:"Au jardin",k:"花",mots:[
+ ["TIGRE","Grand félin rayé qui revient en Asie"],
  ["RHINO","Gros herbivore à corne, en abrégé"], ["MAMMOUTH","Géant laineux de l'âge glaciaire"],
  ["LOUTRE","Elle revient quand la rivière redevient propre"], ["GORILLE","Grand singe capable de faire la courte échelle"],
  ["HOUX","Feuilles piquantes et boules rouges de l'hiver"], ["GUI","On s'embrasse dessous au Nouvel An"],
  ["ABEILLE","Elle butine et fait le miel"],["LAVANDE","Fleur violette de Provence"],["PIVOINE","Grosse fleur ronde de mai"],["HERISSON","Petit mammifère piquant qui mange les limaces"],["ROSEE","Gouttes du petit matin"],["TULIPE","Fleur emblème des Pays-Bas"],["ERABLE","Arbre aux feuilles rouges en automne"],["PAPILLON","Il sort de sa chrysalide"],["LUCIOLE","Insecte qui brille la nuit"],["MOUSSE","Tapis vert à l'ombre"],["BAMBOU","Il pousse de plus d'un mètre par jour"],["GLYCINE","Grappes mauves sur la pergola"],["COCCINELLE","Rouge à points noirs"],["JASMIN","Fleur blanche très parfumée"],["ARROSOIR","Pour donner à boire aux plantes"]]},
 {id:"voyage",n:"En voyage",k:"旅",mots:[
+ ["COLISEE","Arène de Rome, 50 000 spectateurs"], ["HANOK","Maison coréenne aux toits de tuiles courbes"],
  ["GARE","Là où tu attends le train"],
  ["CADENAS","Il garde la valise fermée, parfois avec un code"],
  ["TRAINEAU","Il glisse sur la neige, tiré par des chiens"],
  ["VALISE","On la boucle avant de partir"],["PASSEPORT","Carnet pour passer les frontières"],["BOUSSOLE","Son aiguille montre le nord"],["ESCALE","Arrêt en cours de route"],["TRAIN","Il roule sur des rails"],["CARTE","Pour ne pas se perdre"],["SOUVENIR","On le ramène dans ses bagages"],["HOTEL","On y dort loin de chez soi"],["PLAGE","Sable et vagues"],["TAMPON","Il marque une étape dans le carnet"],["CROISIERE","Voyage en bateau d'escale en escale"],["DECALAGE","Horaire, il fatigue après un long vol"],["AVENTURE","Ce qu'on vit hors des sentiers battus"],["ROUTE","On la prend pour partir"]]},
 {id:"corps",n:"Corps & bien-être",k:"体",mots:[
+ ["PATINAGE","Sport de glisse sur lames, en couple ou seul"],
  ["LENTILLE","Petite légumineuse qui épaissit la soupe"],
  ["TISANE","Boisson chaude et douce du soir"],
  ["FIBRES","On en trouve dans les légumes et le pain complet"],["PROTEINE","Bâtit les muscles"],["SOMMEIL","Sept à neuf heures par nuit pour un adulte"],["CALCIUM","Minéral des os"],["RESPIRER","Lentement, pour se calmer"],["YOGA","Postures et souffle"],["MARCHE","Activité simple, idéale chaque jour"],["HYDRATER","Boire assez d'eau"],["FER","Minéral des lentilles et des épinards"],["VITAMINE","La C est dans les agrumes"],["MUSCLE","Il travaille quand on bouge"],["ETIREMENT","Pour assouplir après l'effort"],["SOURIRE","Il fait du bien à qui le donne"],["ENERGIE","Elle vient de ce qu'on mange"]]},
 {id:"mots",n:"Les mots",k:"言",mots:[
+ ["ELDORADO","Pays de l'or rêvé par les explorateurs"], ["LEURRE","Faux poisson qui trompe le vrai"],
  ["TEMPETE","Gros coup de vent, arashi en japonais"], ["ARNAQUE","Escroquerie, comme un faux SMS de banque"],
  ["PIANO","En italien, il veut dire « doucement »"],
  ["SYNONYME","Mot de même sens"],["VERBE","Il se conjugue"],["ACCENT","Aigu, grave ou circonflexe"],["RIME","Sons qui se répondent en fin de vers"],["DICTEE","Exercice où l'on écrit ce qu'on entend"],["VIRGULE","Petite pause dans la phrase"],["ADJECTIF","Il qualifie le nom"],["PROVERBE","Petite phrase de sagesse populaire"],["ROMAN","Long récit de fiction"],["POEME","Texte en vers"],["ALPHABET","De A à Z"],["ANAGRAMME","CHIEN en est une de NICHE"],["LETTRE","On la cachette avec un sceau"],["CONTE","Il était une fois"]]},
 {id:"sciences",n:"Ciel & sciences",k:"星",mots:[
+ ["LASER","Lumière qui relit les trous du Colisée"],
  ["URSIDES","Étoiles filantes du solstice d'hiver"],
  ["GEMINIDES","Pluie d'étoiles filantes de décembre"],
  ["SOLSTICE","Le jour le plus court, autour du 21 décembre"],
@@ -42,6 +48,9 @@ NOC.cwThemes=[
 
 // Curiosités en plus (7 par jour, ces nouvelles s'ajoutent à la rotation)
 NOC.curiosites.push(
+{c:"Histoire",t:"Le Colisée avait un immense toit de toile, le velarium, qu'on déployait pour protéger les spectateurs du soleil, manœuvré par des marins."},
+{c:"Animaux",t:"Les rayures d'un tigre sont uniques, comme nos empreintes digitales, et sa peau elle-même est rayée sous le pelage."},
+{c:"Corée",t:"En coréen, il existe deux « au revoir » : annyeonghi gaseyo pour celui qui part, annyeonghi gyeseyo pour celui qui reste."},
 {c:"Animaux",t:"Le rhinocéros blanc n'est pas blanc du tout : il est gris, comme son cousin le rhinocéros noir."},
 {c:"Japon",t:"Depuis 1995, le kanji de l'année est peint en direct au pinceau géant, en décembre, au temple Kiyomizu-dera de Kyoto."},
 {c:"Ciel",t:"La plupart des étoiles filantes sont des grains de poussière pas plus gros qu'un grain de sable."},
@@ -69,6 +78,9 @@ NOC.curiosites.push(
 
 // Culture générale en plus (10 par jour, avec le quiz du lendemain)
 NOC.culture.push(
+{c:"Histoire",t:"La légende d'El Dorado vient d'un rite muisca : un nouveau chef, couvert de poudre d'or, partait sur un radeau jeter des offrandes dans le lac Guatavita, en Colombie.",q:"Dans quel pays se trouve le lac Guatavita, lié à la légende d'El Dorado ?",a:"La Colombie",w:["Le Pérou","Le Mexique"]},
+{c:"Japon",t:"Avant Kyoto, Nara a été la capitale du Japon, de 710 à 784.",q:"Quelle ville a été la capitale du Japon de 710 à 784 ?",a:"Nara",w:["Osaka","Tokyo"]},
+{c:"Sport",t:"Les Jeux olympiques d'hiver de 2026 se sont tenus en Italie, à Milan et Cortina d'Ampezzo.",q:"Dans quel pays ont eu lieu les Jeux olympiques d'hiver de 2026 ?",a:"L'Italie",w:["La Suisse","La Norvège"]},
 {c:"Histoire",t:"En 1922, l'Anglais Howard Carter découvre en Égypte la tombe presque intacte du jeune pharaon Toutânkhamon.",q:"Qui a découvert la tombe de Toutânkhamon en 1922 ?",a:"Howard Carter",w:["Champollion","Napoléon"]},
 {c:"Sciences",t:"La Terre s'est formée il y a environ 4,5 milliards d'années, en même temps que le reste du système solaire.",q:"Quel âge a la Terre, environ ?",a:"4,5 milliards d'années",w:["6 000 ans","45 millions d'années"]},
 {c:"Mots",t:"Le mot « spam » vient d'un sketch des Monty Python (1970) où le nom d'une viande en boîte, Spam, est répété sans fin, jusqu'à noyer la conversation.",q:"D'où vient le mot « spam » ?",a:"D'un sketch des Monty Python",w:["D'un virus russe","D'une loi américaine"]},
