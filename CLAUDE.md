@@ -43,6 +43,9 @@ Hanami (花見) est l'appli de Fabienne : un jardin zen où elle apprend un peu 
 - `vivid.js` (chargé après motion.js, window.VIVID, réglages `CFG`) : onglets qui glissent (View Transitions), cartes en cascade, compteur de pétales `#xp` qui défile avec une gerbe, bonne réponse = gerbe de pétales (flocons en mode Noël), mauvaise = petit tremblement, boutons gélatine, toucher = 3 pétales (sauf dans les jeux), Chun s'écrase quand on le touche, en-tête en verre au défilement.
 - vivid.js v2 (2026-12-18) : ciel qui suit l'heure (`.vv-sky` au-dessus de #bgart, aube, jour, crépuscule, nuit), carte « 🌱 Ton jardin » sur l'accueil (une fleur par leçon réussie, compté depuis `S.parc.les` + `S.cyber.done`, les nouvelles poussent ; mémoire de visite dans `localStorage.hn_vv_garden`, jamais dans `S`), tampons et passages de rang qui claquent (éclaboussure d'encre, secousse).
 
+## Style « Zen verre » (zen.css)
+- `zen.css` (2026-12-18, demandé par João : plus moderne, fondu avec le fond), chargé en dernier dans le `<head>` : cartes, tuiles, réponses et boutons en verre dépoli, illustration de fond plus visible (`#bgart` à .6 le jour, .38 la nuit), barre du bas en pilule flottante, coins à 24 px, ombres rosées. Toujours prévoir le rendu nuit (`html.night body …`). Tout nouvel écran suit ce style.
+
 ## Règles
 - Ne rien supprimer de ce qu'elle a gagné. Ne jamais modifier journal.json (écrit par l'appli).
 - Avant de pousser : `node --check` sur chaque JS modifié ; si Playwright est là, ouvrir l'appli (vrai toucher sur le sceau de la lettre, pas de `force`) et vérifier zéro erreur de page.
