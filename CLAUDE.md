@@ -40,6 +40,7 @@ Hanami (花見) est l'appli de Fabienne : un jardin zen où elle apprend un peu 
 
 ## Gestes (motion.js)
 - `motion.js` (chargé en dernier, window.MOTION) : 10 micro-interactions génériques (squash des bascules, pastille qui glisse dans la barre du bas et `.tabs`, bouton aimanté `.btn.gold`, squelette des images, barre de progression sur le bouton qui lance un fetch, pop-ups `.txtpop` et `.hn-pop` qui s'ouvrent depuis le doigt, défilement horizontal qui penche, cœur liquide sur « Je l'ignorais », maintenir pour confirmer prêt pour une future action destructive). Réglages dans `CFG` en tête du fichier. Pas sur la lettre au sceau.
+- `vivid.js` (chargé après motion.js, window.VIVID, réglages `CFG`) : onglets qui glissent (View Transitions), cartes en cascade, compteur de pétales `#xp` qui défile avec une gerbe, bonne réponse = gerbe de pétales (flocons en mode Noël), mauvaise = petit tremblement, boutons gélatine, toucher = 3 pétales (sauf dans les jeux), Chun s'écrase quand on le touche, en-tête en verre au défilement.
 
 ## Règles
 - Ne rien supprimer de ce qu'elle a gagné. Ne jamais modifier journal.json (écrit par l'appli).
