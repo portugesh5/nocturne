@@ -68,3 +68,9 @@ Hanami (花見) est l'appli de Fabienne : un jardin zen où elle apprend un peu 
 ## Reprendre (resume.js)
 - `resume.js` (2026-12-19, chargé après elan.js, styles `.rs-*` en fin de zen.css avec rendu nuit) : effet Zeigarnik. Sur l'accueil, juste sous « Ta lettre du jour », UNE carte compacte « 🌸 Reprendre là où tu t'es arrêtée » : la chose entamée la plus récente (leçon de parcours ouverte mais pas réussie, sudoku ou mots croisés entamés, niveau où il reste 1 à 3 leçons), à défaut une étape de voyage payée à 70 % ou plus. Barre N/M, un seul bouton qui y mène (`resumeNext()`). Rien d'entamé = pas de carte.
 - Mémoire hors de `S` : `localStorage.hn_resume` {les:{c,l,j,ts}, sdk, cw} (en enveloppant openLesson, cyLesson, R.sudoku, R.cw, sdkStart, sdkInput). Aucune récompense ne change. Test : `tests/resume.e2e.js` (serveur sur 8152).
+
+## Progrès offert (endowed.js)
+- `endowed.js` (2026-12-19, chargé après resume.js, styles `.eo-*` en fin de zen.css avec rendu nuit) : une barre neuve commence par un VRAI pas déjà fait (pastille `✓ …`), jamais un faux pourcentage ; les comptes restent exacts (0/5 leçons reste 0/5). `eoBar(gift, full, n, m, unité)` dessine la barre.
+- Parcours : le niveau ouvert par un examen réussi commence par « ✓ <niveau précédent> » (tuile de Mes parcours, écran du parcours avec une 1re ligne cochée « Examen « … » réussi », carte Reprendre). La carte Reprendre propose aussi le niveau tout neuf (`kind:'new'`, « Commencer ») dans les 21 jours qui suivent l'examen (resumeNext enveloppé ; les candidats de resume.js portent `c`, `l`).
+- Voyage : la Corée commence par « ✓ Japon », la Chine par « ✓ Corée » (carte « Prochaine étape », v/20 étapes) ; le billet offert est seulement cité. Thèmes : la bande des cartes postales commence par la route classique du pays (`.rtpc.eo-pre`).
+- Rien dans `S`, aucune récompense ne change. Test : `tests/endowed.e2e.js` (serveur sur 8154).

@@ -27,7 +27,7 @@ wrapLesson('cyLesson',i=>({c:'cy',l:'intro',j:+i}));
 function lessonCand(){const p=P(),x=mem().les;if(!p||!x||!p.COURSES[x.c])return null;
   const L=p.lessonsOf(x.c,x.l);if(!L||!L[x.j]||p.done(x.c,x.l).includes(x.j)||p.examOK(x.c,x.l))return null;
   const C=p.COURSES[x.c],d=p.done(x.c,x.l).length;
-  return{ts:x.ts||0,ic:C.ic,what:`${C.n} · leçon ${x.j+1}`,t:L[x.j].t,n:d,m:L.length,u:'leçons',btn:'Reprendre la leçon',go:()=>openLesson(x.c,x.l,x.j),kind:'les'}}
+  return{ts:x.ts||0,ic:C.ic,what:`${C.n} · leçon ${x.j+1}`,t:L[x.j].t,n:d,m:L.length,u:'leçons',btn:'Reprendre la leçon',go:()=>openLesson(x.c,x.l,x.j),kind:'les',c:x.c,l:x.l}}
 
 function levelCands(){const p=P();if(!p)return [];const rev=(S.parc&&S.parc.rev)||{},out=[];
   Object.keys(p.COURSES).forEach(c=>{const l=p.levels(c)[p.curLevel(c)];const L=p.lessonsOf(c,l);if(!L||p.examOK(c,l))return;
@@ -35,7 +35,7 @@ function levelCands(){const p=P();if(!p)return [];const rev=(S.parc&&S.parc.rev)
     let j=0;while(j<L.length&&d.includes(j))j++;
     let ts=0;d.forEach(i=>{const r=rev[p.K(c,l)+'-'+i];if(r&&r.d){const t=Date.parse(r.d+'T12:00:00');if(t>ts)ts=t}});
     const C=p.COURSES[c];
-    out.push({ts,ic:C.ic,what:`${C.n} · ${p.lvlName(c,l)}`,t:left===1?`Plus qu'une leçon : « ${L[j].t} »`:`Plus que ${left} leçons, la prochaine : « ${L[j].t} »`,n:d.length,m:L.length,u:'leçons',btn:'Continuer',go:()=>openLesson(c,l,j),kind:'lvl'})});
+    out.push({ts,ic:C.ic,what:`${C.n} · ${p.lvlName(c,l)}`,t:left===1?`Plus qu'une leçon : « ${L[j].t} »`:`Plus que ${left} leçons, la prochaine : « ${L[j].t} »`,n:d.length,m:L.length,u:'leçons',btn:'Continuer',go:()=>openLesson(c,l,j),kind:'lvl',c,l})});
   return out}
 
 function gameCands(){const m=mem(),G=S.games||{},out=[];
