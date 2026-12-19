@@ -1,6 +1,434 @@
 {
-"updated": "2026-12-18",
+"updated": "2026-12-19",
 "editions": [
+{
+"d": "2026-12-19",
+"brief": "Lundi soir, à 21 h 50 chez nous, ce sera le solstice d'hiver : ensuite, les jours rallongent. Et à Bruxelles, un robot vient de réaliser une opération complète à l'intérieur d'un œil, une première mondiale.",
+"items": [
+{
+"cat": "Ciel",
+"ic": "🌗",
+"t": "Solstice d'hiver lundi à 21 h 50 : la nuit la plus longue",
+"s": "Le solstice d'hiver aura lieu le lundi 21 décembre 2026 à 20 h 50 en temps universel, soit 21 h 50 en Belgique. C'est le jour le plus court de l'année dans notre hémisphère.",
+"why": "Dès le lendemain, les jours rallongent, d'abord de quelques secondes, puis de plus en plus vite. Beaucoup de fêtes de lumière, de Noël au Nouvel An chinois, sont nées de ce retour du soleil.",
+"x": "La Terre est penchée. En décembre, notre moitié nord est tournée un peu plus loin du Soleil : il monte moins haut dans le ciel et reste moins longtemps. Au même moment, en Australie, c'est le jour le plus long.",
+"mots": [
+{
+"m": "Solstice",
+"d": "le moment où le Soleil atteint son point le plus bas (ou le plus haut) de l'année dans le ciel."
+},
+{
+"m": "Hémisphère",
+"d": "une moitié de la Terre, nord ou sud."
+},
+{
+"m": "Temps universel",
+"d": "l'heure de référence mondiale, une heure de moins qu'en Belgique en hiver."
+}
+],
+"src": {
+"n": "FOX 5",
+"u": "https://www.fox5ny.com/news/winter-solstice-2026-exact-date-time-shortest-day-year-arrives"
+},
+"q": "À quelle heure belge a lieu le solstice d'hiver le 21 décembre 2026 ?",
+"a": "21 h 50",
+"w": [
+"Minuit pile",
+"6 h du matin"
+]
+},
+{
+"cat": "Archéologie",
+"ic": "🥣",
+"t": "Deux bols « magiques » de 1 000 ans contre le mauvais œil",
+"s": "À Ramla, en Israël, des archéologues ont trouvé deux bols en céramique presque intacts, vieux d'environ 1 000 ans. À l'intérieur, on a peint le mot arabe « ḥawṭ », qui veut dire « protection ».",
+"why": "Ce sont les premiers bols de ce genre trouvés lors d'une fouille scientifique dans le pays. On pense qu'ils servaient d'amulettes contre les maladies, le malheur et le mauvais œil. Ils sont exposés depuis le 17 décembre à Jérusalem.",
+"x": "Une amulette, c'est un objet porte-bonheur censé protéger. Le mauvais œil, c'est une vieille croyance selon laquelle un regard jaloux peut porter malheur. On la retrouve dans beaucoup de pays autour de la Méditerranée.",
+"mots": [
+{
+"m": "Amulette",
+"d": "un objet censé protéger celui qui le garde."
+},
+{
+"m": "Abbasside",
+"d": "une grande dynastie arabe qui régnait il y a environ 1 000 à 1 200 ans."
+},
+{
+"m": "Fouille",
+"d": "creuser avec méthode pour retrouver des traces du passé."
+}
+],
+"src": {
+"n": "Archaeology Magazine",
+"u": "https://archaeology.org/news/2026/12/04/islamic-era-bowls-bearing-magic-incantations-unearthed-in-israel/"
+},
+"q": "Que veut dire le mot peint dans les bols de Ramla ?",
+"a": "Protection",
+"w": [
+"Bon appétit",
+"Bienvenue"
+]
+},
+{
+"cat": "Espace",
+"ic": "🧊",
+"t": "Mars cache des glaciers sous son volcan le plus large",
+"s": "Autour d'Alba Mons, le volcan le plus large de Mars, des chercheurs ont repéré 29 glaciers probables, enfouis sous la roche et la poussière au fond de cratères.",
+"why": "De la glace d'eau facile d'accès, c'est précieux pour de futures missions : boire, faire de l'oxygène, voire du carburant. Et ces glaciers racontent un climat martien différent d'aujourd'hui.",
+"x": "Olympus Mons est le volcan le plus haut de Mars, mais Alba Mons est le plus étalé : il couvre une surface immense. La poussière qui recouvre la glace la protège, comme une couverture, et l'empêche de s'évaporer.",
+"mots": [
+{
+"m": "Alba Mons",
+"d": "un volcan géant de Mars, très large et peu haut."
+},
+{
+"m": "Glacier",
+"d": "une grande masse de glace qui s'est accumulée."
+},
+{
+"m": "Cratère",
+"d": "un creux rond, souvent laissé par une météorite."
+}
+],
+"src": {
+"n": "Live Science",
+"u": "https://livescience.com/space/mars/mars-widest-volcano-is-surrounded-by-giant-underground-glaciers-and-they-could-be-vital-to-future-missions"
+},
+"q": "Combien de glaciers probables a-t-on repérés autour d'Alba Mons ?",
+"a": "29",
+"w": [
+"2",
+"2 900"
+]
+},
+{
+"cat": "Histoire",
+"ic": "🛡️",
+"t": "La tombe d'Ajax, le héros de Troie, enfin retrouvée ?",
+"s": "Une nouvelle étude suggère qu'un ancien tumulus près des ruines de Troie, en Turquie, pourrait être la tombe d'origine d'Ajax, l'un des héros grecs de la guerre de Troie racontée par Homère.",
+"why": "Le lieu correspond à des descriptions antiques de sa sépulture. Mais rien ne prouve encore qui y repose : c'est une piste, pas une certitude.",
+"x": "Dans l'Iliade, Ajax est un guerrier immense, armé d'un énorme bouclier. Un tumulus, c'est une colline artificielle de terre construite au-dessus d'une tombe. Les Grecs en faisaient pour leurs héros.",
+"mots": [
+{
+"m": "Tumulus",
+"d": "une butte de terre élevée au-dessus d'une tombe."
+},
+{
+"m": "Iliade",
+"d": "le grand poème d'Homère sur la guerre de Troie."
+},
+{
+"m": "Troie",
+"d": "une cité antique, dans l'actuelle Turquie."
+}
+],
+"src": {
+"n": "Greek Reporter",
+"u": "https://greekreporter.com/2026/11/12/ancient-burial-mound-troy-original-tomb-greek-hero-ajax/"
+},
+"q": "Dans quel pays se trouvent les ruines de Troie ?",
+"a": "La Turquie",
+"w": [
+"La Grèce",
+"L'Italie"
+]
+},
+{
+"cat": "Océan",
+"ic": "🦑",
+"t": "Un calmar fantôme filmé à plus de 3 000 m au large de la Californie",
+"s": "En août, le robot sous-marin du MBARI a filmé un calmar à grandes nageoires près du mont sous-marin Davidson, à 3 277 m de profondeur. C'est la première observation vivante de cette espèce dans le nord-est du Pacifique.",
+"why": "On n'en a observé qu'environ 70 dans le monde. Celui-ci mesurait environ 1,25 m, bras compris, avec des bras très fins repliés comme des coudes.",
+"x": "Les grands fonds sont plus mal connus que la surface de la Lune. Des robots filmeurs descendent à des milliers de mètres, dans le noir complet, et ramènent des images d'animaux presque jamais vus.",
+"mots": [
+{
+"m": "MBARI",
+"d": "un institut californien qui explore les fonds marins."
+},
+{
+"m": "Mont sous-marin",
+"d": "un ancien volcan qui s'élève du fond de l'océan sans atteindre la surface."
+},
+{
+"m": "Abysses",
+"d": "les zones les plus profondes de l'océan."
+}
+],
+"src": {
+"n": "Live Science",
+"u": "https://www.livescience.com/animals/squids/watch-the-first-ever-footage-of-a-rare-deep-sea-squid-in-the-northeastern-pacific"
+},
+"q": "Combien de calmars à grandes nageoires a-t-on observés dans le monde, environ ?",
+"a": "Environ 70",
+"w": [
+"Environ 7 000",
+"Un seul"
+]
+}
+],
+"be": [
+{
+"cat": "Robots",
+"ic": "🤖",
+"t": "Première mondiale à Bruxelles : un robot opère dans l'œil",
+"s": "À l'hôpital Delta (groupe Chirec), une ophtalmologue a retiré une fine membrane sur la rétine en faisant faire tous les gestes à l'intérieur de l'œil par un robot à deux bras, piloté à distance. Le Chirec parle d'une première mondiale.",
+"why": "Le robot, appelé Luca, vient d'une jeune entreprise française. Il filtre les tremblements de la main, ce qui compte quand on travaille au millimètre. La technique doit encore être évaluée sur sa précision et sa sécurité.",
+"x": "Le robot ne décide rien seul : c'est le chirurgien qui le guide, comme avec une manette très précise. L'avantage, c'est la stabilité, là où la moindre secousse compte.",
+"mots": [
+{
+"m": "Rétine",
+"d": "la fine couche au fond de l'œil qui capte les images."
+},
+{
+"m": "Ophtalmologue",
+"d": "le médecin des yeux."
+},
+{
+"m": "Chirurgie robotisée",
+"d": "une opération où le chirurgien guide des bras robotiques."
+}
+],
+"src": {
+"n": "DH (Belga)",
+"u": "https://www.dhnet.be/dernieres-depeches/2026/12/14/premiere-mondiale-en-chirurgie-robotisee-de-la-retine-dans-un-hopital-bruxellois-T4GDIOAGDJHXBEJWEFKZAAQXNI/"
+},
+"q": "Qui guide le robot pendant l'opération de l'œil ?",
+"a": "Le chirurgien",
+"w": [
+"Le robot décide seul",
+"Le patient"
+]
+},
+{
+"cat": "Sortir",
+"ic": "🎄",
+"t": "Plaisirs d'Hiver fête ses 25 ans à Bruxelles",
+"s": "Le marché de Noël de Bruxelles, Plaisirs d'Hiver, vit sa 25e édition jusqu'au dimanche 3 janvier 2027, de 12 h à 22 h. Invités d'honneur : le Béarn et le Pays basque.",
+"why": "Entrée libre sur le marché ; la patinoire, la grande roue et les manèges sont payants. De quoi faire une balade de fin d'année avec des produits du sud-ouest de la France.",
+"x": "Plaisirs d'Hiver s'étend du cœur de Bruxelles, autour de la Bourse et de la Grand-Place, jusqu'au Marché aux Poissons. Chaque année, une région est invitée à faire découvrir sa cuisine et ses traditions.",
+"mots": [
+{
+"m": "Invité d'honneur",
+"d": "une région mise à l'honneur, avec ses produits et ses traditions."
+},
+{
+"m": "Grand-Place",
+"d": "la place centrale de Bruxelles, classée à l'UNESCO."
+},
+{
+"m": "Béarn",
+"d": "une région du sud-ouest de la France, près des Pyrénées."
+}
+],
+"src": {
+"n": "DH (Belga)",
+"u": "https://www.dhnet.be/dernieres-depeches/2026/12/11/teddybear-electrise-la-grand-place-pour-les-25-ans-de-plaisirs-dhiver-OCSSBYSYCBDHFKWFWTBE4OROMA/"
+},
+"q": "Jusqu'à quand dure Plaisirs d'Hiver 2026 ?",
+"a": "Le 3 janvier 2027",
+"w": [
+"Le 24 décembre",
+"Le 31 janvier 2027"
+]
+},
+{
+"cat": "IA",
+"ic": "📄",
+"t": "Des hôpitaux belges traduisent les rapports médicaux en mots simples",
+"s": "Trois hôpitaux belges, à Anvers, Gand et Bruxelles, ont développé une application d'IA qui accompagne chaque compte rendu médical d'une version simplifiée, plus facile à comprendre pour le patient.",
+"why": "Un rapport médical est écrit pour des médecins, avec beaucoup de jargon. La version simple aide à savoir quoi demander à son médecin. L'original reste la référence.",
+"x": "Ici, l'IA ne soigne pas : elle reformule. C'est l'un des usages les plus utiles et les moins risqués de l'IA, transformer un texte compliqué en texte clair, sous le contrôle des soignants.",
+"mots": [
+{
+"m": "Compte rendu",
+"d": "le texte écrit par le médecin après un examen."
+},
+{
+"m": "Jargon",
+"d": "les mots techniques d'un métier, difficiles à comprendre pour les autres."
+},
+{
+"m": "Reformuler",
+"d": "dire la même chose avec d'autres mots."
+}
+],
+"src": {
+"n": "VRT NWS",
+"u": "https://www.vrt.be/vrtnws/fr/2026/04/16/trois-hopitaux-belges-permettent-aux-patients-de-mieux-comprendr/"
+},
+"q": "Que fait l'IA dans ces trois hôpitaux belges ?",
+"a": "Elle simplifie les rapports médicaux",
+"w": [
+"Elle pose les diagnostics seule",
+"Elle remplace les infirmières"
+]
+}
+],
+"bank": [
+{
+"cat": "Plaintes",
+"ic": "📬",
+"t": "Ombudsfin : 8 686 demandes en un an",
+"s": "Le médiateur des services financiers a reçu 8 686 demandes en 2025, un peu moins qu'en 2024, mais les demandes recevables ont grimpé de plus de 10 %, à 2 422. La fraude reste le premier sujet, avec 794 dossiers clôturés.",
+"why": "Les plaintes contre les sociétés de crédit ont presque doublé en 2025, et elles ont encore augmenté de 102 % au premier trimestre 2026. Sur les dossiers traités, 36 % ont été jugés fondés.",
+"x": "« Recevable » veut dire que la plainte remplit les conditions pour être examinée, par exemple : on s'est d'abord plaint auprès de sa banque. « Fondée » veut dire que le médiateur donne raison au client.",
+"mots": [
+{
+"m": "Ombudsfin",
+"d": "le service de médiation gratuit pour les litiges avec une banque, un crédit ou un placement."
+},
+{
+"m": "Recevable",
+"d": "qui peut être examiné."
+},
+{
+"m": "Fondé",
+"d": "justifié : le client a raison."
+}
+],
+"src": {
+"n": "BX1",
+"u": "https://bx1.be/?p=812171"
+},
+"q": "Quel est le premier sujet des dossiers de l'Ombudsfin ?",
+"a": "La fraude",
+"w": [
+"Les frais de carte",
+"Les horaires d'agence"
+]
+},
+{
+"cat": "Épargne",
+"ic": "🏛️",
+"t": "Bons d'État de décembre : 3 durées au choix",
+"s": "Le 4 décembre, l'État belge a émis trois nouveaux bons d'État, avec des rendements de 2,065 % à 2,87 % net par an selon la durée. Test-Achats note que certains placements bancaires rapportent davantage, notamment à 1 et à 5 ans.",
+"why": "Un bon d'État, c'est prêter de l'argent à l'État pour une durée fixe, contre des intérêts. Comparer avant de choisir reste la règle, sans que ce soit un conseil pour un cas précis.",
+"x": "Le « net » veut dire après l'impôt sur les intérêts (le précompte mobilier). L'État emprunte ainsi directement aux particuliers, sans passer par les banques.",
+"mots": [
+{
+"m": "Bon d'État",
+"d": "un prêt d'un particulier à l'État, remboursé à une date fixe avec intérêts."
+},
+{
+"m": "Rendement net",
+"d": "ce que rapporte un placement après impôt."
+},
+{
+"m": "Précompte mobilier",
+"d": "l'impôt retenu sur les intérêts."
+}
+],
+"src": {
+"n": "Test-Achats",
+"u": "https://www.test-achats.be/argent/comptes-epargne/news/nouveau-bon-d-etat-decembre-2026"
+},
+"q": "Que fait-on quand on achète un bon d'État ?",
+"a": "On prête de l'argent à l'État",
+"w": [
+"On achète une part d'entreprise",
+"On paie une taxe"
+]
+},
+{
+"cat": "Marché",
+"ic": "🏦",
+"t": "Une nouvelle banque d'épargne arrive en Belgique",
+"s": "La banque française Crédit Agricole a lancé fin octobre une plateforme d'épargne en Belgique, avec des taux jusqu'à 2,35 % net, sur des comptes d'épargne non réglementés.",
+"why": "Plus d'acteurs, c'est plus de concurrence sur les taux. À noter : ses comptes ne sont pas des comptes d'épargne « réglementés », dont les intérêts sont en partie exonérés d'impôt en Belgique.",
+"x": "Un compte réglementé suit des règles belges précises (et une exonération d'impôt sur une partie des intérêts). Un compte non réglementé peut afficher un taux plus haut, mais les intérêts sont imposés dès le premier euro.",
+"mots": [
+{
+"m": "Compte à terme",
+"d": "un compte où l'argent est bloqué pour une durée fixe, avec un taux connu."
+},
+{
+"m": "Compte réglementé",
+"d": "un compte d'épargne qui respecte les règles belges et profite d'une exonération d'impôt partielle."
+},
+{
+"m": "Concurrence",
+"d": "plusieurs entreprises qui se disputent les mêmes clients."
+}
+],
+"src": {
+"n": "DH (Belga)",
+"u": "https://www.dhnet.be/dernieres-depeches/2026/10/27/la-banque-francaise-credit-agricole-lance-une-plateforme-depargne-en-belgique-6HBAUA2AEZAFDJOL6JWXAR56SE"
+},
+"q": "Les comptes de la nouvelle plateforme Crédit Agricole sont-ils réglementés ?",
+"a": "Non, ils ne sont pas réglementés",
+"w": [
+"Oui, tous",
+"Seulement le dimanche"
+]
+}
+],
+"good": [
+{
+"cat": "Planète",
+"ic": "🚗",
+"t": "En Europe, les voitures électriques se vendent plus que l'essence",
+"s": "Selon le bilan 2026 de l'institut RMI, les voitures électriques se vendent désormais plus que les voitures à essence en Europe. En Inde, une voiture vendue sur 10 est électrique.",
+"why": "Moins de pétrole brûlé, c'est un air plus propre en ville et moins de dépendance aux importations. Le basculement va plus vite que beaucoup ne le prévoyaient.",
+"x": "Il y a dix ans, une voiture électrique était rare et chère. Les batteries ont beaucoup baissé de prix, les bornes se multiplient, et les modèles se sont diversifiés.",
+"mots": [
+{
+"m": "RMI",
+"d": "un institut américain indépendant spécialisé dans l'énergie."
+},
+{
+"m": "Véhicule électrique",
+"d": "une voiture qui roule avec une batterie rechargeable."
+},
+{
+"m": "Borne",
+"d": "un point de recharge pour voitures électriques."
+}
+],
+"src": {
+"n": "RMI",
+"u": "https://rmi.org/resources/the-top-10-clean-energy-developments-of-2026/"
+},
+"q": "En Inde, quelle part des voitures vendues est électrique ?",
+"a": "Une sur 10",
+"w": [
+"Une sur 1 000",
+"Toutes"
+]
+},
+{
+"cat": "Énergie",
+"ic": "🔋",
+"t": "Des batteries géantes pour garder le soleil la nuit",
+"s": "Près de 300 gigawattheures de grandes batteries de stockage ont été mises en service dans le monde sur les 10 premiers mois de 2026, toujours selon RMI. En Chine, le solaire est même devenu la première source de capacité électrique installée, devant le charbon.",
+"why": "Le défaut du solaire et de l'éolien, c'est qu'ils ne produisent pas tout le temps. Les batteries stockent l'électricité de midi pour la rendre le soir : c'est la pièce qui manquait.",
+"x": "Imagine une batterie de téléphone grande comme un entrepôt. Elle se charge quand le soleil brille et se vide quand tout le monde rentre et allume la lumière.",
+"mots": [
+{
+"m": "Gigawattheure",
+"d": "une énorme quantité d'énergie : de quoi alimenter des centaines de milliers de maisons pendant une heure."
+},
+{
+"m": "Stockage",
+"d": "garder l'énergie pour l'utiliser plus tard."
+},
+{
+"m": "Capacité installée",
+"d": "la puissance totale des centrales construites."
+}
+],
+"src": {
+"n": "RMI",
+"u": "https://rmi.org/resources/the-top-10-clean-energy-developments-of-2026/"
+},
+"q": "À quoi servent les grandes batteries de stockage ?",
+"a": "À garder l'électricité pour plus tard",
+"w": [
+"À chauffer l'eau des piscines",
+"À remplacer les câbles"
+]
+}
+]
+},
 {
 "d": "2026-12-18",
 "brief": "Des lasers ont relu une inscription fantôme du Colisée, et la Banque nationale chiffre la fraude bancaire de 2025 à 369 millions d'euros, surtout des victimes poussées à faire elles-mêmes le virement.",

@@ -91,6 +91,11 @@ NOC.curiosites=[
 
 /* ---------- Sagesse : omikuji (proverbes et citations) ---------- */
 NOC.sagesse=[
+{s:"Japon",t:"Le bonheur entre par la porte où l'on rit.",a:"Proverbe japonais (Warau kado ni wa fuku kitaru)",m:"La bonne humeur attire les bonnes choses."},
+{s:"Japon",t:"Dix personnes, dix couleurs.",a:"Proverbe japonais (Jūnin toiro)",m:"Chacun a ses goûts : ta façon à toi est juste aussi."},
+{s:"Japon",t:"Des dango plutôt que des fleurs.",a:"Proverbe japonais (Hana yori dango)",m:"Parfois, le concret fait plus plaisir que le joli : et c'est très bien."},
+{s:"Japon",t:"Continuer, c'est déjà une force.",a:"Proverbe japonais (Keizoku wa chikara nari)",m:"Un peu chaque jour vaut mieux qu'un grand effort une seule fois."},
+{s:"Hiver",t:"Ce n'est qu'après le froid de l'hiver qu'on voit que le pin et le cyprès restent verts.",a:"Confucius, Entretiens",m:"Les moments difficiles révèlent ce qui est solide en toi."},
 {s:"Japon",t:"Tombe sept fois, relève-toi huit.",a:"Proverbe japonais",m:"La persévérance compte plus que les chutes."},
 {s:"Japon",t:"Même les singes tombent des arbres.",a:"Proverbe japonais",m:"Même les meilleurs se trompent : l'erreur fait partie de l'apprentissage."},
 {s:"Japon",t:"La grenouille au fond du puits ne connaît pas l'océan.",a:"Proverbe japonais",m:"Sors de ton cadre pour voir plus grand."},
