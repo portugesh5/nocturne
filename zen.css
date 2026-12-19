@@ -67,3 +67,34 @@ html body .has-branch>.muted,html body .has-branch>.small{padding-right:96px}
 html:not(.night) body{--muted:#5e4a55}
 html body .small{font-size:14px}
 html body .back{min-height:44px;padding:10px 14px 10px 0;font-size:15px}
+
+/* elan.js (2026-12-19) : fin de séance avec Chun (peak-end) et buts tout proches (goal gradient) */
+html body .pe-card{position:relative;display:flex;gap:12px;align-items:center;margin:0 0 14px;padding:12px 14px;border-radius:22px;background:linear-gradient(135deg,rgba(255,236,242,.85),rgba(255,250,244,.78));border:1px solid rgba(217,115,140,.25);box-shadow:0 10px 28px rgba(217,115,140,.18);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);text-align:left}
+html body .pe-chun{position:relative;flex:0 0 74px;height:74px}
+html body .pe-chun img{width:74px;height:74px;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(120,60,80,.18))}
+html body .pe-txt{display:flex;flex-direction:column;gap:4px;min-width:0}
+html body .pe-txt b{font-family:var(--serif);font-size:17px;line-height:1.3;font-weight:600}
+html body .pe-txt span{font-size:14px;line-height:1.4;opacity:.85}
+html body .pe-xp{font-style:normal;font-size:13px;font-weight:600;color:#b0496a}
+html body .pe-in{animation:peIn .55s cubic-bezier(.2,1.4,.4,1) both}
+html body .pe-in .pe-chun img{animation:peHop .7s .15s cubic-bezier(.3,1.6,.5,1) both}
+html body .pe-bloom{position:absolute;left:50%;top:50%;pointer-events:none}
+html body .pe-bloom i{position:absolute;left:-8px;top:-10px;font-style:normal;font-size:16px;opacity:0;animation:peBloom 1.4s cubic-bezier(.15,.8,.3,1) forwards}
+@keyframes peIn{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes peHop{0%{transform:scale(.4) translateY(14px)}60%{transform:scale(1.08) translateY(-4px)}100%{transform:none}}
+@keyframes peBloom{0%{opacity:0;transform:translate(0,0) scale(.3)}25%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(1)}}
+html body .pe-goals{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+html body .pe-goal{cursor:default;text-align:left}
+html body .pe-goal[role=button]{cursor:pointer}
+html body .pe-gl{display:flex;justify-content:space-between;align-items:baseline;gap:6px;font-size:13px;line-height:1.3}
+html body .pe-gl small{font-size:11px;color:#b0496a;white-space:nowrap}
+html body .pe-bar{height:7px;margin-top:4px;border-radius:99px;background:rgba(217,115,140,.14);overflow:hidden}
+html body .pe-bar i{display:block;height:100%;width:var(--w);border-radius:99px;background:linear-gradient(90deg,#f2a7bd,#d9738c);animation:peFill 1.1s .2s cubic-bezier(.2,.8,.2,1) both}
+html body .pe-goal.near .pe-bar,html body .prog.pe-glow{box-shadow:0 0 0 1px rgba(217,115,140,.3),0 0 12px rgba(242,140,170,.55);animation:pePulse 2.4s ease-in-out infinite}
+html body .hm-quick button.pe-near{box-shadow:0 0 0 1px rgba(217,115,140,.35),0 0 14px rgba(242,140,170,.45)}
+@keyframes peFill{from{width:0}}
+@keyframes pePulse{0%,100%{box-shadow:0 0 0 1px rgba(217,115,140,.25),0 0 6px rgba(242,140,170,.3)}50%{box-shadow:0 0 0 1px rgba(217,115,140,.45),0 0 16px rgba(242,140,170,.7)}}
+html.night body .pe-card{background:linear-gradient(135deg,rgba(60,36,52,.78),rgba(40,30,45,.7));border-color:rgba(255,255,255,.1);box-shadow:0 10px 28px rgba(0,0,0,.35)}
+html.night body .pe-xp,html.night body .pe-gl small{color:#f2a7bd}
+html.night body .pe-bar{background:rgba(255,255,255,.1)}
+@media (prefers-reduced-motion: reduce){html body .pe-in,html body .pe-in .pe-chun img,html body .pe-bar i,html body .pe-goal.near .pe-bar,html body .prog.pe-glow{animation:none}}

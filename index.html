@@ -743,7 +743,7 @@ R.home=function(){
   <div class="card"><h3>⚡ Envie de pétales ?</h3><div class="muted small">Défis express d'une minute : langues, nutrition, culture, cyber. +4 🌸 par bonne réponse.</div><button class="btn" onclick="go('defis')">Lancer un défi</button></div>
   ${due?`<div class="card"><h3>📜 ${due} carte${due>1?'s':''} à réviser</h3><div class="muted small">Ce que tu as appris revient juste avant que tu l'oublies.</div><button class="btn gold" onclick="go('carnet')">Ouvrir le Carnet</button></div>`:''}
   <div class="card"><div class="row" style="align-items:center"><div><div class="muted small">Ton rang</div><div class="rank">${r[1]}</div></div><div style="text-align:right"><div class="muted small">Série</div><div class="rank">${S.streak.last===today()||S.streak.last===addDays(today(),-1)?S.streak.n:0} 🌸</div></div></div>
-   <div class="prog"><i style="width:${pct}%"></i></div><div class="muted small">${n?(n[0]-S.xp)+' pétales avant « '+n[1]+' »':'Rang ultime atteint. Respect.'} · record de série : ${S.streak.best}</div></div>`;
+   <div class="prog"><i style="width:${pct}%"></i></div><div class="muted small">${n?'Encore '+(n[0]-S.xp)+' pétales avant « '+n[1]+' »':'Rang ultime atteint. Respect.'} · record de série : ${S.streak.best}</div></div>`;
   if(S.sealed!==today())showSeal();
 };
 
@@ -754,7 +754,7 @@ R.learn=function(){const d=dayRec();
   <div class="grid2">${T.map(([v,i,t,s])=>`<button class="tile ${d[v]?'done':''}" onclick="go('${v}')"><div class="ic">${i}</div><div><b>${t}</b><span>${d[v]?'✓ fait aujourd\'hui':s}</span></div></button>`).join('')}</div>`};
 
 /* ===================== Quiz générique ===================== */
-function quiz(el,qs,opts){let i=0,score=0;
+function quiz(el,qs,opts){if(window.peakWrap)opts=peakWrap(el,qs,opts);let i=0,score=0;
   function draw(){if(i>=qs.length){opts.end(score);return}const q=qs[i];const ord=q.o.map((o,k)=>k);if(!q.keep)for(let j=ord.length-1;j>0;j--){const r=Math.floor(Math.random()*(j+1));[ord[j],ord[r]]=[ord[r],ord[j]]}
     el.innerHTML=`<div class="muted small">Question ${i+1} / ${qs.length}</div><div class="prog"><i style="width:${i/qs.length*100}%"></i></div><h3 style="margin:10px 0">${esc(q.q)}</h3>${ord.map(k=>[q.o[k],k]).map(([o,k])=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}<div id="qx"></div>`;
     el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(el.querySelector('.opt.ok'))return;const k=+b.dataset.k;const good=k===q.a;if(good)score++;
@@ -850,12 +850,12 @@ function exDigits(){let len=4,lives=2;
 R.carnet=function(){const ids=shuffle(dueCards()).slice(0,20);const tot=Object.keys(S.cards).length;
   V().innerHTML=`<h2 style="font-size:30px;margin:6px 0 2px">Le Carnet</h2><div class="muted small">${tot} carte${tot>1?'s':''} au total. Elles reviennent à J+1, J+3, J+7, J+14, J+30.</div><div class="card" id="cz"></div><div class="grid2"><button class="tile" onclick="weakReview()"><div class="ic">🩸</div><div><b>Points faibles</b><span>${(S.weak||[]).length} à retravailler</span></div></button><button class="tile" onclick="monBilan()"><div class="ic">📜</div><div><b>Mon bilan</b><span>À envoyer à João</span></div></button></div>`;
   const el=$('#cz');if(!ids.length){el.innerHTML=`<h3>Rien à réviser aujourd'hui ✓</h3><div class="muted small">Le Carnet se remplit tout seul : erreurs de nutrition, faits de culture G, phrases « à revoir ».</div>`;return}
-  let k=0,good=0;
-  function next(){if(k>=ids.length){mission('mem');addXP(good*3);el.innerHTML=`<h3>Révision terminée</h3><div class="muted">${good} / ${ids.length} retrouvées. Ce qui a résisté reviendra demain.</div>`;return}
+  let k=0,good=0;const carnetGot=[];
+  function next(){if(k>=ids.length){mission('mem');addXP(good*3);el.innerHTML=`<h3>Révision terminée</h3><div class="muted">${good} / ${ids.length} retrouvées. Ce qui a résisté reviendra demain.</div>`;if(window.peakShow)peakShow(el,{title:'tes cartes du Carnet',s:good,n:ids.length,xp:good*3,got:carnetGot});return}
     const id=ids[k];const [ty,a,b]=id.split(':');
     const hdr=`<div class="muted small">Carte ${k+1} / ${ids.length}</div><div class="prog"><i style="width:${k/ids.length*100}%"></i></div>`;
     if(ty==='n'||ty==='c'){const q=ty==='n'?Object.assign({},NOC.nutrition[+a]):culQ(+a);if(!q.q){k++;return next()}
-      el.innerHTML=hdr+'<div id="one"></div>';quiz($('#one'),[q],{onAnswer:(q,ok)=>{gradeCard(id,ok);if(ok)good++},end:()=>{k++;next()}});
+      el.innerHTML=hdr+'<div id="one"></div>';quiz($('#one'),[q],{peak:false,onAnswer:(q,ok)=>{gradeCard(id,ok);if(ok){good++;carnetGot.push(q)}},end:()=>{k++;next()}});
       const lb=el.querySelector('.muted.small');if(lb)lb.textContent='Carte '+(k+1)+' / '+ids.length+' · '+(ty==='n'?'Nutrition':'Culture G');}
     else if(ty==='l'){const p=NOC.phrases[+b];if(!p){k++;return next()}
       el.innerHTML=hdr+`<div class="chip">${LANGS[a].n}</div><div class="big">${esc(p.fr)}</div><div id="rv"><button class="btn" id="sh">Révéler</button></div>`;
@@ -870,7 +870,7 @@ R.cyber=function(){const done=S.cyber.done;const n=Object.keys(done).length;
   <div class="card"><div class="chip">Test d'orientation</div><h3>Quelle branche te ressemble ?</h3>${S.cyber.orient?`<div class="expl"><b>${esc(NOC.profils[S.cyber.orient].t)}</b><br>${esc(NOC.profils[S.cyber.orient].x)}</div>`:'<div class="muted small">8 questions, 2 minutes. Idéalement après quelques leçons.</div>'}<button class="btn ${S.cyber.orient?'ghost':''}" onclick="cyOrient()">${S.cyber.orient?'Refaire le test':'Faire le test'}</button></div>`};
 function cyLesson(i){const l=NOC.cyber[i];
   V().innerHTML=`${backBtn('cyber')}<div class="card"><div class="chip">Leçon ${i+1} · ${l.m} min</div><h2>${esc(l.t)}</h2>${l.x.map(p=>`<p>${p}</p>`).join('')}</div><div class="card" id="cyq"><h3>3 questions pour ancrer</h3><button class="btn" id="go">C'est parti</button></div>`;
-  $('#go').onclick=()=>quiz($('#cyq'),l.qz,{end:s=>{if(!S.cyber.done[i]){S.cyber.done[i]=1;addXP(30)}save();$('#cyq').innerHTML=`<h3>${s} / 3</h3><div class="muted">Leçon validée.</div>${i<9?`<button class="btn" onclick="cyLesson(${i+1})">Leçon suivante</button>`:`<button class="btn" onclick="cyOrient()">Faire le test d'orientation</button>`}<button class="btn ghost" onclick="go('cyber')">Sommaire</button>`}})}
+  $('#go').onclick=()=>quiz($('#cyq'),l.qz,{peak:l.t,end:s=>{if(!S.cyber.done[i]){S.cyber.done[i]=1;addXP(30)}save();$('#cyq').innerHTML=`<h3>${s} / 3</h3><div class="muted">Leçon validée.</div>${i<9?`<button class="btn" onclick="cyLesson(${i+1})">Leçon suivante</button>`:`<button class="btn" onclick="cyOrient()">Faire le test d'orientation</button>`}<button class="btn ghost" onclick="go('cyber')">Sommaire</button>`}})}
 function cyOrient(){let i=0;const sc={G:0,D:0,O:0,H:0};
   function draw(){if(i>=NOC.orientation.length){const top=Object.keys(sc).sort((a,b)=>sc[b]-sc[a]);S.cyber.orient=top[0];addXP(20);save();const p=NOC.profils[top[0]],p2=NOC.profils[top[1]];
       V().innerHTML=`${backBtn('cyber')}<div class="card"><div class="chip">Ton profil</div><h2>${esc(p.t)}</h2><p>${esc(p.x)}</p><div class="expl">Deuxième affinité : ${esc(p2.t)}</div><div class="muted small" style="margin-top:10px">Ce test est une boussole, pas un verdict. Le vrai test : un cours gratuit de quelques heures.</div></div>`;return}
@@ -1018,7 +1018,7 @@ R.defis=function(){const d=dayRec();const n=d.defis||0;
 function runDefi(k){const D=DEFIS.find(x=>x[0]===k);const qs=[];const seen=new Set();let g=0;while(qs.length<5&&g++<40){const q=D[4]();if(!q||seen.has(q.q))continue;seen.add(q.q);qs.push(q)}
   V().innerHTML=`<button class="back" onclick="go('defis')">‹ Défis</button><div class="chrono"><div class="prog"><i id="dch" style="width:100%"></i></div><span id="dcs">60 s</span></div><div class="card" id="dz"></div>`;
   const t0=Date.now();const ci=setInterval(()=>{const b=$('#dch'),l=$('#dcs');if(!b){clearInterval(ci);return}const r=Math.max(0,60-(Date.now()-t0)/1000);b.style.width=(r/60*100)+'%';l.textContent=Math.ceil(r)+' s';if(!r){clearInterval(ci);l.textContent='Temps écoulé, finis tranquille'}},250);
-  quiz($('#dz'),qs,{onAnswer:(q,ok)=>{if(ok)addXP(4);if(q.say)speak(q.say,LANGS[q.l].v)},end:s=>{clearInterval(ci);const sec=Math.round((Date.now()-t0)/1000),fast=sec<=60&&s>=3;if(fast)addXP(5);const d=dayRec();if(s===5)addXP(10);if(s>=3){d.defis=(d.defis||0)+1;if(d.defis===3)setTimeout(()=>{addXP(20);toast('3 défis aujourd\'hui : +20 bonus ⚡');setTimeout(()=>window.omikuji&&omikuji(),1200)},600)}save();
+  quiz($('#dz'),qs,{peak:D[2],onAnswer:(q,ok)=>{if(ok)addXP(4);if(q.say)speak(q.say,LANGS[q.l].v)},end:s=>{clearInterval(ci);const sec=Math.round((Date.now()-t0)/1000),fast=sec<=60&&s>=3;if(fast)addXP(5);const d=dayRec();if(s===5)addXP(10);if(s>=3){d.defis=(d.defis||0)+1;if(d.defis===3)setTimeout(()=>{addXP(20);toast('3 défis aujourd\'hui : +20 bonus ⚡');setTimeout(()=>window.omikuji&&omikuji(),1200)},600)}save();
     $('#dz').innerHTML=`<h3>${s} / 5 · ⏱ ${sec} s</h3><div class="muted">${s===5?'Sans faute ! +10 bonus.':s>=3?'Défi réussi.':'Presque. Les bonnes réponses restent, retente !'}${fast?' Éclair : +5 🌸 pour moins d\'une minute.':''}</div><button class="btn" onclick="runDefi('${k}')">Rejouer</button><button class="btn ghost" onclick="go('defis')">Autres défis</button>`}})}
 
 
@@ -1053,5 +1053,6 @@ try{if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serv
 <script src="motion.js"></script>
 <script src="vivid.js"></script>
 <script src="accueil.js"></script>
+<script src="elan.js"></script>
 </body>
 </html>
