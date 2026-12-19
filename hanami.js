@@ -189,7 +189,7 @@ NOC.series=[
  {id:"lune",n:"Lune d'automne",k:"月",i:"🌕",r:2,t:"Le tsukimi, contemplation de la lune d'automne, se fête avec des boulettes de riz."},
  {id:"momiji",n:"Érable rouge",k:"紅葉",i:"🍁",r:2,t:"Le momijigari : partir « chasser » les feuilles rouges en automne."},
  {id:"lotus",n:"Lotus",k:"蓮",i:"🪷",r:3,t:"Il pousse dans la boue et fleurit immaculé : symbole de pureté."}]},
-{id:"dark",n:"Dark romance",col:"#6e1e3a",st:[
+{id:"dark",n:"Lettres d'autrefois",col:"#6e1e3a",st:[
  {id:"rosen",n:"Rose noire",k:"黒薔薇",i:"🥀",r:2,t:"Les roses noires n'existent pas vraiment dans la nature : ce sont des rouges très sombres."},
  {id:"cle",n:"Clé ancienne",k:"鍵",i:"🗝️",r:2,t:"Certaines portes s'ouvrent avec une clé. D'autres, avec la bonne phrase."},
  {id:"sceau",n:"Sceau de cire",k:"封",i:"📜",r:3,t:"Autrefois, le sceau prouvait qu'une lettre n'avait pas été ouverte en route."},

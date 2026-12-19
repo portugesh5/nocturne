@@ -22,7 +22,7 @@ window.stampSVG=function(o,size){size=size||96;const rot=(seed(o.id||o.n)%13)-6;
 /* ---------- Grand moment : un tampon apparaît ---------- */
 function stampMoment(st,title,body,extra){const w=document.createElement('div');w.className='seal-wrap hn-pop';
   w.innerHTML=`<div class="card" style="max-width:380px;width:100%;text-align:center"><div class="chip">${esc(title)}</div><div class="stamp-in">${stampSVG(st,150)}</div><h3>${esc(st.n)}</h3><div class="muted" style="margin:6px 0">${body}</div>${extra||''}<button class="btn" id="hnok">Le coller dans mon carnet</button></div>`;
-  document.body.appendChild(w);$('#hnok').onclick=()=>{w.style.transition='opacity .3s';w.style.opacity=0;setTimeout(()=>w.remove(),300)};if(window.petals)setTimeout(()=>petals(12),500)}
+  document.body.appendChild(w);const cl=()=>{w.style.transition='opacity .3s';w.style.opacity=0;setTimeout(()=>w.remove(),300)};w.querySelector('#hnok').onclick=cl;w.addEventListener('click',e=>{if(e.target===w)cl()});if(window.petals)setTimeout(()=>petals(12),500)}
 
 /* ---------- Tampons bonus ---------- */
 function nyOn(d){d=d||new Date();const md=String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');return md>='12-28'||md<='01-07'}
@@ -38,7 +38,7 @@ window.omikuji=function(){const all=NOC.sagesse;const fresh=all.map((x,i)=>i).fi
   const dup=!!H().om[i];H().om[i]=1;save();if(dup)addXP(5);const x=all[i];const f=NOC.fortunes[Math.floor(Math.random()*NOC.fortunes.length)];
   const w=document.createElement('div');w.className='seal-wrap hn-pop';
   w.innerHTML=`<div class="omi"><div class="omi-top">おみくじ · Omikuji</div><div class="omi-f">${f[0]}</div><div class="omi-fl">${f[1]}</div><div class="omi-t">« ${esc(x.t)} »</div><div class="omi-a">${esc(x.a)}</div><div class="omi-m">${esc(x.m)}</div><div class="small muted" style="margin-top:8px">Série « ${esc(x.s)} »${dup?' · déjà dans ta collection : +5 🌸':' · nouveau ✨'}</div><button class="btn" id="omok">Le garder</button></div>`;
-  document.body.appendChild(w);$('#omok').onclick=()=>{w.style.transition='opacity .3s';w.style.opacity=0;setTimeout(()=>w.remove(),300)}};
+  document.body.appendChild(w);const cl=()=>{w.style.transition='opacity .3s';w.style.opacity=0;setTimeout(()=>w.remove(),300)};w.querySelector('#omok').onclick=cl;w.addEventListener('click',e=>{if(e.target===w)cl()})};
 
 /* ---------- Le voyage ---------- */
 R.voyage=function(){const v=H().v,V0=NOC.voyage;const done=v>=V0.length;const nx=V0[v];const c=done?0:COST(v);const d=dispo();
@@ -50,7 +50,7 @@ R.voyage=function(){const v=H().v,V0=NOC.voyage;const done=v>=V0.length;const nx
    <button class="btn" id="vgo" ${d<c?'disabled':''}>${d<c?'Encore '+(c-d)+' pétales':'Partir pour '+esc(nx.n.split(' · ')[0])}</button>
    ${H().tk?`<button class="btn gold" id="vtk">🎫 Utiliser un billet de train</button>`:`<div class="muted small" style="margin-top:8px">Chaque examen réussi t'offre un billet de train gratuit 🎫</div>`}</div>`}
   <div class="grid2"><button class="tile" onclick="go('collection')"><div class="ic">📮</div><div><b>Mon carnet</b><span>${Object.keys(H().st).length+v} tampons</span></div></button><button class="tile" onclick="go('sagesse')"><div class="ic">🎴</div><div><b>Omikuji</b><span>${Object.keys(H().om).length}/${NOC.sagesse.length} sagesses</span></div></button></div>
-  <div class="card" style="text-align:center"><h3>🎁 Pochette surprise</h3><div class="muted small">Un tampon bonus au hasard : Japon fun, sciences, Belgique, gourmandises, nature zen… et quelques-uns plus sombres.</div><button class="btn ghost" id="poch" ${d<POCHETTE?'disabled':''}>Ouvrir · ${POCHETTE} 🌸</button></div>
+  <div class="card" style="text-align:center"><h3>🎁 Pochette surprise</h3><div class="muted small">Un tampon bonus au hasard : Japon fun, sciences, Belgique, gourmandises, nature zen… et des lettres d'autrefois.</div><button class="btn ghost" id="poch" ${d<POCHETTE?'disabled':''}>Ouvrir · ${POCHETTE} 🌸</button></div>
   ${v?`<div class="card"><h3>Étapes visitées</h3>${V0.slice(0,v).map((s,i)=>`<div class="check done" style="cursor:pointer" onclick="voyStop(${i})"><div class="dot">✓</div><div class="lbl">${i+1}. ${esc(s.n)}</div></div>`).reverse().join('')}</div>`:''}`;
   let go1=0;const arrive=()=>{if(go1++)return;H().v=v+1;save();voyStop(v,true);setTimeout(()=>R.voyage(),50);if(H().v>=NOC.voyage.length)setTimeout(()=>window.koreaTeaser(),1500)};
   const g=$('#vgo');if(g)g.onclick=()=>{if(go1||dispo()<c)return;spend(c);arrive()};

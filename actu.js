@@ -9,7 +9,7 @@ function st(){if(!S.actu)S.actu={seen:'',r:{},qz:{}};S.actu.r=S.actu.r||{};S.act
 function eds(){return A&&A.editions?A.editions.slice().sort((a,b)=>a.d<b.d?1:-1):[]}
 function latest(){return eds()[0]}
 function fdate(d){try{return new Date(d+'T12:00:00').toLocaleDateString('fr-BE',{weekday:'long',day:'numeric',month:'long'})}catch(e){return d}}
-function load(){fetch('actu.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.editions)return;
+let lastLoad=0;function load(){if(Date.now()-lastLoad<18e5)return;lastLoad=Date.now();fetch('actu.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.editions)return;
   const old=A&&A.updated;A=j;try{localStorage.setItem('hn_actu',JSON.stringify(j))}catch(e){}
   if(old!==j.updated){if(cur==="home"||cur==="actu")R[cur]()}}).catch(()=>{})}
 function idOf(e,key,k){return e.d+'-'+(key==='items'?'':key+'-')+k}

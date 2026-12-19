@@ -62,3 +62,8 @@ html body .hm-themes .themebtn{margin:8px 0 0;flex:1 1 140px;max-width:none}
 html.night body .hm-stat span{background:rgba(40,30,45,.55);border-color:rgba(255,255,255,.08)}
 html.night body .hm-quick button{background:rgba(40,30,45,.55);border-color:rgba(255,255,255,.08);box-shadow:0 6px 18px rgba(0,0,0,.25)}
 html body .has-branch>.muted,html body .has-branch>.small{padding-right:96px}
+
+/* lisibilité (revue du 2026-12-19) : texte gris plus foncé le jour (contraste ≥ 4,5:1 sur le verre), petits textes un peu plus grands, cibles de toucher plus larges */
+html:not(.night) body{--muted:#5e4a55}
+html body .small{font-size:14px}
+html body .back{min-height:44px;padding:10px 14px 10px 0;font-size:15px}

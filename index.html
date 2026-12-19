@@ -755,10 +755,10 @@ R.learn=function(){const d=dayRec();
 
 /* ===================== Quiz générique ===================== */
 function quiz(el,qs,opts){let i=0,score=0;
-  function draw(){if(i>=qs.length){opts.end(score);return}const q=qs[i];
-    el.innerHTML=`<div class="muted small">Question ${i+1} / ${qs.length}</div><div class="prog"><i style="width:${i/qs.length*100}%"></i></div><h3 style="margin:10px 0">${esc(q.q)}</h3>${q.o.map((o,k)=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}<div id="qx"></div>`;
+  function draw(){if(i>=qs.length){opts.end(score);return}const q=qs[i];const ord=q.o.map((o,k)=>k);if(!q.keep)for(let j=ord.length-1;j>0;j--){const r=Math.floor(Math.random()*(j+1));[ord[j],ord[r]]=[ord[r],ord[j]]}
+    el.innerHTML=`<div class="muted small">Question ${i+1} / ${qs.length}</div><div class="prog"><i style="width:${i/qs.length*100}%"></i></div><h3 style="margin:10px 0">${esc(q.q)}</h3>${ord.map(k=>[q.o[k],k]).map(([o,k])=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}<div id="qx"></div>`;
     el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(el.querySelector('.opt.ok'))return;const k=+b.dataset.k;const good=k===q.a;if(good)score++;
-      el.querySelectorAll('.opt')[q.a].classList.add('ok');if(!good)b.classList.add('ko');opts.onAnswer&&opts.onAnswer(q,good);
+      el.querySelector(`.opt[data-k="${q.a}"]`).classList.add('ok');if(!good)b.classList.add('ko');opts.onAnswer&&opts.onAnswer(q,good);
       el.querySelector('#qx').innerHTML=`${q.e?`<div class="expl">${good?'✓ ':'✗ '}${esc(q.e)}</div>`:`<div class="expl">${good?'✓ Exact.':'✗ La bonne réponse : '+esc(q.o[q.a])}</div>`}<button class="btn" id="qn">${i+1<qs.length?'Suivante':'Terminer'}</button>`;
       el.querySelector('#qn').onclick=()=>{i++;draw()}})}
   draw()}

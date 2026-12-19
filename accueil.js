@@ -71,4 +71,21 @@ document.addEventListener('click',e=>{
 },true);
 // un bouton désactivé ne reçoit pas le clic : on écoute son parent
 document.addEventListener('pointerup',e=>{const b=document.elementFromPoint(e.clientX,e.clientY);const d=b&&b.closest&&b.closest('#view .btn[disabled]');if(d&&/pétales|🌸/.test(d.textContent))toast('Gagne des pétales avec la lettre du jour ou un défi express ⚡')},true);
+/* au démarrage, l'accueil a été dessiné avant que actu.js, vivid.js et accueil.js ne s'y branchent : on le redessine une fois, complet */
+if(typeof cur!=='undefined'&&cur==='home'&&typeof R!=='undefined'&&R.home)try{R.home()}catch(e){}
+
+/* ---------- Bouton retour du téléphone (Android) : revient à l'écran d'avant au lieu de fermer l'appli ---------- */
+if(typeof window.go==='function'&&!window.go._back){
+  const g0=window.go,stack=[];let popping=false,last=null;
+  const go2=function(v,arg){const was=last;last=[v,arg];
+    if(!popping&&was&&!(was[0]===v&&was[1]===arg)){if(v==='home')stack.length=0;else{stack.push(was);try{history.pushState({hn:stack.length},'')}catch(e){}}}
+    return g0.apply(this,arguments)};
+  go2._back=1;window.go=go2;last=[typeof cur!=='undefined'?cur:'home'];
+  try{history.replaceState({hn:0},'')}catch(e){}
+  window.addEventListener('popstate',()=>{
+    /* d'abord fermer ce qui est ouvert par-dessus (piano plein écran, pop-up) */
+    const pf=document.getElementById('pfx');if(pf){pf.click();try{history.pushState({hn:stack.length},'')}catch(e){}return}
+    const pop=[...document.querySelectorAll('.hn-pop,.txtpop')].pop();if(pop){pop.remove();try{history.pushState({hn:stack.length},'')}catch(e){}return}
+    const prev=stack.pop();popping=true;try{if(prev){last=prev;g0(prev[0],prev[1])}else if(cur!=='home'){last=['home'];g0('home')}}finally{popping=false}});
+}
 })();
