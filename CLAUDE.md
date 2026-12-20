@@ -74,3 +74,10 @@ Hanami (花見) est l'appli de Fabienne : un jardin zen où elle apprend un peu 
 - Parcours : le niveau ouvert par un examen réussi commence par « ✓ <niveau précédent> » (tuile de Mes parcours, écran du parcours avec une 1re ligne cochée « Examen « … » réussi », carte Reprendre). La carte Reprendre propose aussi le niveau tout neuf (`kind:'new'`, « Commencer ») dans les 21 jours qui suivent l'examen (resumeNext enveloppé ; les candidats de resume.js portent `c`, `l`).
 - Voyage : la Corée commence par « ✓ Japon », la Chine par « ✓ Corée » (carte « Prochaine étape », v/20 étapes) ; le billet offert est seulement cité. Thèmes : la bande des cartes postales commence par la route classique du pays (`.rtpc.eo-pre`).
 - Rien dans `S`, aucune récompense ne change. Test : `tests/endowed.e2e.js` (serveur sur 8154).
+
+## Reconnaître (recognize.js)
+- `recognize.js` (2026-12-20, chargé après endowed.js, styles `.rc-*` en fin de zen.css avec rendu nuit) : « reconnaître plutôt que se souvenir ». Seulement là où elle révise (option `rc:1` de `quiz()`/`drill()` : Carnet, quiz de culture d'hier, quiz de l'actu d'hier, révision express, points faibles).
+- Au-dessus de la question, un rappel discret `.rc-ctx` : icône, source et quand (« Culture générale · Belgique · lu hier », « Anglais A1 · leçon 3 « La famille » · réussie mardi », « Le monde du jour · paru vendredi »), jamais la réponse. Origine retrouvée par `RECO.origin(q)` (index des faits, nutrition, phrases et questions des leçons ; `rcTag(q,ctx)` pour l'actu).
+- Après une erreur, « 🌸 Relire » déplie l'extrait d'origine : le fait, l'actu (titre, résumé, source), le passage de la leçon le plus proche ; en langue, le point clé et les phrases de la leçon, celle de la question surlignée, avec 🔊.
+- Dates dans `localStorage.hn_reco` {s:{id:date}} (addCard enveloppé, faits notés à l'ouverture de Culture générale), jamais dans `S`. Aucune récompense ne change. Test : `tests/recognize.e2e.js` (serveur sur 8156).
+- Écran du parcours : quand endowed.js pose sa barre, le compte n/m n'est plus répété dans l'en-tête de la carte.

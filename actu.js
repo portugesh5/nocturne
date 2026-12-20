@@ -26,7 +26,8 @@ function itemHTML(e,key,it,k,open){const id=idOf(e,key,k);const r=st().r[id];
   `<div class="row actu-btns"><button class="btn" data-id="${id}" data-v="new">Je l'ignorais 🤯</button><button class="btn ghost" data-id="${id}" data-v="knew">Je savais</button></div>`):''}</details>`}
 
 function quizFor(e){const all=[];TABS.forEach(([key])=>(e[key]||[]).forEach(it=>{if(it.q&&it.a&&it.w&&it.w.length)all.push(it)}));
-  return shuffle(all).slice(0,6).map(it=>{const o=shuffle([it.a].concat(it.w));return{q:it.q,o,a:o.indexOf(it.a),e:it.t}})}
+  return shuffle(all).slice(0,6).map(it=>{const o=shuffle([it.a].concat(it.w));const q={q:it.q,o,a:o.indexOf(it.a),e:it.t};
+    if(window.rcTag){const T=TABS.find(([key])=>(e[key]||[]).includes(it))||TABS[0];rcTag(q,{k:'actu',it,d:e.d,ic:it.ic||T[1],tab:T[0]==='items'?'':T[2]})}return q})}
 
 R.actu=function(arg){const L=eds(),e=L[0];const s=st();if(arg&&TABS.some(t=>t[0]===arg))tab=arg;
   if(!e){V().innerHTML=`${backBtn()}<h2>Le monde du jour</h2><div class="card"><div class="muted">Les nouvelles arrivent… reviens dans un instant 🌸</div></div>`;load();return}
@@ -45,7 +46,7 @@ R.actu=function(arg){const L=eds(),e=L[0];const s=st();if(arg&&TABS.some(t=>t[0]
   V().querySelectorAll('.actu-btns .btn').forEach(b=>b.onclick=()=>{const id=b.dataset.id;if(st().r[id])return;st().r[id]=b.dataset.v;save();
     addXP(b.dataset.v==='new'?3:2);if(b.dataset.v==='new'&&window.petals)try{petals()}catch(x){}
     b.parentNode.outerHTML=`<div class="muted small actu-done">${b.dataset.v==='new'?'Une découverte de plus 🤯':'Tu le savais déjà, bravo 🌸'}</div>`});
-  const qs=$('#aqs');if(qs)qs.onclick=()=>{const box=$('#aq');quiz(box,qd,{end(sc){st().qz[prev.d]=sc;save();if(sc)addXP(sc*5);
+  const qs=$('#aqs');if(qs)qs.onclick=()=>{const box=$('#aq');quiz(box,qd,{rc:1,end(sc){st().qz[prev.d]=sc;save();if(sc)addXP(sc*5);
     box.innerHTML=`<h3>Quiz terminé : ${sc} / ${qd.length}</h3><div class="muted small">${sc===qd.length?'Tout juste, quelle mémoire 🌟':'Ce que tu as lu hier est resté, et c\'est ça qui compte.'}</div>`}})};
   load()};
 

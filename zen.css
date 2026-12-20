@@ -135,3 +135,27 @@ html body .eo-cap{font-size:12.5px;opacity:.8;margin:8px 0 -4px}
 html.night body .eo-segs i{background:rgba(255,255,255,.12)}
 html.night body .eo-segs i.on{background:linear-gradient(90deg,#f2a7bd,#c25d7c)}
 html.night body .eo-gift{background:linear-gradient(135deg,#c98a3a,#b8566f);box-shadow:none}
+
+/* recognize.js (2026-12-20) : reconnaître plutôt que se souvenir (contexte de la question, « Relire » après une erreur) */
+html body .rc-ctx{display:flex;align-items:center;gap:8px;margin:10px 0 -2px;padding:6px 11px 6px 6px;border-radius:99px;width:fit-content;max-width:100%;font-size:12.5px;line-height:1.3;color:#8a5a68;background:rgba(255,255,255,.55);border:1px solid rgba(217,115,140,.18);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+html body .rc-ic{flex:none;width:24px;height:24px;display:grid;place-items:center;border-radius:50%;font-size:13px;background:rgba(242,167,189,.22)}
+html body .rc-t{min-width:0}
+html body .rc-t small{font-size:12px;opacity:.75}
+html body .rc-re{display:inline-flex;align-items:center;gap:6px;margin:8px 0 2px;padding:7px 14px;min-height:38px;border-radius:99px;font:600 13.5px var(--sans);color:#b0496a;background:rgba(242,167,189,.16);border:1px solid rgba(217,115,140,.28);cursor:pointer}
+html body .rc-re.on{background:rgba(242,167,189,.3)}
+html body .rc-box{margin:6px 0 10px;padding:12px 14px;border-radius:18px;font-size:14.5px;line-height:1.5;background:rgba(255,255,255,.62);border:1px solid rgba(217,115,140,.2);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);animation:rcIn .35s cubic-bezier(.2,.8,.2,1)}
+html body .rc-box p{margin:6px 0}
+html body .rc-box .chip{margin-bottom:2px}
+html body .rc-ph{display:flex;flex-direction:column;gap:4px;margin-top:6px}
+html body .rc-li{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:8px;padding:6px 8px;border-radius:12px}
+html body .rc-li small{grid-column:1;font-size:12px;opacity:.7}
+html body .rc-li .say{grid-column:1;font-size:15.5px}
+html body .rc-li .rc-say{grid-column:2;grid-row:1/3;padding:3px 8px}
+html body .rc-li.rc-hit{background:linear-gradient(90deg,rgba(242,167,189,.32),rgba(242,167,189,.08));box-shadow:inset 3px 0 0 #d9738c}
+html.night body .rc-ctx{color:#f2c4d1;background:rgba(255,255,255,.07);border-color:rgba(242,167,189,.2)}
+html.night body .rc-ic{background:rgba(242,167,189,.14)}
+html.night body .rc-re{color:#f2a7bd;background:rgba(242,167,189,.1);border-color:rgba(242,167,189,.25)}
+html.night body .rc-box{background:rgba(30,22,28,.6);border-color:rgba(242,167,189,.18)}
+html.night body .rc-li.rc-hit{background:linear-gradient(90deg,rgba(242,167,189,.2),rgba(242,167,189,.04))}
+@keyframes rcIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){html body .rc-box{animation:none}}

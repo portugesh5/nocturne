@@ -756,10 +756,10 @@ R.learn=function(){const d=dayRec();
 /* ===================== Quiz générique ===================== */
 function quiz(el,qs,opts){if(window.peakWrap)opts=peakWrap(el,qs,opts);let i=0,score=0;
   function draw(){if(i>=qs.length){opts.end(score);return}const q=qs[i];const ord=q.o.map((o,k)=>k);if(!q.keep)for(let j=ord.length-1;j>0;j--){const r=Math.floor(Math.random()*(j+1));[ord[j],ord[r]]=[ord[r],ord[j]]}
-    el.innerHTML=`<div class="muted small">Question ${i+1} / ${qs.length}</div><div class="prog"><i style="width:${i/qs.length*100}%"></i></div><h3 style="margin:10px 0">${esc(q.q)}</h3>${ord.map(k=>[q.o[k],k]).map(([o,k])=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}<div id="qx"></div>`;
+    el.innerHTML=`<div class="muted small">Question ${i+1} / ${qs.length}</div><div class="prog"><i style="width:${i/qs.length*100}%"></i></div>${window.rcHead?rcHead(q,opts):''}<h3 style="margin:10px 0">${esc(q.q)}</h3>${ord.map(k=>[q.o[k],k]).map(([o,k])=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}<div id="qx"></div>`;
     el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(el.querySelector('.opt.ok'))return;const k=+b.dataset.k;const good=k===q.a;if(good)score++;
       el.querySelector(`.opt[data-k="${q.a}"]`).classList.add('ok');if(!good)b.classList.add('ko');opts.onAnswer&&opts.onAnswer(q,good);
-      el.querySelector('#qx').innerHTML=`${q.e?`<div class="expl">${good?'✓ ':'✗ '}${esc(q.e)}</div>`:`<div class="expl">${good?'✓ Exact.':'✗ La bonne réponse : '+esc(q.o[q.a])}</div>`}<button class="btn" id="qn">${i+1<qs.length?'Suivante':'Terminer'}</button>`;
+      el.querySelector('#qx').innerHTML=`${q.e?`<div class="expl">${good?'✓ ':'✗ '}${esc(q.e)}</div>`:`<div class="expl">${good?'✓ Exact.':'✗ La bonne réponse : '+esc(q.o[q.a])}</div>`}${window.rcMore?rcMore(q,opts,good):''}<button class="btn" id="qn">${i+1<qs.length?'Suivante':'Terminer'}</button>`;if(window.rcWire)rcWire(el);
       el.querySelector('#qn').onclick=()=>{i++;draw()}})}
   draw()}
 
@@ -788,7 +788,7 @@ R.cul=function(){culToday();
   <div class="card">${S.cul.ids.map((i,k)=>{const f=NOC.culture[i];return`<div class="fact"><div class="chip">${esc(f.c)}</div><div><span class="n">${k+1}.</span>${esc(f.t)}</div></div>`}).join('')}
   <button class="btn ${S.cul.read?'ghost':''}" id="read">${S.cul.read?'Lu ✓':'J\'ai tout lu'}</button></div>`;
   $('#read').onclick=()=>{if(!S.cul.read){S.cul.read=true;addXP(10);S.cul.ids.forEach(i=>{if(!S.cards['c:'+i])S.cards['c:'+i]={b:1,due:addDays(today(),3)}});save();mission('cul');toast('Les faits reviendront demain en quiz, puis dans ton Carnet');go('cul')}};
-  const b=$('#cqs');if(b)b.onclick=()=>quiz($('#cq'),S.cul.prev.map(culQ),{onAnswer:(q,ok)=>{if(!ok)addCard('c:'+q.id)},end:s=>{S.cul.prevDone=true;addXP(s*3);save();$('#cq').innerHTML=`<h3>${s} / ${S.cul.prev.length}</h3><div class="muted">${s>=8?'Mémoire d\'acier.':'Les faits manqués reviendront dans le Carnet.'}</div>`}})};
+  const b=$('#cqs');if(b)b.onclick=()=>quiz($('#cq'),S.cul.prev.map(culQ),{rc:1,onAnswer:(q,ok)=>{if(!ok)addCard('c:'+q.id)},end:s=>{S.cul.prevDone=true;addXP(s*3);save();$('#cq').innerHTML=`<h3>${s} / ${S.cul.prev.length}</h3><div class="muted">${s>=8?'Mémoire d\'acier.':'Les faits manqués reviendront dans le Carnet.'}</div>`}})};
 
 /* ===================== Langues ===================== */
 const LANGS={en:{n:'Anglais',v:'en-GB'},nl:{n:'Néerlandais',v:'nl-BE'},fr:{n:'Français soigné',v:'fr-BE'}};
@@ -855,10 +855,10 @@ R.carnet=function(){const ids=shuffle(dueCards()).slice(0,20);const tot=Object.k
     const id=ids[k];const [ty,a,b]=id.split(':');
     const hdr=`<div class="muted small">Carte ${k+1} / ${ids.length}</div><div class="prog"><i style="width:${k/ids.length*100}%"></i></div>`;
     if(ty==='n'||ty==='c'){const q=ty==='n'?Object.assign({},NOC.nutrition[+a]):culQ(+a);if(!q.q){k++;return next()}
-      el.innerHTML=hdr+'<div id="one"></div>';quiz($('#one'),[q],{peak:false,onAnswer:(q,ok)=>{gradeCard(id,ok);if(ok){good++;carnetGot.push(q)}},end:()=>{k++;next()}});
+      el.innerHTML=hdr+'<div id="one"></div>';quiz($('#one'),[q],{peak:false,rc:1,onAnswer:(q,ok)=>{gradeCard(id,ok);if(ok){good++;carnetGot.push(q)}},end:()=>{k++;next()}});
       const lb=el.querySelector('.muted.small');if(lb)lb.textContent='Carte '+(k+1)+' / '+ids.length+' · '+(ty==='n'?'Nutrition':'Culture G');}
     else if(ty==='l'){const p=NOC.phrases[+b];if(!p){k++;return next()}
-      el.innerHTML=hdr+`<div class="chip">${LANGS[a].n}</div><div class="big">${esc(p.fr)}</div><div id="rv"><button class="btn" id="sh">Révéler</button></div>`;
+      el.innerHTML=hdr+`${window.rcPhrase?rcPhrase(id,p,a):`<div class="chip">${LANGS[a].n}</div>`}<div class="big">${esc(p.fr)}</div><div id="rv"><button class="btn" id="sh">Révéler</button></div>`;
       $('#sh').onclick=()=>{$('#rv').innerHTML=`<div class="big say" style="margin-top:10px">${esc(p[a])}</div><button class="iconbtn" style="margin-top:8px" id="pl">🔊</button><div class="row"><button class="btn ghost" id="ko">Pas encore</button><button class="btn" id="ok">Je l'avais</button></div>`;speak(p[a],LANGS[a].v);$('#pl').onclick=()=>speak(p[a],LANGS[a].v);$('#ok').onclick=()=>{gradeCard(id,true);good++;k++;next()};$('#ko').onclick=()=>{gradeCard(id,false);k++;next()}}}
     else{k++;next()}}
   next()};
@@ -1056,5 +1056,6 @@ try{if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serv
 <script src="elan.js"></script>
 <script src="resume.js"></script>
 <script src="endowed.js"></script>
+<script src="recognize.js"></script>
 </body>
 </html>

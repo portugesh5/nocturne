@@ -36,7 +36,10 @@ function parcoursTiles(){const p=P(),v=document.getElementById('view');if(!p||!v
 function courseLevels(c){const p=P(),v=document.getElementById('view');if(!p||!v||!p.COURSES[c])return;
   p.levels(c).forEach(l=>{const g=lvlGift(c,l),L=p.lessonsOf(c,l);if(!g||!L||p.examOK(c,l))return;
     const nm=p.lvlName(c,l);const h=[...v.querySelectorAll('.card h3')].find(x=>x.textContent===nm);const card=h&&h.closest('.card');if(!card||card.querySelector('.eo'))return;
-    const row=h.closest('.row')||h;const x=document.createElement('div');x.innerHTML=segs(g.gift,g.full,p.done(c,l).length,L.length,'leçons');row.insertAdjacentElement('afterend',x.firstChild);
+    const row=h.closest('.row')||h;
+    /* le compte n/m est déjà au bout de la barre : on ne le répète pas dans l'en-tête */
+    const cnt=row!==h&&[...row.children].find(e=>e!==h&&/^\d+\/\d+$/.test(e.textContent.trim()));if(cnt)cnt.remove();
+    const x=document.createElement('div');x.innerHTML=segs(g.gift,g.full,p.done(c,l).length,L.length,'leçons');row.insertAdjacentElement('afterend',x.firstChild);
     const first=card.querySelector('.check');if(first)first.insertAdjacentHTML('beforebegin',`<div class="check done eo-first"><div class="dot">✓</div><div class="lbl">${E(g.full)}<div class="small muted">Ton 1er pas dans ce niveau, déjà fait.</div></div></div>`)})}
 
 /* carte Reprendre : le niveau tout neuf (examen réussi ces 21 jours, aucune leçon faite) */

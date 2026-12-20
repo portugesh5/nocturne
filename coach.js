@@ -64,7 +64,7 @@ window.revExpress=function(){const due=shuffle(dueRev()).slice(0,4);if(!due.leng
     e.forEach(y=>{y._rk=k;y._c=q.c;exs.push(y)});from.push(`${C[q.c].ic} ${x.t}`)});
   const res={};
   V().innerHTML=`${backBtn('home','Accueil')}<div class="chip">Révision express</div><h2 style="font-size:26px">On consolide</h2><div class="muted small">${from.map(esc).join(' · ')}</div><div class="card" id="rz"></div>`;
-  drill($('#rz'),shuffle(exs),{label:'Révision',src:'Révision',onEach:(e,ok)=>{const r=res[e._rk]=res[e._rk]||[0,0];r[0]+=ok?1:0;r[1]++;
+  drill($('#rz'),shuffle(exs),{rc:1,label:'Révision',src:'Révision',onEach:(e,ok)=>{const r=res[e._rk]=res[e._rk]||[0,0];r[0]+=ok?1:0;r[1]++;
       const o=S.st[e._c]=S.st[e._c]||{r:[],h:{}};o.r.push(ok?1:0);if(o.r.length>40)o.r.shift();const t=today();o.h[t]=o.h[t]||[0,0];o.h[t][0]+=ok?1:0;o.h[t][1]++;o.last=t;
       if(!ok){const key=e.q||e.fr;S.weak=S.weak||[];if(!S.weak.find(x=>x.key===key))S.weak.push({key,ex:e,src:C[e._c].n+' (révision)',n:0})}save()},
     end:(s,n)=>{let up=0,back=0;Object.entries(res).forEach(([k,[a,b]])=>{const r=S.parc.rev[k];if(!r)return;if(a/b>=.67){r.n++;up++}else{r.n=0;back++}r.d=today()});addXP(s*2);save();
