@@ -242,7 +242,13 @@ NOC.phrases = [
 {c:"Quotidien",fr:"Il fait un temps magnifique aujourd'hui.",en:"The weather is lovely today.",nl:"Het is prachtig weer vandaag."},
 {c:"Quotidien",fr:"Où se trouve la gare ?",en:"Where is the station?",nl:"Waar is het station?"},
 {c:"Quotidien",fr:"Bonne journée !",en:"Have a nice day!",nl:"Nog een fijne dag!"},
-{c:"Quotidien",fr:"Je réfléchis et je vous redis.",en:"I'll think about it and let you know.",nl:"Ik denk erover na en ik laat het u weten."}
+{c:"Quotidien",fr:"Je réfléchis et je vous redis.",en:"I'll think about it and let you know.",nl:"Ik denk erover na en ik laat het u weten."},
+{c:"Fêtes",fr:"Joyeux Noël !",en:"Merry Christmas!",nl:"Vrolijk kerstfeest!"},
+{c:"Fêtes",fr:"Bonne année !",en:"Happy New Year!",nl:"Gelukkig nieuwjaar!"},
+{c:"Fêtes",fr:"Bonnes fêtes !",en:"Happy holidays!",nl:"Prettige feestdagen!"},
+{c:"Fêtes",fr:"Tu es en congé entre Noël et Nouvel An ?",en:"Are you off between Christmas and New Year?",nl:"Ben je vrij tussen Kerstmis en Nieuwjaar?"},
+{c:"Fêtes",fr:"Merci pour le cadeau, il est magnifique !",en:"Thank you for the gift, it's beautiful!",nl:"Bedankt voor het cadeau, het is prachtig!"},
+{c:"Fêtes",fr:"Je te souhaite le meilleur pour l'année prochaine.",en:"I wish you all the best for next year.",nl:"Ik wens je het allerbeste voor volgend jaar."},
 ];
 
 /* Français soigné à l'oral : remplacer un tic par une tournure élégante */
