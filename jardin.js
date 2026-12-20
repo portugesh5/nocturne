@@ -4,6 +4,7 @@
 "use strict";
 NOC.cwThemes=[
 {id:"hiver",n:"Noël d'hiver",k:"雪",mots:[
+ ["AGRUME","Le yuzu en est un"],
  ["SAPIN","Il se pare de boules en décembre"],["FLOCON","Il n'y en a pas deux pareils"],["LUTIN","Petit aide du Père Noël"],
  ["MARRON","Il grille sur le marché de Noël"],["GUIRLANDE","Elle clignote sur le sapin"],["RENNE","Il tire le traîneau"],
  ["PATINOIRE","On y glisse à Plaisirs d'Hiver"],["BONNET","Il garde les oreilles au chaud"],["MOUFLE","Gant sans doigts séparés"],
@@ -12,6 +13,9 @@ NOC.cwThemes=[
  ["ECHARPE","Chun en porte une en hiver"],["BOUGIE","Petite flamme de l'Avent"]
 ]},
 {id:"japon",n:"Japon",k:"日",mots:[
+ ["TOJI","Solstice d'hiver japonais"],
+ ["YUZU","Agrume qu'on fait flotter dans le bain du solstice"],
+ ["KABOCHA","Potiron japonais qu'on mange au solstice"],
  ["NARA","Ancienne capitale aux daims en liberté"],
  ["ARASHI","Tempête, kanji de l'année 2026"], ["WASHI","Papier japonais où l'on peint le kanji de l'année"],
  ["HAGOITA","Raquette porte-bonheur du Nouvel An"], ["MOCHI","Gâteau de riz gluant du Nouvel An"],
@@ -26,6 +30,8 @@ NOC.cwThemes=[
  ["ROBOT","Il a opéré un œil à Bruxelles, une première"],
  ["BRUXELLES","Capitale de l'Europe"],["ATOMIUM","Neuf boules d'acier géantes"],["TINTIN","Reporter à la houppe"],["GAND","Ville des comtes et des Floralies"],["BRUGES","Venise du Nord"],["LIEGE","Cité ardente sur la Meuse"],["PRALINE","Chocolat fourré inventé à Bruxelles"],["FRITES","Cuites deux fois, servies en cornet"],["MANNEKEN","Petit bonhomme qui fait pipi"],["ARDENNES","Forêts et collines du sud"],["MEUSE","Fleuve de Namur et Liège"],["SAXOPHONE","Instrument inventé par Adolphe Sax"],["SCHTROUMPF","Petit être bleu de Peyo"],["ANVERS","Port et capitale du diamant"],["CHICON","Endive, en Belgique"]]},
 {id:"nature",n:"Au jardin",k:"花",mots:[
+ ["TORTUE","Elle pond sur la plage où elle est née"],
+ ["MEUTE","Famille de loups"],
  ["CALMAR","Céphalopode aux grandes nageoires, filmé à 3 000 m"],
  ["TIGRE","Grand félin rayé qui revient en Asie"],
  ["RHINO","Gros herbivore à corne, en abrégé"], ["MAMMOUTH","Géant laineux de l'âge glaciaire"],
@@ -46,12 +52,15 @@ NOC.cwThemes=[
  ["TISANE","Boisson chaude et douce du soir"],
  ["FIBRES","On en trouve dans les légumes et le pain complet"],["PROTEINE","Bâtit les muscles"],["SOMMEIL","Sept à neuf heures par nuit pour un adulte"],["CALCIUM","Minéral des os"],["RESPIRER","Lentement, pour se calmer"],["YOGA","Postures et souffle"],["MARCHE","Activité simple, idéale chaque jour"],["HYDRATER","Boire assez d'eau"],["FER","Minéral des lentilles et des épinards"],["VITAMINE","La C est dans les agrumes"],["MUSCLE","Il travaille quand on bouge"],["ETIREMENT","Pour assouplir après l'effort"],["SOURIRE","Il fait du bien à qui le donne"],["ENERGIE","Elle vient de ce qu'on mange"]]},
 {id:"mots",n:"Les mots",k:"言",mots:[
+ ["POCHOIR","Main contournée de peinture, il y a 67 800 ans"],
  ["AMULETTE","Petit objet censé protéger du mauvais œil"],
  ["ELDORADO","Pays de l'or rêvé par les explorateurs"], ["LEURRE","Faux poisson qui trompe le vrai"],
  ["TEMPETE","Gros coup de vent, arashi en japonais"], ["ARNAQUE","Escroquerie, comme un faux SMS de banque"],
  ["PIANO","En italien, il veut dire « doucement »"],
  ["SYNONYME","Mot de même sens"],["VERBE","Il se conjugue"],["ACCENT","Aigu, grave ou circonflexe"],["RIME","Sons qui se répondent en fin de vers"],["DICTEE","Exercice où l'on écrit ce qu'on entend"],["VIRGULE","Petite pause dans la phrase"],["ADJECTIF","Il qualifie le nom"],["PROVERBE","Petite phrase de sagesse populaire"],["ROMAN","Long récit de fiction"],["POEME","Texte en vers"],["ALPHABET","De A à Z"],["ANAGRAMME","CHIEN en est une de NICHE"],["LETTRE","On la cachette avec un sceau"],["CONTE","Il était une fois"]]},
 {id:"sciences",n:"Ciel & sciences",k:"星",mots:[
+ ["NEBULEUSE","Nuage où naissent les étoiles"],
+ ["NAINE","Planète comme Pluton"],
  ["GLACIER","Il en dort 29 sous le grand volcan de Mars"],
  ["MARS","Planète rouge aux glaciers cachés"],
  ["BATTERIE","Elle garde le soleil de midi pour le soir"],
@@ -64,6 +73,9 @@ NOC.cwThemes=[
 
 // Curiosités en plus (7 par jour, ces nouvelles s'ajoutent à la rotation)
 NOC.curiosites.push(
+{c:"Japon",t:"Au Japon, le jour du solstice, on fait flotter des yuzu entiers dans son bain chaud : c'est le yuzu-yu, une coutume de l'époque d'Edo."},
+{c:"Espace",t:"Le télescope Roman a réalisé en neuf heures une image d'un milliard de pixels qui aurait demandé plus d'un mois aux télescopes précédents."},
+{c:"Néerlandais",t:"« Vrolijk kerstfeest » veut dire Joyeux Noël en néerlandais : « vrolijk » signifie joyeux, et « kerst » vient de Christus."},
 {c:"Ciel",t:"Après le solstice d'hiver, les jours rallongent d'abord de quelques secondes seulement, puis de plus en plus vite jusqu'en mars."},
 {c:"Animaux",t:"Le calmar à grandes nageoires a des bras si fins et repliés qu'on dirait des coudes : on n'en a vu qu'environ 70 dans le monde."},
 {c:"Espace",t:"Sur Mars, une simple couche de poussière suffit à protéger de la glace pendant des millions d'années, comme une couverture."},
@@ -97,6 +109,9 @@ NOC.curiosites.push(
 
 // Culture générale en plus (10 par jour, avec le quiz du lendemain)
 NOC.culture.push(
+{c:"Histoire",t:"Le plus ancien art rupestre connu est un pochoir de main d'au moins 67 800 ans, trouvé sur l'île de Muna, en Indonésie.",q:"Quel âge a, au minimum, le plus vieux pochoir de main connu ?",a:"67 800 ans",w:["2 000 ans","1 million d'années"]},
+{c:"Espace",t:"Pluton a été reclassée comme planète naine en 2006 par l'Union astronomique internationale.",q:"En quelle année Pluton est-elle devenue une planète naine ?",a:"2006",w:["1930","2020"]},
+{c:"Animaux",t:"Les bébés tortues marines rejoignent la mer en se guidant vers l'horizon le plus clair : les lumières des plages peuvent les égarer.",q:"Qu'est-ce qui guide les bébés tortues vers la mer ?",a:"La clarté de l'horizon",w:["L'odeur du sable","Le chant des mouettes"]},
 {c:"Ciel",t:"En 2026, le solstice d'hiver tombe le lundi 21 décembre à 21 h 50, heure belge.",q:"Quel jour tombe le solstice d'hiver en 2026 ?",a:"Le lundi 21 décembre",w:["Le 25 décembre","Le 1er janvier"]},
 {c:"Mythes",t:"Dans l'Iliade d'Homère, Ajax est un héros grec géant, célèbre pour son énorme bouclier.",q:"Dans quel poème d'Homère apparaît le héros Ajax ?",a:"L'Iliade",w:["L'Énéide","Les Fables"]},
 {c:"Belgique",t:"Plaisirs d'Hiver, le marché de Noël de Bruxelles, fête sa 25e édition en 2026.",q:"Quelle édition fête Plaisirs d'Hiver en 2026 ?",a:"La 25e",w:["La 5e","La 100e"]},

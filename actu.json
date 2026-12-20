@@ -1,6 +1,434 @@
 {
-"updated": "2026-12-19",
+"updated": "2026-12-20",
 "editions": [
+{
+"d": "2026-12-20",
+"brief": "L'Europe vient d'adopter de nouvelles règles de paiement : si un escroc se fait passer pour ta banque, la banque devra en principe te rembourser. Et demain, au Japon, on prend un bain aux agrumes pour le solstice.",
+"items": [
+{
+"cat": "Espace",
+"ic": "🔭",
+"t": "Un nouveau télescope photographie 2 millions d'étoiles d'un coup",
+"s": "Le télescope spatial Roman de la NASA a dévoilé ses premières images le 7 décembre, dont une mosaïque d'un milliard de pixels de la nébuleuse de la Carène, avec plus de deux millions d'étoiles.",
+"why": "Il lui a fallu environ neuf heures pour réaliser cette image ; selon la NASA, les télescopes précédents auraient mis plus d'un mois pour une image aussi détaillée. Roman est fait pour photographier de très grandes zones du ciel, très vite.",
+"x": "Une nébuleuse, c'est un immense nuage de gaz et de poussière où naissent des étoiles. Une mosaïque, c'est plusieurs photos assemblées comme un puzzle pour en faire une seule, géante.",
+"mots": [
+{
+"m": "Nébuleuse",
+"d": "un nuage de gaz et de poussière dans l'espace, souvent berceau d'étoiles."
+},
+{
+"m": "Mosaïque",
+"d": "une grande image faite de plusieurs photos assemblées."
+},
+{
+"m": "Pixel",
+"d": "un minuscule point qui compose une image numérique."
+}
+],
+"src": {
+"n": "NASA",
+"u": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/"
+},
+"q": "Combien d'étoiles montre l'image de la nébuleuse de la Carène par Roman ?",
+"a": "Plus de deux millions",
+"w": [
+"Une centaine",
+"Exactement 365"
+]
+},
+{
+"cat": "Japon",
+"ic": "🍋",
+"t": "Demain, c'est tōji : le bain au yuzu du solstice",
+"s": "Au Japon, le solstice d'hiver s'appelle tōji (冬至). Ce jour-là, beaucoup de gens font flotter des yuzu entiers, un agrume parfumé, dans leur bain chaud : c'est le yuzu-yu. Certains bains publics le proposent.",
+"why": "La coutume remonte à l'époque d'Edo. On mange aussi du potiron kabocha, censé porter chance pour l'hiver. Une jolie idée de rituel douillet pour lundi soir.",
+"x": "Une explication souvent citée est un jeu de mots : « tōji » peut s'écrire 冬至 (solstice d'hiver) ou 湯治 (cure aux sources chaudes). Le yuzu ressemble à un petit citron bosselé, très parfumé.",
+"mots": [
+{
+"m": "Tōji",
+"d": "le solstice d'hiver en japonais."
+},
+{
+"m": "Yuzu",
+"d": "un agrume japonais très parfumé, entre citron et mandarine."
+},
+{
+"m": "Kabocha",
+"d": "le potiron japonais, à peau verte."
+}
+],
+"src": {
+"n": "Nippon.com",
+"u": "https://www.nippon.com/en/japan-topics/b09723/"
+},
+"q": "Que met-on dans son bain au Japon le jour du solstice d'hiver ?",
+"a": "Des yuzu",
+"w": [
+"Des pétales de cerisier",
+"Du thé vert"
+]
+},
+{
+"cat": "Histoire",
+"ic": "🖐️",
+"t": "La plus vieille œuvre d'art connue : une main de 67 800 ans",
+"s": "C'est l'une des grandes découvertes de 2026 : sur l'île de Muna, près de Sulawesi en Indonésie, des chercheurs ont daté un pochoir de main sur la paroi d'une grotte à au moins 67 800 ans. Il est considéré comme le plus ancien art rupestre connu.",
+"why": "Il serait environ 1 100 ans plus vieux que les mains peintes en Espagne qui détenaient le record. Il montre aussi que des humains modernes passaient par là bien avant d'atteindre l'Australie.",
+"x": "Un pochoir de main, c'est une main posée sur la roche, autour de laquelle on souffle de la peinture : il reste la silhouette. Pour le dater, on mesure les fines couches de minéraux formées dessus et dessous.",
+"mots": [
+{
+"m": "Art rupestre",
+"d": "des dessins ou peintures faits sur des roches ou dans des grottes."
+},
+{
+"m": "Pochoir",
+"d": "une forme qu'on contourne avec de la peinture pour laisser sa silhouette."
+},
+{
+"m": "Sulawesi",
+"d": "une grande île d'Indonésie."
+}
+],
+"src": {
+"n": "National Geographic",
+"u": "https://www.nationalgeographic.com/history/article/worlds-oldest-rock-art-indonesia-hand-stencil"
+},
+"q": "Dans quel pays a-t-on trouvé le pochoir de main de 67 800 ans ?",
+"a": "L'Indonésie",
+"w": [
+"L'Espagne",
+"Le Pérou"
+]
+},
+{
+"cat": "Espace",
+"ic": "🪐",
+"t": "Une nouvelle planète naine au-delà de Pluton ?",
+"s": "Le nouvel observatoire Vera C. Rubin, au Chili, a repéré 2026 ED138, un objet glacé qui tourne autour du Soleil environ 46 fois plus loin que la Terre. Il pourrait mesurer entre 600 et 1 500 km.",
+"why": "Si sa taille se confirme, ce serait une nouvelle planète naine, comme Pluton. Pour l'instant, c'est une candidate : il faut encore d'autres observations.",
+"x": "Une planète naine est assez grosse pour être ronde, mais pas assez pour « nettoyer » son orbite des autres objets. Pluton a été rangée dans cette catégorie en 2006.",
+"mots": [
+{
+"m": "Planète naine",
+"d": "un astre rond qui tourne autour du Soleil, mais plus petit qu'une planète."
+},
+{
+"m": "Orbite",
+"d": "le chemin d'un astre autour d'un autre."
+},
+{
+"m": "Candidate",
+"d": "pas encore confirmée."
+}
+],
+"src": {
+"n": "Stanford",
+"u": "https://news.stanford.edu/stories/2026/10/rubin-observatory-dwarf-planet-candidate"
+},
+"q": "Où se trouve l'observatoire Vera C. Rubin ?",
+"a": "Au Chili",
+"w": [
+"En Belgique",
+"En Islande"
+]
+},
+{
+"cat": "Nature",
+"ic": "🦗",
+"t": "Plus de 70 nouvelles espèces décrites en un an par un seul musée",
+"s": "Les chercheurs du Muséum américain d'histoire naturelle, à New York, ont décrit plus de 70 nouvelles espèces en 2026, sur six continents. Parmi elles : un mosasaure géant, une mante religieuse de 98 millions d'années et un serpent baptisé en l'honneur d'un guitariste de rock.",
+"why": "Même aujourd'hui, on découvre sans cesse des animaux, vivants ou fossiles, parfois en fouillant simplement de vieux tiroirs de musée.",
+"x": "Décrire une espèce, c'est lui donner un nom scientifique et publier ce qui la rend unique. Un mosasaure est un grand reptile marin de l'époque des dinosaures.",
+"mots": [
+{
+"m": "Espèce",
+"d": "un groupe d'êtres vivants qui se ressemblent et peuvent avoir des petits ensemble."
+},
+{
+"m": "Mosasaure",
+"d": "un grand reptile marin disparu, contemporain des dinosaures."
+},
+{
+"m": "Fossile",
+"d": "une trace d'un être vivant ancien conservée dans la roche ou l'ambre."
+}
+],
+"src": {
+"n": "AMNH",
+"u": "https://www.amnh.org/explore/news-blogs/species-new-2026"
+},
+"q": "Combien de nouvelles espèces le Muséum de New York a-t-il décrites en 2026 ?",
+"a": "Plus de 70",
+"w": [
+"3",
+"Plus de 7 000"
+]
+}
+],
+"be": [
+{
+"cat": "IA",
+"ic": "💬",
+"t": "Un CPAS bruxellois répond aux habitants avec une IA, 24 h sur 24",
+"s": "À Berchem-Sainte-Agathe, le CPAS est le premier de Belgique à utiliser un assistant numérique basé sur l'IA, AgathAI, accessible sur les sites de la commune et du CPAS, jour et nuit.",
+"why": "Il répond aux questions fréquentes en dehors des heures de bureau. Il complète les guichets, le téléphone et l'e-mail, sans remplacer le contact humain.",
+"x": "Un CPAS (centre public d'action sociale) aide les habitants en difficulté. Un assistant IA, ou chatbot, est un programme à qui on écrit une question et qui répond en phrases.",
+"mots": [
+{
+"m": "CPAS",
+"d": "le centre public d'action sociale de la commune."
+},
+{
+"m": "Chatbot",
+"d": "un programme avec lequel on discute par écrit."
+},
+{
+"m": "Paradigm",
+"d": "l'organisme de la Région bruxelloise chargé du numérique."
+}
+],
+"src": {
+"n": "VRT NWS",
+"u": "https://www.vrt.be/vrtnws/fr/2026/03/10/berchem-sainte-agathe-possede-le-premier-cpas-de-belgique-dote-d/"
+},
+"q": "Comment s'appelle l'assistant IA de Berchem-Sainte-Agathe ?",
+"a": "AgathAI",
+"w": [
+"Brusselbot",
+"Manneken IA"
+]
+},
+{
+"cat": "Maison",
+"ic": "🔥",
+"t": "Chaudières au mazout en Wallonie : ce qui est fixé",
+"s": "Dans les bâtiments neufs en Wallonie, installer une chaudière au mazout ou au charbon est interdit depuis le 1er janvier 2026. Dans les bâtiments existants, l'interdiction d'en installer ou d'en remplacer une est reportée au 1er janvier 2031.",
+"why": "Les chaudières déjà en place ne doivent pas être arrachées. Changer seulement le brûleur d'une chaudière au mazout reste permis jusqu'à fin 2034, et des dérogations sont prévues.",
+"x": "Le but est de sortir petit à petit des chauffages qui polluent le plus. Le brûleur, c'est la pièce qui fait la flamme ; la chaudière, c'est l'appareil complet qui chauffe l'eau.",
+"mots": [
+{
+"m": "Mazout",
+"d": "le fioul de chauffage."
+},
+{
+"m": "Dérogation",
+"d": "une exception autorisée à une règle."
+},
+{
+"m": "Brûleur",
+"d": "la pièce de la chaudière qui produit la flamme."
+}
+],
+"src": {
+"n": "Wallonie.be",
+"u": "https://wallonie.be/fr/actualites/chaudieres-au-mazout-et-au-charbon-la-wallonie-reporte-linterdiction-2031"
+},
+"q": "Jusqu'à quand l'interdiction est-elle reportée pour les bâtiments existants en Wallonie ?",
+"a": "Le 1er janvier 2031",
+"w": [
+"Le 1er janvier 2027",
+"Elle est annulée"
+]
+},
+{
+"cat": "Cyber",
+"ic": "📨",
+"t": "Un message louche ? Transfère-le à Safeonweb",
+"s": "Le Centre pour la cybersécurité Belgique a reçu près de 10 millions de messages suspects en 2025 sur suspect@safeonweb.be. En période de fêtes, les faux messages de livraison de colis (bpost, PostNL…) sont parmi les plus courants.",
+"why": "Transférer le message aide à bloquer les liens piégés pour tout le monde. Et la règle d'or : ne jamais cliquer sur le lien, mais vérifier dans l'appli ou sur le site officiel du transporteur.",
+"x": "Le phishing, c'est un faux message qui imite une vraie entreprise pour te faire cliquer et donner tes codes ou ton argent. Les faux « frais de livraison » de quelques euros en sont un classique.",
+"mots": [
+{
+"m": "Safeonweb",
+"d": "le site belge officiel de conseils en cybersécurité."
+},
+{
+"m": "Phishing",
+"d": "un faux message qui veut voler tes données ou ton argent."
+},
+{
+"m": "Transporteur",
+"d": "l'entreprise qui livre les colis."
+}
+],
+"src": {
+"n": "CCB",
+"u": "https://ccb.belgium.be/news/phishing-messages-surge-safeonweb-receives-nearly-10-million-suspicious-alerts-2025"
+},
+"q": "À quelle adresse peut-on transférer un e-mail suspect en Belgique ?",
+"a": "suspect@safeonweb.be",
+"w": [
+"police@belgique.be",
+"spam@bpost.be"
+]
+}
+],
+"bank": [
+{
+"cat": "Règles UE",
+"ic": "🇪🇺",
+"t": "Fraude au faux conseiller : la banque devra rembourser",
+"s": "Le 15 décembre, le Parlement européen a donné son feu vert final à la réforme des paiements (le règlement PSR). Selon les analyses juridiques, elle crée un droit au remboursement quand un escroc se fait passer pour un employé de ta banque.",
+"why": "Le client devra en principe signaler la fraude à la police, et la banque remboursera sauf fraude ou négligence grave du client. Les opérateurs télécoms et les grandes plateformes auront aussi des devoirs contre ces arnaques. L'application est attendue vers fin 2027 ou plus tard.",
+"x": "Le « spoofing », c'est quand l'escroc fait apparaître le vrai numéro ou le vrai nom de ta banque sur ton téléphone. Jusqu'ici, la victime avait souvent du mal à être remboursée, parce que c'est elle qui avait validé le virement.",
+"mots": [
+{
+"m": "PSR",
+"d": "le nouveau règlement européen sur les services de paiement."
+},
+{
+"m": "Spoofing",
+"d": "usurper le numéro ou le nom d'un autre pour tromper."
+},
+{
+"m": "Négligence grave",
+"d": "une imprudence très importante, que la banque doit prouver."
+}
+],
+"src": {
+"n": "Stibbe",
+"u": "https://www.stibbe.com/publications-and-insights/what-changes-now-that-the-european-parliament-has-adopted-psd3-and-the"
+},
+"q": "Que prévoit la réforme PSR en cas de fraude au faux employé de banque ?",
+"a": "Un droit au remboursement, sous conditions",
+"w": [
+"Rien du tout",
+"Une amende pour le client"
+]
+},
+{
+"cat": "Consommation",
+"ic": "🎁",
+"t": "Achats de Noël : la fraude n° 1, c'est le colis qui n'arrive jamais",
+"s": "Selon Test-Achats, la forme de fraude la plus fréquente, ce sont les commandes en ligne jamais livrées. L'association conseille de ne pas cliquer systématiquement sur les publicités des réseaux sociaux pour acheter ses cadeaux.",
+"why": "Si tu as payé et que rien n'arrive, contacte ta banque rapidement : Test-Achats propose une lettre type pour lui écrire. Garde toutes les preuves (commande, échanges, paiement).",
+"x": "Une boutique fausse peut avoir l'air très professionnelle. Quelques indices : prix trop beaux, site créé récemment, pas d'adresse réelle, paiement seulement par virement.",
+"mots": [
+{
+"m": "Lettre type",
+"d": "un modèle de lettre déjà rédigé qu'on complète."
+},
+{
+"m": "Preuve",
+"d": "un document qui montre ce qui s'est passé."
+},
+{
+"m": "Boutique fantôme",
+"d": "un faux site de vente qui encaisse sans livrer."
+}
+],
+"src": {
+"n": "Test-Achats",
+"u": "https://www.test-achats.be/famille-prive/droits-des-consommateurs/presse/forme-de-fraude-la-plus-frequente"
+},
+"q": "Selon Test-Achats, quelle est la fraude la plus fréquente ?",
+"a": "Les commandes jamais livrées",
+"w": [
+"Les faux billets",
+"Les cartes perdues"
+]
+},
+{
+"cat": "Sécurité",
+"ic": "🐢",
+"t": "« Slow banking » : quand ralentir protège",
+"s": "Dans leur plan contre la fraude en ligne, les banques belges ont prévu des plafonds de virement plus bas par défaut, avec un délai d'attente avant de pouvoir les relever, et le choix entre virement instantané et virement classique.",
+"why": "Un escroc compte sur la panique et la vitesse. Un délai de quelques heures laisse le temps de réfléchir, d'appeler sa banque, ou de bloquer l'opération.",
+"x": "Le « slow banking », c'est l'idée de mettre volontairement un peu de lenteur dans certaines opérations risquées. Un plafond, c'est le montant maximum qu'on peut virer sur une période.",
+"mots": [
+{
+"m": "Plafond",
+"d": "le montant maximum autorisé."
+},
+{
+"m": "Virement instantané",
+"d": "un virement qui arrive en quelques secondes et ne peut plus être arrêté."
+},
+{
+"m": "Febelfin",
+"d": "la fédération des banques belges."
+}
+],
+"src": {
+"n": "VRT NWS",
+"u": "https://www.vrt.be/vrtnws/en/2026/07/08/plan-to-combat-phishing-lower-transfer-limits-a-waiting-period/"
+},
+"q": "À quoi sert le délai d'attente avant d'augmenter son plafond de virement ?",
+"a": "À laisser le temps de repérer une arnaque",
+"w": [
+"À gagner des intérêts",
+"À payer moins de frais"
+]
+}
+],
+"good": [
+{
+"cat": "Mer",
+"ic": "🐢",
+"t": "Floride : record de nids de tortues marines",
+"s": "En 2026, plusieurs comtés de Floride ont battu leur record de nids de tortues marines : 1 483 nids dans le comté de St. Johns (le précédent record était de 1 205) et plus de 1 517 dans celui de Volusia.",
+"why": "Des plages protégées, des lumières éteintes la nuit et des bénévoles qui surveillent les nids : ces efforts finissent par se voir.",
+"x": "Les tortues femelles reviennent pondre sur la plage où elles sont nées. Les bébés se guident vers la mer grâce à la lumière de l'horizon, d'où l'importance d'éteindre les lumières près des plages.",
+"mots": [
+{
+"m": "Nid",
+"d": "le trou creusé dans le sable où la tortue pond ses œufs."
+},
+{
+"m": "Ponte",
+"d": "le moment où la femelle dépose ses œufs."
+},
+{
+"m": "Bénévole",
+"d": "une personne qui aide sans être payée."
+}
+],
+"src": {
+"n": "Action News Jax",
+"u": "https://www.actionnewsjax.com/news/local/2026-record-breaking-year-sea-turtle-nesting-st-johns-county/4F5HF2QXSVHDNJJ32WP3U4SICU/"
+},
+"q": "Combien de nids de tortues a compté le comté de St. Johns en 2026 ?",
+"a": "1 483",
+"w": [
+"12",
+"100 000"
+]
+},
+{
+"cat": "Animaux",
+"ic": "🐺",
+"t": "Au Colorado, les loups réintroduits ont des petits",
+"s": "En juillet 2026, les services de la faune du Colorado ont confirmé un cinquième groupe de loups, la meute de Piney Ridge. Quatre meutes ont eu des louveteaux cette année : les loups, réintroduits fin 2023, se reproduisent donc seuls.",
+"why": "C'est le signe qu'une espèce disparue d'une région peut y reprendre sa place quand on lui en laisse l'espace. Le nombre exact de louveteaux sera publié au printemps 2027.",
+"x": "Réintroduire, c'est relâcher des animaux dans un endroit où leur espèce avait disparu. Une meute, c'est une famille de loups qui vit et chasse ensemble.",
+"mots": [
+{
+"m": "Réintroduction",
+"d": "le retour organisé d'une espèce là où elle avait disparu."
+},
+{
+"m": "Meute",
+"d": "un groupe familial de loups."
+},
+{
+"m": "Louveteau",
+"d": "un bébé loup."
+}
+],
+"src": {
+"n": "Axios",
+"u": "https://www.axios.com/local/denver/2026/07/22/colorado-wolves-piney-ridge-pack-ranchers"
+},
+"q": "Combien de meutes de loups ont eu des petits au Colorado en 2026 ?",
+"a": "Quatre",
+"w": [
+"Aucune",
+"Cent"
+]
+}
+]
+},
 {
 "d": "2026-12-19",
 "brief": "Lundi soir, à 21 h 50 chez nous, ce sera le solstice d'hiver : ensuite, les jours rallongent. Et à Bruxelles, un robot vient de réaliser une opération complète à l'intérieur d'un œil, une première mondiale.",
