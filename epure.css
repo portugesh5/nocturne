@@ -1,0 +1,42 @@
+/* « Hanami épuré » (2026-12-22, demandé par João : plus design et moderne), chargé après zen.css.
+   L'aquarelle respire en haut, les cartes sont de vrais papiers pleins (ni flou, ni bordure), les titres sont grands, UNE couleur forte (rose profond).
+   Rendu nuit : seules les variables changent. */
+html body{--ep-card:#fffcfa;--ep-soft:#f8ecec;--ep-ink:#3a2530;--ep-mut:#6d5661;--ep-rose:#b83f63;--ep-on:#fff;--ep-line:rgba(120,60,80,.09);--ep-sh:0 1px 2px rgba(120,60,80,.05),0 12px 28px -20px rgba(120,60,80,.4);--zg:var(--ep-card);--zl:transparent;--zrose:var(--ep-rose)}
+html.night body{--ep-card:#2a2027;--ep-soft:#3a2c35;--ep-ink:#fbeef3;--ep-mut:#c9b3bd;--ep-rose:#f29db5;--ep-on:#2a1019;--ep-line:rgba(255,255,255,.08);--ep-sh:none}
+html body #bgart{opacity:.5}html.night body #bgart{opacity:.3}
+/* titres */
+html body main h2{font-size:34px;line-height:1.08;letter-spacing:-.02em;color:var(--ep-ink)}
+html body .card h2{font-size:26px}html body .card h3{font-size:21px;letter-spacing:-.01em;color:var(--ep-ink)}
+html body main#view>.muted.small{color:var(--ep-ink)}
+/* papiers */
+html body :is(.card,.tile,.hm-quick button,.hm-more,.toast,.gain),html.night body :is(.card,.tile,.hm-quick button,.toast,.gain){background:var(--ep-card);border:0;box-shadow:var(--ep-sh);backdrop-filter:none;-webkit-backdrop-filter:none}
+html body .hm-in>.card,html.night body .hm-in>.card{background:var(--ep-soft)}
+html body .tile::after{display:none}
+/* tuiles : icône en haut, titre et texte toujours alignés juste dessous */
+html body .tile{justify-content:flex-start;gap:12px;padding:18px 16px;border-radius:26px}
+html body .tile b{font-size:19px;line-height:1.2;color:var(--ep-ink)}
+html body .tile span{font-size:13px;line-height:1.4;color:var(--ep-mut)}
+html body .tile .ic,html body .tile .ic.ica{width:56px;height:56px;border-radius:18px;background:var(--ep-soft)!important;box-shadow:none;border:0;padding:5px}
+/* boutons : plein = action, doux = le reste */
+html body .btn{background:var(--ep-rose);color:var(--ep-on);border-radius:99px;box-shadow:none;letter-spacing:0;min-height:50px}
+html body .btn:disabled{background:var(--ep-soft);color:var(--ep-mut);opacity:1}
+html body :is(.btn.ghost,.btn.gold,.tabs button,.chip,.hm-stat span),html.night body :is(.btn.ghost,.btn.gold,.tabs button,.chip,.hm-stat span){background:var(--ep-soft);color:var(--ep-ink);border:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+html body .chip{letter-spacing:0;text-transform:none;font-size:13px;padding:5px 11px;color:var(--ep-rose)}
+html body .tabs button.on,html.night body .tabs button.on{background:var(--ep-rose);color:var(--ep-on);box-shadow:none}
+html body .opt,html.night body .opt{background:var(--ep-soft);color:var(--ep-ink);border:2px solid transparent;box-shadow:none}
+html body .opt.ok{background:#d9efd6;border-color:#4f9a56;color:#17401d}html body .opt.ko{background:#fadcdc;border-color:#cf5b5b;color:#5c1a1a}
+html.night body .opt.ok{background:#1f4a2b;border-color:#6fc282;color:#e6ffe9}html.night body .opt.ko{background:#56242a;border-color:#e88b8b;color:#ffecec}
+html body .check .btn,html body .check button:not(.dot){background:var(--ep-soft);color:var(--ep-ink);border:0;border-radius:99px;box-shadow:none;min-height:44px}
+html body .check{border-color:var(--ep-line)}
+/* barres */
+html body :is(.prog,.pe-goal .prog){height:7px;background:var(--ep-soft)}
+html body .prog i{background:var(--ep-rose);box-shadow:none}
+/* raccourcis */
+html body .hm-quick b{font-size:12.5px;color:var(--ep-ink)}html body .hm-quick small{opacity:1;color:var(--ep-mut)}
+html body .hm-more>summary small{opacity:1;color:var(--ep-mut)}
+/* barre du bas : pleine, l'onglet actif en rose */
+html body nav.bar,html.night body nav.bar{background:var(--ep-card);border:0;border-radius:99px;box-shadow:0 14px 34px -14px rgba(90,40,60,.5);backdrop-filter:none;-webkit-backdrop-filter:none}
+html body nav.bar button.on{color:var(--ep-rose)}
+/* en-tête : moins haut, sans petites majuscules */
+html body .top .rank,html body .top small{letter-spacing:0;text-transform:none}
+@media (prefers-reduced-motion:reduce){html body .epi{opacity:1!important;animation:none!important}}

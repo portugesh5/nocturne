@@ -46,6 +46,9 @@ Hanami (花見) est l'appli de Fabienne : un jardin zen où elle apprend un peu 
 ## Style « Zen verre » (zen.css)
 - `zen.css` (2026-12-18, demandé par João : plus moderne, fondu avec le fond), chargé en dernier dans le `<head>` : cartes, tuiles, réponses et boutons en verre dépoli, illustration de fond plus visible (`#bgart` à .6 le jour, .38 la nuit), barre du bas en pilule flottante, coins à 24 px, ombres rosées. Toujours prévoir le rendu nuit (`html.night body …`). Tout nouvel écran suit ce style.
 
+## Hanami épuré (epure.css)
+- `epure.css` (2026-12-22, demandé par João : plus moderne), chargé après zen.css : cartes pleines sans flou ni bordure, tuiles alignées (icône, titre, texte), grands titres, UNE couleur forte (rose profond `--ep-rose`). Il l'emporte sur « Zen verre ». Les couleurs passent par `--ep-*`, la nuit ne change que ces variables (`html.night body`).
+
 ## Règles
 - Ne rien supprimer de ce qu'elle a gagné. Ne jamais modifier journal.json (écrit par l'appli).
 - Avant de pousser : `node --check` sur chaque JS modifié ; si Playwright est là, ouvrir l'appli (vrai toucher sur le sceau de la lettre, pas de `force`) et vérifier zéro erreur de page.
