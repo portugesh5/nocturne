@@ -42,7 +42,7 @@ const dispo=()=>S.xp-((S.kai&&S.kai.spent)||0);
 function spend(n){S.kai=S.kai||{};S.kai.spent=(S.kai.spent||0)+n;save();hdr()}
 function shut(w){w.style.transition='opacity .3s';w.style.opacity=0;setTimeout(()=>w.remove(),300)}
 // Étapes sur la carte illustrée (x %, y % de la hauteur de l'image)
-const PIN=[[36,31.5],[42,30],[38.5,35.5],[44.5,34],[39,40.5],[52,31],[66,27.5],[79,37],[63,47.5],[75,56],[69.5,59.5],[40,69],[41,58],[72.5,65.5],[80,62.5],[75.5,68.5],[63,70.5],[36,88],[24.5,89.5],[30,87.3]];
+const PIN=HN_SPREAD([[36,31.5],[42,30],[38.5,35.5],[44.5,34],[39,40.5],[52,31],[66,27.5],[79,37],[63,47.5],[75,56],[69.5,59.5],[40,69],[41,58],[72.5,65.5],[80,62.5],[75.5,68.5],[63,70.5],[36,88],[24.5,89.5],[30,87.3]]);
 
 /* ---------- Habillage : décors et bandeau coréens ---------- */
 const M=new Date().getMonth()+1;

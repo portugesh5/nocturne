@@ -71,7 +71,12 @@ const ax=window.addXP;window.addXP=function(n){const a=rangOf(S.xp).r[1];const r
   if(a!==b){const i=NOC.rangs.findIndex(x=>x[1]===b);setTimeout(()=>hanko('rang-'+i,'ok-rang','Nouveau rang : '+b,'Ton jardin grandit. Chun est fière de toi.'),900)}return r};
 
 /* ---- Voyage : la carte illustrée ---- */
-const PIN=[[75.5,61],[77,58.8],[73.4,62.6],[70.4,60.6],[68,56.8],[64,63.6],[57.6,63.4],[55.2,68.4],[51.2,67.6],[49.2,66.2],[50.4,64.2],[46.8,64.4],[46,67.6],[41.4,66.4],[25.6,69.8],[28.6,67.4],[48.6,70.6],[52.4,60.4],[74,57],[72,26.4]];
+/* Écarte les étapes trop proches (Tokyo, Kyoto) pour qu'on puisse les lire et les toucher : au moins 8 % de la largeur entre deux ronds */
+window.HN_SPREAD=window.HN_SPREAD||function(P,min){min=min||8;const Q=P.map(p=>[p[0],p[1]*1.777]);
+  for(let t=0;t<400;t++){let moved=false;for(let i=0;i<Q.length;i++)for(let j=i+1;j<Q.length;j++){let dx=Q[j][0]-Q[i][0],dy=Q[j][1]-Q[i][1],d=Math.hypot(dx,dy);if(d>=min-.05)continue;if(d<.01){dx=.1;dy=.1;d=.14}
+    const m=(min-d)/2/d;Q[i][0]-=dx*m;Q[i][1]-=dy*m;Q[j][0]+=dx*m;Q[j][1]+=dy*m;moved=true}if(!moved)break}
+  return Q.map(q=>[+Math.max(5,Math.min(95,q[0])).toFixed(2),+(q[1]/1.777).toFixed(2)])};
+const PIN=HN_SPREAD([[75.5,61],[77,58.8],[73.4,62.6],[70.4,60.6],[68,56.8],[64,63.6],[57.6,63.4],[55.2,68.4],[51.2,67.6],[49.2,66.2],[50.4,64.2],[46.8,64.4],[46,67.6],[41.4,66.4],[25.6,69.8],[28.6,67.4],[48.6,70.6],[52.4,60.4],[74,57],[72,26.4]]);
 window.HN_PIN=PIN;
 const vy=R.voyage;R.voyage=function(){const r=vy.apply(this,arguments);try{const rt=view.querySelector('.route');if(rt){const v=S.hn.v;
   const pins=PIN.map(([x,y],i)=>`<button class="pin ${i<v?'ok':''} ${i===v?'next':''}" style="left:${x}%;top:${y}%" ${i<v?`onclick="voyStop(${i})"`:''} aria-label="Étape ${i+1}">${i+1}</button>`).join('');

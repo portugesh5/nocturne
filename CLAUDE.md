@@ -81,3 +81,8 @@ Hanami (花見) est l'appli de Fabienne : un jardin zen où elle apprend un peu 
 - Après une erreur, « 🌸 Relire » déplie l'extrait d'origine : le fait, l'actu (titre, résumé, source), le passage de la leçon le plus proche ; en langue, le point clé et les phrases de la leçon, celle de la question surlignée, avec 🔊.
 - Dates dans `localStorage.hn_reco` {s:{id:date}} (addCard enveloppé, faits notés à l'ouverture de Culture générale), jamais dans `S`. Aucune récompense ne change. Test : `tests/recognize.e2e.js` (serveur sur 8156).
 - Écran du parcours : quand endowed.js pose sa barre, le compte n/m n'est plus répété dans l'en-tête de la carte.
+
+## Légèreté (2026-12-22)
+- Images dans un cache à part (`hanami-img-1`) gardé d'une version à l'autre : changer `CACHE` ne les efface plus. Une fois par version, sw.js compare la taille en ligne (HEAD) et ne retélécharge que l'image changée (visible à l'ouverture suivante). Les 3 applis partagent l'adresse github.io : ne jamais supprimer un cache sans son préfixe.
+- Animations sans fin : seulement `transform` et `opacity` (jamais background-position, box-shadow, filter, left), sinon le téléphone travaille en continu.
+- Cartes du voyage : `HN_SPREAD` (art.js) écarte les étapes trop proches, ronds de 26 px. Texte posé sur le décor (`.epi`, `#view>p`) : encre foncée et halo clair, rendu nuit prévu.

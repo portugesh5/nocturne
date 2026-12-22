@@ -43,7 +43,7 @@ function spend(n){S.kai=S.kai||{};S.kai.spent=(S.kai.spent||0)+n;save();hdr()}
 function shut(w){w.style.transition='opacity .3s';w.style.opacity=0;setTimeout(()=>w.remove(),300)}
 const whenFree=f=>{const t=()=>document.querySelector('.seal-wrap,.hn-env,#splash:not(.sp-out)')?setTimeout(t,800):f();t()};
 // Étapes sur la carte (x %, y % de la hauteur), dans l'ordre du trajet
-const PIN=[[67,35],[71.5,38.5],[64,30.5],[61,34],[73,33],[43.5,50],[48,53.5],[44,56],[24.5,54.5],[25.5,61],[21.5,67.5],[9,71],[55.5,75],[50.5,65],[77,63],[86,62],[84.5,58.3],[89.5,56],[76,77],[67,81.5]];
+const PIN=HN_SPREAD([[67,35],[71.5,38.5],[64,30.5],[61,34],[73,33],[43.5,50],[48,53.5],[44,56],[24.5,54.5],[25.5,61],[21.5,67.5],[9,71],[55.5,75],[50.5,65],[77,63],[86,62],[84.5,58.3],[89.5,56],[76,77],[67,81.5]]);
 
 /* ---------- Habillage chinois ---------- */
 const M=new Date().getMonth()+1;

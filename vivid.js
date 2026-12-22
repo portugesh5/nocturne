@@ -142,9 +142,9 @@ ${CFG.css || ""}`;
   const skyEl = document.createElement("div"); skyEl.className = "vv-sky";
   function skyH() { let h = new Date().getHours(); if (h < 5) h += 24; const s = SKYH.find(x => h >= x[0] && h < x[1]) || SKYH[1]; skyEl.style.setProperty("--a", s[2]); skyEl.style.setProperty("--b", s[3]); }
   const st2 = document.createElement("style"); st2.textContent = `
-.vv-sky{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(70% 50% at 10% 0,var(--a),transparent 70%),radial-gradient(60% 45% at 100% 30%,var(--b),transparent 70%);background-size:130% 130%;animation:vvSkyH 30s ease-in-out infinite alternate;transition:opacity 2s}
+.vv-sky{position:fixed;inset:-15%;z-index:1;pointer-events:none;background:radial-gradient(70% 50% at 10% 0,var(--a),transparent 70%),radial-gradient(60% 45% at 100% 30%,var(--b),transparent 70%);animation:vvSkyH 30s ease-in-out infinite alternate;transition:opacity 2s}
 html.night .vv-sky{opacity:.45}
-@keyframes vvSkyH{to{background-position:20% 30%,80% 0}}
+@keyframes vvSkyH{from{transform:translate3d(-4%,-4%,0)}to{transform:translate3d(4%,5%,0)}}
 .vv-garden{position:relative;overflow:hidden;padding:12px 14px 0!important}
 .vv-garden h3{margin:0 0 2px;font-size:16px}.vv-garden p{margin:0;font-size:12.5px;opacity:.7}
 .vv-bed{display:flex;flex-wrap:wrap-reverse;align-items:flex-end;gap:2px 4px;min-height:54px;margin:8px -14px 0;padding:8px 12px 10px;background:linear-gradient(180deg,transparent,rgba(140,190,120,.25) 70%,rgba(120,170,100,.45));border-radius:0 0 16px 16px}

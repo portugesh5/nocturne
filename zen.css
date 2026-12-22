@@ -159,3 +159,9 @@ html.night body .rc-box{background:rgba(30,22,28,.6);border-color:rgba(242,167,1
 html.night body .rc-li.rc-hit{background:linear-gradient(90deg,rgba(242,167,189,.2),rgba(242,167,189,.04))}
 @keyframes rcIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion: reduce){html body .rc-box{animation:none}}
+
+/* Citations et textes posés directement sur le décor : encre plus foncée et halo clair, lisibles partout (2026-12-22) */
+html body .epi{color:#8d3f5a;text-shadow:0 0 6px rgba(255,250,247,.95),0 0 14px rgba(255,250,247,.9)}
+html body #view>.muted,html body #view>p{color:#4d3a40;text-shadow:0 0 6px rgba(255,250,247,.95),0 0 14px rgba(255,250,247,.9)}
+html.night body .epi{color:#efc3d2;text-shadow:0 0 6px rgba(20,14,18,.95),0 0 14px rgba(20,14,18,.9)}
+html.night body #view>.muted,html.night body #view>p{color:#e6dada;text-shadow:0 0 6px rgba(20,14,18,.95),0 0 14px rgba(20,14,18,.9)}

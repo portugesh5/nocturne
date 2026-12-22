@@ -133,8 +133,8 @@ nav.bar{position:fixed;z-index:6}
 .letter::first-letter{font-size:2.3em;color:var(--gold2);float:left;line-height:.86;margin:4px 8px 0 0;font-style:normal;text-shadow:0 0 14px rgba(226,200,145,.3)}
 .btn{position:relative;overflow:hidden;transition:transform .15s,filter .2s}
 .btn:active{transform:scale(.97)}
-.btn:not(.ghost):not(.gold)::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.18),transparent);animation:sheen 5s ease-in-out infinite}
-@keyframes sheen{0%,70%{left:-60%}100%{left:130%}}
+.btn:not(.ghost):not(.gold)::after{content:"";position:absolute;top:0;left:0;width:40%;height:100%;transform:translateX(-150%);background:linear-gradient(100deg,transparent,rgba(255,255,255,.18),transparent);animation:sheen 5s ease-in-out infinite}
+@keyframes sheen{0%,70%{transform:translateX(-150%)}100%{transform:translateX(325%)}}
 .btn.gold{box-shadow:0 0 0 1px rgba(194,163,107,.15),0 0 18px -6px rgba(226,200,145,.4)}
 .tile{position:relative;overflow:hidden;transition:transform .15s,border-color .3s}
 .tile:active{transform:scale(.97)}
@@ -164,8 +164,7 @@ nav.bar button.on svg{filter:drop-shadow(0 0 6px rgba(226,200,145,.55))}
 @keyframes cin{0%{transform:scale(.94);letter-spacing:6px;opacity:0}25%{opacity:1}100%{transform:scale(1.03)}}
 .seal{animation:sealglow 2.4s ease-in-out infinite}
 @keyframes sealglow{50%{box-shadow:0 4px 14px rgba(0,0,0,.6),0 0 30px rgba(192,57,79,.55),inset 0 -4px 8px rgba(0,0,0,.4)}}
-.lucky{animation:luck 9s ease-in-out forwards,glowr 1.2s ease-in-out infinite}
-@keyframes glowr{50%{filter:drop-shadow(0 0 16px rgba(226,80,100,.95))}}
+.lucky{animation:luck 9s ease-in-out forwards;filter:drop-shadow(0 0 12px rgba(226,80,100,.8))}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
 .musbtn{margin-left:auto;margin-right:12px;width:36px;height:36px;border-radius:50%;border:1px solid rgba(194,163,107,.35);background:radial-gradient(circle at 40% 35%,#2a121a,#120a0e);color:var(--muted);font-size:17px;display:flex;align-items:center;justify-content:center}
 .musbtn.on{color:var(--gold2);box-shadow:0 0 14px -2px rgba(226,200,145,.5);animation:mpulse 3s ease-in-out infinite}
@@ -444,7 +443,7 @@ nav.bar button.on .navic{opacity:1;filter:none;transform:translateY(-2px) scale(
 .jmap .jbg{display:block;width:100%}
 .jroute{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .jroute polyline{fill:none;stroke:#c9485f;stroke-width:.5;stroke-dasharray:1.2 1;opacity:.55}
-.pin{position:absolute;transform:translate(-50%,-50%);width:20px;height:20px;border-radius:50%;border:2px solid #fff;background:#d8c9c2;color:#6b4a4a;font:700 10px/16px var(--sans,sans-serif);padding:0;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+.pin{position:absolute;transform:translate(-50%,-50%);width:26px;height:26px;border-radius:50%;border:2px solid #fff;background:#d8c9c2;color:#5a3a3a;font:700 12px/22px var(--sans,sans-serif);padding:0;box-shadow:0 1px 4px rgba(0,0,0,.25)}
 .pin.ok{background:#d9738c;color:#fff}
 .pin.next{background:#fff;color:#c9485f;border-color:#c9485f;animation:sealbeat 1.8s ease-in-out infinite}
 .jtrain{position:absolute;width:36px;transform:translate(10%,-150%);pointer-events:none;filter:drop-shadow(0 2px 3px rgba(0,0,0,.3))}
@@ -641,7 +640,7 @@ body.xmas .petal{animation-name:snowburst}
 @keyframes snowburst{to{transform:translate(var(--dx),105vh) rotate(var(--r));opacity:.15}}
 html.night body.xmas #embers i,html.night body.xmas .petal{color:#eef6ff;text-shadow:0 0 6px rgba(200,225,255,.7)}
 body.xmas .top::after{left:10px;right:10px;bottom:-3px;height:8px;background:radial-gradient(circle,#d94a5a 0 2.4px,transparent 3px) 0 50%/36px 8px repeat-x,radial-gradient(circle,#e8b74a 0 2.4px,transparent 3px) 12px 50%/36px 8px repeat-x,radial-gradient(circle,#4f9a6a 0 2.4px,transparent 3px) 24px 50%/36px 8px repeat-x;animation:twinkle 2.6s ease-in-out infinite}
-@keyframes twinkle{50%{opacity:.55;filter:brightness(1.35)}}
+@keyframes twinkle{50%{opacity:.45}}
 body.xmas .top::before{content:"";position:absolute;left:10px;right:10px;bottom:0;height:3px;border-top:1px solid rgba(120,90,70,.35);border-radius:0 0 50% 50%/0 0 100% 100%}
 @media (prefers-reduced-motion: reduce){body.xmas .top::after{animation:none}}
 .krword.kr2{margin-top:6px;background:#f7fbf9}.krword.kr2 .kw-h{font-size:19px}
