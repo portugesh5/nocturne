@@ -75,17 +75,17 @@ document.addEventListener('pointerup',e=>{const b=document.elementFromPoint(e.cl
 if(typeof cur!=='undefined'&&cur==='home'&&typeof R!=='undefined'&&R.home)try{R.home()}catch(e){}
 
 /* ---------- Bouton retour du téléphone (Android) : revient à l'écran d'avant au lieu de fermer l'appli ---------- */
-if(typeof window.go==='function'&&!window.go._back){
-  const g0=window.go,stack=[];let popping=false,last=null;
-  const go2=function(v,arg){const was=last;last=[v,arg];
-    if(!popping&&was&&!(was[0]===v&&was[1]===arg)){if(v==='home')stack.length=0;else{stack.push(was);try{history.pushState({hn:stack.length},'')}catch(e){}}}
-    return g0.apply(this,arguments)};
-  go2._back=1;window.go=go2;last=[typeof cur!=='undefined'?cur:'home'];
-  try{history.replaceState({hn:0},'')}catch(e){}
-  window.addEventListener('popstate',()=>{
-    /* d'abord fermer ce qui est ouvert par-dessus (piano plein écran, pop-up) */
-    const pf=document.getElementById('pfx');if(pf){pf.click();try{history.pushState({hn:stack.length},'')}catch(e){}return}
-    const pop=[...document.querySelectorAll('.hn-pop,.txtpop')].pop();if(pop){pop.remove();try{history.pushState({hn:stack.length},'')}catch(e){}return}
-    const prev=stack.pop();popping=true;try{if(prev){last=prev;g0(prev[0],prev[1])}else if(cur!=='home'){last=['home'];g0('home')}}finally{popping=false}});
+if(typeof window.go==='function'&&window.RETOUR){
+  const g0=window.go;let now=['home'],own=null;const args={};
+  const key=(v,a)=>{const k=a===undefined?v:v+'|'+JSON.stringify(a);args[k]=[v,a];return k};
+  const bk=()=>document.querySelector('#view .back');
+  const go2=function(v,a){now=[v,a];const r=g0.apply(this,arguments);own=bk();return r};
+  window.go=go2;now=[typeof cur!=='undefined'?cur:'home'];own=bk();
+  const pops=()=>[...document.querySelectorAll('.hn-pop,.txtpop')];
+  /* un « ‹ » que go() n'a pas dessiné = un sous-écran (leçon, fiche, route) : le retour appuie dessus */
+  const sub=()=>{const b=bk();return b&&b!==own?b:null};
+  RETOUR.init({home:'home',id:()=>key(now[0],now[1]),go:id=>{const x=args[id]||['home'];go2(x[0],x[1])},
+    layers:()=>(document.getElementById('pfx')?1:0)+pops().length+(sub()?1:0),
+    up:()=>{const pf=document.getElementById('pfx');if(pf)return pf.click();const p=pops().pop();if(p)return p.remove();const b=sub();if(b)b.click()}});
 }
 })();

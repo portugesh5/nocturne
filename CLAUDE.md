@@ -49,6 +49,9 @@ Hanami (花見) est l'appli de Fabienne : un jardin zen où elle apprend un peu 
 ## Hanami épuré (epure.css)
 - `epure.css` (2026-12-22, demandé par João : plus moderne), chargé après zen.css : cartes pleines sans flou ni bordure, tuiles alignées (icône, titre, texte), grands titres, UNE couleur forte (rose profond `--ep-rose`). Il l'emporte sur « Zen verre ». Les couleurs passent par `--ep-*`, la nuit ne change que ces variables (`html.night body`).
 
+## Bouton « précédent »
+- Bouton « précédent » du téléphone (2026-12-23, demandé par João) : `retour.js` (window.RETOUR, le MÊME fichier dans Joao, nocturne et mes-monstres : corriger les 3 ensemble). Fenêtre ouverte = elle se ferme, sinon écran d'avant, à l'accueil = « Encore une fois pour quitter ». Partie ou combat en cours = 2 appuis. L'adaptateur (id, go, layers, up, busy) est dans accueil.js. Ne jamais appeler history.pushState ni location.hash ailleurs. Test : `tests/retour.e2e.js`. Un « ‹ » (`.back`) dessiné hors de `go()` = sous-écran : le retour appuie dessus.
+
 ## Règles
 - Ne rien supprimer de ce qu'elle a gagné. Ne jamais modifier journal.json (écrit par l'appli).
 - Avant de pousser : `node --check` sur chaque JS modifié ; si Playwright est là, ouvrir l'appli (vrai toucher sur le sceau de la lettre, pas de `force`) et vérifier zéro erreur de page.
