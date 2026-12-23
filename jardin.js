@@ -3,6 +3,13 @@
 // Format : {id, n (nom affiché), k (petit kanji), mots:[["MOT SANS ACCENT", "définition"], ...]} ; mots de 3 à 10 lettres.
 "use strict";
 NOC.cwThemes=[
+{id:"appris",n:"Ce que tu as appris",k:"学",mots:[
+ ["GLUCIDES","4 kcal par gramme, énergie rapide"],["LIPIDES","9 kcal par gramme, le plus gros chiffre"],["PROTEINES","4 kcal par gramme, elles construisent"],
+ ["GLYCEMIE","Le sucre dans le sang"],["INSULINE","Elle ramène le sucre du sang"],["ASSIETTE","Moitié légumes, quart protéines, quart féculents"],
+ ["ENZYME","Protéine qui accélère les réactions du corps"],["CALORIE","Unité d'énergie des aliments"],["PHISHING","Faux message qui veut tes codes"],
+ ["PORTEE","Les cinq lignes où l'on écrit les notes"],["CLEF","Celle de sol se dessine en début de portée"],["KERSTMIS","Noël en néerlandais"],
+ ["HELLO","Bonjour en anglais"]
+]},
 {id:"hiver",n:"Noël d'hiver",k:"雪",mots:[
  ["AGRUME","Le yuzu en est un"],
  ["SAPIN","Il se pare de boules en décembre"],["FLOCON","Il n'y en a pas deux pareils"],["LUTIN","Petit aide du Père Noël"],
@@ -13,6 +20,7 @@ NOC.cwThemes=[
  ["ECHARPE","Chun en porte une en hiver"],["BOUGIE","Petite flamme de l'Avent"]
 ]},
 {id:"japon",n:"Japon",k:"日",mots:[
+ ["POULET","Plat de Noël au Japon depuis 1974"],
  ["TOJI","Solstice d'hiver japonais"],
  ["YUZU","Agrume qu'on fait flotter dans le bain du solstice"],
  ["KABOCHA","Potiron japonais qu'on mange au solstice"],
@@ -30,6 +38,8 @@ NOC.cwThemes=[
  ["ROBOT","Il a opéré un œil à Bruxelles, une première"],
  ["BRUXELLES","Capitale de l'Europe"],["ATOMIUM","Neuf boules d'acier géantes"],["TINTIN","Reporter à la houppe"],["GAND","Ville des comtes et des Floralies"],["BRUGES","Venise du Nord"],["LIEGE","Cité ardente sur la Meuse"],["PRALINE","Chocolat fourré inventé à Bruxelles"],["FRITES","Cuites deux fois, servies en cornet"],["MANNEKEN","Petit bonhomme qui fait pipi"],["ARDENNES","Forêts et collines du sud"],["MEUSE","Fleuve de Namur et Liège"],["SAXOPHONE","Instrument inventé par Adolphe Sax"],["SCHTROUMPF","Petit être bleu de Peyo"],["ANVERS","Port et capitale du diamant"],["CHICON","Endive, en Belgique"]]},
 {id:"nature",n:"Au jardin",k:"花",mots:[
+ ["RAINETTE","Grenouille aux cuisses qui brillent comme une opale"],
+ ["OPALE","Pierre aux reflets changeants"],
  ["TORTUE","Elle pond sur la plage où elle est née"],
  ["MEUTE","Famille de loups"],
  ["CALMAR","Céphalopode aux grandes nageoires, filmé à 3 000 m"],
@@ -52,6 +62,9 @@ NOC.cwThemes=[
  ["TISANE","Boisson chaude et douce du soir"],
  ["FIBRES","On en trouve dans les légumes et le pain complet"],["PROTEINE","Bâtit les muscles"],["SOMMEIL","Sept à neuf heures par nuit pour un adulte"],["CALCIUM","Minéral des os"],["RESPIRER","Lentement, pour se calmer"],["YOGA","Postures et souffle"],["MARCHE","Activité simple, idéale chaque jour"],["HYDRATER","Boire assez d'eau"],["FER","Minéral des lentilles et des épinards"],["VITAMINE","La C est dans les agrumes"],["MUSCLE","Il travaille quand on bouge"],["ETIREMENT","Pour assouplir après l'effort"],["SOURIRE","Il fait du bien à qui le donne"],["ENERGIE","Elle vient de ce qu'on mange"]]},
 {id:"mots",n:"Les mots",k:"言",mots:[
+ ["CANAL","Conduit d'eau de 2 800 ans à Jérusalem"],
+ ["USURE","Vieillissement normal, pas un défaut"],
+ ["GARANTIE","Elle passera à 10 ans en 2027, avec des limites"],
  ["POCHOIR","Main contournée de peinture, il y a 67 800 ans"],
  ["AMULETTE","Petit objet censé protéger du mauvais œil"],
  ["ELDORADO","Pays de l'or rêvé par les explorateurs"], ["LEURRE","Faux poisson qui trompe le vrai"],
@@ -59,6 +72,8 @@ NOC.cwThemes=[
  ["PIANO","En italien, il veut dire « doucement »"],
  ["SYNONYME","Mot de même sens"],["VERBE","Il se conjugue"],["ACCENT","Aigu, grave ou circonflexe"],["RIME","Sons qui se répondent en fin de vers"],["DICTEE","Exercice où l'on écrit ce qu'on entend"],["VIRGULE","Petite pause dans la phrase"],["ADJECTIF","Il qualifie le nom"],["PROVERBE","Petite phrase de sagesse populaire"],["ROMAN","Long récit de fiction"],["POEME","Texte en vers"],["ALPHABET","De A à Z"],["ANAGRAMME","CHIEN en est une de NICHE"],["LETTRE","On la cachette avec un sceau"],["CONTE","Il était une fois"]]},
 {id:"sciences",n:"Ciel & sciences",k:"星",mots:[
+ ["GENOME","Mode d'emploi complet d'un être vivant"],
+ ["OZONE","Bouclier contre les UV"],
  ["NEBULEUSE","Nuage où naissent les étoiles"],
  ["NAINE","Planète comme Pluton"],
  ["GLACIER","Il en dort 29 sous le grand volcan de Mars"],
@@ -73,6 +88,9 @@ NOC.cwThemes=[
 
 // Curiosités en plus (7 par jour, ces nouvelles s'ajoutent à la rotation)
 NOC.curiosites.push(
+{c:"Japon",t:"Au Japon, le gâteau de Noël est souvent une génoise à la crème et aux fraises, et beaucoup de familles mangent du poulet frit le 24 au soir."},
+{c:"Animaux",t:"Les couleurs iridescentes, comme celles des paons ou de certaines grenouilles, ne viennent pas d'un pigment mais de structures minuscules qui renvoient la lumière."},
+{c:"Nutrition",t:"Le code 4-4-9 suffit à retenir l'énergie des aliments : protéines 4 kcal par gramme, glucides 4, lipides 9."},
 {c:"Japon",t:"Au Japon, le jour du solstice, on fait flotter des yuzu entiers dans son bain chaud : c'est le yuzu-yu, une coutume de l'époque d'Edo."},
 {c:"Espace",t:"Le télescope Roman a réalisé en neuf heures une image d'un milliard de pixels qui aurait demandé plus d'un mois aux télescopes précédents."},
 {c:"Néerlandais",t:"« Vrolijk kerstfeest » veut dire Joyeux Noël en néerlandais : « vrolijk » signifie joyeux, et « kerst » vient de Christus."},
@@ -109,6 +127,9 @@ NOC.curiosites.push(
 
 // Culture générale en plus (10 par jour, avec le quiz du lendemain)
 NOC.culture.push(
+{c:"Histoire",t:"Le Protocole de Montréal, signé en 1987, a interdit les gaz qui détruisaient la couche d'ozone.",q:"En quelle année a été signé le Protocole de Montréal sur l'ozone ?",a:"1987",w:["1957","2015"]},
+{c:"Belgique",t:"En Belgique, la garantie légale de base sur la plupart des biens achetés est de deux ans.",q:"Quelle est la durée de la garantie légale de base en Belgique ?",a:"Deux ans",w:["Six mois","Cinq ans"]},
+{c:"Sciences",t:"L'indice de développement humain mélange trois choses : la santé, l'éducation et le niveau de vie.",q:"Lequel de ces éléments fait partie de l'indice de développement humain ?",a:"L'éducation",w:["La météo","Le nombre de voitures"]},
 {c:"Histoire",t:"Le plus ancien art rupestre connu est un pochoir de main d'au moins 67 800 ans, trouvé sur l'île de Muna, en Indonésie.",q:"Quel âge a, au minimum, le plus vieux pochoir de main connu ?",a:"67 800 ans",w:["2 000 ans","1 million d'années"]},
 {c:"Espace",t:"Pluton a été reclassée comme planète naine en 2006 par l'Union astronomique internationale.",q:"En quelle année Pluton est-elle devenue une planète naine ?",a:"2006",w:["1930","2020"]},
 {c:"Animaux",t:"Les bébés tortues marines rejoignent la mer en se guidant vers l'horizon le plus clair : les lumières des plages peuvent les égarer.",q:"Qu'est-ce qui guide les bébés tortues vers la mer ?",a:"La clarté de l'horizon",w:["L'odeur du sable","Le chant des mouettes"]},

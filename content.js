@@ -3,8 +3,8 @@ var NOC = window.NOC = {};
 
 /* ============ NUTRITION : QCM (n = niveau 1 bases, 2 intermédiaire, 3 experte) ============ */
 NOC.nutrition = [
-{n:1,q:"Combien de kcal fournit 1 g de lipides ?",o:["4","7","9","12"],a:2,e:"Les lipides sont les plus denses : 9 kcal/g. Glucides et protéines : 4 kcal/g. Alcool : 7 kcal/g."},
-{n:1,q:"Combien de kcal fournit 1 g de protéines ?",o:["2","4","7","9"],a:1,e:"4 kcal/g, comme les glucides."},
+{n:1,q:"Combien de kcal fournit 1 g de lipides ?",o:["4","7","9","12"],a:2,e:"Les lipides sont les plus denses : 9 kcal/g. Glucides et protéines : 4 kcal/g. Alcool : 7 kcal/g. Truc : « 4-4-9 », le plus gros chiffre pour le plus gras."},
+{n:1,q:"Combien de kcal fournit 1 g de protéines ?",o:["2","4","7","9"],a:1,e:"4 kcal/g, comme les glucides. Truc : « 4-4-9 » : protéines 4, glucides 4, lipides 9 (le plus gros chiffre pour le plus gras)."},
 {n:1,q:"Combien de kcal fournit 1 g d'alcool ?",o:["0, l'alcool ne nourrit pas","4","7","9"],a:2,e:"7 kcal/g : presque autant que les graisses, sans aucun nutriment utile. On parle de calories « vides »."},
 {n:1,q:"Quel carburant le cerveau préfère-t-il ?",o:["Les protéines","Le glucose","Les fibres","Le cholestérol"],a:1,e:"Le cerveau consomme surtout du glucose (environ 120 g/jour). En jeûne prolongé, il s'adapte en utilisant des corps cétoniques."},
 {n:1,q:"Les fibres alimentaires sont…",o:["Des protéines végétales","Des glucides que nos enzymes ne digèrent pas","Des graisses insolubles","Des vitamines"],a:1,e:"Non digérées par nous, elles sont fermentées par le microbiote du côlon, qui produit des acides gras à chaîne courte bénéfiques."},
@@ -81,7 +81,8 @@ NOC.fiches = [
 {t:"Le cortisol",x:"Hormone du stress, utile le matin pour se lever. Chroniquement élevée, elle peut augmenter l'appétit, l'attirance pour le gras-sucré et le stockage abdominal. Marche, respiration et sommeil la régulent.",d:"Fais 5 minutes de respiration lente (inspire 4 s, expire 6 s)."},
 {t:"Ultra-transformé",x:"Classification NOVA groupe 4 : produits issus de formulations industrielles avec additifs (émulsifiants, arômes, édulcorants). Ils sont conçus pour être très appétissants et poussent à manger plus.",d:"Identifie un produit ultra-transformé de tes placards que tu pourrais remplacer."},
 {t:"Calcium & os",x:"La masse osseuse se construit jusqu'à environ 30 ans, puis on la protège. Calcium (laitages, eaux riches, amandes, brocoli), vitamine D et exercices avec impact ou charge.",d:"Monte les escaliers à pied aujourd'hui : c'est un exercice d'impact."},
-{t:"Manger en pleine conscience",x:"Le signal de satiété met environ 20 minutes à arriver. Manger lentement, sans écran, en posant la fourchette entre les bouchées aide à manger selon sa faim réelle.",d:"Prends un repas sans téléphone aujourd'hui."}
+{t:"Manger en pleine conscience",x:"Le signal de satiété met environ 20 minutes à arriver. Manger lentement, sans écran, en posant la fourchette entre les bouchées aide à manger selon sa faim réelle.",d:"Prends un repas sans téléphone aujourd'hui."},
+{t:"Le code 4-4-9",x:"Pour retenir l'énergie des aliments, un seul code : 4-4-9. Protéines 4 kcal par gramme, glucides 4, lipides 9. Le plus gros chiffre va au plus gras. Bonus : l'alcool, c'est 7, presque autant que le gras, sans rien de nourrissant.",d:"Prends un aliment de ton frigo, lis l'étiquette et calcule : grammes de lipides × 9. Tu retrouves une bonne partie des kcal annoncées ?"}
 ];
 
 /* ============ CULTURE GÉNÉRALE : 10 faits / jour (t = fait, q/a/w = quiz du lendemain) ============ */

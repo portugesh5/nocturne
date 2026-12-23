@@ -1,6 +1,434 @@
 {
-"updated": "2026-12-20",
+"updated": "2026-12-23",
 "editions": [
+{
+"d": "2026-12-23",
+"brief": "Au Japon, Noël se fête… avec du poulet frit, depuis une pub de 1974. Et chez nous, une nouvelle garantie de 10 ans arrive en septembre 2027, mais elle n'est pas aussi magique qu'elle en a l'air.",
+"items": [
+{
+"cat": "Japon",
+"ic": "🍗",
+"t": "Au Japon, Noël rime avec poulet frit",
+"s": "Chaque année, des millions de familles japonaises commandent du poulet frit KFC pour Noël. La tradition date d'une campagne publicitaire de 1974, « Kurisumasu ni wa Kentakkii ! » (Pour Noël, du Kentucky !).",
+"why": "Noël n'est pas une fête religieuse au Japon : c'est plutôt une soirée en amoureux ou en famille, avec un gâteau à la crème et aux fraises. Le poulet a remplacé la dinde, introuvable à l'époque.",
+"x": "Les récits sur l'origine varient : un client étranger qui cherchait de la dinde, ou un gérant déguisé en Père Noël. Ce qui est sûr, c'est la date de la pub, 1974, et son immense succès.",
+"mots": [
+{
+"m": "Kurisumasu",
+"d": "« Christmas » prononcé à la japonaise."
+},
+{
+"m": "Campagne publicitaire",
+"d": "une série de pubs pour faire connaître un produit."
+},
+{
+"m": "Tradition",
+"d": "une habitude qu'on répète chaque année."
+}
+],
+"src": {
+"n": "Fortune",
+"u": "https://fortune.com/2025/12/22/christmas-traditions-kfc-japan-since-1970s/"
+},
+"q": "De quelle année date la pub qui a lancé le poulet frit de Noël au Japon ?",
+"a": "1974",
+"w": [
+"1894",
+"2004"
+]
+},
+{
+"cat": "Histoire",
+"ic": "💧",
+"t": "Jérusalem : un canal royal de 2 800 ans retrouvé",
+"s": "Dans la Cité de David, à Jérusalem, des archéologues ont dégagé 156 mètres d'un canal en pierre d'environ 2 800 ans. Il récoltait l'eau de pluie des maisons d'un quartier aisé.",
+"why": "C'est la première preuve que des maisons de cette époque étaient reliées à un réseau public de récupération d'eau de pluie. Le canal avait été aperçu en 1867 par l'explorateur britannique Charles Warren : un mystère de 160 ans est résolu.",
+"x": "À l'époque, la plupart des systèmes d'eau de Jérusalem puisaient à une source. Celui-ci faisait plutôt comme nos citernes de jardin : il recueillait la pluie.",
+"mots": [
+{
+"m": "Canal",
+"d": "un conduit qui fait couler l'eau d'un endroit à un autre."
+},
+{
+"m": "Cité de David",
+"d": "le quartier le plus ancien de Jérusalem."
+},
+{
+"m": "Citerne",
+"d": "un réservoir qui stocke l'eau de pluie."
+}
+],
+"src": {
+"n": "Times of Israel",
+"u": "https://www.timesofisrael.com/ancient-water-channel-shows-advanced-urban-planning-in-jerusalem-2800-years-ago/"
+},
+"q": "Que récoltait le canal de 2 800 ans retrouvé à Jérusalem ?",
+"a": "L'eau de pluie",
+"w": [
+"Du vin",
+"De l'huile d'olive"
+]
+},
+{
+"cat": "Animaux",
+"ic": "🐸",
+"t": "Une grenouille menacée qui brille comme une opale",
+"s": "Des chercheurs australiens ont découvert que la peau bleue cachée à l'intérieur des cuisses de la rainette dorée et verte passe du bleu au vert selon l'angle : elle est iridescente, comme une bulle de savon.",
+"why": "Ce reflet viendrait de minuscules plaques qui renvoient la lumière dans certaines cellules de la peau. Il pourrait surprendre un prédateur quand la grenouille saute, le temps de s'échapper.",
+"x": "L'iridescence, c'est quand une couleur change selon d'où on regarde, comme sur les plumes de paon ou un CD. Ce n'est pas un pigment, c'est la forme de la surface qui joue avec la lumière.",
+"mots": [
+{
+"m": "Iridescent",
+"d": "dont la couleur change selon l'angle de vue."
+},
+{
+"m": "Prédateur",
+"d": "un animal qui en chasse d'autres pour les manger."
+},
+{
+"m": "Rainette",
+"d": "une petite grenouille qui grimpe."
+}
+],
+"src": {
+"n": "University of Newcastle",
+"u": "https://www.newcastle.edu.au/news/2026/07/rare-colour-shifting-discovered-in-iconic-australian-frog"
+},
+"q": "Pourquoi la peau de cette grenouille change-t-elle de couleur ?",
+"a": "À cause de l'angle de la lumière",
+"w": [
+"Parce qu'elle a froid",
+"Parce qu'elle mange des fleurs"
+]
+},
+{
+"cat": "Sciences",
+"ic": "🪱",
+"t": "Des vers marins, coffres-forts génétiques de 540 millions d'années",
+"s": "Des chercheurs ont lu pour la première fois en entier le génome de vers marins appelés priapuliens. Malgré 450 millions d'années d'évolution séparée, deux espèces ont gardé huit chromosomes presque identiques.",
+"why": "Ces petits vers ont très peu changé depuis l'époque des premiers animaux. Leurs gènes servent de fenêtre sur nos très lointains ancêtres communs.",
+"x": "Le génome, c'est le mode d'emploi complet d'un être vivant, écrit dans son ADN. Les chromosomes sont les « chapitres » de ce mode d'emploi.",
+"mots": [
+{
+"m": "Génome",
+"d": "l'ensemble des gènes d'un être vivant."
+},
+{
+"m": "Chromosome",
+"d": "un paquet d'ADN, comme un chapitre du mode d'emploi."
+},
+{
+"m": "Évolution",
+"d": "la transformation lente des espèces au fil des générations."
+}
+],
+"src": {
+"n": "Queen Mary University of London",
+"u": "https://www.qmul.ac.uk/news/latest-news/2026/science-and-engineering/se/dune-sandworms-real-life-counterparts-are-amazing-genetic-vaults.html"
+},
+"q": "Combien de chromosomes presque identiques ces deux espèces de vers ont-elles gardés ?",
+"a": "Huit",
+"w": [
+"Un seul",
+"Mille"
+]
+},
+{
+"cat": "Espace",
+"ic": "🌌",
+"t": "Une galaxie qui digère ses voisines, en une seule photo",
+"s": "Parmi ses premières images, le télescope Roman de la NASA a photographié la galaxie Fornax A, entourée de longues traînées d'étoiles et de « coquilles » : les traces de galaxies plus petites qu'elle a avalées.",
+"why": "Roman voit ces structures d'un seul coup, là où Hubble ou Webb auraient dû assembler des centaines de petites images. De quoi mieux comprendre comment les galaxies grandissent.",
+"x": "Les galaxies se rencontrent et fusionnent, très lentement, sur des milliards d'années. Les étoiles arrachées pendant ces collisions restent en traînées, comme des miettes autour d'un gâteau.",
+"mots": [
+{
+"m": "Galaxie",
+"d": "un immense ensemble d'étoiles, comme notre Voie lactée."
+},
+{
+"m": "Fusion",
+"d": "quand deux galaxies se mélangent pour n'en faire qu'une."
+},
+{
+"m": "Traînée d'étoiles",
+"d": "une longue bande d'étoiles arrachées à une galaxie."
+}
+],
+"src": {
+"n": "NASA",
+"u": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/"
+},
+"q": "Que montrent les traînées d'étoiles autour de Fornax A ?",
+"a": "Des galaxies qu'elle a avalées",
+"w": [
+"Des comètes",
+"Des satellites humains"
+]
+}
+],
+"be": [
+{
+"cat": "Consommation",
+"ic": "🧺",
+"t": "Une garantie de 10 ans en septembre 2027 : attention aux faux espoirs",
+"s": "Selon Test-Achats, les nouvelles règles du Code civil sur la vente entreront en vigueur en septembre 2027 : l'acheteur pourra invoquer la garantie pendant 10 ans après la livraison, pour un défaut de conformité.",
+"why": "Mais l'usure normale n'est pas un défaut : une machine à laver qui lâche après six ans ne sera pas forcément réparée gratuitement. Test-Achats estime que ce n'est pas toujours mieux que la garantie légale de 2 ans.",
+"x": "Un défaut de conformité, c'est quand le produit n'est pas comme promis (il ne fait pas ce qu'il devrait, ou il était déjà défectueux). L'usure, c'est le vieillissement normal d'un objet qu'on utilise.",
+"mots": [
+{
+"m": "Garantie légale",
+"d": "la protection prévue par la loi quand un produit a un défaut."
+},
+{
+"m": "Défaut de conformité",
+"d": "quand le produit ne correspond pas à ce qui était promis."
+},
+{
+"m": "Usure",
+"d": "le vieillissement normal d'un objet."
+}
+],
+"src": {
+"n": "Test-Achats",
+"u": "https://www.test-achats.be/famille-prive/droits-des-consommateurs/news/garantie-10-ans-belgique"
+},
+"q": "Une panne due à l'usure normale est-elle couverte par la garantie de 10 ans ?",
+"a": "Pas forcément",
+"w": [
+"Oui, toujours",
+"Seulement le dimanche"
+]
+},
+{
+"cat": "Maison",
+"ic": "🔥",
+"t": "1er janvier : les accises sur le gaz et le mazout augmentent encore",
+"s": "Avec la réforme des accises, celles sur le gaz et le mazout augmentent chaque année, tandis que celles sur l'électricité baissent. Une nouvelle hausse pour le gaz et le mazout est prévue au 1er janvier 2027.",
+"why": "Le but de la réforme est de rendre l'électricité (pompes à chaleur, voitures électriques) plus intéressante. Test-Achats propose un outil en ligne pour calculer l'effet sur sa propre facture.",
+"x": "Les accises sont des taxes sur certains produits, comme l'énergie, le tabac ou l'alcool. Elles sont comprises dans le prix qu'on paie, sans toujours qu'on les voie.",
+"mots": [
+{
+"m": "Accises",
+"d": "des taxes spéciales sur l'énergie, l'alcool ou le tabac."
+},
+{
+"m": "Mazout",
+"d": "le fioul de chauffage."
+},
+{
+"m": "Facture",
+"d": "le document qui dit combien on doit payer."
+}
+],
+"src": {
+"n": "Test-Achats",
+"u": "https://www.test-achats.be/maison-energie/gaz-electricite-mazout-pellets/news/nouvelles-accises-energie-belgique-2027"
+},
+"q": "Quelles accises baissent avec la réforme ?",
+"a": "Celles sur l'électricité",
+"w": [
+"Celles sur le mazout",
+"Celles sur le gaz"
+]
+},
+{
+"cat": "Paiement",
+"ic": "📲",
+"t": "Wero, le paiement européen, gagne les achats en ligne belges",
+"s": "Depuis mars 2026, Wero permet de payer sur des sites belges, via ING, KBC et BNP Paribas Fortis, puis d'autres banques. C'est la Belgique qui a été le deuxième pays, après l'Allemagne, à l'utiliser pour l'e-commerce.",
+"why": "Wero est porté par des banques européennes pour offrir une alternative aux géants américains du paiement. À terme, il doit remplacer Payconiq ; les deux coexistent pour l'instant.",
+"x": "Wero fonctionne depuis l'appli de ta banque : on paie ou on envoie de l'argent avec un numéro de téléphone, sans taper les chiffres de sa carte.",
+"mots": [
+{
+"m": "Wero",
+"d": "un système de paiement européen lancé par des banques."
+},
+{
+"m": "E-commerce",
+"d": "les achats sur internet."
+},
+{
+"m": "Payconiq",
+"d": "l'appli belge de paiement par QR code."
+}
+],
+"src": {
+"n": "BX1",
+"u": "https://bx1.be/categories/economie/le-systeme-de-paiement-europeen-wero-desormais-disponible-pour-le-commerce-en-belgique/"
+},
+"q": "Quelle appli belge Wero doit-il remplacer à terme ?",
+"a": "Payconiq",
+"w": [
+"Itsme",
+"Bancontact"
+]
+}
+],
+"bank": [
+{
+"cat": "Fraude",
+"ic": "⚖️",
+"t": "Remboursement des victimes : Test-Achats inquiet d'un projet de loi",
+"s": "Le gouvernement fédéral a approuvé un projet de loi sur la fraude aux paiements. Test-Achats craint qu'il affaiblisse le droit des victimes à être remboursées tout de suite, notamment en laissant 15 jours aux banques.",
+"why": "Aujourd'hui, pour un paiement non autorisé, la règle européenne reste le remboursement rapide, au plus tard à la fin du jour ouvrable suivant le signalement. Test-Achats salue en revanche un point : valider un paiement par voie électronique ne veut pas forcément dire qu'on y a consenti.",
+"x": "Un projet de loi, c'est un texte que le gouvernement propose ; il doit encore passer au Parlement avant de devenir une loi. Rien ne change donc tant qu'il n'est pas voté.",
+"mots": [
+{
+"m": "Projet de loi",
+"d": "un texte proposé par le gouvernement, pas encore voté."
+},
+{
+"m": "Paiement non autorisé",
+"d": "un paiement fait sans l'accord du titulaire du compte."
+},
+{
+"m": "Jour ouvrable",
+"d": "un jour de semaine où les banques travaillent."
+}
+],
+"src": {
+"n": "Test-Achats",
+"u": "https://www.test-achats.be/hightech/phishing/news/fraude-bancaire-projet-loi-remboursement"
+},
+"q": "Un projet de loi change-t-il déjà les règles ?",
+"a": "Non, il doit encore être voté",
+"w": [
+"Oui, dès son annonce",
+"Seulement pour les banques"
+]
+},
+{
+"cat": "Plaintes",
+"ic": "🤝",
+"t": "Le médiateur des consommateurs va être réorganisé",
+"s": "Le ministre de la Protection des consommateurs a annoncé une réforme du Service de médiation pour le consommateur : les entreprises devront participer à la médiation et payer une contribution par dossier recevable. Il doit être opérationnel sous sa nouvelle forme à partir de 2027.",
+"why": "De nouvelles chambres par secteur sont prévues (construction, commerce, voitures, voyages). Le service reste entièrement gratuit pour les consommateurs. Il a reçu plus de 20 000 contacts en un an, 37 % de plus que l'année d'avant.",
+"x": "La médiation, c'est faire appel à un tiers neutre pour trouver une solution à un litige sans aller au tribunal. Pour la banque, c'est Ombudsfin ; pour les autres achats, ce service fédéral.",
+"mots": [
+{
+"m": "Médiation",
+"d": "une aide neutre pour régler un désaccord à l'amiable."
+},
+{
+"m": "Litige",
+"d": "un désaccord entre un client et une entreprise."
+},
+{
+"m": "Recevable",
+"d": "qui remplit les conditions pour être examiné."
+}
+],
+"src": {
+"n": "DH (Belga)",
+"u": "https://www.dhnet.be/dernieres-depeches/2026/07/27/les-entreprises-doivent-contribuer-au-service-de-mediation-pour-le-consommateur-5IUI37JTFFDVBMQ2A5KOUJIG44/"
+},
+"q": "Le Service de médiation pour le consommateur sera-t-il payant pour le client ?",
+"a": "Non, il reste gratuit",
+"w": [
+"Oui, 500 €",
+"Oui, 15 € par appel"
+]
+},
+{
+"cat": "Réflexes",
+"ic": "🧾",
+"t": "Victime d'une fraude bancaire : les bons gestes",
+"s": "D'après les conseils de Febelfin repris par Test-Achats : contacter d'abord sa banque, rassembler un maximum de preuves et porter plainte à la police. Bloquer sa carte via Card Stop n'est utile que si la banque le demande lors du premier contact.",
+"why": "Si la banque refuse de rembourser, on peut ensuite s'adresser gratuitement à Ombudsfin. Test-Achats propose aussi une lettre type pour écrire à sa banque.",
+"x": "Les preuves, ce sont les captures d'écran des messages, les numéros de téléphone, l'heure des appels et les relevés de compte. Plus on en a, plus le dossier est solide.",
+"mots": [
+{
+"m": "Card Stop",
+"d": "le service belge qui bloque les cartes bancaires."
+},
+{
+"m": "Preuve",
+"d": "un élément qui montre ce qui s'est passé."
+},
+{
+"m": "Ombudsfin",
+"d": "le médiateur gratuit pour les litiges avec une banque."
+}
+],
+"src": {
+"n": "Test-Achats",
+"u": "https://www.test-achats.be/argent/comptes-a-vue/news/phishing-les-banques-rechignent-a-rembourser"
+},
+"q": "Quel est le premier réflexe en cas de fraude bancaire ?",
+"a": "Contacter sa banque",
+"w": [
+"Attendre une semaine",
+"Changer de téléphone"
+]
+}
+],
+"good": [
+{
+"cat": "Monde",
+"ic": "🇮🇳",
+"t": "L'Inde entre pour la première fois dans le groupe « développement humain élevé »",
+"s": "Selon le rapport 2026 du Programme des Nations unies pour le développement, l'Inde atteint un indice de développement humain de 0,700 et entre pour la première fois dans la catégorie « élevé ». L'espérance de vie y est de 72,5 ans, contre 69,3 en 2015.",
+"why": "L'Inde compte plus d'un milliard quatre cents millions d'habitants : chaque progrès y change la vie d'un nombre immense de personnes.",
+"x": "L'indice de développement humain (IDH) mélange trois choses : la santé (espérance de vie), l'éducation (années d'école) et le niveau de vie. Il va de 0 à 1.",
+"mots": [
+{
+"m": "IDH",
+"d": "l'indice de développement humain, entre 0 et 1."
+},
+{
+"m": "Espérance de vie",
+"d": "le nombre d'années qu'on peut s'attendre à vivre en moyenne."
+},
+{
+"m": "PNUD",
+"d": "le programme des Nations unies pour le développement."
+}
+],
+"src": {
+"n": "Business Today",
+"u": "https://www.businesstoday.in/india/story/india-enters-high-human-development-bracket-with-over-72-year-life-expectancy-milestone-undp-report-570901-2026-12-03"
+},
+"q": "Quelle est l'espérance de vie en Inde selon le rapport 2026 ?",
+"a": "72,5 ans",
+"w": [
+"45 ans",
+"95 ans"
+]
+},
+{
+"cat": "Planète",
+"ic": "🌍",
+"t": "La couche d'ozone reste sur la voie de la guérison",
+"s": "Le trou d'ozone de 2026 au-dessus de l'Antarctique a été grand, à cause d'un vortex polaire très froid et tenace. Mais selon l'Organisation météorologique mondiale, le rétablissement de la couche d'ozone reste sur les rails, grâce au Protocole de Montréal.",
+"why": "Ce traité de 1987 a interdit les gaz qui détruisaient l'ozone. Sans lui, le trou de 2026 aurait sans doute été encore plus grand, et on attend un retour à l'état des années 1980 vers les années 2060.",
+"x": "La couche d'ozone est un bouclier invisible, haut dans le ciel, qui filtre les rayons UV du Soleil. Les sprays et frigos d'autrefois contenaient des gaz qui l'abîmaient.",
+"mots": [
+{
+"m": "Ozone",
+"d": "un gaz qui forme un bouclier contre les UV."
+},
+{
+"m": "Protocole de Montréal",
+"d": "le traité mondial de 1987 contre les gaz qui détruisent l'ozone."
+},
+{
+"m": "Vortex polaire",
+"d": "un grand tourbillon d'air froid au-dessus du pôle."
+}
+],
+"src": {
+"n": "OMM",
+"u": "https://wmo.int/media/news/unusually-large-2026-antarctic-ozone-hole-closes"
+},
+"q": "Quel traité protège la couche d'ozone depuis 1987 ?",
+"a": "Le Protocole de Montréal",
+"w": [
+"L'accord de Paris",
+"Le traité de Rome"
+]
+}
+]
+},
 {
 "d": "2026-12-20",
 "brief": "L'Europe vient d'adopter de nouvelles règles de paiement : si un escroc se fait passer pour ta banque, la banque devra en principe te rembourser. Et demain, au Japon, on prend un bain aux agrumes pour le solstice.",
