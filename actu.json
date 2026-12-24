@@ -1,6 +1,434 @@
 {
-"updated": "2026-12-23",
+"updated": "2026-12-24",
 "editions": [
+{
+"d": "2026-12-24",
+"brief": "Joyeux réveillon ! Il y a 208 ans, ce soir-là, on chantait « Douce nuit » pour la première fois. Et chez nous, Noël s'annonce parmi les plus doux jamais mesurés, autour de 12 à 13 °C.",
+"items": [
+{
+"cat": "Musique",
+"ic": "🎶",
+"t": "« Douce nuit » a été chantée pour la première fois un 24 décembre",
+"s": "Le chant « Stille Nacht » (Douce nuit) a été joué pour la première fois le soir de Noël 1818, dans l'église Saint-Nicolas d'Oberndorf, près de Salzbourg, en Autriche. Les paroles sont de Joseph Mohr, la musique de Franz Gruber.",
+"why": "C'est l'un des chants de Noël les plus connus au monde, traduit dans des centaines de langues. En Autriche, il est inscrit depuis 2011 au patrimoine culturel immatériel par la commission nationale de l'UNESCO.",
+"x": "Le patrimoine immatériel, ce ne sont pas des bâtiments mais des traditions vivantes : des chants, des fêtes, des savoir-faire qu'on transmet. L'église d'origine a disparu ; une petite chapelle se dresse aujourd'hui à sa place.",
+"mots": [
+{
+"m": "Patrimoine immatériel",
+"d": "une tradition vivante qu'on protège, comme un chant ou une fête."
+},
+{
+"m": "Oberndorf",
+"d": "un village autrichien près de Salzbourg."
+},
+{
+"m": "Chant de Noël",
+"d": "une chanson traditionnelle des fêtes."
+}
+],
+"src": {
+"n": "UNESCO Autriche",
+"u": "https://www.unesco.at/en/culture/intangible-cultural-heritage/national-inventory/news-1/article/silent-night-the-christmas-carol"
+},
+"q": "En quelle année « Douce nuit » a-t-il été chanté pour la première fois ?",
+"a": "1818",
+"w": [
+"1914",
+"1960"
+]
+},
+{
+"cat": "Histoire",
+"ic": "⚽",
+"t": "Noël 1914 : la trêve dans les tranchées, en Belgique",
+"s": "Le 25 décembre 1914, en pleine guerre, des soldats britanniques et allemands ont fraternisé entre les tranchées, près de Ploegsteert, dans le Hainaut : chants de Noël, échanges de cadeaux, et peut-être un match de football.",
+"why": "Le match lui-même est discuté par les historiens, mais la trêve est bien réelle. Une stèle de l'UEFA a été posée à Ploegsteert en 2014 pour s'en souvenir. Les états-majors ont ensuite interdit la fraternisation.",
+"x": "Une trêve, c'est un arrêt des combats pour un temps. Fraterniser, c'est se comporter en amis avec ceux qu'on devrait combattre. Le no man's land, c'était la bande de terre entre les deux tranchées.",
+"mots": [
+{
+"m": "Trêve",
+"d": "une pause dans les combats."
+},
+{
+"m": "Fraterniser",
+"d": "se comporter en frères, en amis."
+},
+{
+"m": "No man's land",
+"d": "la zone entre deux lignes ennemies, à personne."
+}
+],
+"src": {
+"n": "RTBF",
+"u": "https://www.rtbf.be/article/ploegsteert-michel-platini-a-inaugure-la-stele-en-hommage-aux-soldats-de-1914-8556211"
+},
+"q": "Près de quel village belge a eu lieu la célèbre trêve de Noël 1914 ?",
+"a": "Ploegsteert",
+"w": [
+"Waterloo",
+"Bastogne"
+]
+},
+{
+"cat": "Traditions",
+"ic": "🎅",
+"t": "Pourquoi des militaires suivent le Père Noël",
+"s": "Depuis 1955, le commandement de défense aérienne nord-américain (aujourd'hui le NORAD) « suit » le Père Noël chaque 24 décembre. Tout est parti d'une pub de magasin avec un numéro de téléphone mal imprimé : un enfant a appelé une base militaire.",
+"why": "Le colonel Harry Shoup, qui a décroché, a joué le jeu. Aujourd'hui, le site « NORAD Tracks Santa » montre en direct, le soir du réveillon, la tournée du traîneau, en plusieurs langues.",
+"x": "Le NORAD surveille normalement le ciel des États-Unis et du Canada avec des radars. Une fois par an, il met cette technologie au service d'une belle histoire pour les enfants.",
+"mots": [
+{
+"m": "NORAD",
+"d": "le commandement qui surveille le ciel de l'Amérique du Nord."
+},
+{
+"m": "Radar",
+"d": "un appareil qui repère les avions à distance."
+},
+{
+"m": "Réveillon",
+"d": "le repas du soir du 24 décembre."
+}
+],
+"src": {
+"n": "Smithsonian",
+"u": "https://www.smithsonianmag.com/blogs/air-space-museum/2020/12/21/why-norad-tracks-santa-claus/"
+},
+"q": "Depuis quelle année le NORAD et son prédécesseur suivent-ils le Père Noël ?",
+"a": "1955",
+"w": [
+"1999",
+"1818"
+]
+},
+{
+"cat": "Espace",
+"ic": "✨",
+"t": "Gaia publie le plus grand catalogue d'étoiles jamais fait",
+"s": "Le 2 décembre, l'Agence spatiale européenne a publié la quatrième grande livraison de données du télescope Gaia : environ 2,8 milliards d'étoiles et d'autres objets, mesurés pendant les 66 premiers mois de la mission.",
+"why": "Ce catalogue sert de carte de référence de notre galaxie, la Voie lactée. La dernière livraison, avec toutes les données de la mission, n'est pas attendue avant fin 2030.",
+"x": "Gaia mesure très précisément la position, la distance et le mouvement des étoiles. Avec ces mesures, on reconstitue la forme de la galaxie, comme un GPS du ciel.",
+"mots": [
+{
+"m": "Catalogue",
+"d": "une grande liste ordonnée."
+},
+{
+"m": "Voie lactée",
+"d": "notre galaxie."
+},
+{
+"m": "ESA",
+"d": "l'Agence spatiale européenne."
+}
+],
+"src": {
+"n": "DLR",
+"u": "https://www.dlr.de/en/latest/news/2026/gaia-space-telescope-produces-largest-star-catalogue-to-date"
+},
+"q": "Combien d'objets environ compte le nouveau catalogue de Gaia ?",
+"a": "2,8 milliards",
+"w": [
+"2 800",
+"28"
+]
+},
+{
+"cat": "Espace",
+"ic": "☄️",
+"t": "Un astéroïde contient presque tous les ingrédients d'une molécule de la vie",
+"s": "Dans les grains de l'astéroïde Bennu rapportés sur Terre, une équipe japonaise et américaine a trouvé des composés de phosphore jamais vus dans un échantillon venu de l'espace. Pour les extraire, elle a fait infuser les grains dans l'eau : le « thé de Bennu ».",
+"why": "Ces composés sont des pièces de l'ATP, la molécule qui sert de « pile » à nos cellules. L'ATP elle-même n'y est pas : il y a les ingrédients, pas la recette finie, et aucune trace de vie.",
+"x": "Bennu est un astéroïde dont la sonde OSIRIS-REx a rapporté des échantillons en 2023. Ces grains racontent la chimie des débuts du système solaire, il y a 4,5 milliards d'années.",
+"mots": [
+{
+"m": "Astéroïde",
+"d": "un gros caillou qui tourne autour du Soleil."
+},
+{
+"m": "ATP",
+"d": "la molécule qui fournit l'énergie aux cellules."
+},
+{
+"m": "Phosphore",
+"d": "un élément chimique présent dans l'ADN et les os."
+}
+],
+"src": {
+"n": "NASA",
+"u": "https://science.nasa.gov/missions/osiris-rex/nasa-asteroid-bennu-sample-yields-phosphorous-critical-for-life/"
+},
+"q": "Comment les chercheurs ont-ils surnommé leur méthode d'extraction ?",
+"a": "Le thé de Bennu",
+"w": [
+"La soupe de Mars",
+"Le café lunaire"
+]
+}
+],
+"be": [
+{
+"cat": "Météo",
+"ic": "🌦️",
+"t": "Un Noël parmi les plus doux jamais mesurés",
+"s": "Selon l'IRM, un flux de sud-ouest devait apporter environ 12 °C ce jeudi et 12, voire 13 °C le jour de Noël. Le record de 14 °C, établi en 1997, ne devrait pas tomber, mais ce Noël pourrait entrer dans le top 5 des plus chauds.",
+"why": "Le temps reste gris, avec un risque de pluie : plus automnal qu'hivernal. Pas de Noël blanc cette année, mais une balade en parapluie reste possible.",
+"x": "Un flux de sud-ouest, c'est un vent qui amène de l'air venu de l'océan, plus doux. Quand il vient du nord ou de l'est, l'air est bien plus froid.",
+"mots": [
+{
+"m": "IRM",
+"d": "l'Institut royal météorologique de Belgique."
+},
+{
+"m": "Flux",
+"d": "la direction d'où arrive le vent et l'air."
+},
+{
+"m": "Record",
+"d": "la valeur la plus haute jamais mesurée."
+}
+],
+"src": {
+"n": "DH",
+"u": "https://www.dhnet.be/actu/belgique/2026/12/21/meteo-on-sapprete-a-vivre-un-des-noels-les-plus-doux-jamais-vu-avant-un-coup-de-froid-pour-le-nouvel-an-cest-sur-a-100-maintenant-DRKXV2KJBBFAVIHUUGF4OTVDMA/"
+},
+"q": "Quel est le record de chaleur pour un jour de Noël cité par l'IRM ?",
+"a": "14 °C, en 1997",
+"w": [
+"25 °C, en 2020",
+"5 °C, en 1914"
+]
+},
+{
+"cat": "Royauté",
+"ic": "🎄",
+"t": "Le sapin du Palais royal est arrivé",
+"s": "Le Palais royal de Bruxelles a annoncé l'arrivée de son sapin de Noël avec une petite vidéo amusante. L'arbre a été coupé le 8 décembre dans le sud du pays.",
+"why": "C'est une tradition de chaque fin d'année : le sapin décore le palais pendant les fêtes. Une jolie occasion de passer place des Palais si tu vas à Bruxelles.",
+"x": "Le Palais royal de Bruxelles est le bureau officiel du roi ; la famille royale vit au château de Laeken. Le palais s'ouvre au public l'été.",
+"mots": [
+{
+"m": "Palais royal",
+"d": "le lieu de travail officiel du roi, à Bruxelles."
+},
+{
+"m": "Laeken",
+"d": "le quartier où vit la famille royale."
+},
+{
+"m": "Tradition",
+"d": "une habitude répétée chaque année."
+}
+],
+"src": {
+"n": "Paris Match Belgique",
+"u": "https://www.parismatch.be/actualites/people/2026/12/10/il-est-la-le-palais-royal-belge-annonce-larrivee-de-son-sapin-de-noel-dans-une-amusante-video-JF26TEP3RVCV3PHST6CW63XNEU/"
+},
+"q": "Où a été coupé le sapin du Palais royal ?",
+"a": "Dans le sud du pays",
+"w": [
+"En Norvège",
+"Au Canada"
+]
+},
+{
+"cat": "Arnaques",
+"ic": "💳",
+"t": "Des crédits « miracles » sur les réseaux sociaux : la FSMA prévient",
+"s": "Le 14 décembre, l'autorité belge des marchés financiers (FSMA) a mis en garde contre une nouvelle série d'offres de crédit frauduleuses sur internet et les réseaux sociaux. Elle avait déjà signalé 34 faux prêteurs fin octobre.",
+"why": "Le piège classique : un prêt facile, sans vérification, mais il faut d'abord payer des « frais de dossier ». L'argent versé ne revient jamais, et le prêt n'arrive pas.",
+"x": "Un vrai prêteur ne demande pas de payer avant d'avoir reçu le crédit. On peut vérifier qu'une entreprise est autorisée sur le site de la FSMA, rubrique « Mises en garde ».",
+"mots": [
+{
+"m": "FSMA",
+"d": "l'autorité belge qui surveille les marchés et produits financiers."
+},
+{
+"m": "Frais de dossier",
+"d": "une somme demandée pour traiter une demande."
+},
+{
+"m": "Prêteur",
+"d": "celui qui prête de l'argent."
+}
+],
+"src": {
+"n": "DH (Belga)",
+"u": "https://www.dhnet.be/dernieres-depeches/2026/12/14/la-fsma-detecte-une-trentaine-doffres-de-credits-frauduleuses-sur-les-reseaux-sociaux-OR5VADRKEZGV7LMWIOBU6POO5A/"
+},
+"q": "Que demande souvent un faux prêteur avant de « verser » le prêt ?",
+"a": "Des frais à payer d'avance",
+"w": [
+"Une photo de famille",
+"Rien du tout"
+]
+}
+],
+"bank": [
+{
+"cat": "Arnaque",
+"ic": "🎭",
+"t": "« Recovery room » : l'arnaque qui frappe deux fois",
+"s": "Le 26 novembre, la FSMA a publié une nouvelle mise en garde contre des sociétés soupçonnées de « recovery room ». Elles contactent des victimes d'une arnaque à l'investissement en promettant de récupérer leur argent… contre un paiement d'avance.",
+"why": "La FSMA rappelle qu'elle n'a pas le pouvoir de récupérer de l'argent et ne contacte jamais les victimes dans ce but. Si quelqu'un se présente ainsi, c'est un escroc : on ne paie rien, on prévient la police locale.",
+"x": "« Recovery » veut dire « récupération » en anglais. Les escrocs achètent parfois des listes de victimes et peuvent aussi tenter d'installer des logiciels espions pour accéder à la banque en ligne.",
+"mots": [
+{
+"m": "Recovery room",
+"d": "une arnaque qui promet de récupérer l'argent perdu dans une autre arnaque."
+},
+{
+"m": "Logiciel espion",
+"d": "un programme qui vole des informations sur un appareil."
+},
+{
+"m": "Mise en garde",
+"d": "un avertissement officiel."
+}
+],
+"src": {
+"n": "DH (Belga)",
+"u": "https://www.dhnet.be/dernieres-depeches/2026/11/26/de-nouveaux-cas-de-fraude-a-linvestissement-de-type-recovery-room-GKS7JAJ5RBF63NDK27WETLSCLA/"
+},
+"q": "La FSMA contacte-t-elle les victimes pour récupérer leur argent ?",
+"a": "Non, jamais",
+"w": [
+"Oui, toujours",
+"Seulement par SMS"
+]
+},
+{
+"cat": "Chiffres",
+"ic": "📊",
+"t": "Fausses plateformes de trading : la majorité des alertes",
+"s": "Au premier semestre 2026, la FSMA a publié 9 nouvelles mises en garde visant 157 entités frauduleuses et 185 sites internet. Plus de 62 % de ces faux acteurs étaient des plateformes de trading frauduleuses.",
+"why": "Une plateforme de trading frauduleuse affiche de faux gains pour inciter à verser toujours plus. Quand on veut retirer, il y a toujours une « taxe » à payer d'abord.",
+"x": "Le trading, c'est acheter et revendre des actions, des devises ou des cryptos pour gagner sur la différence. Une vraie plateforme est enregistrée auprès d'une autorité ; une fausse, non.",
+"mots": [
+{
+"m": "Trading",
+"d": "acheter et revendre rapidement des produits financiers."
+},
+{
+"m": "Entité",
+"d": "ici, une société ou un nom utilisé par des escrocs."
+},
+{
+"m": "Semestre",
+"d": "une période de six mois."
+}
+],
+"src": {
+"n": "FSMA",
+"u": "https://www.fsma.be/en/news/half-yearly-dashboard-fraud"
+},
+"q": "Quelle part des faux acteurs repérés par la FSMA étaient des plateformes de trading ?",
+"a": "Plus de 62 %",
+"w": [
+"5 %",
+"100 %"
+]
+},
+{
+"cat": "Bilan",
+"ic": "💶",
+"t": "Fraudes à l'investissement : 23 millions perdus en Belgique en 2025",
+"s": "Selon Test-Achats, qui s'appuie sur les chiffres de la FSMA, les fraudes à l'investissement ont fait perdre environ 23 millions d'euros aux victimes en Belgique en 2025.",
+"why": "Les promesses de gros gains rapides, la pression pour décider vite et les contacts via réseaux sociaux ou messageries sont les signaux d'alerte les plus fréquents.",
+"x": "Un bon réflexe : avant tout placement proposé par un inconnu, vérifier le nom sur la liste des mises en garde de la FSMA et en parler à quelqu'un de confiance.",
+"mots": [
+{
+"m": "Fraude à l'investissement",
+"d": "une arnaque qui fait croire à un placement rentable."
+},
+{
+"m": "Signal d'alerte",
+"d": "un indice qui doit rendre prudent."
+},
+{
+"m": "Placement",
+"d": "mettre son argent dans un produit pour qu'il rapporte."
+}
+],
+"src": {
+"n": "Test-Achats",
+"u": "https://www.test-achats.be/invest/investir/fiscalite-et-droits/articles/2026/01/fraudes-investissement-23-millions-perdus-belgique-2025"
+},
+"q": "Combien les fraudes à l'investissement ont-elles fait perdre en Belgique en 2025 ?",
+"a": "Environ 23 millions d'euros",
+"w": [
+"Environ 23 euros",
+"Environ 23 milliards d'euros"
+]
+}
+],
+"good": [
+{
+"cat": "Énergie",
+"ic": "☀️",
+"t": "Presque la moitié de la puissance électrique du monde est renouvelable",
+"s": "Selon l'Agence internationale pour les énergies renouvelables (IRENA), fin 2025, les renouvelables représentaient 49,5 % de la capacité électrique installée dans le monde, soit 5,2 térawatts.",
+"why": "Soleil, vent, eau : la moitié des centrales du monde fonctionnent désormais sans brûler de combustible. Une progression très rapide en quelques années.",
+"x": "La capacité installée, c'est la puissance maximale de toutes les centrales construites. Ça ne veut pas dire qu'elles produisent toujours au maximum : le soleil se couche, le vent tombe.",
+"mots": [
+{
+"m": "IRENA",
+"d": "l'agence internationale des énergies renouvelables."
+},
+{
+"m": "Renouvelable",
+"d": "une énergie qui ne s'épuise pas : soleil, vent, eau."
+},
+{
+"m": "Térawatt",
+"d": "mille milliards de watts."
+}
+],
+"src": {
+"n": "UNFCCC",
+"u": "https://unfccc.int/news/renewable-power-generation-records-its-fastest-growth-ever"
+},
+"q": "Quelle part de la capacité électrique mondiale était renouvelable fin 2025 ?",
+"a": "49,5 %",
+"w": [
+"5 %",
+"99 %"
+]
+},
+{
+"cat": "Avions",
+"ic": "✈️",
+"t": "Le carburant d'avion durable a presque triplé en un an",
+"s": "Selon l'institut RMI, le monde a produit plus de 2 millions de tonnes de carburant d'aviation durable en 2026, une hausse de plus de 180 % par rapport à 2025.",
+"why": "Fait à partir d'huiles usagées ou de déchets, ce carburant pollue moins sur l'ensemble de sa vie qu'un kérosène classique. Ça reste une petite part, mais elle grandit vite.",
+"x": "Le kérosène est le carburant habituel des avions, tiré du pétrole. Le carburant durable peut être mélangé avec lui sans changer les moteurs.",
+"mots": [
+{
+"m": "Kérosène",
+"d": "le carburant des avions, fait à partir du pétrole."
+},
+{
+"m": "Carburant durable",
+"d": "un carburant fait à partir de déchets ou de plantes."
+},
+{
+"m": "RMI",
+"d": "un institut américain spécialisé dans l'énergie."
+}
+],
+"src": {
+"n": "RMI",
+"u": "https://rmi.org/resources/the-top-10-clean-energy-developments-of-2026/"
+},
+"q": "De combien a augmenté la production de carburant d'aviation durable en 2026 ?",
+"a": "De plus de 180 %",
+"w": [
+"De 2 %",
+"Elle a baissé"
+]
+}
+]
+},
 {
 "d": "2026-12-23",
 "brief": "Au Japon, Noël se fête… avec du poulet frit, depuis une pub de 1974. Et chez nous, une nouvelle garantie de 10 ans arrive en septembre 2027, mais elle n'est pas aussi magique qu'elle en a l'air.",
