@@ -1,6 +1,434 @@
 {
-"updated": "2026-12-24",
+"updated": "2026-12-25",
 "editions": [
+{
+"d": "2026-12-25",
+"brief": "Joyeux Noël ! En Corée, où tu voyages, Noël est surtout la fête des amoureux. Et bonne nouvelle pour l'an prochain : dès 2027, les nouveaux contrats d'énergie afficheront des prix plus simples à comparer.",
+"items": [
+{
+"cat": "Corée",
+"ic": "💑",
+"t": "En Corée, Noël est la fête des amoureux",
+"s": "En Corée du Sud, le 25 décembre est un jour férié, mais on le fête surtout en couple : dîner réservé des semaines à l'avance, balade sous les illuminations, petits cadeaux. Le journal JoongAng le résume : « la Saint-Valentin, avec le Père Noël ».",
+"why": "Tu voyages en Corée dans Hanami : voilà une différence étonnante avec chez nous, où Noël est d'abord une fête de famille. Là-bas, on commande aussi un gâteau de Noël et souvent du poulet frit.",
+"x": "Les grandes fêtes familiales coréennes sont plutôt Seollal (le Nouvel An lunaire) et Chuseok (la fête des récoltes). Noël, arrivé plus tard, a pris une couleur romantique.",
+"mots": [
+{
+"m": "Jour férié",
+"d": "un jour où l'on ne travaille pas."
+},
+{
+"m": "Seollal",
+"d": "le Nouvel An lunaire coréen."
+},
+{
+"m": "Chuseok",
+"d": "la fête coréenne des récoltes, en automne."
+}
+],
+"src": {
+"n": "Korea JoongAng Daily",
+"u": "https://www.koreajoongangdaily.com/news/2024-12-21/why/WHY-Valentines-Day-with-Santa-How-Christmas-became-a-couples-holiday-in-Korea/2205575"
+},
+"q": "Avec qui fête-t-on surtout Noël en Corée du Sud ?",
+"a": "En amoureux",
+"w": [
+"Avec ses collègues",
+"Seul à la maison"
+]
+},
+{
+"cat": "Archéologie",
+"ic": "🏺",
+"t": "La vraie chambre funéraire d'un pharaon retrouvée",
+"s": "Dans la pyramide du roi Sahourê, à Abousir en Égypte, une équipe égypto-allemande a montré que la salle prise pour sa chambre funéraire n'était qu'une antichambre. La vraie chambre se trouvait plus à l'ouest, cachée derrière des pierres tombées.",
+"why": "La pyramide a environ 4 500 ans. Les chercheurs y ont aussi trouvé deux grands morceaux du sarcophage en basalte du roi : la chambre avait été pillée il y a très longtemps.",
+"x": "Une antichambre, c'est une pièce d'entrée avant la pièce principale. Le sarcophage est le grand coffre de pierre où l'on posait le corps du roi.",
+"mots": [
+{
+"m": "Antichambre",
+"d": "une pièce qui précède la pièce principale."
+},
+{
+"m": "Sarcophage",
+"d": "un cercueil en pierre."
+},
+{
+"m": "Basalte",
+"d": "une roche volcanique sombre et dure."
+}
+],
+"src": {
+"n": "Euronews",
+"u": "https://euronews.com/2026/12/13/egyptian-german-team-discovers-pharaoh-sahures-original-burial-chamber-after-nearly-190-ye"
+},
+"q": "Qu'était en réalité la salle prise pour la chambre de Sahourê ?",
+"a": "Une antichambre",
+"w": [
+"Une cuisine",
+"Une écurie"
+]
+},
+{
+"cat": "Nature",
+"ic": "🦀",
+"t": "Des millions de crabes rouges en marche vers la mer",
+"s": "Sur l'île Christmas, en Australie, des dizaines de millions de crabes rouges ont commencé mi-novembre leur grande migration vers l'océan pour pondre. Routes, jardins et ponts spéciaux deviennent rouges.",
+"why": "La population compte environ 100 millions de crabes. Pour les protéger, l'île ferme des routes et a construit des ponts et des tunnels rien que pour eux.",
+"x": "Le départ dépend des premières pluies, de la Lune et des marées. Les femelles relâchent leurs œufs dans la mer, et des semaines plus tard, des milliards de bébés crabes remontent sur la plage.",
+"mots": [
+{
+"m": "Migration",
+"d": "un grand voyage d'animaux à la même période chaque année."
+},
+{
+"m": "Pondre",
+"d": "déposer ses œufs."
+},
+{
+"m": "Marée",
+"d": "la montée et la descente de la mer."
+}
+],
+"src": {
+"n": "Euronews",
+"u": "https://www.euronews.com/2026/11/16/millions-of-red-crabs-begin-annual-migration-on-australias-christmas-island"
+},
+"q": "Combien de crabes rouges vivent environ sur l'île Christmas ?",
+"a": "Environ 100 millions",
+"w": [
+"Environ 1 000",
+"Environ 10"
+]
+},
+{
+"cat": "Histoire",
+"ic": "🐟",
+"t": "Les Pictes gravaient des poissons… mais en mangeaient peu",
+"s": "Les Pictes, un peuple de l'ancienne Écosse, ont sculpté beaucoup de poissons sur leurs pierres : plus de la moitié des animaux dessinés sont aquatiques. Pourtant, l'analyse de leurs os montre qu'ils mangeaient surtout des aliments de la terre, en particulier du porc.",
+"why": "Le poisson avait donc sans doute un sens symbolique plutôt qu'alimentaire. L'étude, menée par l'université d'Aberdeen, a été publiée dans la revue Antiquity.",
+"x": "Nos os gardent une trace chimique de ce qu'on a mangé toute sa vie. En la mesurant, on peut savoir si quelqu'un mangeait beaucoup de poisson ou de viande, même 1 500 ans plus tard.",
+"mots": [
+{
+"m": "Pictes",
+"d": "un peuple du nord de l'Écosse, il y a environ 1 500 ans."
+},
+{
+"m": "Symbole",
+"d": "une image qui représente une idée."
+},
+{
+"m": "Isotope",
+"d": "une forme d'un élément chimique, qui sert d'indice dans les os."
+}
+],
+"src": {
+"n": "Université d'Aberdeen",
+"u": "https://www.abdn.ac.uk/news/26643/"
+},
+"q": "Quelle était la principale viande des Pictes selon l'étude ?",
+"a": "Le porc",
+"w": [
+"Le saumon",
+"Le canard"
+]
+},
+{
+"cat": "Espace",
+"ic": "🪐",
+"t": "Saturne, reine des lunes",
+"s": "Saturne compte 274 lunes connues, depuis la reconnaissance de 128 nouvelles lunes en 2025. C'est plus que toutes les autres planètes du système solaire réunies.",
+"why": "Jupiter, deuxième, en a environ 95. La plupart des nouvelles lunes de Saturne sont de petits cailloux de quelques kilomètres, sans doute des morceaux de lunes plus grandes cassées par des collisions.",
+"x": "On les appelle lunes « irrégulières » : elles tournent loin de la planète, sur des orbites penchées. On les a repérées en empilant beaucoup de photos d'un télescope à Hawaï.",
+"mots": [
+{
+"m": "Lune",
+"d": "un objet qui tourne autour d'une planète."
+},
+{
+"m": "Orbite",
+"d": "le chemin d'un objet autour d'un autre."
+},
+{
+"m": "Collision",
+"d": "un choc entre deux objets."
+}
+],
+"src": {
+"n": "Smithsonian",
+"u": "https://www.smithsonianmag.com/smart-news/astronomers-discover-128-new-moons-orbiting-saturn-cementing-the-planets-title-of-moon-king-180986214/"
+},
+"q": "Combien de lunes connues compte Saturne ?",
+"a": "274",
+"w": [
+"12",
+"1"
+]
+}
+],
+"be": [
+{
+"cat": "Énergie",
+"ic": "💡",
+"t": "Des factures d'énergie plus simples à comparer dès 2027",
+"s": "À partir de 2027, les nouveaux contrats de gaz et d'électricité devront afficher un prix du kWh qui inclut des coûts aujourd'hui facturés à part, et la redevance fixe sera calculée au jour près, plus par année entamée. Test-Achats salue ces nouvelles règles.",
+"why": "Comparer deux fournisseurs deviendra plus facile : un prix du kWh et une redevance annuelle. Les fournisseurs devront aussi envoyer chaque année une estimation du coût total.",
+"x": "Le kWh (kilowattheure) mesure l'énergie consommée. La redevance est une somme fixe pour les frais du fournisseur, qu'on consomme beaucoup ou peu.",
+"mots": [
+{
+"m": "kWh",
+"d": "l'unité qui mesure l'énergie consommée."
+},
+{
+"m": "Redevance",
+"d": "une somme fixe payée au fournisseur."
+},
+{
+"m": "Au prorata",
+"d": "proportionnellement au temps réel du contrat."
+}
+],
+"src": {
+"n": "Test-Achats",
+"u": "https://www.test-achats.be/maison-energie/gaz-electricite-mazout-pellets/presse/testachats-salue-les-nouvelles-regles-facture-denergie-plus-transparente"
+},
+"q": "Comment sera calculée la redevance fixe à partir de 2027 ?",
+"a": "Au jour près",
+"w": [
+"Par année entamée",
+"Elle sera doublée"
+]
+},
+{
+"cat": "Cadeaux",
+"ic": "🎁",
+"t": "Un coffret-cadeau sous le sapin ? Active-le vite",
+"s": "Selon une enquête de Test-Achats sur les coffrets Bongo, Vivabox ou Wonderbox, 65 % des problèmes signalés concernent l'activation impossible ou des bons refusés à la réservation, et 30 % des frais cachés.",
+"why": "Bon réflexe : activer le bon tôt, noter sa date de validité et garder toutes les preuves d'achat. En cas de souci, il y a en fait deux contrats : avec le vendeur du coffret et avec le prestataire.",
+"x": "Un coffret-cadeau est un bon pour une activité (resto, massage, nuit d'hôtel) chez un partenaire. Plus on attend, plus le partenaire risque d'avoir quitté la liste.",
+"mots": [
+{
+"m": "Coffret-cadeau",
+"d": "un bon d'achat pour une expérience."
+},
+{
+"m": "Prestataire",
+"d": "celui qui fournit le service, comme l'hôtel ou le restaurant."
+},
+{
+"m": "Validité",
+"d": "la période pendant laquelle le bon fonctionne."
+}
+],
+"src": {
+"n": "Test-Achats",
+"u": "https://www.test-achats.be/famille-prive/droits-des-consommateurs/news/coffrets-cadeaux-enquete"
+},
+"q": "Quel est le problème le plus fréquent avec les coffrets-cadeaux ?",
+"a": "L'activation impossible",
+"w": [
+"Le papier cadeau",
+"La couleur de la boîte"
+]
+},
+{
+"cat": "Droits",
+"ic": "🔄",
+"t": "Échanger un cadeau en magasin : une faveur, pas un droit",
+"s": "Dans l'Union européenne, un magasin n'est pas obligé d'échanger ou de rembourser un cadeau qui plaît moins : c'est un geste commercial. En revanche, pour un achat en ligne, on a 14 jours pour changer d'avis.",
+"why": "Si l'objet est cassé ou ne fonctionne pas, c'est différent : la garantie légale s'applique, en magasin comme en ligne. D'où l'intérêt de garder le ticket.",
+"x": "Le droit de rétractation, c'est la possibilité de renoncer à un achat à distance sans donner de raison. Il ne s'applique pas à tout, par exemple aux produits personnalisés.",
+"mots": [
+{
+"m": "Rétractation",
+"d": "le droit de changer d'avis après un achat en ligne."
+},
+{
+"m": "Garantie légale",
+"d": "la protection si un produit a un défaut."
+},
+{
+"m": "Geste commercial",
+"d": "une faveur que le vendeur n'est pas obligé de faire."
+}
+],
+"src": {
+"n": "Your Europe (UE)",
+"u": "https://europa.eu/youreurope/citizens/consumers/shopping/shopping-consumer-rights/index_fr.htm"
+},
+"q": "Combien de jours a-t-on pour renoncer à un achat en ligne ?",
+"a": "14 jours",
+"w": [
+"2 jours",
+"1 an"
+]
+}
+],
+"bank": [
+{
+"cat": "Crédit",
+"ic": "📝",
+"t": "Petits crédits et paiements différés mieux encadrés",
+"s": "Depuis le 20 novembre 2026, la loi belge qui transpose la nouvelle directive européenne sur le crédit à la consommation s'applique. Elle étend la protection à certains paiements différés et aux crédits de faible montant, qui y échappaient.",
+"why": "Les formules « achetez maintenant, payez plus tard » proposées avec un organisme tiers sont désormais traitées comme du crédit à la consommation, avec les mêmes obligations d'information.",
+"x": "Une directive est une règle européenne que chaque pays doit écrire dans sa propre loi : c'est la transposition. La Belgique l'a votée en juillet 2026.",
+"mots": [
+{
+"m": "Directive",
+"d": "une règle européenne que chaque pays adapte dans sa loi."
+},
+{
+"m": "Paiement différé",
+"d": "payer plus tard que l'achat."
+},
+{
+"m": "Transposer",
+"d": "écrire une règle européenne dans la loi nationale."
+}
+],
+"src": {
+"n": "CMS (cabinet d'avocats)",
+"u": "https://cms.law/fr/bel/legal-updates/les-nouvelles-regles-europeennes-en-matiere-de-credit-a-la-consommation-transposees-en-droit-belge"
+},
+"q": "Depuis quand s'appliquent les nouvelles règles belges sur le crédit à la consommation ?",
+"a": "Le 20 novembre 2026",
+"w": [
+"Le 1er janvier 2030",
+"Depuis 1990"
+]
+},
+{
+"cat": "Crédit",
+"ic": "🧑‍⚖️",
+"t": "La nouvelle directive crédit : ce qui protège mieux les clients",
+"s": "Test-Achats détaille la nouvelle directive européenne sur le crédit à la consommation : vérification plus stricte de la capacité à rembourser, informations plus claires avant de signer, et une protection qui couvre aussi les petits crédits.",
+"why": "Le but : éviter qu'un crédit facile, souvent proposé en ligne en deux clics, ne mène au surendettement.",
+"x": "Le surendettement, c'est quand on ne parvient plus à payer toutes ses dettes. La capacité de remboursement compare ce qu'on gagne et ce qu'on doit déjà.",
+"mots": [
+{
+"m": "Surendettement",
+"d": "quand on a plus de dettes qu'on ne peut payer."
+},
+{
+"m": "Capacité de remboursement",
+"d": "ce qu'on peut rembourser chaque mois sans se mettre en difficulté."
+},
+{
+"m": "Crédit à la consommation",
+"d": "un prêt pour acheter un bien ou un service, pas une maison."
+}
+],
+"src": {
+"n": "Test-Achats",
+"u": "https://www.test-achats.be/famille-prive/droits-des-consommateurs/news/nouvelle-directive-credit-a-la-consommation"
+},
+"q": "Quel risque la nouvelle directive veut-elle surtout limiter ?",
+"a": "Le surendettement",
+"w": [
+"Les pièces rouges",
+"Les cartes de fidélité"
+]
+},
+{
+"cat": "Compte",
+"ic": "🏦",
+"t": "Le service bancaire de base : un compte pour tous",
+"s": "En Belgique, toute personne qui vit légalement dans l'Union européenne a droit à un service bancaire de base : un compte avec carte de débit et virements. Depuis le 1er janvier 2026, la banque peut demander au maximum 20,34 € par an.",
+"why": "Ce plafond est adapté chaque année à l'indice des prix. Si une banque refuse ce service, on peut s'adresser au SPF Économie.",
+"x": "Un compte de base sert à recevoir son salaire ou ses allocations et à payer ses factures. Il ne permet pas de découvert : on ne peut pas dépenser plus que ce qu'on a.",
+"mots": [
+{
+"m": "Service bancaire de base",
+"d": "un compte simple garanti par la loi."
+},
+{
+"m": "Plafond",
+"d": "le montant maximum autorisé."
+},
+{
+"m": "Découvert",
+"d": "dépenser plus que l'argent sur son compte."
+}
+],
+"src": {
+"n": "Wikifin (FSMA)",
+"u": "https://www.wikifin.be/fr/budget-payer-emprunter-et-assurer/compte-vue/le-service-bancaire-de-base"
+},
+"q": "Combien coûte au maximum le service bancaire de base en 2026 ?",
+"a": "20,34 € par an",
+"w": [
+"200 € par mois",
+"Il est interdit"
+]
+}
+],
+"good": [
+{
+"cat": "Oiseaux",
+"ic": "🕊️",
+"t": "La grue du Japon n'est plus menacée",
+"s": "En mars 2026, le ministère japonais de l'Environnement a fait passer la grue du Japon de « menacée » à « quasi menacée ». On la croyait disparue au début des années 1900 ; un recensement d'hiver en a compté 1 927.",
+"why": "C'est le fruit de décennies de protection, notamment à Hokkaido, où des habitants l'ont nourrie en hiver. Au Japon, cet oiseau est un symbole de chance et de longue vie.",
+"x": "Les listes rouges classent les espèces selon leur risque de disparaître. Changer de catégorie veut dire que la population se porte mieux.",
+"mots": [
+{
+"m": "Recensement",
+"d": "un comptage."
+},
+{
+"m": "Liste rouge",
+"d": "la liste des espèces en danger."
+},
+{
+"m": "Hokkaido",
+"d": "la grande île du nord du Japon."
+}
+],
+"src": {
+"n": "nippon.com",
+"u": "https://www.nippon.com/en/japan-data/h02739/japan%E2%80%99s-red-crowned-crane-no-longer-a-threatened-species-after-years-of-conservation-eff.html"
+},
+"q": "Combien de grues du Japon a compté le recensement d'hiver ?",
+"a": "1 927",
+"w": [
+"12",
+"1 million"
+]
+},
+{
+"cat": "Espoir",
+"ic": "👶",
+"t": "Un bébé redonne espoir à un peuple d'Amazonie",
+"s": "Chez les Akuntsu, un peuple d'Amazonie brésilienne qui ne comptait plus que trois femmes, un petit garçon, Akyp, est né en décembre 2025. On pensait que ce peuple allait disparaître.",
+"why": "La présidente de la Funai, l'agence brésilienne des peuples autochtones, y voit un symbole de résistance. La famille travaille avec le peuple voisin Kanoê, celui du papa, pour transmettre ses traditions.",
+"x": "Les Akuntsu vivent sur une terre protégée depuis 2006, dans l'État du Rondônia. Protéger leur terre, c'est aussi protéger la forêt.",
+"mots": [
+{
+"m": "Peuple autochtone",
+"d": "un peuple qui vit sur sa terre depuis toujours."
+},
+{
+"m": "Funai",
+"d": "l'agence brésilienne qui protège les peuples autochtones."
+},
+{
+"m": "Amazonie",
+"d": "la grande forêt tropicale d'Amérique du Sud."
+}
+],
+"src": {
+"n": "Euronews",
+"u": "https://www.euronews.com/2026/03/02/hope-for-indigenous-peoples-an-unexpected-birth-could-bring-this-amazon-tribe-back-from-th"
+},
+"q": "Comment s'appelle le bébé né chez les Akuntsu ?",
+"a": "Akyp",
+"w": [
+"Kenji",
+"Ploeg"
+]
+}
+]
+},
 {
 "d": "2026-12-24",
 "brief": "Joyeux réveillon ! Il y a 208 ans, ce soir-là, on chantait « Douce nuit » pour la première fois. Et chez nous, Noël s'annonce parmi les plus doux jamais mesurés, autour de 12 à 13 °C.",

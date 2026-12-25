@@ -28,6 +28,8 @@ NOC.coree=[
 NOC.coree.forEach(s=>s.col='#4f8a78');
 // Une phrase en plus (w2), affichée sous le mot de l'étape quand elle existe.
 [["예뻐요","yeppeoyo","c'est joli"],["안녕히 계세요","annyeonghi gyeseyo","au revoir (à quelqu'un qui reste)"],["같이 가요","gachi gayo","allons-y ensemble"],["아름다워요","areumdawoyo","c'est magnifique"]].forEach((w,i)=>{if(NOC.coree[i])NOC.coree[i].w2=w});
+// Étapes 5 à 8 (Suwon, Nami, Seoraksan, Gangneung).
+[["맛있게 드세요","masitge deuseyo","bon appétit"],["천천히","cheoncheonhi","doucement, sans se presser"],["힘내세요","himnaeseyo","courage !"],["커피 한 잔 주세요","keopi han jan juseyo","un café, s'il vous plaît"]].forEach((w,i)=>{const s=NOC.coree[i+4];if(s&&!s.w2)s.w2=w});
 
 const H=()=>S.hn;
 const I=f=>`img/${f}.webp`;

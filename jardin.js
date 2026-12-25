@@ -12,6 +12,8 @@ NOC.cwThemes=[
  ["HELLO","Bonjour en anglais"]
 ]},
 {id:"hiver",n:"Noël d'hiver",k:"雪",mots:[
+ ["AMOUREUX","Avec eux, on fête Noël en Corée"],
+ ["COFFRET","Cadeau-expérience à activer vite"],
  ["TREVE","Pause des combats à Noël 1914"],
  ["RADAR","Le NORAD s'en sert pour « suivre » le Père Noël"],
  ["CHAPELLE","Elle remplace l'église de « Douce nuit »"],
@@ -24,6 +26,7 @@ NOC.cwThemes=[
  ["ECHARPE","Chun en porte une en hiver"],["BOUGIE","Petite flamme de l'Avent"]
 ]},
 {id:"japon",n:"Japon",k:"日",mots:[
+ ["HOKKAIDO","Île du nord où dansent les grues"],
  ["POULET","Plat de Noël au Japon depuis 1974"],
  ["TOJI","Solstice d'hiver japonais"],
  ["YUZU","Agrume qu'on fait flotter dans le bain du solstice"],
@@ -43,6 +46,8 @@ NOC.cwThemes=[
  ["ROBOT","Il a opéré un œil à Bruxelles, une première"],
  ["BRUXELLES","Capitale de l'Europe"],["ATOMIUM","Neuf boules d'acier géantes"],["TINTIN","Reporter à la houppe"],["GAND","Ville des comtes et des Floralies"],["BRUGES","Venise du Nord"],["LIEGE","Cité ardente sur la Meuse"],["PRALINE","Chocolat fourré inventé à Bruxelles"],["FRITES","Cuites deux fois, servies en cornet"],["MANNEKEN","Petit bonhomme qui fait pipi"],["ARDENNES","Forêts et collines du sud"],["MEUSE","Fleuve de Namur et Liège"],["SAXOPHONE","Instrument inventé par Adolphe Sax"],["SCHTROUMPF","Petit être bleu de Peyo"],["ANVERS","Port et capitale du diamant"],["CHICON","Endive, en Belgique"]]},
 {id:"nature",n:"Au jardin",k:"花",mots:[
+ ["CRABE","Rouge, il migre par millions sur l'île Christmas"],
+ ["GRUE","Oiseau du Japon qui n'est plus menacé"],
  ["RAINETTE","Grenouille aux cuisses qui brillent comme une opale"],
  ["OPALE","Pierre aux reflets changeants"],
  ["TORTUE","Elle pond sur la plage où elle est née"],
@@ -54,6 +59,7 @@ NOC.cwThemes=[
  ["HOUX","Feuilles piquantes et boules rouges de l'hiver"], ["GUI","On s'embrasse dessous au Nouvel An"],
  ["ABEILLE","Elle butine et fait le miel"],["LAVANDE","Fleur violette de Provence"],["PIVOINE","Grosse fleur ronde de mai"],["HERISSON","Petit mammifère piquant qui mange les limaces"],["ROSEE","Gouttes du petit matin"],["TULIPE","Fleur emblème des Pays-Bas"],["ERABLE","Arbre aux feuilles rouges en automne"],["PAPILLON","Il sort de sa chrysalide"],["LUCIOLE","Insecte qui brille la nuit"],["MOUSSE","Tapis vert à l'ombre"],["BAMBOU","Il pousse de plus d'un mètre par jour"],["GLYCINE","Grappes mauves sur la pergola"],["COCCINELLE","Rouge à points noirs"],["JASMIN","Fleur blanche très parfumée"],["ARROSOIR","Pour donner à boire aux plantes"]]},
 {id:"voyage",n:"En voyage",k:"旅",mots:[
+ ["COREE","Pays où Noël se fête en couple"],
  ["TROIE","Cité antique où dormirait Ajax"],
  ["COLISEE","Arène de Rome, 50 000 spectateurs"], ["HANOK","Maison coréenne aux toits de tuiles courbes"],
  ["GARE","Là où tu attends le train"],
@@ -77,6 +83,8 @@ NOC.cwThemes=[
  ["PIANO","En italien, il veut dire « doucement »"],
  ["SYNONYME","Mot de même sens"],["VERBE","Il se conjugue"],["ACCENT","Aigu, grave ou circonflexe"],["RIME","Sons qui se répondent en fin de vers"],["DICTEE","Exercice où l'on écrit ce qu'on entend"],["VIRGULE","Petite pause dans la phrase"],["ADJECTIF","Il qualifie le nom"],["PROVERBE","Petite phrase de sagesse populaire"],["ROMAN","Long récit de fiction"],["POEME","Texte en vers"],["ALPHABET","De A à Z"],["ANAGRAMME","CHIEN en est une de NICHE"],["LETTRE","On la cachette avec un sceau"],["CONTE","Il était une fois"]]},
 {id:"sciences",n:"Ciel & sciences",k:"星",mots:[
+ ["PYRAMIDE","Celle de Sahourê cachait sa vraie chambre"],
+ ["PICTES","Peuple écossais qui gravait des poissons"],
  ["BENNU","Astéroïde au « thé » plein de phosphore"],
  ["PHOSPHORE","Élément de l'ADN trouvé sur Bennu"],
  ["GAIA","Télescope qui a compté 2,8 milliards d'étoiles"],
@@ -96,6 +104,9 @@ NOC.cwThemes=[
 
 // Curiosités en plus (7 par jour, ces nouvelles s'ajoutent à la rotation)
 NOC.curiosites.push(
+{c:"Corée",t:"En Corée du Sud, le 25 décembre est férié, mais c'est surtout une fête d'amoureux : on l'appelle parfois « la Saint-Valentin avec le Père Noël »."},
+{c:"Nature",t:"Sur l'île Christmas, en Australie, on ferme des routes et on a construit des ponts rien que pour laisser passer des millions de crabes rouges."},
+{c:"Espace",t:"Saturne a 274 lunes connues : plus que toutes les autres planètes du système solaire réunies."},
 {c:"Noël",t:"« Douce nuit » a été chanté pour la première fois le 24 décembre 1818, à Oberndorf, en Autriche, avec une simple guitare pour accompagnement."},
 {c:"Cyber",t:"Pour retenir les 3 facteurs d'authentification : la tête (ce que je sais), la poche (ce que je possède), le corps (ce que je suis)."},
 {c:"Espace",t:"Pour sortir les molécules des grains de l'astéroïde Bennu, des chercheurs les ont fait infuser dans l'eau : ils appellent ça le « thé de Bennu »."},
@@ -138,6 +149,9 @@ NOC.curiosites.push(
 
 // Culture générale en plus (10 par jour, avec le quiz du lendemain)
 NOC.culture.push(
+{c:"Histoire",t:"Les Pictes, ancien peuple d'Écosse, sculptaient beaucoup de poissons sur leurs pierres, mais mangeaient surtout du porc.",q:"Qu'est-ce que les Pictes sculptaient beaucoup sans en manger souvent ?",a:"Des poissons",w:["Des pommes","Des fromages"]},
+{c:"Égypte",t:"Dans la pyramide de Sahourê, la salle qu'on croyait être la chambre funéraire n'était qu'une antichambre.",q:"Dans quel pays se trouve la pyramide de Sahourê ?",a:"L'Égypte",w:["Le Mexique","La Grèce"]},
+{c:"Japon",t:"La grue du Japon, symbole de chance et de longue vie, est passée de « menacée » à « quasi menacée » en 2026.",q:"Quel oiseau japonais n'est plus classé « menacé » depuis 2026 ?",a:"La grue du Japon",w:["Le flamant rose","Le pingouin"]},
 {c:"Histoire",t:"La trêve de Noël de 1914 a vu des soldats britanniques et allemands fraterniser près de Ploegsteert, en Belgique.",q:"En quelle année a eu lieu la trêve de Noël dans les tranchées ?",a:"1914",w:["1870","1944"]},
 {c:"Espace",t:"Gaia, le télescope de l'Agence spatiale européenne, mesure la position et le mouvement de milliards d'étoiles de la Voie lactée.",q:"Que cartographie le télescope Gaia ?",a:"Les étoiles de la Voie lactée",w:["Les fonds marins","Les nuages de la Terre"]},
 {c:"Traditions",t:"Le NORAD « suit » le Père Noël chaque 24 décembre depuis un faux numéro dans une pub de 1955.",q:"Quelle organisation militaire « suit » le Père Noël chaque année ?",a:"Le NORAD",w:["L'OTAN","La NASA"]},
