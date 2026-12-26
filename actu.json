@@ -1,6 +1,434 @@
 {
-"updated": "2026-12-25",
+"updated": "2026-12-26",
 "editions": [
+{
+"d": "2026-12-26",
+"brief": "Après Noël, un réflexe utile : après les fuites de données chez Carrefour et IKEA, méfie-toi des messages qui connaissent déjà ton nom. Et les soldes d'hiver commencent le samedi 2 janvier.",
+"items": [
+{
+"cat": "Traditions",
+"ic": "📦",
+"t": "Pourquoi le 26 décembre s'appelle « Boxing Day »",
+"s": "Au Royaume-Uni, au Canada ou en Australie, le lendemain de Noël s'appelle Boxing Day. Le nom ne vient pas de la boxe, mais des « boîtes » : les historiens ne sont pas d'accord sur l'origine exacte, mais toutes les pistes parlent de dons et de cadeaux.",
+"why": "Le 26 décembre est aussi la fête de saint Étienne. Ce jour-là, on donnait aux pauvres l'argent des troncs des églises, ou des boîtes de cadeaux aux domestiques et aux commerçants. Aujourd'hui, c'est surtout un jour de soldes et de sport.",
+"x": "En Belgique, le 26 décembre n'est pas un jour férié légal. En Irlande, on l'appelle le « Saint Stephen's Day ».",
+"mots": [
+{
+"m": "Boxing Day",
+"d": "le nom anglais du 26 décembre."
+},
+{
+"m": "Saint Étienne",
+"d": "un saint chrétien fêté le 26 décembre."
+},
+{
+"m": "Tronc",
+"d": "une boîte à dons dans une église."
+}
+],
+"src": {
+"n": "National Geographic",
+"u": "https://www.nationalgeographic.com/history/article/boxing-day-history-traditions"
+},
+"q": "D'où vient le nom « Boxing Day » ?",
+"a": "De boîtes de dons et de cadeaux",
+"w": [
+"Des combats de boxe",
+"D'un roi appelé Box"
+]
+},
+{
+"cat": "Nature",
+"ic": "🐭",
+"t": "Une musaraigne plus légère qu'un bonbon : nouveau mammifère aux États-Unis",
+"s": "Des chercheurs de l'université du Colorado ont décrit une nouvelle espèce de musaraigne, Sorex miipuvuchi. Elle pèse à peu près le poids d'une seule cacahuète enrobée de chocolat.",
+"why": "C'est le premier nouveau mammifère terrestre décrit aux États-Unis depuis une souris en 1938. Une biologiste l'a repérée grâce à un crâne minuscule aux dents étranges, puis des scanners et l'ADN l'ont confirmé.",
+"x": "Une musaraigne ressemble à une souris, mais c'est une cousine des taupes et des hérissons. Son nom vient du mot ute qui veut dire « tout petit », choisi avec la communauté ute.",
+"mots": [
+{
+"m": "Musaraigne",
+"d": "un tout petit mammifère au museau pointu."
+},
+{
+"m": "Espèce",
+"d": "un groupe d'êtres vivants qui se ressemblent et se reproduisent entre eux."
+},
+{
+"m": "Ute",
+"d": "un peuple amérindien de l'ouest des États-Unis."
+}
+],
+"src": {
+"n": "Smithsonian",
+"u": "https://smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064"
+},
+"q": "Grâce à quoi a-t-on repéré la nouvelle musaraigne ?",
+"a": "Un crâne minuscule aux dents étranges",
+"w": [
+"Un cri très fort",
+"Une photo satellite"
+]
+},
+{
+"cat": "Océan",
+"ic": "🌊",
+"t": "57 espèces nouvelles dans un canyon sous la mer",
+"s": "Au large de l'Argentine, le canyon sous-marin de Mar del Plata plonge à plus de 3 500 mètres. Des scientifiques y ont repéré 57 espèces nouvelles pour la science : concombres de mer, coraux, petits crustacés.",
+"why": "L'expédition avait été filmée en direct et une étoile de mer rose ressemblant à un personnage de dessin animé avait fait le tour d'internet. Elle n'était pas nouvelle, mais d'autres animaux l'étaient.",
+"x": "Un canyon sous-marin est une vallée profonde creusée dans le fond de l'océan. Celui-ci est presque deux fois plus profond que le Grand Canyon américain.",
+"mots": [
+{
+"m": "Canyon",
+"d": "une vallée très profonde aux parois raides."
+},
+{
+"m": "Concombre de mer",
+"d": "un animal marin mou en forme de tube."
+},
+{
+"m": "Crustacé",
+"d": "un animal à carapace, comme le crabe ou la crevette."
+}
+],
+"src": {
+"n": "Mongabay",
+"u": "https://news.mongabay.com/2026/10/patrick-sea-star-went-viral-but-argentine-deep-sea-canyon-held-57-new-species/"
+},
+"q": "Combien d'espèces nouvelles a-t-on repérées dans le canyon argentin ?",
+"a": "57",
+"w": [
+"3",
+"5 000"
+]
+},
+{
+"cat": "Animaux",
+"ic": "🐒",
+"t": "Un singe aux lèvres orange découvert au Congo",
+"s": "Des chercheurs ont décrit une nouvelle espèce de singe en République démocratique du Congo : le colobe Likweli (Colobus congoensis). On le reconnaît à la fourrure orange autour de sa bouche.",
+"why": "C'est seulement la cinquième nouvelle espèce de singe africain découverte en 75 ans. Il vit dans une petite zone de forêt entre deux rivières, et les auteurs proposent de le classer « en danger ».",
+"x": "Pour être sûrs, les chercheurs ont comparé son apparence, son ADN et ses cris. Les premiers indices dataient d'une photo prise en 2008.",
+"mots": [
+{
+"m": "Colobe",
+"d": "un singe d'Afrique qui vit dans les arbres."
+},
+{
+"m": "ADN",
+"d": "le code génétique des êtres vivants."
+},
+{
+"m": "En danger",
+"d": "une catégorie d'espèce qui risque de disparaître."
+}
+],
+"src": {
+"n": "Yale News",
+"u": "https://news.yale.edu/2026/07/15/meet-likweli-new-monkey-species-discovered-congo-basin"
+},
+"q": "Comment reconnaît-on le colobe Likweli ?",
+"a": "À la fourrure orange autour de sa bouche",
+"w": [
+"À sa queue bleue",
+"À ses ailes"
+]
+},
+{
+"cat": "Animaux",
+"ic": "🐆",
+"t": "Les panthères des neiges mieux comptées",
+"s": "Le 3 décembre, l'UICN a publié l'évaluation la plus complète jamais faite sur la panthère des neiges : environ 6 118 adultes vivraient à l'état sauvage, entre 5 352 et 7 006.",
+"why": "C'est plus que l'ancienne estimation, mais attention : ce sont de meilleures méthodes de comptage, pas plus d'animaux. L'UICN prévoit même que leur nombre baisse.",
+"x": "La panthère des neiges vit dans les hautes montagnes d'Asie. La Chine en abrite la plus grande partie, environ 5 000 selon ses propres chiffres.",
+"mots": [
+{
+"m": "UICN",
+"d": "l'Union internationale pour la conservation de la nature."
+},
+{
+"m": "Estimation",
+"d": "un calcul approché."
+},
+{
+"m": "État sauvage",
+"d": "en liberté dans la nature."
+}
+],
+"src": {
+"n": "BBC Wildlife",
+"u": "https://www.discoverwildlife.com/animal-facts/snow-leopard-iucn-global-assessment"
+},
+"q": "Pourquoi l'estimation des panthères des neiges est-elle plus haute ?",
+"a": "On compte mieux",
+"w": [
+"Il y en a deux fois plus",
+"On en a cloné"
+]
+}
+],
+"be": [
+{
+"cat": "Soldes",
+"ic": "🛍️",
+"t": "Les soldes d'hiver commencent le samedi 2 janvier",
+"s": "En Belgique, les soldes d'hiver 2027 auront lieu du samedi 2 au dimanche 31 janvier. La règle : ils débutent le 3 janvier, sauf si c'est un dimanche, comme en 2027 : on avance alors d'un jour.",
+"why": "Avant les soldes, il y a une période d'attente pour les vêtements, chaussures et maroquinerie : les magasins ne peuvent pas annoncer de réductions, pour qu'on compare des vrais prix.",
+"x": "Pendant les soldes, le prix de référence barré doit être le prix le plus bas pratiqué pendant le mois précédent : ça empêche les fausses réductions.",
+"mots": [
+{
+"m": "Soldes",
+"d": "une période officielle de prix réduits."
+},
+{
+"m": "Période d'attente",
+"d": "les semaines sans annonces de promotions avant les soldes."
+},
+{
+"m": "Prix de référence",
+"d": "l'ancien prix barré, qui doit être réel."
+}
+],
+"src": {
+"n": "Ville de Bruxelles",
+"u": "https://www.bruxelles.be/soldes"
+},
+"q": "Quand commencent les soldes d'hiver 2027 en Belgique ?",
+"a": "Le samedi 2 janvier",
+"w": [
+"Le 26 décembre",
+"Le 1er mars"
+]
+},
+{
+"cat": "Cyber",
+"ic": "🛒",
+"t": "Carrefour : des données de la carte de fidélité copiées",
+"s": "Le 20 décembre, Carrefour Belgique a annoncé que des données du programme Bonus Card ont peut-être été copiées : nom, adresse, langue, date de naissance, téléphone et e-mail. Pas de mots de passe, et aucune fraude détectée à ce moment-là.",
+"why": "Le risque : des messages piégés très crédibles, qui connaissent ton nom. Carrefour rappelle qu'il ne demande jamais de mot de passe, de code PIN ni de coordonnées bancaires.",
+"x": "Une fuite de données, c'est quand des informations personnelles sortent d'une entreprise sans autorisation. Les pirates s'en servent pour rendre leurs arnaques plus convaincantes.",
+"mots": [
+{
+"m": "Fuite de données",
+"d": "des informations volées ou copiées sans autorisation."
+},
+{
+"m": "Carte de fidélité",
+"d": "une carte qui donne des avantages dans un magasin."
+},
+{
+"m": "Code PIN",
+"d": "le code secret de ta carte bancaire."
+}
+],
+"src": {
+"n": "La Libre (Belga)",
+"u": "https://www.lalibre.be/dernieres-depeches/2026/12/20/le-programme-de-fidelite-de-carrefour-belgique-cible-dune-attaque-informatique-5MC37OV7A5EADDYOJAVWFJ2KRA/"
+},
+"q": "Que Carrefour ne demande-t-il jamais par message ?",
+"a": "Un mot de passe ou un code PIN",
+"w": [
+"Ton avis sur un produit",
+"Rien, il demande tout"
+]
+},
+{
+"cat": "Cyber",
+"ic": "🪑",
+"t": "IKEA : noms et e-mails de 935 710 clients belges exposés",
+"s": "Une cyberattaque chez Yotpo, une société qui gère les avis clients pour IKEA, a exposé les noms et adresses e-mail de 935 710 clients belges. IKEA précise qu'aucune donnée de paiement n'est concernée.",
+"why": "Si tu as laissé un avis sur un meuble IKEA, sois attentive aux e-mails qui reprennent ce sujet et demandent de cliquer ou de payer.",
+"x": "Un prestataire, c'est une autre entreprise qui travaille pour la marque. Une attaque contre lui peut toucher les clients de la marque, même si la marque elle-même n'a pas été piratée.",
+"mots": [
+{
+"m": "Prestataire",
+"d": "une entreprise qui rend un service à une autre."
+},
+{
+"m": "Cyberattaque",
+"d": "une attaque informatique."
+},
+{
+"m": "Avis client",
+"d": "un commentaire laissé après un achat."
+}
+],
+"src": {
+"n": "La Libre (Belga)",
+"u": "https://www.lalibre.be/dernieres-depeches/2026/12/21/une-cyberattaque-expose-les-donnees-personnelles-de-clients-dikea-BUX5HE23CNFABB7AHLICPOKL64/"
+},
+"q": "Quelles données IKEA dit-elle épargnées ?",
+"a": "Les données de paiement",
+"w": [
+"Les noms",
+"Les e-mails"
+]
+}
+],
+"bank": [
+{
+"cat": "Fraude",
+"ic": "🎄",
+"t": "Le jour de Noël, record de fraude à la carte",
+"s": "Selon Mastercard, parmi les fêtes de fin d'année étudiées en 2025, c'est le jour de Noël qui a eu le plus haut taux de fraude, devant le Cyber Monday, le Black Friday, la veille de Noël et le réveillon du Nouvel An.",
+"why": "Les achats diminuent ce jour-là, mais les fraudeurs, eux, continuent. Les jours de fête restent un bon moment pour jeter un œil aux opérations de sa carte.",
+"x": "Le taux de fraude, c'est la part des paiements frauduleux parmi tous les paiements. Moins d'achats honnêtes et autant d'escrocs : le taux monte.",
+"mots": [
+{
+"m": "Taux de fraude",
+"d": "la part de paiements frauduleux."
+},
+{
+"m": "Cyber Monday",
+"d": "un lundi de promotions en ligne fin novembre."
+},
+{
+"m": "Opération",
+"d": "un paiement ou un retrait sur ton compte."
+}
+],
+"src": {
+"n": "Mastercard Belgique",
+"u": "https://www.mastercard.com/be/fr/Actualités-et-tendances/stories/2026/mastercard-holiday-fraud-risk.html"
+},
+"q": "Quel jour a eu le plus haut taux de fraude selon Mastercard ?",
+"a": "Le jour de Noël",
+"w": [
+"Le 14 février",
+"Le 1er mai"
+]
+},
+{
+"cat": "Mules",
+"ic": "🧑‍🎓",
+"t": "Mules financières : moins de jeunes acceptent, mais encore trop",
+"s": "Selon un sondage Febelfin publié le 4 décembre, 47 % des jeunes approchés par des fraudeurs pour devenir « mule financière » acceptent. C'est 13 points de moins qu'un an plus tôt, une baisse « encourageante, mais insuffisante ».",
+"why": "Seul un jeune sur quatre sait ce qu'est une mule financière. 7 % des 16-30 ans disent avoir déjà été approchés directement.",
+"x": "Une mule financière prête son compte bancaire à des escrocs contre un peu d'argent, pour faire passer de l'argent volé. C'est illégal, et la mule peut être poursuivie.",
+"mots": [
+{
+"m": "Mule financière",
+"d": "quelqu'un qui prête son compte à des criminels."
+},
+{
+"m": "Febelfin",
+"d": "la fédération des banques belges."
+},
+{
+"m": "Blanchiment",
+"d": "faire passer de l'argent sale pour de l'argent propre."
+}
+],
+"src": {
+"n": "DH (Belga)",
+"u": "https://www.dhnet.be/dernieres-depeches/2026/12/04/les-jeunes-acceptent-un-peu-moins-dendosser-le-role-de-mule-financiere-AYURIPC4U5GKFNWUZAT6WWYF7A/"
+},
+"q": "Quelle part des jeunes approchés accepte de devenir mule ?",
+"a": "47 %",
+"w": [
+"1 %",
+"99 %"
+]
+},
+{
+"cat": "Réflexes",
+"ic": "🛡️",
+"t": "Quand les pirates connaissent déjà ton nom et ta banque",
+"s": "Après la vague de cyberattaques de décembre (Carrefour, IKEA, SPF Finances), la DH rappelle les bons réflexes. Au SPF Finances, quelque 600 000 personnes sont concernées, dont 27 000 avec leur adresse et leur numéro de compte.",
+"why": "Un message qui connaît ton nom n'est pas une preuve qu'il est vrai. bpost, par exemple, ne réclame jamais d'argent pendant la livraison d'un envoi venant de l'Union européenne.",
+"x": "Le bon réflexe : ne jamais cliquer sur un lien reçu, mais aller soi-même sur l'appli ou le site officiel. Un message suspect peut être transféré à suspect@safeonweb.be.",
+"mots": [
+{
+"m": "SPF Finances",
+"d": "l'administration fédérale des impôts."
+},
+{
+"m": "Numéro de compte",
+"d": "l'IBAN, l'identifiant de ton compte bancaire."
+},
+{
+"m": "Safeonweb",
+"d": "le site belge officiel de la cybersécurité pour tous."
+}
+],
+"src": {
+"n": "DH",
+"u": "https://www.dhnet.be/actu/belgique/2026/12/23/carrefour-bpost-ikea-comment-se-proteger-quand-les-pirates-connaissent-deja-votre-nom-et-meme-votre-banque-une-attaque-surviendra-cest-certain-4NWJOLP4NZD5PG2QS772EXNEEA/"
+},
+"q": "bpost réclame-t-il de l'argent pendant la livraison d'un colis venant de l'UE ?",
+"a": "Non, jamais",
+"w": [
+"Oui, toujours",
+"Seulement à Noël"
+]
+}
+],
+"good": [
+{
+"cat": "Tigres",
+"ic": "🐯",
+"t": "Les tigres de Thaïlande reprennent du terrain",
+"s": "En 2026, le gouvernement thaïlandais a annoncé une nouvelle estimation de 210 tigres sauvages, contre 148 à 189 en 2022. Dans le grand complexe forestier de l'Ouest, ils sont passés d'environ 40 en 2007 à plus de 140 en 2024.",
+"why": "Des tigres se reproduisent même à nouveau dans une réserve où ils avaient disparu, dix ans après qu'on y a fait revenir leurs proies.",
+"x": "Pour qu'un tigre revienne, il faut d'abord des proies : cerfs, sangliers. Protéger la forêt et lutter contre le braconnage, c'est ce qui a marché.",
+"mots": [
+{
+"m": "Proie",
+"d": "un animal chassé par un autre."
+},
+{
+"m": "Braconnage",
+"d": "la chasse illégale."
+},
+{
+"m": "Réserve",
+"d": "une zone protégée pour la nature."
+}
+],
+"src": {
+"n": "Mongabay",
+"u": "https://news.mongabay.com/2026/11/tigers-reclaim-lost-territory-in-thailand-as-conservation-efforts-start-to-pay-off/"
+},
+"q": "Combien de tigres sauvages compte la Thaïlande selon l'estimation de 2026 ?",
+"a": "210",
+"w": [
+"2",
+"10 000"
+]
+},
+{
+"cat": "Reptiles",
+"ic": "🦎",
+"t": "Plus de 1 000 iguanes de Jamaïque rendus à la nature",
+"s": "L'iguane de Jamaïque, qu'on croyait disparu jusqu'en 1990, a franchi un cap : en novembre, de nouveaux lâchers dans les collines de Hellshire ont porté à plus de 1 000 le nombre d'iguanes relâchés.",
+"why": "Les bébés sont élevés au zoo de Kingston jusqu'à ce qu'ils puissent se défendre, puis libérés. L'espèce reste en danger critique, mais elle revient de loin.",
+"x": "Les mangoustes et les chats, arrivés avec les humains, mangent les œufs et les jeunes iguanes. C'est pour ça qu'on les protège pendant leurs premières années.",
+"mots": [
+{
+"m": "Lâcher",
+"d": "remettre un animal en liberté."
+},
+{
+"m": "Danger critique",
+"d": "le plus haut niveau de menace avant l'extinction."
+},
+{
+"m": "Mangouste",
+"d": "un petit carnivore introduit en Jamaïque."
+}
+],
+"src": {
+"n": "The Gleaner",
+"u": "https://jamaica-gleaner.com/article/news/20261110/fight-survival-continues-jcan-iguana-recovery-reaches-1000"
+},
+"q": "Jusqu'à quand croyait-on l'iguane de Jamaïque disparu ?",
+"a": "1990",
+"w": [
+"1914",
+"2026"
+]
+}
+]
+},
 {
 "d": "2026-12-25",
 "brief": "Joyeux Noël ! En Corée, où tu voyages, Noël est surtout la fête des amoureux. Et bonne nouvelle pour l'an prochain : dès 2027, les nouveaux contrats d'énergie afficheront des prix plus simples à comparer.",

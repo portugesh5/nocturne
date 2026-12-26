@@ -4,6 +4,8 @@
 "use strict";
 NOC.cwThemes=[
 {id:"appris",n:"Ce que tu as appris",k:"学",mots:[
+ ["FIDELITE","Carte dont les données ont fuité chez Carrefour"],
+ ["MULE","Qui prête son compte aux escrocs"],
  ["FACTEUR","Tête, poche ou corps, pour prouver qui tu es"],
  ["GLUCIDES","4 kcal par gramme, énergie rapide"],["LIPIDES","9 kcal par gramme, le plus gros chiffre"],["PROTEINES","4 kcal par gramme, elles construisent"],
  ["GLYCEMIE","Le sucre dans le sang"],["INSULINE","Elle ramène le sucre du sang"],["ASSIETTE","Moitié légumes, quart protéines, quart féculents"],
@@ -12,6 +14,8 @@ NOC.cwThemes=[
  ["HELLO","Bonjour en anglais"]
 ]},
 {id:"hiver",n:"Noël d'hiver",k:"雪",mots:[
+ ["SOLDES","Elles commencent le 2 janvier"],
+ ["ETIENNE","Saint fêté le 26 décembre"],
  ["AMOUREUX","Avec eux, on fête Noël en Corée"],
  ["COFFRET","Cadeau-expérience à activer vite"],
  ["TREVE","Pause des combats à Noël 1914"],
@@ -46,6 +50,9 @@ NOC.cwThemes=[
  ["ROBOT","Il a opéré un œil à Bruxelles, une première"],
  ["BRUXELLES","Capitale de l'Europe"],["ATOMIUM","Neuf boules d'acier géantes"],["TINTIN","Reporter à la houppe"],["GAND","Ville des comtes et des Floralies"],["BRUGES","Venise du Nord"],["LIEGE","Cité ardente sur la Meuse"],["PRALINE","Chocolat fourré inventé à Bruxelles"],["FRITES","Cuites deux fois, servies en cornet"],["MANNEKEN","Petit bonhomme qui fait pipi"],["ARDENNES","Forêts et collines du sud"],["MEUSE","Fleuve de Namur et Liège"],["SAXOPHONE","Instrument inventé par Adolphe Sax"],["SCHTROUMPF","Petit être bleu de Peyo"],["ANVERS","Port et capitale du diamant"],["CHICON","Endive, en Belgique"]]},
 {id:"nature",n:"Au jardin",k:"花",mots:[
+ ["MUSARAIGNE","Petite, elle pèse le poids d'une cacahuète"],
+ ["COLOBE","Singe du Congo aux lèvres orange"],
+ ["IGUANE","Plus de 1 000 relâchés en Jamaïque"],
  ["CRABE","Rouge, il migre par millions sur l'île Christmas"],
  ["GRUE","Oiseau du Japon qui n'est plus menacé"],
  ["RAINETTE","Grenouille aux cuisses qui brillent comme une opale"],
@@ -83,6 +90,7 @@ NOC.cwThemes=[
  ["PIANO","En italien, il veut dire « doucement »"],
  ["SYNONYME","Mot de même sens"],["VERBE","Il se conjugue"],["ACCENT","Aigu, grave ou circonflexe"],["RIME","Sons qui se répondent en fin de vers"],["DICTEE","Exercice où l'on écrit ce qu'on entend"],["VIRGULE","Petite pause dans la phrase"],["ADJECTIF","Il qualifie le nom"],["PROVERBE","Petite phrase de sagesse populaire"],["ROMAN","Long récit de fiction"],["POEME","Texte en vers"],["ALPHABET","De A à Z"],["ANAGRAMME","CHIEN en est une de NICHE"],["LETTRE","On la cachette avec un sceau"],["CONTE","Il était une fois"]]},
 {id:"sciences",n:"Ciel & sciences",k:"星",mots:[
+ ["CANYON","Sous la mer, il cachait 57 espèces nouvelles"],
  ["PYRAMIDE","Celle de Sahourê cachait sa vraie chambre"],
  ["PICTES","Peuple écossais qui gravait des poissons"],
  ["BENNU","Astéroïde au « thé » plein de phosphore"],
@@ -104,6 +112,9 @@ NOC.cwThemes=[
 
 // Curiosités en plus (7 par jour, ces nouvelles s'ajoutent à la rotation)
 NOC.curiosites.push(
+{c:"Traditions",t:"« Boxing Day », le nom anglais du 26 décembre, ne vient pas de la boxe mais des boîtes de dons et de cadeaux."},
+{c:"Nature",t:"La nouvelle musaraigne Sorex miipuvuchi pèse à peu près le poids d'une seule cacahuète enrobée de chocolat."},
+{c:"Japon",t:"« Tombe sept fois, relève-toi huit » : un proverbe japonais qui dit qu'il faut toujours se relever une fois de plus."},
 {c:"Corée",t:"En Corée du Sud, le 25 décembre est férié, mais c'est surtout une fête d'amoureux : on l'appelle parfois « la Saint-Valentin avec le Père Noël »."},
 {c:"Nature",t:"Sur l'île Christmas, en Australie, on ferme des routes et on a construit des ponts rien que pour laisser passer des millions de crabes rouges."},
 {c:"Espace",t:"Saturne a 274 lunes connues : plus que toutes les autres planètes du système solaire réunies."},
@@ -149,6 +160,9 @@ NOC.curiosites.push(
 
 // Culture générale en plus (10 par jour, avec le quiz du lendemain)
 NOC.culture.push(
+{c:"Animaux",t:"Le colobe Likweli, découvert au Congo, n'est que la cinquième nouvelle espèce de singe africain en 75 ans.",q:"Dans quel pays vit le colobe Likweli ?",a:"La République démocratique du Congo",w:["Le Brésil","L'Inde"]},
+{c:"Animaux",t:"Il resterait environ 6 118 panthères des neiges adultes à l'état sauvage, surtout dans les montagnes d'Asie.",q:"Où vit la panthère des neiges ?",a:"Dans les hautes montagnes d'Asie",w:["Dans le désert du Sahara","Sur la banquise"]},
+{c:"Corée",t:"Le proverbe coréen « 시작이 반이다 » veut dire : commencer, c'est déjà la moitié du travail.",q:"Selon le proverbe coréen, commencer, c'est déjà…",a:"La moitié du travail",w:["Une erreur","La fin du travail"]},
 {c:"Histoire",t:"Les Pictes, ancien peuple d'Écosse, sculptaient beaucoup de poissons sur leurs pierres, mais mangeaient surtout du porc.",q:"Qu'est-ce que les Pictes sculptaient beaucoup sans en manger souvent ?",a:"Des poissons",w:["Des pommes","Des fromages"]},
 {c:"Égypte",t:"Dans la pyramide de Sahourê, la salle qu'on croyait être la chambre funéraire n'était qu'une antichambre.",q:"Dans quel pays se trouve la pyramide de Sahourê ?",a:"L'Égypte",w:["Le Mexique","La Grèce"]},
 {c:"Japon",t:"La grue du Japon, symbole de chance et de longue vie, est passée de « menacée » à « quasi menacée » en 2026.",q:"Quel oiseau japonais n'est plus classé « menacé » depuis 2026 ?",a:"La grue du Japon",w:["Le flamant rose","Le pingouin"]},

@@ -91,6 +91,12 @@ NOC.curiosites=[
 
 /* ---------- Sagesse : omikuji (proverbes et citations) ---------- */
 NOC.sagesse=[
+{s:"Japon",t:"Tombe sept fois, relève-toi huit.",a:"Proverbe japonais (Nana korobi ya oki)",m:"Ce n'est pas la chute qui compte, c'est de te relever : une fois de plus que tu tombes."},
+{s:"Japon",t:"Même les singes tombent des arbres.",a:"Proverbe japonais (Saru mo ki kara ochiru)",m:"Une erreur arrive même à ceux qui savent : souris et continue."},
+{s:"Japon",t:"Trois ans, même sur une pierre.",a:"Proverbe japonais (Ishi no ue ni mo san nen)",m:"Même une pierre froide se réchauffe si on y reste assise : la patience finit par payer."},
+{s:"Japon",t:"La poussière, en s'amassant, devient montagne.",a:"Proverbe japonais (Chiri mo tsumoreba yama to naru)",m:"Chaque petite leçon compte : mises bout à bout, elles font une montagne."},
+{s:"Japon",t:"Une fois, une rencontre.",a:"Expression japonaise (Ichigo ichie)",m:"Ce moment ne reviendra pas pareil : savoure-le."},
+{s:"Corée",t:"Commencer, c'est la moitié du chemin.",a:"Proverbe coréen (시작이 반이다, sijagi banida)",m:"Le plus dur, c'est d'ouvrir la leçon. Le reste vient tout seul."},
 {s:"Japon",t:"Le bonheur entre par la porte où l'on rit.",a:"Proverbe japonais (Warau kado ni wa fuku kitaru)",m:"La bonne humeur attire les bonnes choses."},
 {s:"Japon",t:"Dix personnes, dix couleurs.",a:"Proverbe japonais (Jūnin toiro)",m:"Chacun a ses goûts : ta façon à toi est juste aussi."},
 {s:"Japon",t:"Des dango plutôt que des fleurs.",a:"Proverbe japonais (Hana yori dango)",m:"Parfois, le concret fait plus plaisir que le joli : et c'est très bien."},
