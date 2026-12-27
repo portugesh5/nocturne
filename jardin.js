@@ -4,6 +4,8 @@
 "use strict";
 NOC.cwThemes=[
 {id:"appris",n:"Ce que tu as appris",k:"学",mots:[
+ ["VIREMENT","Instantané ou classique, il fait voyager l'argent"],
+ ["MYMINFIN","Où trouver tes vrais avis d'impôts"],
  ["FIDELITE","Carte dont les données ont fuité chez Carrefour"],
  ["MULE","Qui prête son compte aux escrocs"],
  ["FACTEUR","Tête, poche ou corps, pour prouver qui tu es"],
@@ -14,6 +16,8 @@ NOC.cwThemes=[
  ["HELLO","Bonjour en anglais"]
 ]},
 {id:"hiver",n:"Noël d'hiver",k:"雪",mots:[
+ ["CLOCHE","Au Japon, on la sonne 108 fois le 31"],
+ ["PETARD","Interdit aux particuliers à Bruxelles"],
  ["SOLDES","Elles commencent le 2 janvier"],
  ["ETIENNE","Saint fêté le 26 décembre"],
  ["AMOUREUX","Avec eux, on fête Noël en Corée"],
@@ -30,6 +34,7 @@ NOC.cwThemes=[
  ["ECHARPE","Chun en porte une en hiver"],["BOUGIE","Petite flamme de l'Avent"]
 ]},
 {id:"japon",n:"Japon",k:"日",mots:[
+ ["OMISOKA","Le réveillon du 31 au Japon"],
  ["HOKKAIDO","Île du nord où dansent les grues"],
  ["POULET","Plat de Noël au Japon depuis 1974"],
  ["TOJI","Solstice d'hiver japonais"],
@@ -66,6 +71,7 @@ NOC.cwThemes=[
  ["HOUX","Feuilles piquantes et boules rouges de l'hiver"], ["GUI","On s'embrasse dessous au Nouvel An"],
  ["ABEILLE","Elle butine et fait le miel"],["LAVANDE","Fleur violette de Provence"],["PIVOINE","Grosse fleur ronde de mai"],["HERISSON","Petit mammifère piquant qui mange les limaces"],["ROSEE","Gouttes du petit matin"],["TULIPE","Fleur emblème des Pays-Bas"],["ERABLE","Arbre aux feuilles rouges en automne"],["PAPILLON","Il sort de sa chrysalide"],["LUCIOLE","Insecte qui brille la nuit"],["MOUSSE","Tapis vert à l'ombre"],["BAMBOU","Il pousse de plus d'un mètre par jour"],["GLYCINE","Grappes mauves sur la pergola"],["COCCINELLE","Rouge à points noirs"],["JASMIN","Fleur blanche très parfumée"],["ARROSOIR","Pour donner à boire aux plantes"]]},
 {id:"voyage",n:"En voyage",k:"旅",mots:[
+ ["BOSINGAK","Pavillon de la cloche à Séoul"],
  ["COREE","Pays où Noël se fête en couple"],
  ["TROIE","Cité antique où dormirait Ajax"],
  ["COLISEE","Arène de Rome, 50 000 spectateurs"], ["HANOK","Maison coréenne aux toits de tuiles courbes"],
@@ -74,6 +80,7 @@ NOC.cwThemes=[
  ["TRAINEAU","Il glisse sur la neige, tiré par des chiens"],
  ["VALISE","On la boucle avant de partir"],["PASSEPORT","Carnet pour passer les frontières"],["BOUSSOLE","Son aiguille montre le nord"],["ESCALE","Arrêt en cours de route"],["TRAIN","Il roule sur des rails"],["CARTE","Pour ne pas se perdre"],["SOUVENIR","On le ramène dans ses bagages"],["HOTEL","On y dort loin de chez soi"],["PLAGE","Sable et vagues"],["TAMPON","Il marque une étape dans le carnet"],["CROISIERE","Voyage en bateau d'escale en escale"],["DECALAGE","Horaire, il fatigue après un long vol"],["AVENTURE","Ce qu'on vit hors des sentiers battus"],["ROUTE","On la prend pour partir"]]},
 {id:"corps",n:"Corps & bien-être",k:"体",mots:[
+ ["TRACHOME","Infection des yeux vaincue en Namibie"],
  ["RETINE","Fond de l'œil, opéré par un robot à Bruxelles"],
  ["PATINAGE","Sport de glisse sur lames, en couple ou seul"],
  ["LENTILLE","Petite légumineuse qui épaissit la soupe"],
@@ -112,6 +119,9 @@ NOC.cwThemes=[
 
 // Curiosités en plus (7 par jour, ces nouvelles s'ajoutent à la rotation)
 NOC.curiosites.push(
+{c:"Japon",t:"La nuit du 31 décembre, les temples japonais sonnent leur cloche 108 fois : chaque coup chasse un souci de l'année passée."},
+{c:"Corée",t:"À Séoul, la cloche de Bosingak sonne 33 fois au Nouvel An : jadis, ces 33 coups annonçaient la fin du couvre-feu de la nuit."},
+{c:"Espace",t:"À seulement 28 années-lumière, le trio d'étoiles Welopōʻai réunit une naine rouge et deux étoiles mortes : un mystère pour les astronomes."},
 {c:"Traditions",t:"« Boxing Day », le nom anglais du 26 décembre, ne vient pas de la boxe mais des boîtes de dons et de cadeaux."},
 {c:"Nature",t:"La nouvelle musaraigne Sorex miipuvuchi pèse à peu près le poids d'une seule cacahuète enrobée de chocolat."},
 {c:"Japon",t:"« Tombe sept fois, relève-toi huit » : un proverbe japonais qui dit qu'il faut toujours se relever une fois de plus."},
@@ -160,6 +170,9 @@ NOC.curiosites.push(
 
 // Culture générale en plus (10 par jour, avec le quiz du lendemain)
 NOC.culture.push(
+{c:"Santé",t:"En décembre 2026, la Namibie est devenue le 35e pays à éliminer le trachome, une infection des yeux, comme problème de santé publique.",q:"Quelle partie du corps touche le trachome ?",a:"Les yeux",w:["Les dents","Les genoux"]},
+{c:"Océans",t:"Le traité sur la haute mer, entré en vigueur en janvier 2026, protège les eaux qui n'appartiennent à aucun pays.",q:"À qui appartient la haute mer ?",a:"À aucun pays",w:["Aux États-Unis","À l'Europe"]},
+{c:"Espace",t:"Une lentille gravitationnelle, c'est une galaxie qui courbe et grossit la lumière d'objets situés derrière elle, comme une loupe.",q:"À quoi ressemble l'effet d'une lentille gravitationnelle ?",a:"À une loupe",w:["À un miroir cassé","À un aimant"]},
 {c:"Animaux",t:"Le colobe Likweli, découvert au Congo, n'est que la cinquième nouvelle espèce de singe africain en 75 ans.",q:"Dans quel pays vit le colobe Likweli ?",a:"La République démocratique du Congo",w:["Le Brésil","L'Inde"]},
 {c:"Animaux",t:"Il resterait environ 6 118 panthères des neiges adultes à l'état sauvage, surtout dans les montagnes d'Asie.",q:"Où vit la panthère des neiges ?",a:"Dans les hautes montagnes d'Asie",w:["Dans le désert du Sahara","Sur la banquise"]},
 {c:"Corée",t:"Le proverbe coréen « 시작이 반이다 » veut dire : commencer, c'est déjà la moitié du travail.",q:"Selon le proverbe coréen, commencer, c'est déjà…",a:"La moitié du travail",w:["Une erreur","La fin du travail"]},

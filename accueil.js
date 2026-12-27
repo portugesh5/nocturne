@@ -29,6 +29,11 @@ function tidy(){const v=document.getElementById('view');if(!v||v.querySelector('
   try{const {r}=rangOf(S.xp);const sn=S.streak&&(S.streak.last===today()||S.streak.last===addDays(today(),-1))?S.streak.n:0;
     greet.insertAdjacentHTML('beforeend',`<div class="hm-stat"><span>🌱 ${esc(r[1])}</span><span>🔥 Série ${sn}</span></div>`)}catch(e){}
 
+  // 1b. Te revoilà (2026-12-27) : après 2 jours ou plus sans venir, une seule petite chose douce, sans reproche (rien dans S)
+  try{const l=S.streak&&S.streak.last;if(l&&l!==today()){const n=Math.round((new Date(today())-new Date(l))/864e5);
+    if(n>=2){const p=[['✨','Une curiosité','curio','1 min'],['📰','Le monde du jour','actu','2 min'],['🧩','Les mots croisés','cw','5 min']][n%3];
+      greet.insertAdjacentHTML('beforeend',`<div class="hm-back"><span>🌸 Te revoilà ! ${n} jours sans se voir : une seule petite chose suffit aujourd'hui.</span><button class="btn" onclick="go('${p[2]}')">${p[0]} ${p[1]} · ${p[3]}</button></div>`)}}}catch(e){}
+
   // 2. Raccourcis : une rangée de 4 au lieu de 4 cartes
   const nv=(S.hn&&S.hn.v)||0;
   const q=[['🎓','Parcours','parcours'],['⚡','Défi express','defis'],['✨','Curiosités','curio'],['🗾','Voyage','voyage',nv+'/20']];

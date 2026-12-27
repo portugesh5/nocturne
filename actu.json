@@ -1,6 +1,434 @@
 {
-"updated": "2026-12-26",
+"updated": "2026-12-27",
 "editions": [
+{
+"d": "2026-12-27",
+"brief": "Dans 4 jours, on change d'année : au Japon, les temples sonneront la cloche 108 fois, à Séoul 33 fois. Côté banque, les virements classiques entre banques sont en pause jusqu'à ce dimanche.",
+"items": [
+{
+"cat": "Japon",
+"ic": "🔔",
+"t": "108 coups de cloche pour entrer dans la nouvelle année",
+"s": "Au Japon, la nuit du 31 décembre (ōmisoka), les temples bouddhistes sonnent leur grande cloche 108 fois : c'est le joya no kane. La tradition veut que chaque coup chasse une des 108 passions ou soucis, pour commencer l'année l'esprit léger.",
+"why": "Ce rite des temples zen s'est répandu à tout le Japon grâce à la radio, qui le diffusait. Ce ne sont pas des fêtes bruyantes mais des moments calmes et recueillis.",
+"x": "Le nombre 108 a plusieurs explications possibles, et aucune ne fait l'unanimité. Le dernier coup sonne souvent juste après minuit.",
+"mots": [
+{
+"m": "Ōmisoka",
+"d": "le réveillon du 31 décembre au Japon."
+},
+{
+"m": "Joya no kane",
+"d": "les 108 coups de cloche du Nouvel An."
+},
+{
+"m": "Bouddhiste",
+"d": "qui suit l'enseignement du Bouddha."
+}
+],
+"src": {
+"n": "nippon.com",
+"u": "https://www.nippon.com/fr/news/yjj20211228j002033/"
+},
+"q": "Combien de fois sonne-t-on la cloche des temples japonais au Nouvel An ?",
+"a": "108",
+"w": [
+"12",
+"1 000"
+]
+},
+{
+"cat": "Corée",
+"ic": "🔔",
+"t": "À Séoul, 33 coups de cloche et 12 héros du quotidien",
+"s": "À minuit le 31 décembre, la grande cloche de Bosingak, à Séoul, sera frappée 33 fois pour accueillir 2027. La ville a choisi 12 citoyens honorés pour leur dévouement, leur courage ou leur générosité pour la sonner.",
+"why": "La cérémonie a lieu chaque année depuis 1953. Le chiffre 33 vient de l'époque Joseon : on sonnait 33 coups à 4 h du matin pour annoncer la fin du couvre-feu de la nuit.",
+"x": "Joseon est la dynastie qui a régné sur la Corée de 1392 à 1910. Le couvre-feu, c'était l'interdiction de sortir la nuit.",
+"mots": [
+{
+"m": "Bosingak",
+"d": "le pavillon de la grande cloche, au centre de Séoul."
+},
+{
+"m": "Joseon",
+"d": "la dynastie coréenne de 1392 à 1910."
+},
+{
+"m": "Couvre-feu",
+"d": "l'interdiction de sortir la nuit."
+}
+],
+"src": {
+"n": "The Korea Times",
+"u": "https://koreatimes.co.kr/southkorea/others/20261224/12-everyday-heroes-to-ring-in-2027-at-seouls-bosingak-bell"
+},
+"q": "Combien de fois sonne la cloche de Bosingak au Nouvel An ?",
+"a": "33",
+"w": [
+"108",
+"3"
+]
+},
+{
+"cat": "Espace",
+"ic": "🕳️",
+"t": "Deux trous noirs géants presque collés",
+"s": "Le télescope à rayons X Chandra de la NASA a confirmé une paire de trous noirs supermassifs séparés d'à peine 570 années-lumière, la plus serrée jamais confirmée à cette distance. On les voit tels qu'ils étaient quand l'Univers avait environ 2 milliards d'années.",
+"why": "Une loupe naturelle a aidé : une galaxie placée devant dévie et grossit leur lumière. Ça fait même apparaître trois sources lumineuses pour seulement deux trous noirs.",
+"x": "Cet effet de loupe s'appelle une lentille gravitationnelle : la masse d'une galaxie courbe la lumière qui passe près d'elle, comme une loupe en verre.",
+"mots": [
+{
+"m": "Trou noir",
+"d": "une zone de l'espace où rien, pas même la lumière, ne s'échappe."
+},
+{
+"m": "Année-lumière",
+"d": "la distance parcourue par la lumière en un an."
+},
+{
+"m": "Lentille gravitationnelle",
+"d": "une galaxie qui agit comme une loupe."
+}
+],
+"src": {
+"n": "NASA",
+"u": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
+},
+"q": "Combien d'années-lumière séparent les deux trous noirs ?",
+"a": "Environ 570",
+"w": [
+"Environ 1",
+"Environ 1 milliard"
+]
+},
+{
+"cat": "Espace",
+"ic": "🎆",
+"t": "Le « dernier feu d'artifice » de notre galaxie",
+"s": "Il y a environ 11 milliards d'années, la jeune Voie lactée a percuté une petite galaxie appelée Gaia-Saucisse-Encelade. Une étude publiée le 16 décembre montre la preuve la plus claire de l'explosion de naissances d'étoiles qui a suivi au cœur de notre galaxie.",
+"why": "Les chercheurs ont surnommé cet épisode « le dernier feu d'artifice galactique ». Des amas d'étoiles très anciens, comme Omega Centauri, en garderaient la trace.",
+"x": "Les galaxies grandissent en avalant des galaxies plus petites. Quand elles se percutent, le gaz est comprimé et des étoiles naissent en masse.",
+"mots": [
+{
+"m": "Voie lactée",
+"d": "notre galaxie."
+},
+{
+"m": "Amas d'étoiles",
+"d": "un groupe d'étoiles nées ensemble."
+},
+{
+"m": "Collision",
+"d": "un choc entre deux objets."
+}
+],
+"src": {
+"n": "EarthSky",
+"u": "https://earthsky.org/space/milky-way-collision-gaia-sausage-starburst-omega-centauri/"
+},
+"q": "Il y a combien de temps la Voie lactée a-t-elle percuté Gaia-Saucisse-Encelade ?",
+"a": "Environ 11 milliards d'années",
+"w": [
+"Environ 100 ans",
+"Environ 11 000 ans"
+]
+},
+{
+"cat": "Espace",
+"ic": "⭐",
+"t": "Un trio d'étoiles qui « ne devrait pas exister », tout près de nous",
+"s": "À 28 années-lumière seulement, des astronomes ont découvert Welopōʻai : une naine rouge accompagnée de deux naines blanches, des restes d'étoiles mortes. Ils cherchaient des planètes et sont tombés sur ce trio par hasard.",
+"why": "Normalement, quand des étoiles aussi proches interagissent, une seule survit. Ici, elles sont toutes là, et personne ne sait encore expliquer comment.",
+"x": "Une naine blanche, c'est le cœur d'une étoile qui a fini sa vie : très petite, très dense, et peu lumineuse. Une naine rouge est une petite étoile froide.",
+"mots": [
+{
+"m": "Naine rouge",
+"d": "une petite étoile peu chaude."
+},
+{
+"m": "Naine blanche",
+"d": "le reste compact d'une étoile morte."
+},
+{
+"m": "Astronome",
+"d": "un scientifique qui étudie le ciel."
+}
+],
+"src": {
+"n": "Smithsonian",
+"u": "https://www.smithsonianmag.com/smart-news/astronomers-accidentally-find-a-rare-triple-star-system-that-they-say-shouldnt-exist-its-located-just-28-light-years-from-earth-180989936/"
+},
+"q": "Que cherchaient les astronomes quand ils ont trouvé ce trio d'étoiles ?",
+"a": "Des planètes",
+"w": [
+"Des comètes",
+"Un satellite perdu"
+]
+}
+],
+"be": [
+{
+"cat": "Mobilité",
+"ic": "🛴",
+"t": "Réveillon : pas de trottinette électrique à Bruxelles",
+"s": "Le soir du Nouvel An, il sera interdit de rouler en trottinette électrique, privée ou partagée, dans toute la Région bruxelloise, du 31 décembre à midi au 1er janvier à 9 h. Les contrevenants risquent une amende.",
+"why": "La mesure vise à limiter les accidents et les incidents de cette nuit souvent agitée. Pour rentrer, mieux vaut prévoir les transports en commun ou un taxi.",
+"x": "Un arrêté est une décision officielle prise par une autorité, ici le gouvernement bruxellois. Il a valeur de règle pendant la période prévue.",
+"mots": [
+{
+"m": "Arrêté",
+"d": "une décision officielle qui fixe une règle."
+},
+{
+"m": "Trottinette partagée",
+"d": "une trottinette en location, dans la rue."
+},
+{
+"m": "Contrevenant",
+"d": "quelqu'un qui ne respecte pas la règle."
+}
+],
+"src": {
+"n": "La Libre (Belga)",
+"u": "https://www.lalibre.be/dernieres-depeches/2026/12/24/les-trottinettes-electriques-seront-interdites-a-bruxelles-pour-le-reveillon-du-nouvel-an-R27SC4ZTOZFBVKDCATLXFCWBX4/"
+},
+"q": "Jusqu'à quelle heure les trottinettes sont-elles interdites le 1er janvier à Bruxelles ?",
+"a": "9 h",
+"w": [
+"Minuit",
+"Toute l'année"
+]
+},
+{
+"cat": "Mobilité",
+"ic": "🚫",
+"t": "Fin des trottinettes en libre-service à Bruxelles le 1er janvier",
+"s": "À partir du 1er janvier 2027, les trottinettes électriques partagées disparaissent de la Région bruxelloise, pour des raisons de sécurité. Les trottinettes privées restent autorisées.",
+"why": "Les opérateurs doivent retirer leurs engins des rues. Les vélos partagés ne sont pas concernés par cette décision.",
+"x": "Le libre-service, c'est un véhicule qu'on loue dans la rue avec une appli, puis qu'on laisse à destination.",
+"mots": [
+{
+"m": "Libre-service",
+"d": "un service qu'on utilise soi-même, sans personnel."
+},
+{
+"m": "Opérateur",
+"d": "l'entreprise qui loue les trottinettes."
+},
+{
+"m": "Région bruxelloise",
+"d": "les 19 communes de Bruxelles."
+}
+],
+"src": {
+"n": "be.brussels",
+"u": "https://be.brussels/fr/transport-mobilite/fin-des-trottinettes-electriques-partagees-bruxelles-des-le-1er-janvier-2027"
+},
+"q": "Quelles trottinettes restent autorisées à Bruxelles en 2027 ?",
+"a": "Les trottinettes privées",
+"w": [
+"Aucune",
+"Seulement les partagées"
+]
+},
+{
+"cat": "Nouvel An",
+"ic": "🎇",
+"t": "Feux d'artifice : interdits aux particuliers à Bruxelles",
+"s": "Dans toute la Région bruxelloise, tirer des feux d'artifice est interdit, même dans son jardin. Le grand feu officiel de minuit à l'Atomium reste, lui, organisé dans un périmètre fermé.",
+"why": "Certaines communes, comme Saint-Josse, interdisent même la vente et la détention de pétards. Pour en profiter sans risque, le spectacle officiel reste la meilleure option.",
+"x": "Les pétards blessent chaque année des personnes, souvent aux mains et aux yeux, et effraient beaucoup les animaux.",
+"mots": [
+{
+"m": "Feu d'artifice",
+"d": "un spectacle de fusées lumineuses."
+},
+{
+"m": "Périmètre",
+"d": "une zone délimitée."
+},
+{
+"m": "Atomium",
+"d": "le monument en forme d'atome à Bruxelles."
+}
+],
+"src": {
+"n": "be.brussels",
+"u": "https://be.brussels/fr/securite-prevention/prevention-incendie-et-avis-de-securite/organisation-devenements/feux-dartifice"
+},
+"q": "Où a lieu le feu d'artifice officiel de minuit à Bruxelles ?",
+"a": "À l'Atomium",
+"w": [
+"À la Grand-Place",
+"Il n'y en a pas"
+]
+}
+],
+"bank": [
+{
+"cat": "Virements",
+"ic": "⏸️",
+"t": "Virements entre banques en pause pendant les fêtes",
+"s": "Les systèmes de paiement européens ferment certains jours fériés : les virements classiques entre deux banques différentes ne sont pas traités du 25 au 27 décembre, ni du 1er au 3 janvier. Test-Achats prévient : un salaire ou un loyer peut arriver avec un peu de retard.",
+"why": "Les virements entre deux comptes de la même banque et les virements instantanés continuent de fonctionner.",
+"x": "Un virement classique passe par une chambre de compensation européenne gérée avec la BCE ; quand elle est fermée, le virement attend le jour ouvrable suivant.",
+"mots": [
+{
+"m": "Virement instantané",
+"d": "un virement qui arrive en quelques secondes."
+},
+{
+"m": "BCE",
+"d": "la Banque centrale européenne."
+},
+{
+"m": "Jour ouvrable",
+"d": "un jour où les banques traitent les opérations."
+}
+],
+"src": {
+"n": "Test-Achats",
+"u": "https://www.test-achats.be/argent/comptes-a-vue/news/virements-bancaires-fetes-fin-annee"
+},
+"q": "Quel type de virement continue pendant les jours fériés ?",
+"a": "Le virement instantané",
+"w": [
+"Le virement par courrier",
+"Aucun"
+]
+},
+{
+"cat": "Sécurité",
+"ic": "🐢",
+"t": "Chez Belfius, le virement non instantané devient le choix par défaut",
+"s": "Depuis le 7 décembre, les applis de Belfius proposent d'abord un virement classique plutôt qu'instantané. Le virement instantané reste possible, mais il faut le choisir soi-même.",
+"why": "Le but : se protéger de la fraude. Un virement classique laisse un peu de temps pour réagir si on se rend compte qu'on a été piégée.",
+"x": "Avec un virement instantané, l'argent part en quelques secondes et il est très difficile de le récupérer. Ralentir, c'est se donner une chance.",
+"mots": [
+{
+"m": "Par défaut",
+"d": "l'option choisie si on ne change rien."
+},
+{
+"m": "Fraude",
+"d": "une tromperie pour voler de l'argent."
+},
+{
+"m": "Virement classique",
+"d": "un virement qui arrive en général le jour ouvrable suivant."
+}
+],
+"src": {
+"n": "DH (Belga)",
+"u": "https://www.dhnet.be/dernieres-depeches/2026/12/03/le-virement-non-instantane-devient-loption-standard-chez-belfius-OHSAPHH3AJGSZAQOPUEIW2EM5U/"
+},
+"q": "Pourquoi Belfius met-elle le virement classique par défaut ?",
+"a": "Pour mieux protéger contre la fraude",
+"w": [
+"Pour faire payer plus",
+"Pour fermer les comptes"
+]
+},
+{
+"cat": "Impôts",
+"ic": "🧾",
+"t": "Fuite au SPF Finances : le réflexe du compte en 679",
+"s": "Le 18 décembre, le SPF Finances a annoncé une cyberattaque avec vol de données d'environ 600 000 contribuables ; les personnes touchées seront contactées individuellement. Le SPF rappelle qu'il utilise uniquement des comptes qui commencent par 679 (BEXX 6792…).",
+"why": "Si un message te demande de payer des impôts sur un autre compte, c'est une arnaque. Les vrais avis de paiement se retrouvent dans MyMinfin.",
+"x": "Seules, ces données ne donnent pas accès à un compte bancaire ou à itsme, mais elles peuvent rendre un faux message plus crédible.",
+"mots": [
+{
+"m": "SPF Finances",
+"d": "l'administration fédérale des impôts."
+},
+{
+"m": "MyMinfin",
+"d": "le site officiel où l'on retrouve ses documents fiscaux."
+},
+{
+"m": "Contribuable",
+"d": "une personne qui paie des impôts."
+}
+],
+"src": {
+"n": "SPF Finances",
+"u": "https://fin.belgium.be/fr/news/attention-aux-fraudes-sur-les-paiements-destines-au-spf-finances"
+},
+"q": "Par quels chiffres commencent les comptes du SPF Finances ?",
+"a": "679",
+"w": [
+"123",
+"000"
+]
+}
+],
+"good": [
+{
+"cat": "Santé",
+"ic": "👁️",
+"t": "La Namibie vient à bout du trachome",
+"s": "Le 2 décembre, l'OMS a validé que la Namibie a éliminé le trachome comme problème de santé publique. C'est le 35e pays au monde à y arriver, et le 12e en Afrique.",
+"why": "Le trachome est une infection des yeux qui peut rendre aveugle. La Namibie l'a combattu en l'intégrant aux soins des yeux de tous les jours, et la surveillance continue.",
+"x": "« Éliminé comme problème de santé publique » ne veut pas dire disparu à 100 % : il reste si rare qu'il ne menace plus la population.",
+"mots": [
+{
+"m": "Trachome",
+"d": "une infection des yeux qui peut rendre aveugle."
+},
+{
+"m": "OMS",
+"d": "l'Organisation mondiale de la santé."
+},
+{
+"m": "Santé publique",
+"d": "la santé de toute la population."
+}
+],
+"src": {
+"n": "OMS Afrique",
+"u": "https://afro.who.int/countries/namibia/news/namibia-eliminates-trachoma-public-health-problem"
+},
+"q": "Combien de pays ont éliminé le trachome comme problème de santé publique ?",
+"a": "35",
+"w": [
+"2",
+"200"
+]
+},
+{
+"cat": "Océans",
+"ic": "🐋",
+"t": "2026, l'année où la haute mer a enfin eu son traité",
+"s": "Le traité sur la haute mer est entré en vigueur le 17 janvier 2026. Il permet, pour la première fois, de créer des aires marines protégées dans les eaux internationales, qui couvrent environ les deux tiers des océans.",
+"why": "Plus de 80 pays l'ont ratifié. Leur première grande réunion doit avoir lieu avant le 17 janvier 2027.",
+"x": "La haute mer, ce sont les eaux qui n'appartiennent à aucun pays, au-delà des zones nationales. Jusqu'ici, presque aucune règle ne les protégeait.",
+"mots": [
+{
+"m": "Haute mer",
+"d": "les eaux internationales, à aucun pays."
+},
+{
+"m": "Ratifier",
+"d": "approuver officiellement un traité."
+},
+{
+"m": "Aire marine protégée",
+"d": "une zone de mer où la nature est protégée."
+}
+],
+"src": {
+"n": "Commission européenne",
+"u": "https://oceans-and-fisheries.ec.europa.eu/news/high-seas-treaty-enters-force-milestone-ocean-conservation-2026-01-16_en"
+},
+"q": "Quelle part des océans couvre la haute mer ?",
+"a": "Environ les deux tiers",
+"w": [
+"Un centième",
+"Aucune"
+]
+}
+]
+},
 {
 "d": "2026-12-26",
 "brief": "Après Noël, un réflexe utile : après les fuites de données chez Carrefour et IKEA, méfie-toi des messages qui connaissent déjà ton nom. Et les soldes d'hiver commencent le samedi 2 janvier.",
