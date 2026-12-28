@@ -3,6 +3,23 @@
 // Format : {id, n (nom affiché), k (petit kanji), mots:[["MOT SANS ACCENT", "définition"], ...]} ; mots de 3 à 10 lettres.
 "use strict";
 NOC.cwThemes=[
+{id:"nouvel",n:"Bonne année",k:"年",mots:[
+ ["RESOLUTION","Bonne décision pour l'année qui commence"],
+ ["VOEUX","On les présente en janvier"],
+ ["MINUIT","Heure du grand passage"],
+ ["CHAMPAGNE","Bulles du réveillon"],
+ ["COTILLON","Serpentins et chapeaux de fête"],
+ ["DECOMPTE","Dix, neuf, huit…"],
+ ["JANVIER","Premier mois de l'année"],
+ ["CALENDRIER","On le change le 1er janvier"],
+ ["ETRENNES","Petits cadeaux du Nouvel An"],
+ ["PROOST","« Santé ! » en néerlandais"],
+ ["REVEILLON","Repas du 31 au soir"],
+ ["FUSEE","Elle éclate dans le ciel à minuit"],
+ ["HATSUMODE","Première visite au sanctuaire, au Japon"],
+ ["OSECHI","Boîtes de plats du Nouvel An japonais"],
+ ["WENSEN","« Vœux » en néerlandais"],
+]},
 {id:"appris",n:"Ce que tu as appris",k:"学",mots:[
  ["VIREMENT","Instantané ou classique, il fait voyager l'argent"],
  ["MYMINFIN","Où trouver tes vrais avis d'impôts"],
@@ -119,6 +136,9 @@ NOC.cwThemes=[
 
 // Curiosités en plus (7 par jour, ces nouvelles s'ajoutent à la rotation)
 NOC.curiosites.push(
+{c:"Égypte",t:"Sur les huit éventails enterrés avec Toutânkhamon, un seul a gardé ses plumes d'autruche intactes : il est exposé depuis décembre 2026 à Gizeh."},
+{c:"Japon",t:"Pour le hatsumōde, la première prière de l'année, environ 3 millions de personnes se rendent au sanctuaire Meiji de Tokyo."},
+{c:"Néerlandais",t:"« Proost ! » veut dire « Santé ! » en néerlandais, et « Gelukkig nieuwjaar ! » veut dire « Bonne année ! »."},
 {c:"Japon",t:"La nuit du 31 décembre, les temples japonais sonnent leur cloche 108 fois : chaque coup chasse un souci de l'année passée."},
 {c:"Corée",t:"À Séoul, la cloche de Bosingak sonne 33 fois au Nouvel An : jadis, ces 33 coups annonçaient la fin du couvre-feu de la nuit."},
 {c:"Espace",t:"À seulement 28 années-lumière, le trio d'étoiles Welopōʻai réunit une naine rouge et deux étoiles mortes : un mystère pour les astronomes."},
@@ -170,6 +190,9 @@ NOC.curiosites.push(
 
 // Culture générale en plus (10 par jour, avec le quiz du lendemain)
 NOC.culture.push(
+{c:"Préhistoire",t:"Les plus vieux outils en bois tenus à la main, trouvés en Grèce, ont environ 430 000 ans.",q:"Dans quel pays a-t-on trouvé les plus vieux outils en bois connus ?",a:"La Grèce",w:["Le Canada","Le Japon"]},
+{c:"Égypte",t:"Les vases canopes servaient à conserver les organes retirés lors de la momification.",q:"À quoi servaient les vases canopes ?",a:"À garder les organes d'une momie",w:["À servir le vin","À arroser les fleurs"]},
+{c:"Belgique",t:"L'Atomium a été construit pour l'Exposition universelle de Bruxelles de 1958.",q:"Pour quel événement a-t-on construit l'Atomium ?",a:"L'Exposition universelle de 1958",w:["Les Jeux olympiques de 1920","Le Nouvel An 2000"]},
 {c:"Santé",t:"En décembre 2026, la Namibie est devenue le 35e pays à éliminer le trachome, une infection des yeux, comme problème de santé publique.",q:"Quelle partie du corps touche le trachome ?",a:"Les yeux",w:["Les dents","Les genoux"]},
 {c:"Océans",t:"Le traité sur la haute mer, entré en vigueur en janvier 2026, protège les eaux qui n'appartiennent à aucun pays.",q:"À qui appartient la haute mer ?",a:"À aucun pays",w:["Aux États-Unis","À l'Europe"]},
 {c:"Espace",t:"Une lentille gravitationnelle, c'est une galaxie qui courbe et grossit la lumière d'objets situés derrière elle, comme une loupe.",q:"À quoi ressemble l'effet d'une lentille gravitationnelle ?",a:"À une loupe",w:["À un miroir cassé","À un aimant"]},

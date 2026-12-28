@@ -250,6 +250,12 @@ NOC.phrases = [
 {c:"Fêtes",fr:"Tu es en congé entre Noël et Nouvel An ?",en:"Are you off between Christmas and New Year?",nl:"Ben je vrij tussen Kerstmis en Nieuwjaar?"},
 {c:"Fêtes",fr:"Merci pour le cadeau, il est magnifique !",en:"Thank you for the gift, it's beautiful!",nl:"Bedankt voor het cadeau, het is prachtig!"},
 {c:"Fêtes",fr:"Je te souhaite le meilleur pour l'année prochaine.",en:"I wish you all the best for next year.",nl:"Ik wens je het allerbeste voor volgend jaar."},
+{c:"Fêtes",fr:"Meilleurs vœux !",en:"Best wishes!",nl:"Beste wensen!"},
+{c:"Fêtes",fr:"Santé !",en:"Cheers!",nl:"Proost!"},
+{c:"Fêtes",fr:"À l'année prochaine !",en:"See you next year!",nl:"Tot volgend jaar!"},
+{c:"Fêtes",fr:"Quelle est ta bonne résolution ?",en:"What's your New Year's resolution?",nl:"Wat is jouw goede voornemen?"},
+{c:"Quotidien",fr:"Je t'appelle demain, promis.",en:"I'll call you tomorrow, I promise.",nl:"Ik bel je morgen, beloofd."},
+{c:"Quotidien",fr:"Cette année, je vais apprendre le piano.",en:"This year, I'm going to learn the piano.",nl:"Dit jaar ga ik piano leren spelen."},
 ];
 
 /* Français soigné à l'oral : remplacer un tic par une tournure élégante */

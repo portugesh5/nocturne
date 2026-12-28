@@ -1,6 +1,434 @@
 {
-"updated": "2026-12-27",
+"updated": "2026-12-28",
 "editions": [
+{
+"d": "2026-12-28",
+"brief": "Plus que 4 jours avant 2027 : au Japon, des millions de gens iront prier au sanctuaire dans les 3 premiers jours de l'année. Et en Wallonie, le titre-service passe à 11,20 € au 1er janvier.",
+"items": [
+{
+"cat": "Égypte",
+"ic": "⚱️",
+"t": "Une tombe de 3 500 ans retrouvée intacte à Louxor",
+"s": "Le 12 décembre, l'Égypte a annoncé la découverte de la tombe intacte de Teti-Nefer, un gouverneur local de la XVIIe dynastie, près du temple d'Hatchepsout à Louxor. L'équipe de Zahi Hawass y fouillait depuis 2022.",
+"why": "Dedans : le cercueil à motif de plumes avec les restes de la momie, un coffre avec quatre vases canopes et des meubles en bois, rares pour cette époque. Les objets seront exposés au Musée égyptien du Caire.",
+"x": "Les vases canopes servaient à garder les organes du défunt, retirés lors de la momification. « Intacte » veut dire que les pilleurs ne l'avaient jamais trouvée.",
+"mots": [
+{
+"m": "Dynastie",
+"d": "une suite de rois de la même famille."
+},
+{
+"m": "Vase canope",
+"d": "un vase qui gardait les organes d'une momie."
+},
+{
+"m": "Momification",
+"d": "la technique pour conserver un corps."
+}
+],
+"src": {
+"n": "Archaeology Magazine",
+"u": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"
+},
+"q": "Que contenaient les vases canopes ?",
+"a": "Les organes du défunt",
+"w": [
+"Des bijoux",
+"Du vin"
+]
+},
+{
+"cat": "Égypte",
+"ic": "🪶",
+"t": "L'éventail en plumes d'autruche de Toutânkhamon enfin exposé",
+"s": "Le 17 décembre, le Grand Musée égyptien de Gizeh a exposé pour la première fois l'éventail en plumes d'autruche de Toutânkhamon, après près d'un an de restauration. Il a environ 3 300 ans.",
+"why": "Sur les huit éventails enterrés avec le jeune pharaon, c'est le seul dont les plumes sont restées intactes. Les experts avaient d'abord hésité à le déplacer, tant il est fragile.",
+"x": "Un éventail servait à rafraîchir le roi et aussi à montrer son rang. Les plumes blanches et brunes sont fixées sur un manche en forme de papyrus.",
+"mots": [
+{
+"m": "Pharaon",
+"d": "le roi de l'Égypte ancienne."
+},
+{
+"m": "Restauration",
+"d": "le travail pour réparer et protéger un objet ancien."
+},
+{
+"m": "Papyrus",
+"d": "une plante du Nil, symbole de l'Égypte."
+}
+],
+"src": {
+"n": "Euronews",
+"u": "https://fr.euronews.com/2026/12/21/le-grand-musee-egyptien-de-giza-expose-leventail-en-plumes-dautruche-de-tutankhamun"
+},
+"q": "Combien d'éventails de Toutânkhamon ont gardé leurs plumes intactes ?",
+"a": "Un seul",
+"w": [
+"Les huit",
+"Aucun"
+]
+},
+{
+"cat": "Japon",
+"ic": "⛩️",
+"t": "Hatsumōde : la première prière de l'année",
+"s": "Au Japon, dans les trois premiers jours de janvier, on fait le hatsumōde : la première visite de l'année à un sanctuaire ou un temple. Au sanctuaire Meiji de Tokyo, l'accès est gratuit et on attend environ 3 millions de visiteurs.",
+"why": "On y prie pour une bonne année, on tire un omikuji, la petite prédiction en papier, et on achète des porte-bonheur. L'attente pour prier peut durer deux heures.",
+"x": "Si l'omikuji annonce un mauvais sort, on le noue à une corde ou une branche du sanctuaire pour le laisser derrière soi.",
+"mots": [
+{
+"m": "Hatsumōde",
+"d": "la première visite de l'année au sanctuaire."
+},
+{
+"m": "Sanctuaire",
+"d": "un lieu de prière shintô."
+},
+{
+"m": "Omikuji",
+"d": "un papier qui prédit la chance."
+}
+],
+"src": {
+"n": "Japan Travel (office du tourisme japonais)",
+"u": "https://www.japan.travel/en/sg/guide/things-do-during-new-year-season/"
+},
+"q": "Quand fait-on le hatsumōde ?",
+"a": "Dans les trois premiers jours de janvier",
+"w": [
+"En plein été",
+"Le jour de son anniversaire"
+]
+},
+{
+"cat": "Préhistoire",
+"ic": "🪵",
+"t": "Les plus vieux outils en bois connus ont 430 000 ans",
+"s": "En Grèce, sur le site de Marathousa, au bord d'un ancien lac, des chercheurs ont identifié deux outils en bois tenus à la main datés d'environ 430 000 ans : les plus anciens connus. L'un, de 81 cm, servait sans doute à creuser.",
+"why": "Ils étaient près d'os d'éléphant découpés et d'outils en pierre. On ne sait pas encore quelle espèce humaine les a fabriqués : c'était bien avant notre espèce.",
+"x": "Le bois pourrit vite, c'est pour ça qu'on en retrouve très rarement. Ici, la boue du lac l'a protégé de l'air.",
+"mots": [
+{
+"m": "Préhistoire",
+"d": "la période avant l'écriture."
+},
+{
+"m": "Outil",
+"d": "un objet qui aide à faire un travail."
+},
+{
+"m": "Sédiment",
+"d": "la boue ou le sable qui se dépose au fond de l'eau."
+}
+],
+"src": {
+"n": "Live Science",
+"u": "https://www.livescience.com/archaeology/human-evolution/430-000-year-old-wooden-handheld-tools-from-greece-are-the-oldest-on-record-and-they-predate-modern-humans"
+},
+"q": "De quand datent les plus vieux outils en bois connus ?",
+"a": "Environ 430 000 ans",
+"w": [
+"Environ 4 300 ans",
+"Environ 43 ans"
+]
+},
+{
+"cat": "Nature",
+"ic": "🦌",
+"t": "Un pont géant pour les animaux au-dessus d'une autoroute",
+"s": "Près de Los Angeles, le plus grand pont pour la faune du monde a été inauguré le 2 décembre. Long d'environ 380 mètres, il passe au-dessus de 10 voies de l'autoroute 101 et permet aux pumas, lynx et renards de traverser sans danger.",
+"why": "Quelques jours après l'ouverture, des cerfs l'utilisaient déjà, et un coyote a été photographié dessus. Il a coûté 114 millions de dollars, en partie payés par des dons privés.",
+"x": "Les autoroutes coupent les territoires des animaux. Un passage planté de végétation leur permet de se déplacer, de trouver à manger et de rencontrer d'autres groupes.",
+"mots": [
+{
+"m": "Faune",
+"d": "l'ensemble des animaux d'un lieu."
+},
+{
+"m": "Puma",
+"d": "un grand félin d'Amérique."
+},
+{
+"m": "Territoire",
+"d": "la zone où vit un animal."
+}
+],
+"src": {
+"n": "AccuWeather",
+"u": "https://www.accuweather.com/en/weather-news/worlds-largest-wildlife-crossing-officially-opens-in-california/1963658"
+},
+"q": "Quel animal a été photographié parmi les premiers sur le pont ?",
+"a": "Un coyote",
+"w": [
+"Un éléphant",
+"Un pingouin"
+]
+}
+],
+"be": [
+{
+"cat": "Calendrier",
+"ic": "📅",
+"t": "Les jours fériés de 2027",
+"s": "En 2027, la Belgique compte 10 jours fériés légaux. Trois tombent un week-end : le 1er mai (samedi), le 15 août (dimanche) et le 25 décembre (samedi). L'année commence par un vendredi 1er janvier férié.",
+"why": "Quand un jour férié tombe un dimanche ou un jour habituel d'inactivité, le travailleur a droit à un jour de remplacement, fixé par l'employeur.",
+"x": "Les jours fériés légaux valent pour tout le monde. Certaines fêtes régionales, comme le 27 septembre pour la Fédération Wallonie-Bruxelles, ne sont pas obligatoires pour tous les employeurs.",
+"mots": [
+{
+"m": "Jour férié",
+"d": "un jour de fête où l'on ne travaille pas."
+},
+{
+"m": "Jour de remplacement",
+"d": "un congé donné à la place d'un férié tombé un week-end."
+},
+{
+"m": "Légal",
+"d": "fixé par la loi."
+}
+],
+"src": {
+"n": "Le Petit Journal",
+"u": "https://lepetitjournal.com/belgique/jours-feries-belgique-2027"
+},
+"q": "Combien de jours fériés légaux tombent un week-end en 2027 ?",
+"a": "Trois",
+"w": [
+"Aucun",
+"Dix"
+]
+},
+{
+"cat": "Wallonie",
+"ic": "🧹",
+"t": "Le titre-service passe à 11,20 € en Wallonie",
+"s": "Au 1er janvier 2027, le prix du titre-service pour l'utilisateur passe de 10,60 € à 11,20 € en Wallonie, pour les 175 premiers titres achetés dans l'année. C'est une des mesures de la réforme décidée par le gouvernement wallon.",
+"why": "Les titres-services paient une aide-ménagère agréée. Le gouvernement a aussi annoncé des changements sur l'avantage fiscal ; les détails doivent encore être précisés.",
+"x": "La Région paie une grosse partie du coût réel d'une heure de ménage ; l'utilisateur n'en paie qu'une partie avec son titre.",
+"mots": [
+{
+"m": "Titre-service",
+"d": "un chèque pour payer une aide-ménagère agréée."
+},
+{
+"m": "Agréé",
+"d": "reconnu officiellement."
+},
+{
+"m": "Réforme",
+"d": "un changement des règles."
+}
+],
+"src": {
+"n": "Wallonie.be",
+"u": "https://www.wallonie.be/fr/actualites/reforme-du-dispositif-des-titres-services"
+},
+"q": "Quel sera le prix d'un titre-service en Wallonie en 2027 ?",
+"a": "11,20 €",
+"w": [
+"5 €",
+"20 €"
+]
+},
+{
+"cat": "Nouvel An",
+"ic": "🎶",
+"t": "Réveillon au pied de l'Atomium",
+"s": "Le 31 décembre, la Ville de Bruxelles organise une soirée au pied de l'Atomium : DJ à partir de 21 h, spectacle laser sur le monument et grand feu d'artifice à minuit.",
+"why": "Les éditions précédentes ont attiré des dizaines de milliers de personnes. La STIB renforce ses lignes ce soir-là : mieux vaut venir en transports en commun.",
+"x": "L'Atomium a été construit pour l'Exposition universelle de 1958. Il représente un cristal de fer agrandi 165 milliards de fois.",
+"mots": [
+{
+"m": "Atomium",
+"d": "le monument de Bruxelles en forme d'atome."
+},
+{
+"m": "Spectacle laser",
+"d": "des dessins de lumière projetés."
+},
+{
+"m": "STIB",
+"d": "la société des transports bruxellois."
+}
+],
+"src": {
+"n": "RTBF",
+"u": "https://www.rtbf.be/article/ce-31-decembre-celebrons-ensemble-le-passage-a-2027-sous-l-atomium-11831613"
+},
+"q": "À quelle heure commence la soirée à l'Atomium ?",
+"a": "21 h",
+"w": [
+"6 h",
+"15 h"
+]
+}
+],
+"bank": [
+{
+"cat": "Fraude",
+"ic": "📱",
+"t": "Crédits ouverts à ton nom : la fraude qui a marqué Ombudsfin",
+"s": "Dans son rapport annuel, Ombudsfin, le médiateur des services financiers, qualifie les crédits frauduleux « d'élément majeur de 2025 ». Toujours le même schéma : des escrocs utilisent des données personnelles volées pour ouvrir un crédit et acheter en ligne, le plus souvent des smartphones.",
+"why": "Les plaintes contre les sociétés de crédit ont presque doublé, de 125 à 221. Après les fuites de données de décembre, c'est un bon moment pour surveiller ses courriers et relevés.",
+"x": "Si tu reçois une facture ou un rappel pour un crédit que tu n'as jamais demandé, il faut réagir vite : prévenir le prêteur, porter plainte à la police, et contacter Ombudsfin si le prêteur ne répond pas.",
+"mots": [
+{
+"m": "Ombudsfin",
+"d": "le médiateur gratuit pour les litiges avec une banque."
+},
+{
+"m": "Crédit frauduleux",
+"d": "un prêt ouvert à ton nom par un escroc."
+},
+{
+"m": "Médiateur",
+"d": "une personne neutre qui aide à régler un conflit."
+}
+],
+"src": {
+"n": "BX1",
+"u": "https://bx1.be/?p=812171"
+},
+"q": "Que font souvent les escrocs avec un crédit frauduleux ?",
+"a": "Acheter des smartphones en ligne",
+"w": [
+"Payer leurs impôts",
+"Faire des dons"
+]
+},
+{
+"cat": "Virement",
+"ic": "🔎",
+"t": "Le contrôle du nom du bénéficiaire, ton allié contre l'erreur",
+"s": "Depuis octobre 2025, toutes les banques de la zone euro vérifient, avant un virement, si le nom du bénéficiaire que tu tapes correspond au titulaire du compte IBAN. Si ça ne correspond pas, ta banque te prévient.",
+"why": "Si le message dit que le nom ne correspond pas, mieux vaut s'arrêter et vérifier par un autre moyen, par exemple en appelant la personne à un numéro connu.",
+"x": "L'IBAN est le numéro international d'un compte bancaire. En Belgique, il commence par BE suivi de 14 chiffres.",
+"mots": [
+{
+"m": "IBAN",
+"d": "le numéro international d'un compte bancaire."
+},
+{
+"m": "Bénéficiaire",
+"d": "la personne qui reçoit l'argent."
+},
+{
+"m": "Titulaire",
+"d": "la personne à qui appartient le compte."
+}
+],
+"src": {
+"n": "Wikifin (FSMA)",
+"u": "https://www.wikifin.be/fr/thematiques/votre-argent-au-quotidien/moyens-de-paiement/virements"
+},
+"q": "Que vérifie la banque avant un virement ?",
+"a": "Que le nom correspond au compte",
+"w": [
+"La météo",
+"L'âge du bénéficiaire"
+]
+},
+{
+"cat": "Logement",
+"ic": "🏠",
+"t": "Crédits immobiliers : moins de contrats, plus de demandes",
+"s": "Selon Febelfin, le nombre de contrats de crédit hypothécaire a baissé de plus de 8 % au troisième trimestre 2026 par rapport à 2025. Mais les demandes de crédit sont reparties à la hausse, et les taux ont augmenté.",
+"why": "Febelfin relativise : 2025 avait été une année très forte, notamment grâce à la baisse des droits d'enregistrement à 3 % en Wallonie.",
+"x": "Un crédit hypothécaire, c'est un prêt pour acheter ou construire un logement. La maison sert de garantie à la banque.",
+"mots": [
+{
+"m": "Crédit hypothécaire",
+"d": "un prêt pour acheter un logement."
+},
+{
+"m": "Taux",
+"d": "le prix de l'emprunt, en pourcentage."
+},
+{
+"m": "Droits d'enregistrement",
+"d": "une taxe payée à l'achat d'un bien."
+}
+],
+"src": {
+"n": "DH (Belga)",
+"u": "https://www.dhnet.be/dernieres-depeches/2026/10/27/le-nombre-de-contrats-de-credits-hypothecaires-en-baisse-QCRTFXAWLREHPPHK2674IMUXTI/"
+},
+"q": "De combien a baissé le nombre de contrats hypothécaires au 3e trimestre ?",
+"a": "De plus de 8 %",
+"w": [
+"De 80 %",
+"Il a doublé"
+]
+}
+],
+"good": [
+{
+"cat": "Eau",
+"ic": "💧",
+"t": "Moins de « polluants éternels » dans l'eau du robinet",
+"s": "Une étude de l'université Rutgers sur 19 ans de mesures montre que le PFOA, un « polluant éternel », a baissé de 55 % dans l'eau potable du New Jersey, aux États-Unis, après des limites plus strictes.",
+"why": "Certaines entreprises de l'eau avaient même agi avant que la règle n'entre en vigueur. La preuve que des normes claires font baisser la pollution.",
+"x": "Les PFAS sont des produits chimiques très résistants, utilisés dans les poêles antiadhésives ou les vêtements imperméables. Ils se dégradent très lentement, d'où leur surnom.",
+"mots": [
+{
+"m": "PFAS",
+"d": "des produits chimiques qui se dégradent très lentement."
+},
+{
+"m": "Eau potable",
+"d": "l'eau qu'on peut boire."
+},
+{
+"m": "Norme",
+"d": "une limite fixée par la loi."
+}
+],
+"src": {
+"n": "Rutgers",
+"u": "https://www.rutgers.edu/news/how-new-jerseys-limits-forever-chemicals-tap-water-brought-levels-down"
+},
+"q": "De combien a baissé le PFOA dans l'eau du New Jersey ?",
+"a": "De 55 %",
+"w": [
+"De 1 %",
+"Il a augmenté"
+]
+},
+{
+"cat": "Rivières",
+"ic": "🐟",
+"t": "En Angleterre, les poissons de rivière moins contaminés",
+"s": "Un rapport de l'Agence de l'environnement anglaise sur 2016-2025 montre une baisse d'environ 30 % du PFOS dans les rivières, et d'environ 49 % dans les poissons d'eau douce.",
+"why": "L'agence explique cette baisse par les restrictions et des actions ciblées. Le PFOS est interdit depuis des années, et la nature commence à s'en remettre.",
+"x": "Le PFOS est un PFAS longtemps utilisé dans les mousses anti-incendie. Comme il s'accumule dans les poissons, leur baisse est un bon signe pour toute la chaîne alimentaire.",
+"mots": [
+{
+"m": "Eau douce",
+"d": "l'eau des rivières et des lacs, pas salée."
+},
+{
+"m": "Chaîne alimentaire",
+"d": "qui mange qui dans la nature."
+},
+{
+"m": "Restriction",
+"d": "une limite ou interdiction."
+}
+],
+"src": {
+"n": "Gouvernement britannique",
+"u": "https://gov.uk/government/news/new-report-shows-progress-in-cutting-levels-of-forever-chemicals-in-englands-rivers"
+},
+"q": "De combien a baissé le PFOS dans les poissons d'eau douce anglais ?",
+"a": "D'environ 49 %",
+"w": [
+"De 2 %",
+"Il a triplé"
+]
+}
+]
+},
 {
 "d": "2026-12-27",
 "brief": "Dans 4 jours, on change d'année : au Japon, les temples sonneront la cloche 108 fois, à Séoul 33 fois. Côté banque, les virements classiques entre banques sont en pause jusqu'à ce dimanche.",
