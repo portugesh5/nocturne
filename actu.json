@@ -1,6 +1,434 @@
 {
-"updated": "2026-12-28",
+"updated": "2026-12-29",
 "editions": [
+{
+"d": "2026-12-29",
+"brief": "Bonne nouvelle pour finir l'année : les feux de forêt ont rejeté en 2026 le moins de carbone en 24 ans de mesures. Et si ta carte bancaire disparaît pendant les fêtes : Card Stop, 078 170 170, jour et nuit.",
+"items": [
+{
+"cat": "Corée",
+"ic": "🌅",
+"t": "En Corée, on fait un vœu devant le premier lever de soleil",
+"s": "Le 1er janvier, beaucoup de Coréens vont sur la côte est pour voir le premier lever de soleil de l'année : c'est le haemaji. On croit qu'un vœu fait à ce moment porte chance pour l'année.",
+"why": "Les plages de Jeongdongjin et le cap de Homigot accueillent des foules. À Homigot, on partage même une soupe de gâteaux de riz, le tteokguk, préparée dans une immense marmite.",
+"x": "Le tteokguk est le plat du Nouvel An coréen : en le mangeant, on « prend un an ». La côte est est choisie car c'est là que le soleil se lève en premier.",
+"mots": [
+{
+"m": "Haemaji",
+"d": "l'accueil du premier soleil de l'année en Corée."
+},
+{
+"m": "Tteokguk",
+"d": "la soupe de gâteaux de riz du Nouvel An coréen."
+},
+{
+"m": "Vœu",
+"d": "un souhait pour l'avenir."
+}
+],
+"src": {
+"n": "Korea.net",
+"u": "https://www.korea.net/NewsFocus/FoodTravel/view?articleId=304805"
+},
+"q": "Que fait-on devant le premier lever de soleil en Corée ?",
+"a": "Un vœu",
+"w": [
+"Une course",
+"Une sieste"
+]
+},
+{
+"cat": "Japon",
+"ic": "🍜",
+"t": "Des nouilles pour traverser l'année",
+"s": "Au Japon, le soir du 31 décembre, on mange des toshikoshi soba, les « nouilles pour passer l'année ». Ces nouilles de sarrasin sont longues et fines.",
+"why": "Leur longueur symbolise une longue vie. Et comme elles se coupent facilement, les manger, c'est couper avec les soucis de l'année qui se termine.",
+"x": "Le sarrasin pousse même quand le temps est rude : il est aussi vu comme un symbole de force. La coutume s'est installée à l'époque d'Edo.",
+"mots": [
+{
+"m": "Soba",
+"d": "des nouilles japonaises au sarrasin."
+},
+{
+"m": "Sarrasin",
+"d": "une plante dont on fait de la farine, appelée aussi blé noir."
+},
+{
+"m": "Edo",
+"d": "la période japonaise de 1603 à 1868."
+}
+],
+"src": {
+"n": "Tokyo Weekender",
+"u": "https://www.tokyoweekender.com/art_and_culture/japanese-culture/new-years-eve-in-japan-means-toshikoshi-soba/"
+},
+"q": "Que symbolise la longueur des toshikoshi soba ?",
+"a": "Une longue vie",
+"w": [
+"La richesse",
+"La pluie"
+]
+},
+{
+"cat": "Océan",
+"ic": "🦈",
+"t": "Un requin qui « marche » sur les récifs",
+"s": "En Papouasie-Nouvelle-Guinée, des chercheurs ont décrit une nouvelle espèce de requin qui marche : Hemiscyllium dudgeonae. Il se déplace sur le fond en s'aidant de ses nageoires comme de petites pattes.",
+"why": "Il mesure environ un mètre et n'a été vu qu'à trois endroits. Les habitants le connaissaient déjà sous le nom de kadedekedewa. Les chercheurs craignent pour son avenir à cause de la pêche et des récifs abîmés.",
+"x": "Ces petits requins vivent dans les eaux peu profondes. Marcher les aide à passer d'une flaque à l'autre à marée basse et à chasser entre les coraux.",
+"mots": [
+{
+"m": "Récif",
+"d": "une barrière de coraux près de la surface."
+},
+{
+"m": "Nageoire",
+"d": "le « bras » ou la « jambe » d'un poisson."
+},
+{
+"m": "Espèce",
+"d": "un groupe d'animaux qui se ressemblent et se reproduisent entre eux."
+}
+],
+"src": {
+"n": "Smithsonian",
+"u": "https://www.smithsonianmag.com/smart-news/scientists-discover-a-new-species-of-walking-shark-in-papua-new-guinea-they-suspect-its-at-risk-of-going-extinct-180988977/"
+},
+"q": "Comment se déplace ce nouveau requin ?",
+"a": "Il « marche » avec ses nageoires",
+"w": [
+"Il vole",
+"Il saute hors de l'eau"
+]
+},
+{
+"cat": "Océan",
+"ic": "🐋",
+"t": "Une caméra sur le dos des requins-baleines",
+"s": "En Australie, des chercheurs ont fixé de petites caméras sur des requins-baleines, le plus grand poisson du monde. Ils ont repéré 36 comportements différents, le catalogue le plus complet jamais fait pour cette espèce.",
+"why": "Surprise : ils ne mangent pas seulement en surface, mais à toutes les profondeurs, jusqu'à 70 mètres. Ils grignotent souvent un peu, en attendant de tomber sur un gros nuage de krill.",
+"x": "Le krill est fait de minuscules crevettes. Le requin-baleine filtre l'eau avec sa bouche géante : il est inoffensif pour l'humain.",
+"mots": [
+{
+"m": "Requin-baleine",
+"d": "le plus grand poisson du monde, qui filtre l'eau."
+},
+{
+"m": "Krill",
+"d": "de minuscules crevettes de mer."
+},
+{
+"m": "Comportement",
+"d": "la façon d'agir d'un animal."
+}
+],
+"src": {
+"n": "AIMS (Institut australien des sciences marines)",
+"u": "https://www.aims.gov.au/information-centre/news-and-stories/cameras-whale-sharks-reveal-they-are-snackers-sea"
+},
+"q": "Jusqu'à quelle profondeur les requins-baleines filmés se nourrissaient-ils ?",
+"a": "70 mètres",
+"w": [
+"2 mètres",
+"7 kilomètres"
+]
+},
+{
+"cat": "Nature",
+"ic": "🐟",
+"t": "Un cancer qui passe d'un poisson à l'autre",
+"s": "Dans un lac entre le Vermont et le Québec, des chercheurs ont découvert un mélanome qui se transmet entre poissons-chats : ce sont les cellules malades elles-mêmes qui passent d'un poisson à l'autre. C'est le premier cancer transmissible trouvé chez un poisson.",
+"why": "On ne connaissait jusqu'ici que trois autres cancers de ce genre chez les animaux, dont celui du diable de Tasmanie. Ce cancer ne peut pas toucher d'autres espèces, et il n'y a aucun risque pour les humains.",
+"x": "Normalement, un cancer naît dans un corps et y reste. Ici, les tumeurs se ressemblent plus entre elles qu'elles ne ressemblent à leurs poissons : preuve qu'elles voyagent.",
+"mots": [
+{
+"m": "Mélanome",
+"d": "un cancer de la peau."
+},
+{
+"m": "Transmissible",
+"d": "qui peut passer d'un individu à un autre."
+},
+{
+"m": "Poisson-chat",
+"d": "un poisson à « moustaches », appelé aussi barbotte."
+}
+],
+"src": {
+"n": "NPR",
+"u": "https://www.npr.org/2026/07/22/nx-s1-5901135/transmissible-cancer-catfish-melanoma-tumors"
+},
+"q": "Ce cancer des poissons-chats peut-il toucher les humains ?",
+"a": "Non, aucun risque",
+"w": [
+"Oui, facilement",
+"Seulement en été"
+]
+}
+],
+"be": [
+{
+"cat": "Route",
+"ic": "⚠️",
+"t": "Le triangle de signalisation ne sera plus toujours obligatoire",
+"s": "Le nouveau code de la route belge entrera en vigueur le 1er juin 2027, et non plus en septembre 2026 comme prévu. Une des nouveautés : placer un triangle sur l'autoroute, jugé trop dangereux, ne sera plus systématiquement obligatoire.",
+"why": "Un dispositif d'avertissement restera obligatoire si les feux de détresse ne fonctionnent pas. Le report laisse le temps à tout le monde de se préparer.",
+"x": "Les feux de détresse, ce sont les quatre clignotants allumés en même temps. Sur l'autoroute, marcher jusqu'à 100 m derrière sa voiture pour poser un triangle expose à un grand danger.",
+"mots": [
+{
+"m": "Code de la route",
+"d": "l'ensemble des règles de circulation."
+},
+{
+"m": "Feux de détresse",
+"d": "les quatre clignotants allumés ensemble."
+},
+{
+"m": "Entrer en vigueur",
+"d": "commencer à s'appliquer."
+}
+],
+"src": {
+"n": "SPF Mobilité",
+"u": "https://mobilit.belgium.be/fr/route/conduire/code-de-la-voie-publique"
+},
+"q": "Quand le nouveau code de la route entrera-t-il en vigueur ?",
+"a": "Le 1er juin 2027",
+"w": [
+"Le 1er janvier 2027",
+"En 2035"
+]
+},
+{
+"cat": "Bruxelles",
+"ic": "🚕",
+"t": "Les nouveaux taxis bruxellois devront être zéro émission",
+"s": "À Bruxelles, dès le 1er janvier 2027, tout véhicule nouvellement immatriculé comme taxi devra être zéro émission, c'est-à-dire électrique ou à hydrogène. La Région prévoit des mesures d'accompagnement pour les chauffeurs.",
+"why": "Les taxis déjà en service ne doivent pas être remplacés tout de suite : la règle vaut pour les nouvelles immatriculations.",
+"x": "Zéro émission veut dire que le véhicule ne rejette pas de gaz d'échappement en roulant. Ça améliore l'air en ville.",
+"mots": [
+{
+"m": "Zéro émission",
+"d": "sans gaz d'échappement en roulant."
+},
+{
+"m": "Immatriculer",
+"d": "enregistrer officiellement un véhicule."
+},
+{
+"m": "Hydrogène",
+"d": "un gaz qui peut faire rouler certaines voitures."
+}
+],
+"src": {
+"n": "be.brussels",
+"u": "https://be.brussels/fr/propos-de-la-region/electrification-des-taxis-bruxellois-mesures-daccompagnement-pour-une-transition-plus-previsible"
+},
+"q": "Comment devront être les nouveaux taxis bruxellois dès 2027 ?",
+"a": "Zéro émission",
+"w": [
+"Jaunes",
+"Plus grands"
+]
+},
+{
+"cat": "Bruxelles",
+"ic": "🏡",
+"t": "La prime Be Home doublée pour les propriétaires bruxellois",
+"s": "La prime Be Home, accordée aux Bruxellois propriétaires du logement où ils habitent, double à partir de l'exercice d'imposition 2027 : elle passe de 164 à 328 euros.",
+"why": "Elle est versée automatiquement, sans démarche à faire, à condition d'être domicilié dans le logement dont on est propriétaire.",
+"x": "Un exercice d'imposition, c'est l'année où l'on paie l'impôt sur les revenus de l'année précédente.",
+"mots": [
+{
+"m": "Prime",
+"d": "une somme d'argent versée par les pouvoirs publics."
+},
+{
+"m": "Propriétaire",
+"d": "celui à qui appartient le logement."
+},
+{
+"m": "Domicilié",
+"d": "inscrit officiellement à une adresse."
+}
+],
+"src": {
+"n": "be.brussels",
+"u": "https://be.brussels/fr/propos-de-la-region/la-prime-be-home-double-partir-de-2027"
+},
+"q": "À combien passe la prime Be Home ?",
+"a": "328 euros",
+"w": [
+"16 euros",
+"3 280 euros"
+]
+}
+],
+"bank": [
+{
+"cat": "Carte",
+"ic": "💳",
+"t": "Carte perdue ou volée : Card Stop, 078 170 170",
+"s": "Si ta carte bancaire disparaît, appelle Card Stop au 078 170 170 (+32 78 170 170 depuis l'étranger), 24 h sur 24 et 7 jours sur 7. C'est un numéro normal, sans supplément.",
+"why": "Le blocage est définitif : une nouvelle carte et un nouveau code arrivent automatiquement. Attention : Card Stop n'appelle jamais de lui-même. Si quelqu'un appelle en disant être Card Stop, raccroche.",
+"x": "Bon réflexe : enregistrer le numéro dans ton téléphone dès maintenant. Certaines banques permettent aussi de bloquer la carte dans leur appli.",
+"mots": [
+{
+"m": "Card Stop",
+"d": "le service belge qui bloque les cartes bancaires."
+},
+{
+"m": "Blocage",
+"d": "rendre une carte inutilisable."
+},
+{
+"m": "Code PIN",
+"d": "le code secret de la carte."
+}
+],
+"src": {
+"n": "Centre pour la Cybersécurité Belgique",
+"u": "https://ccb.belgium.be/en/node/1367"
+},
+"q": "Card Stop t'appelle-t-il de lui-même ?",
+"a": "Non, jamais",
+"w": [
+"Oui, chaque mois",
+"Seulement à Noël"
+]
+},
+{
+"cat": "Arnaque",
+"ic": "🎣",
+"t": "Faux SMS de la banque, de Card Stop ou d'itsme",
+"s": "Ces derniers mois, plusieurs habitants du Brabant wallon ont perdu des milliers d'euros après avoir répondu à de faux SMS ou e-mails se faisant passer pour leur banque, Card Stop ou itsme.",
+"why": "La règle d'or : une banque ne demande jamais tes codes, et il ne faut jamais confirmer dans itsme une action que tu n'as pas lancée toi-même.",
+"x": "Les escrocs créent l'urgence (« votre compte va être bloqué ») pour qu'on agisse sans réfléchir. Quand c'est pressé, c'est souvent piégé.",
+"mots": [
+{
+"m": "itsme",
+"d": "l'appli belge pour s'identifier et signer en ligne."
+},
+{
+"m": "Hameçonnage",
+"d": "le phishing, un faux message pour voler des données."
+},
+{
+"m": "Urgence",
+"d": "quand on pousse à agir tout de suite."
+}
+],
+"src": {
+"n": "DH",
+"u": "https://www.dhnet.be/regions/brabant/2026/08/01/mails-frauduleux-et-faux-banquiers-les-arnaques-bancaires-se-multiplient-en-brabant-wallon-H4ISNYF73VC4HL4SGAJ2MLSKRM/"
+},
+"q": "Faut-il confirmer dans itsme une action qu'on n'a pas lancée ?",
+"a": "Non, jamais",
+"w": [
+"Oui, pour aller vite",
+"Seulement le soir"
+]
+},
+{
+"cat": "Phishing",
+"ic": "🔍",
+"t": "« Si ça ressemble à du phishing, c'est probablement du phishing »",
+"s": "C'est le message de la campagne de Febelfin, la fédération des banques : au moindre doute sur un message, mieux vaut ne pas cliquer et vérifier par un autre chemin.",
+"why": "Les signes qui doivent alerter : une adresse d'expéditeur bizarre, des fautes, un lien raccourci, une demande d'argent ou de codes, et la pression du temps.",
+"x": "Vérifier par un autre chemin, c'est ouvrir soi-même l'appli de sa banque ou appeler le numéro au dos de sa carte, jamais celui donné dans le message.",
+"mots": [
+{
+"m": "Febelfin",
+"d": "la fédération des banques belges."
+},
+{
+"m": "Expéditeur",
+"d": "celui qui envoie le message."
+},
+{
+"m": "Lien raccourci",
+"d": "une adresse internet abrégée qui cache la vraie destination."
+}
+],
+"src": {
+"n": "Febelfin",
+"u": "https://febelfin.be/fr/publications/2025/si-ca-ressemble-a-du-phishing-c-est-probablement-du-phishing"
+},
+"q": "Où trouver un numéro fiable pour appeler sa banque ?",
+"a": "Au dos de sa carte",
+"w": [
+"Dans le SMS reçu",
+"Sur un forum"
+]
+}
+],
+"good": [
+{
+"cat": "Climat",
+"ic": "🔥",
+"t": "Feux de forêt : les émissions les plus basses en 24 ans",
+"s": "Selon le service européen Copernicus, les feux de forêt de 2026 ont rejeté environ 1 320 millions de tonnes de carbone jusqu'au 12 décembre : le niveau le plus bas depuis le début de ses mesures, en 2003.",
+"why": "La baisse vient surtout d'une saison des feux plus calme en Afrique. Copernicus rappelle que certaines régions ont quand même connu des feux intenses, comme l'Indonésie.",
+"x": "Moins de feux, c'est moins de fumée à respirer et moins de gaz qui réchauffent la planète.",
+"mots": [
+{
+"m": "Copernicus",
+"d": "le programme européen d'observation de la Terre."
+},
+{
+"m": "Émissions",
+"d": "les gaz rejetés dans l'air."
+},
+{
+"m": "Carbone",
+"d": "l'élément principal des gaz qui réchauffent le climat."
+}
+],
+"src": {
+"n": "ECMWF / Copernicus",
+"u": "https://ecmwf.int/en/about/media-centre/news/2026/global-wildfires-2026"
+},
+"q": "Depuis quand Copernicus mesure-t-il les émissions des feux ?",
+"a": "2003",
+"w": [
+"1800",
+"2025"
+]
+},
+{
+"cat": "Énergie",
+"ic": "🌬️",
+"t": "Record pour l'éolien en mer au Royaume-Uni",
+"s": "En 2026, le Royaume-Uni a attribué 8,4 gigawatts d'éolien en mer lors d'une seule enchère, un record en Europe. Huit nouveaux parcs doivent être construits d'ici 2031.",
+"why": "Selon le gouvernement britannique, ces éoliennes devraient faire économiser environ 1,7 milliard de livres par an par rapport au gaz.",
+"x": "Une enchère, c'est un concours où les entreprises proposent un prix pour produire l'électricité : les moins chères gagnent un contrat.",
+"mots": [
+{
+"m": "Éolien en mer",
+"d": "des éoliennes plantées dans la mer."
+},
+{
+"m": "Gigawatt",
+"d": "un milliard de watts."
+},
+{
+"m": "Enchère",
+"d": "un concours de prix."
+}
+],
+"src": {
+"n": "Gouvernement britannique",
+"u": "https://www.gov.uk/government/news/record-breaking-auction-for-offshore-wind-secured-to-take-back-control-of-britains-energy"
+},
+"q": "Combien de gigawatts d'éolien en mer le Royaume-Uni a-t-il attribués ?",
+"a": "8,4",
+"w": [
+"0,1",
+"840"
+]
+}
+]
+},
 {
 "d": "2026-12-28",
 "brief": "Plus que 4 jours avant 2027 : au Japon, des millions de gens iront prier au sanctuaire dans les 3 premiers jours de l'année. Et en Wallonie, le titre-service passe à 11,20 € au 1er janvier.",

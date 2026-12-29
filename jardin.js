@@ -4,6 +4,8 @@
 "use strict";
 NOC.cwThemes=[
 {id:"nouvel",n:"Bonne année",k:"年",mots:[
+ ["SOBA","Nouilles du 31 décembre au Japon"],
+ ["HAEMAJI","Vœu coréen devant le premier soleil"],
  ["RESOLUTION","Bonne décision pour l'année qui commence"],
  ["VOEUX","On les présente en janvier"],
  ["MINUIT","Heure du grand passage"],
@@ -21,6 +23,7 @@ NOC.cwThemes=[
  ["WENSEN","« Vœux » en néerlandais"],
 ]},
 {id:"appris",n:"Ce que tu as appris",k:"学",mots:[
+ ["CLEDESOL","Elle s'enroule autour de la 2e ligne"],
  ["VIREMENT","Instantané ou classique, il fait voyager l'argent"],
  ["MYMINFIN","Où trouver tes vrais avis d'impôts"],
  ["FIDELITE","Carte dont les données ont fuité chez Carrefour"],
@@ -63,15 +66,18 @@ NOC.cwThemes=[
  ["KOTO","Long instrument japonais à 13 cordes"],
  ["SAKURA","Fleur de cerisier qu'on admire au printemps"],["KIMONO","Vêtement traditionnel à larges manches"],["SUSHI","Riz vinaigré et poisson cru"],["TORII","Portail rouge d'un sanctuaire"],["FUJI","Plus haut sommet du pays"],["KYOTO","Ancienne capitale aux mille temples"],["HAIKU","Poème court en trois vers"],["ORIGAMI","L'art de plier le papier"],["SAMOURAI","Guerrier au sabre"],["GEISHA","Artiste en kimono de Gion"],["BENTO","Boîte repas compartimentée"],["TSUNAMI","Vague géante venue de la mer"],["MANGA","Bande dessinée qui se lit de droite à gauche"],["ONSEN","Bain d'eau chaude naturelle"],["TATAMI","Natte en paille de riz"],["SHOGUN","Chef militaire du Japon d'autrefois"]]},
 {id:"cuisine",n:"En cuisine",k:"食",mots:[
+ ["SARRASIN","Blé noir des nouilles soba"],
  ["PAPILLOTE","Chocolat de Noël emballé dans du papier frisé"],
  ["CLEMENTINE","Petit agrume qui sent bon décembre"],
  ["BUCHE","Gâteau roulé qui imite un rondin de Noël"],
  ["CREPE","Fine galette de la Chandeleur"],["FOUET","Pour monter les blancs en neige"],["CANNELLE","Épice en bâton, parfum de Noël"],["SOUFFLE","Il retombe si on ouvre le four trop tôt"],["RISOTTO","Riz crémeux à l'italienne"],["VANILLE","Gousse d'une orchidée"],["BASILIC","Herbe du pesto"],["GAUFRE","Belge, de Liège ou de Bruxelles"],["MOUTARDE","Elle monte au nez"],["RAMEN","Bol de nouilles en bouillon"],["CARAMEL","Sucre fondu qui dore"],["SPECULOOS","Biscuit à la cassonade de la Saint-Nicolas"],["OMELETTE","On ne la fait pas sans casser des œufs"],["CITRON","Agrume jaune et acide"],["TAJINE","Plat mijoté au couvercle conique"]]},
 {id:"belgique",n:"Belgique",k:"白",mots:[
+ ["TRIANGLE","Bientôt plus toujours obligatoire sur l'autoroute"],
  ["TRANCHEE","Fossé des soldats de 1914 à Ploegsteert"],
  ["ROBOT","Il a opéré un œil à Bruxelles, une première"],
  ["BRUXELLES","Capitale de l'Europe"],["ATOMIUM","Neuf boules d'acier géantes"],["TINTIN","Reporter à la houppe"],["GAND","Ville des comtes et des Floralies"],["BRUGES","Venise du Nord"],["LIEGE","Cité ardente sur la Meuse"],["PRALINE","Chocolat fourré inventé à Bruxelles"],["FRITES","Cuites deux fois, servies en cornet"],["MANNEKEN","Petit bonhomme qui fait pipi"],["ARDENNES","Forêts et collines du sud"],["MEUSE","Fleuve de Namur et Liège"],["SAXOPHONE","Instrument inventé par Adolphe Sax"],["SCHTROUMPF","Petit être bleu de Peyo"],["ANVERS","Port et capitale du diamant"],["CHICON","Endive, en Belgique"]]},
 {id:"nature",n:"Au jardin",k:"花",mots:[
+ ["KRILL","Mini-crevettes du requin-baleine"],
  ["MUSARAIGNE","Petite, elle pèse le poids d'une cacahuète"],
  ["COLOBE","Singe du Congo aux lèvres orange"],
  ["IGUANE","Plus de 1 000 relâchés en Jamaïque"],
@@ -114,6 +120,7 @@ NOC.cwThemes=[
  ["PIANO","En italien, il veut dire « doucement »"],
  ["SYNONYME","Mot de même sens"],["VERBE","Il se conjugue"],["ACCENT","Aigu, grave ou circonflexe"],["RIME","Sons qui se répondent en fin de vers"],["DICTEE","Exercice où l'on écrit ce qu'on entend"],["VIRGULE","Petite pause dans la phrase"],["ADJECTIF","Il qualifie le nom"],["PROVERBE","Petite phrase de sagesse populaire"],["ROMAN","Long récit de fiction"],["POEME","Texte en vers"],["ALPHABET","De A à Z"],["ANAGRAMME","CHIEN en est une de NICHE"],["LETTRE","On la cachette avec un sceau"],["CONTE","Il était une fois"]]},
 {id:"sciences",n:"Ciel & sciences",k:"星",mots:[
+ ["COPERNICUS","Il a mesuré les feux de forêt de 2026"],
  ["CANYON","Sous la mer, il cachait 57 espèces nouvelles"],
  ["PYRAMIDE","Celle de Sahourê cachait sa vraie chambre"],
  ["PICTES","Peuple écossais qui gravait des poissons"],
@@ -136,6 +143,9 @@ NOC.cwThemes=[
 
 // Curiosités en plus (7 par jour, ces nouvelles s'ajoutent à la rotation)
 NOC.curiosites.push(
+{c:"Japon",t:"Le 31 décembre, les Japonais mangent des toshikoshi soba : longues comme une longue vie, et faciles à couper, comme les soucis de l'année."},
+{c:"Piano",t:"Sur la portée en clé de sol, les notes des lignes sont Mi, Sol, Si, Ré, Fa, et celles des espaces Fa, La, Do, Mi."},
+{c:"Océan",t:"Un petit requin de Papouasie-Nouvelle-Guinée « marche » sur le fond en s'aidant de ses nageoires comme de pattes."},
 {c:"Égypte",t:"Sur les huit éventails enterrés avec Toutânkhamon, un seul a gardé ses plumes d'autruche intactes : il est exposé depuis décembre 2026 à Gizeh."},
 {c:"Japon",t:"Pour le hatsumōde, la première prière de l'année, environ 3 millions de personnes se rendent au sanctuaire Meiji de Tokyo."},
 {c:"Néerlandais",t:"« Proost ! » veut dire « Santé ! » en néerlandais, et « Gelukkig nieuwjaar ! » veut dire « Bonne année ! »."},
@@ -190,6 +200,9 @@ NOC.curiosites.push(
 
 // Culture générale en plus (10 par jour, avec le quiz du lendemain)
 NOC.culture.push(
+{c:"Corée",t:"Le haemaji, c'est la tradition coréenne d'aller voir le premier lever de soleil de l'année pour faire un vœu.",q:"Quand fait-on le haemaji en Corée ?",a:"Au premier lever de soleil de l'année",w:["Au coucher du soleil d'été","À la pleine lune d'avril"]},
+{c:"Océan",t:"Le requin-baleine, plus grand poisson du monde, se nourrit en filtrant le krill, de minuscules crevettes.",q:"De quoi se nourrit surtout le requin-baleine ?",a:"De krill",w:["De phoques","D'algues géantes"]},
+{c:"Belgique",t:"Card Stop bloque les cartes bancaires perdues ou volées au 078 170 170, jour et nuit.",q:"Quel service appeler pour bloquer une carte bancaire en Belgique ?",a:"Card Stop",w:["Le 112","La poste"]},
 {c:"Préhistoire",t:"Les plus vieux outils en bois tenus à la main, trouvés en Grèce, ont environ 430 000 ans.",q:"Dans quel pays a-t-on trouvé les plus vieux outils en bois connus ?",a:"La Grèce",w:["Le Canada","Le Japon"]},
 {c:"Égypte",t:"Les vases canopes servaient à conserver les organes retirés lors de la momification.",q:"À quoi servaient les vases canopes ?",a:"À garder les organes d'une momie",w:["À servir le vin","À arroser les fleurs"]},
 {c:"Belgique",t:"L'Atomium a été construit pour l'Exposition universelle de Bruxelles de 1958.",q:"Pour quel événement a-t-on construit l'Atomium ?",a:"L'Exposition universelle de 1958",w:["Les Jeux olympiques de 1920","Le Nouvel An 2000"]},
