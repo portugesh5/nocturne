@@ -4,6 +4,8 @@
 "use strict";
 NOC.cwThemes=[
 {id:"nouvel",n:"Bonne année",k:"年",mots:[
+ ["SYLVESTRE","Pape qui a donné son nom au 31 décembre"],
+ ["KOHAKU","Duel chanté rouge et blanc au Japon"],
  ["SOBA","Nouilles du 31 décembre au Japon"],
  ["HAEMAJI","Vœu coréen devant le premier soleil"],
  ["RESOLUTION","Bonne décision pour l'année qui commence"],
@@ -23,6 +25,8 @@ NOC.cwThemes=[
  ["WENSEN","« Vœux » en néerlandais"],
 ]},
 {id:"appris",n:"Ce que tu as appris",k:"学",mots:[
+ ["INDEXATION","Quand les salaires suivent les prix"],
+ ["CHOU","De Bruxelles, plein de vitamine C"],
  ["CLEDESOL","Elle s'enroule autour de la 2e ligne"],
  ["VIREMENT","Instantané ou classique, il fait voyager l'argent"],
  ["MYMINFIN","Où trouver tes vrais avis d'impôts"],
@@ -77,6 +81,8 @@ NOC.cwThemes=[
  ["ROBOT","Il a opéré un œil à Bruxelles, une première"],
  ["BRUXELLES","Capitale de l'Europe"],["ATOMIUM","Neuf boules d'acier géantes"],["TINTIN","Reporter à la houppe"],["GAND","Ville des comtes et des Floralies"],["BRUGES","Venise du Nord"],["LIEGE","Cité ardente sur la Meuse"],["PRALINE","Chocolat fourré inventé à Bruxelles"],["FRITES","Cuites deux fois, servies en cornet"],["MANNEKEN","Petit bonhomme qui fait pipi"],["ARDENNES","Forêts et collines du sud"],["MEUSE","Fleuve de Namur et Liège"],["SAXOPHONE","Instrument inventé par Adolphe Sax"],["SCHTROUMPF","Petit être bleu de Peyo"],["ANVERS","Port et capitale du diamant"],["CHICON","Endive, en Belgique"]]},
 {id:"nature",n:"Au jardin",k:"花",mots:[
+ ["TAPIR","Nez en trompe, revenu près de Rio"],
+ ["KAKAPO","Perroquet qui ne vole pas"],
  ["KRILL","Mini-crevettes du requin-baleine"],
  ["MUSARAIGNE","Petite, elle pèse le poids d'une cacahuète"],
  ["COLOBE","Singe du Congo aux lèvres orange"],
@@ -120,6 +126,8 @@ NOC.cwThemes=[
  ["PIANO","En italien, il veut dire « doucement »"],
  ["SYNONYME","Mot de même sens"],["VERBE","Il se conjugue"],["ACCENT","Aigu, grave ou circonflexe"],["RIME","Sons qui se répondent en fin de vers"],["DICTEE","Exercice où l'on écrit ce qu'on entend"],["VIRGULE","Petite pause dans la phrase"],["ADJECTIF","Il qualifie le nom"],["PROVERBE","Petite phrase de sagesse populaire"],["ROMAN","Long récit de fiction"],["POEME","Texte en vers"],["ALPHABET","De A à Z"],["ANAGRAMME","CHIEN en est une de NICHE"],["LETTRE","On la cachette avec un sceau"],["CONTE","Il était une fois"]]},
 {id:"sciences",n:"Ciel & sciences",k:"星",mots:[
+ ["ARTEMIS","Mission qui a fait le tour de la Lune en 2026"],
+ ["ZIRCON","Cristal qui garde la mémoire des montagnes"],
  ["COPERNICUS","Il a mesuré les feux de forêt de 2026"],
  ["CANYON","Sous la mer, il cachait 57 espèces nouvelles"],
  ["PYRAMIDE","Celle de Sahourê cachait sa vraie chambre"],
@@ -143,6 +151,9 @@ NOC.cwThemes=[
 
 // Curiosités en plus (7 par jour, ces nouvelles s'ajoutent à la rotation)
 NOC.curiosites.push(
+{c:"Corps",t:"La vitamine C craint la chaleur et se dissout dans l'eau : légumes vapeur ou rôtis en gardent plus qu'une longue cuisson à l'eau."},
+{c:"Japon",t:"Chaque 31 décembre depuis 1951, le Japon suit le Kōhaku : un duel de chansons entre l'équipe rouge et l'équipe blanche."},
+{c:"Oiseaux",t:"Le kākāpō, perroquet de Nouvelle-Zélande, ne vole pas, vit la nuit et ne se reproduit que les années où certains arbres donnent beaucoup de fruits."},
 {c:"Japon",t:"Le 31 décembre, les Japonais mangent des toshikoshi soba : longues comme une longue vie, et faciles à couper, comme les soucis de l'année."},
 {c:"Piano",t:"Sur la portée en clé de sol, les notes des lignes sont Mi, Sol, Si, Ré, Fa, et celles des espaces Fa, La, Do, Mi."},
 {c:"Océan",t:"Un petit requin de Papouasie-Nouvelle-Guinée « marche » sur le fond en s'aidant de ses nageoires comme de pattes."},
@@ -200,6 +211,9 @@ NOC.curiosites.push(
 
 // Culture générale en plus (10 par jour, avec le quiz du lendemain)
 NOC.culture.push(
+{c:"Histoire",t:"Le 31 décembre est la fête de Sylvestre Ier, pape mort un 31 décembre en 335 : d'où le nom de Saint-Sylvestre.",q:"Qui a donné son nom à la Saint-Sylvestre ?",a:"Un pape",w:["Un roi de France","Un navigateur"]},
+{c:"Espace",t:"En 2026, l'équipage d'Artemis II a fait le tour de la Lune, une première depuis 1972.",q:"Comment s'appelle la mission qui a fait le tour de la Lune en 2026 ?",a:"Artemis II",w:["Apollo 11","Voyager"]},
+{c:"Belgique",t:"Le chou de Bruxelles est riche en vitamine C : environ 100 mg pour 100 g cru selon la table Ciqual.",q:"De quelle vitamine le chou de Bruxelles est-il riche ?",a:"La vitamine C",w:["La vitamine D","La vitamine B12"]},
 {c:"Corée",t:"Le haemaji, c'est la tradition coréenne d'aller voir le premier lever de soleil de l'année pour faire un vœu.",q:"Quand fait-on le haemaji en Corée ?",a:"Au premier lever de soleil de l'année",w:["Au coucher du soleil d'été","À la pleine lune d'avril"]},
 {c:"Océan",t:"Le requin-baleine, plus grand poisson du monde, se nourrit en filtrant le krill, de minuscules crevettes.",q:"De quoi se nourrit surtout le requin-baleine ?",a:"De krill",w:["De phoques","D'algues géantes"]},
 {c:"Belgique",t:"Card Stop bloque les cartes bancaires perdues ou volées au 078 170 170, jour et nuit.",q:"Quel service appeler pour bloquer une carte bancaire en Belgique ?",a:"Card Stop",w:["Le 112","La poste"]},
@@ -271,7 +285,8 @@ NOC.nutrition.push(
 {n:2,q:"Plus un chocolat est noir, plus il contient…",o:["De cacao, et moins de sucre","De lait","De beurre","De gluten"],a:0,e:"Un chocolat à 70 % contient 70 % de produits du cacao : il reste donc moins de place pour le sucre."},
 {n:2,q:"En hiver, on a moins soif, mais le corps perd quand même de l'eau, notamment par…",o:["La respiration","Les cheveux","Les ongles","Le sommeil seul"],a:0,e:"La buée qui sort de ta bouche dans le froid, c'est de l'eau. L'air chauffé et sec des maisons en fait perdre aussi : pense à boire."},
 {n:3,q:"La choucroute crue (non pasteurisée) apporte…",o:["Des bactéries vivantes utiles","Beaucoup de protéines","De la vitamine D","Du fer en grande quantité"],a:0,e:"Comme les autres aliments fermentés crus, elle contient des bactéries lactiques vivantes. La cuisson les détruit, mais les fibres restent."},
-{n:3,q:"La curcumine du curcuma est mieux absorbée quand on ajoute…",o:["Du poivre noir","Du sucre","De l'eau froide","Du sel"],a:0,e:"La pipérine du poivre noir augmente fortement l'absorption de la curcumine. Une pincée de poivre et un peu de gras suffisent."});
+{n:3,q:"La curcumine du curcuma est mieux absorbée quand on ajoute…",o:["Du poivre noir","Du sucre","De l'eau froide","Du sel"],a:0,e:"La pipérine du poivre noir augmente fortement l'absorption de la curcumine. Une pincée de poivre et un peu de gras suffisent."},
+{n:1,q:"Pourquoi une longue cuisson dans l'eau fait-elle perdre de la vitamine C ?",o:["Elle craint la chaleur et se dissout dans l'eau","Elle se transforme en sucre","Elle s'évapore comme l'alcool","Elle ne craint rien"],a:0,e:"La vitamine C est sensible à la chaleur et soluble dans l'eau : vapeur, cuisson courte ou cru en gardent davantage."});
 NOC.fiches.push(
 {t:"La soupe maison, championne de l'hiver",x:"Un bol de soupe de légumes, c'est de l'eau, des fibres et des vitamines d'un coup. Ajoute une poignée de lentilles corail : elles cuisent en 15 minutes et apportent des protéines.",d:"Prépare une soupe avec au moins 3 légumes différents cette semaine."},
 {t:"Les agrumes, soleil de décembre",x:"Clémentines, oranges, pamplemousses : c'est leur pleine saison. Croquer le fruit entier plutôt que boire le jus garde les fibres et rassasie mieux.",d:"Remplace un dessert sucré par deux clémentines aujourd'hui."});

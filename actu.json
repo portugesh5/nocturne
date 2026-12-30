@@ -1,6 +1,434 @@
 {
-"updated": "2026-12-29",
+"updated": "2026-12-30",
 "editions": [
+{
+"d": "2026-12-30",
+"brief": "Dernière ligne droite avant 2027 : l'indice-pivot est dépassé, donc beaucoup de salaires et d'allocations vont augmenter. Et en 2026, des humains ont fait le tour de la Lune pour la première fois depuis 1972.",
+"items": [
+{
+"cat": "Espace",
+"ic": "🌕",
+"t": "2026, l'année où des humains sont retournés autour de la Lune",
+"s": "La mission Artemis II de la NASA a décollé le 1er avril 2026. Son équipage a fait le tour de la Lune, une première depuis Apollo 17 en décembre 1972, et est allé plus loin de la Terre que n'importe quel humain avant lui.",
+"why": "Les astronautes ont photographié la face cachée de la Lune. Prochaine étape : Artemis III, qui doit préparer un atterrissage sur la Lune prévu en 2028.",
+"x": "La face cachée, c'est le côté de la Lune qu'on ne voit jamais depuis la Terre, car elle nous montre toujours la même face.",
+"mots": [
+{
+"m": "Artemis",
+"d": "le programme de la NASA pour retourner sur la Lune."
+},
+{
+"m": "Face cachée",
+"d": "le côté de la Lune invisible depuis la Terre."
+},
+{
+"m": "Équipage",
+"d": "les personnes à bord d'un vaisseau."
+}
+],
+"src": {
+"n": "NASA",
+"u": "https://nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars"
+},
+"q": "Depuis quand aucun humain n'avait fait le tour de la Lune avant Artemis II ?",
+"a": "1972",
+"w": [
+"2025",
+"1492"
+]
+},
+{
+"cat": "Terre",
+"ic": "🏔️",
+"t": "Des montagnes géantes cachées sous la glace de l'Antarctique",
+"s": "En analysant 1 712 minuscules cristaux de zircon dans des sédiments marins, une équipe internationale a retrouvé la trace de « supermontagnes » aussi hautes que l'Himalaya, nées il y a 650 à 450 millions d'années sous ce qui est aujourd'hui l'Antarctique.",
+"why": "Elles se sont formées quand l'Antarctique est entré en collision avec l'Inde et l'Afrique. Comprendre ce relief caché aide à prévoir à quelle vitesse la glace glisse vers l'océan.",
+"x": "Plus de 99,5 % de l'Antarctique est sous la glace : on ne peut pas aller voir les roches. Les zircons, très résistants, gardent la mémoire de leur naissance.",
+"mots": [
+{
+"m": "Zircon",
+"d": "un minuscule cristal très résistant qui garde son âge."
+},
+{
+"m": "Sédiment",
+"d": "du sable ou de la boue déposés au fond de l'eau."
+},
+{
+"m": "Relief",
+"d": "les montagnes et vallées d'un terrain."
+}
+],
+"src": {
+"n": "Euronews",
+"u": "https://www.euronews.com/2026/11/20/himalaya-sized-ancient-supermountains-found-beneath-antarcticas-ice-sheet"
+},
+"q": "Quelle part de l'Antarctique est couverte de glace ?",
+"a": "Plus de 99,5 %",
+"w": [
+"Environ 10 %",
+"La moitié"
+]
+},
+{
+"cat": "Japon",
+"ic": "🎤",
+"t": "Le 31 décembre, le Japon regarde le duel des Rouges et des Blancs",
+"s": "Chaque 31 décembre, la chaîne publique NHK diffuse le Kōhaku Uta Gassen : des chanteurs répartis en équipe rouge et équipe blanche s'affrontent en chansons. La 77e édition commence à 19 h 20, heure japonaise.",
+"why": "L'émission est née à la radio en 1951 et passe à la télévision depuis 1953. Le Guinness l'a reconnue comme le plus ancien concours musical télévisé annuel d'un pays.",
+"x": "Traditionnellement, les femmes chantent pour les Rouges et les hommes pour les Blancs. Le rouge et le blanc sont aussi les couleurs de fête au Japon.",
+"mots": [
+{
+"m": "NHK",
+"d": "la télévision publique japonaise."
+},
+{
+"m": "Kōhaku",
+"d": "« rouge et blanc » en japonais."
+},
+{
+"m": "Édition",
+"d": "chaque nouvelle année du même événement."
+}
+],
+"src": {
+"n": "Tokyo Weekender",
+"u": "https://www.tokyoweekender.com/entertainment/movies-tv/kohaku-uta-gassen-guide/"
+},
+"q": "Depuis quand le Kōhaku Uta Gassen existe-t-il à la radio ?",
+"a": "1951",
+"w": [
+"2001",
+"1850"
+]
+},
+{
+"cat": "Histoire",
+"ic": "🕯️",
+"t": "Pourquoi le 31 décembre s'appelle la Saint-Sylvestre",
+"s": "Le 31 décembre porte le nom de Sylvestre Ier, pape de 314 à 335, mort un 31 décembre. Sa fête tombe ce jour-là, d'où le nom de « réveillon de la Saint-Sylvestre ».",
+"why": "En Allemagne, en Autriche ou en Suisse, on appelle d'ailleurs le réveillon « Silvester ». Les pétards, les vœux et les repas de fête se sont ajoutés bien plus tard.",
+"x": "Dans le calendrier chrétien, chaque jour est associé à un ou plusieurs saints : c'est ce qu'on fête quand on souhaite « bonne fête » à quelqu'un.",
+"mots": [
+{
+"m": "Pape",
+"d": "le chef de l'Église catholique."
+},
+{
+"m": "Réveillon",
+"d": "le repas de fête du soir."
+},
+{
+"m": "Calendrier des saints",
+"d": "la liste des saints fêtés chaque jour."
+}
+],
+"src": {
+"n": "Britannica",
+"u": "https://www.britannica.com/biography/Saint-Sylvester-I"
+},
+"q": "D'où vient le nom « Saint-Sylvestre » ?",
+"a": "D'un pape mort un 31 décembre",
+"w": [
+"D'une forêt",
+"D'un roi de France"
+]
+},
+{
+"cat": "Nature",
+"ic": "🦜",
+"t": "Des aras rendus à la forêt de Rio replantent les arbres",
+"s": "Dans le parc national de Tijuca, à Rio de Janeiro, des aras bleu et jaune ont été relâchés en janvier 2026. Une étude a montré dès février qu'ils avaient repris leur rôle de « jardiniers » en dispersant les graines.",
+"why": "Le parc a déjà fait revenir des agoutis, des singes hurleurs et des toucans. En décembre, quatre tapirs sont arrivés dans une autre forêt de la région pour y être relâchés après quelques semaines d'adaptation.",
+"x": "Un animal disperseur mange des fruits et rejette les graines plus loin : il aide la forêt à repousser.",
+"mots": [
+{
+"m": "Ara",
+"d": "un grand perroquet coloré."
+},
+{
+"m": "Disperser",
+"d": "répandre un peu partout."
+},
+{
+"m": "Tapir",
+"d": "un gros mammifère au nez en petite trompe."
+}
+],
+"src": {
+"n": "Mongabay",
+"u": "https://news.mongabay.com/2026/06/rewilding-rio-conservationists-restock-an-empty-forest-one-species-at-a-time/"
+},
+"q": "Quel rôle jouent les aras relâchés dans la forêt ?",
+"a": "Ils dispersent les graines",
+"w": [
+"Ils chassent les singes",
+"Ils creusent des terriers"
+]
+}
+],
+"be": [
+{
+"cat": "Prix",
+"ic": "📈",
+"t": "L'inflation à 5,15 % en décembre",
+"s": "Selon Statbel, l'inflation belge atteint 5,15 % en décembre, contre 5,09 % en novembre. C'est surtout l'énergie qui tire les prix vers le haut : +35 % sur un an.",
+"why": "L'inflation « sous-jacente », sans l'énergie ni les aliments frais, baisse un peu : 2,38 %. Les autres prix augmentent donc beaucoup moins vite.",
+"x": "L'inflation mesure combien les prix ont augmenté en un an. À 5 %, un panier qui coûtait 100 € il y a un an en coûte environ 105.",
+"mots": [
+{
+"m": "Inflation",
+"d": "la hausse générale des prix sur un an."
+},
+{
+"m": "Statbel",
+"d": "l'office belge de statistique."
+},
+{
+"m": "Sous-jacente",
+"d": "sans les prix qui bougent beaucoup, comme l'énergie."
+}
+],
+"src": {
+"n": "La Libre (Belga)",
+"u": "https://www.lalibre.be/dernieres-depeches/2026/12/23/linflation-seleve-a-515-en-decembre-lindice-pivot-est-depasse-LVYUDE2PVVHLDNO27QDBDVN2WE/"
+},
+"q": "Qu'est-ce qui fait le plus monter les prix en décembre ?",
+"a": "L'énergie",
+"w": [
+"Les vêtements",
+"Les livres"
+]
+},
+{
+"cat": "Revenus",
+"ic": "💶",
+"t": "L'indice-pivot est dépassé : salaires et allocations vont suivre",
+"s": "L'indice-pivot a été dépassé en décembre. Les salaires du public, les pensions et les allocations sociales augmenteront de 2 % en mars 2027. Dans le privé, les employés de la commission paritaire 200 voient leur salaire indexé de 4,35 % au 1er janvier.",
+"why": "L'indexation permet aux revenus de suivre la hausse des prix. Chaque secteur a ses propres règles et sa propre date.",
+"x": "L'indice-pivot est un seuil : quand l'indice des prix le dépasse, certaines indexations se déclenchent automatiquement.",
+"mots": [
+{
+"m": "Indexation",
+"d": "adapter un revenu à la hausse des prix."
+},
+{
+"m": "Indice-pivot",
+"d": "le seuil qui déclenche l'indexation."
+},
+{
+"m": "Commission paritaire",
+"d": "le groupe qui fixe les règles d'un secteur."
+}
+],
+"src": {
+"n": "La Libre",
+"u": "https://lalibre.be/economie/conjoncture/2026/12/23/linflation-seleve-a-515-en-decembre-lindice-pivot-est-desormais-depasse-ZEWHFKP5MBETDM3YJO5GCKD7XY"
+},
+"q": "De combien augmenteront les allocations sociales en mars 2027 ?",
+"a": "2 %",
+"w": [
+"20 %",
+"Rien"
+]
+},
+{
+"cat": "Horeca",
+"ic": "🚭",
+"t": "Pas d'interdiction de fumer en terrasse au 1er janvier, finalement",
+"s": "L'interdiction de fumer et de vapoter sur les terrasses horeca, d'abord prévue au 1er janvier 2027, est reportée après des remarques du Conseil d'État. Aucune nouvelle date n'a été annoncée.",
+"why": "Le projet prévoit aussi la fin des fumoirs dans les lieux accessibles au public. Pour l'instant, les règles actuelles restent en vigueur.",
+"x": "Le Conseil d'État relit les projets de loi pour vérifier qu'ils sont bien écrits et respectent les règles. Ses remarques peuvent retarder un texte.",
+"mots": [
+{
+"m": "Horeca",
+"d": "les hôtels, restaurants et cafés."
+},
+{
+"m": "Conseil d'État",
+"d": "l'institution qui relit les projets de loi."
+},
+{
+"m": "Fumoir",
+"d": "une pièce réservée aux fumeurs."
+}
+],
+"src": {
+"n": "Paris Match Belgique",
+"u": "https://www.parismatch.be/actualites/societe/2026/10/26/linterdiction-de-fumer-en-terrasse-reportee-apres-des-remarques-du-conseil-detat-RHO3374CGZBNLLAVVQ6JN7PJVI/"
+},
+"q": "L'interdiction de fumer en terrasse commence-t-elle le 1er janvier 2027 ?",
+"a": "Non, elle est reportée",
+"w": [
+"Oui, partout",
+"Seulement le dimanche"
+]
+}
+],
+"bank": [
+{
+"cat": "Compte",
+"ic": "🔁",
+"t": "Changer de banque, c'est gratuit et presque automatique",
+"s": "En 2025, le service belge de mobilité bancaire, Bankswitching, a reçu 111 745 demandes, selon Febelfin. La nouvelle banque s'occupe de presque tout : virements permanents, domiciliations et clôture de l'ancien compte.",
+"why": "Le service est gratuit. C'est un peu moins qu'en 2024 (134 343), notamment à cause de fusions de banques.",
+"x": "Une domiciliation, c'est l'autorisation donnée à une entreprise de prélever une facture sur ton compte, comme l'électricité.",
+"mots": [
+{
+"m": "Mobilité bancaire",
+"d": "le service pour changer de banque facilement."
+},
+{
+"m": "Domiciliation",
+"d": "un prélèvement automatique autorisé."
+},
+{
+"m": "Ordre permanent",
+"d": "un virement qui se répète tout seul."
+}
+],
+"src": {
+"n": "Febelfin",
+"u": "https://febelfin.be/en/press-room/digitalization-innovation/in-2025-the-bank-switching-service-received-111-745-requests"
+},
+"q": "Combien coûte le service pour changer de banque ?",
+"a": "Rien, il est gratuit",
+"w": [
+"50 €",
+"Un mois de salaire"
+]
+},
+{
+"cat": "Compte",
+"ic": "🏦",
+"t": "Les banques ont changé leurs tarifs en 2026",
+"s": "En 2026, plusieurs banques ont modifié leurs offres : Belfius a augmenté le prix de son compte de base, BNP Paribas Fortis a supprimé les chèques, et la cotisation des cartes de crédit d'ING est devenue mensuelle.",
+"why": "Avant chaque changement de tarif, la banque doit prévenir ses clients. C'est le moment de comparer, et de changer si une autre offre convient mieux.",
+"x": "Comparer, c'est regarder le prix du compte, des cartes et des services qu'on utilise vraiment, pas seulement la publicité.",
+"mots": [
+{
+"m": "Tarif",
+"d": "la liste des prix."
+},
+{
+"m": "Cotisation",
+"d": "la somme payée régulièrement pour un service."
+},
+{
+"m": "Chèque",
+"d": "un papier pour payer, devenu très rare."
+}
+],
+"src": {
+"n": "Econostrum",
+"u": "https://econostrum.info/belgique/changements-attendus-dans-les-banques/"
+},
+"q": "Quelle banque a supprimé les chèques en 2026 ?",
+"a": "BNP Paribas Fortis",
+"w": [
+"Aucune",
+"Toutes"
+]
+},
+{
+"cat": "Épargne",
+"ic": "🐷",
+"t": "Inflation à 5 % : le réflexe de regarder son épargne",
+"s": "Avec une inflation de 5,15 %, l'argent qui dort sur un compte qui rapporte moins perd du pouvoir d'achat : avec la même somme, on achète un peu moins qu'avant.",
+"why": "Ce n'est pas une raison pour paniquer ou faire un placement risqué. Wikifin, le site d'éducation financière de la FSMA, explique les bases de l'épargne pour comparer calmement.",
+"x": "Le pouvoir d'achat, c'est ce qu'on peut acheter avec son argent. Quand les prix montent plus vite que les intérêts, il baisse.",
+"mots": [
+{
+"m": "Pouvoir d'achat",
+"d": "ce qu'on peut acheter avec son argent."
+},
+{
+"m": "Intérêts",
+"d": "ce que la banque paie pour ton épargne."
+},
+{
+"m": "Wikifin",
+"d": "le site d'éducation financière de la FSMA."
+}
+],
+"src": {
+"n": "Wikifin (FSMA)",
+"u": "https://www.wikifin.be/fr"
+},
+"q": "Que se passe-t-il quand les prix montent plus vite que les intérêts ?",
+"a": "Le pouvoir d'achat baisse",
+"w": [
+"On devient riche",
+"Rien du tout"
+]
+}
+],
+"good": [
+{
+"cat": "Oiseaux",
+"ic": "🦜",
+"t": "Année record pour le kākāpō, le perroquet qui ne vole pas",
+"s": "En Nouvelle-Zélande, la saison 2026 du kākāpō a été historique : 90 poussins ont rejoint officiellement la population, un record. Il avait fallu 16 ans, au début du programme, pour en obtenir autant.",
+"why": "La population est passée d'environ 236 oiseaux à plus de 320. Il y a 30 ans, ce gros perroquet nocturne était au bord de l'extinction.",
+"x": "Le kākāpō ne se reproduit que les années où certains arbres, les rimu, donnent beaucoup de fruits. 2026 était une de ces années.",
+"mots": [
+{
+"m": "Kākāpō",
+"d": "un gros perroquet de Nouvelle-Zélande qui ne vole pas."
+},
+{
+"m": "Nocturne",
+"d": "actif la nuit."
+},
+{
+"m": "Extinction",
+"d": "la disparition totale d'une espèce."
+}
+],
+"src": {
+"n": "Live Science",
+"u": "https://www.livescience.com/animals/birds/worlds-fattest-parrot-has-record-breaking-breeding-season"
+},
+"q": "Combien de poussins de kākāpō ont rejoint la population en 2026 ?",
+"a": "90",
+"w": [
+"2",
+"9 000"
+]
+},
+{
+"cat": "Nature",
+"ic": "🐾",
+"t": "Le tapir revient dans la forêt atlantique de Rio",
+"s": "Fin décembre, quatre tapirs ont été installés à Guapimirim, près de Rio de Janeiro, par le projet Refauna. Ils seront relâchés après environ deux mois d'adaptation.",
+"why": "Le tapir avait disparu de cette partie de la forêt atlantique. Gros mangeur de fruits, il disperse les graines et aide la forêt à se régénérer.",
+"x": "La forêt atlantique, au Brésil, est l'une des forêts les plus riches en espèces au monde, mais elle a beaucoup été coupée. Faire revenir ses animaux, c'est la réparer.",
+"mots": [
+{
+"m": "Tapir",
+"d": "un gros mammifère au nez en petite trompe."
+},
+{
+"m": "Réintroduire",
+"d": "ramener une espèce là où elle avait disparu."
+},
+{
+"m": "Forêt atlantique",
+"d": "une grande forêt de la côte du Brésil."
+}
+],
+"src": {
+"n": "O Povo",
+"u": "https://www.opovo.com.br/noticias/brasil/2026/12/27/amp/projeto-vai-reintroduzir-antas-em-area-de-mata-atlantica-no-rio.html"
+},
+"q": "Combien de tapirs ont été installés près de Rio fin décembre ?",
+"a": "Quatre",
+"w": [
+"Quarante",
+"Un seul"
+]
+}
+]
+},
 {
 "d": "2026-12-29",
 "brief": "Bonne nouvelle pour finir l'année : les feux de forêt ont rejeté en 2026 le moins de carbone en 24 ans de mesures. Et si ta carte bancaire disparaît pendant les fêtes : Card Stop, 078 170 170, jour et nuit.",
