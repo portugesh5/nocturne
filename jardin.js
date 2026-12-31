@@ -4,6 +4,9 @@
 "use strict";
 NOC.cwThemes=[
 {id:"nouvel",n:"Bonne année",k:"年",mots:[
+ ["KIRIBATI","Pays qui passe en premier à la nouvelle année"],
+ ["JANUS","Dieu à deux visages qui a nommé janvier"],
+ ["CHEVRE","Animal de l'année lunaire 2027"],
  ["SYLVESTRE","Pape qui a donné son nom au 31 décembre"],
  ["KOHAKU","Duel chanté rouge et blanc au Japon"],
  ["SOBA","Nouilles du 31 décembre au Japon"],
@@ -25,6 +28,9 @@ NOC.cwThemes=[
  ["WENSEN","« Vœux » en néerlandais"],
 ]},
 {id:"appris",n:"Ce que tu as appris",k:"学",mots:[
+ ["ZERODAY","Faille sans correctif : zéro jour pour se préparer"],
+ ["CORRECTIF","Mise à jour qui bouche une faille"],
+ ["CVSS","Note de gravité d'une faille, sur 10"],
  ["INDEXATION","Quand les salaires suivent les prix"],
  ["CHOU","De Bruxelles, plein de vitamine C"],
  ["CLEDESOL","Elle s'enroule autour de la 2e ligne"],
@@ -100,6 +106,8 @@ NOC.cwThemes=[
  ["HOUX","Feuilles piquantes et boules rouges de l'hiver"], ["GUI","On s'embrasse dessous au Nouvel An"],
  ["ABEILLE","Elle butine et fait le miel"],["LAVANDE","Fleur violette de Provence"],["PIVOINE","Grosse fleur ronde de mai"],["HERISSON","Petit mammifère piquant qui mange les limaces"],["ROSEE","Gouttes du petit matin"],["TULIPE","Fleur emblème des Pays-Bas"],["ERABLE","Arbre aux feuilles rouges en automne"],["PAPILLON","Il sort de sa chrysalide"],["LUCIOLE","Insecte qui brille la nuit"],["MOUSSE","Tapis vert à l'ombre"],["BAMBOU","Il pousse de plus d'un mètre par jour"],["GLYCINE","Grappes mauves sur la pergola"],["COCCINELLE","Rouge à points noirs"],["JASMIN","Fleur blanche très parfumée"],["ARROSOIR","Pour donner à boire aux plantes"]]},
 {id:"voyage",n:"En voyage",k:"旅",mots:[
+ ["TOURISME","Il sera durable en 2027, selon l'ONU"],
+ ["FUSEAU","Horaire, il fait changer l'heure"],
  ["BOSINGAK","Pavillon de la cloche à Séoul"],
  ["COREE","Pays où Noël se fête en couple"],
  ["TROIE","Cité antique où dormirait Ajax"],
@@ -151,6 +159,9 @@ NOC.cwThemes=[
 
 // Curiosités en plus (7 par jour, ces nouvelles s'ajoutent à la rotation)
 NOC.curiosites.push(
+{c:"Cyber",t:"CVE, CVSS, zero-day : le CVE est la carte d'identité d'une faille, le CVSS sa note sur 10, et la zero-day laisse zéro jour pour se préparer."},
+{c:"Histoire",t:"Janvier doit son nom à Janus, le dieu romain aux deux visages : l'un regarde l'année passée, l'autre l'année qui vient."},
+{c:"Monde",t:"Les îles de la Ligne, à Kiribati, vivent à UTC+14 : elles passent à la nouvelle année 13 heures avant la Belgique."},
 {c:"Corps",t:"La vitamine C craint la chaleur et se dissout dans l'eau : légumes vapeur ou rôtis en gardent plus qu'une longue cuisson à l'eau."},
 {c:"Japon",t:"Chaque 31 décembre depuis 1951, le Japon suit le Kōhaku : un duel de chansons entre l'équipe rouge et l'équipe blanche."},
 {c:"Oiseaux",t:"Le kākāpō, perroquet de Nouvelle-Zélande, ne vole pas, vit la nuit et ne se reproduit que les années où certains arbres donnent beaucoup de fruits."},
@@ -211,6 +222,9 @@ NOC.curiosites.push(
 
 // Culture générale en plus (10 par jour, avec le quiz du lendemain)
 NOC.culture.push(
+{c:"Histoire",t:"C'est le calendrier julien de Jules César, en 45 avant notre ère, qui a fixé le début de l'année au 1er janvier.",q:"Qui a fixé le début de l'année au 1er janvier ?",a:"Jules César",w:["Napoléon","Charlemagne"]},
+{c:"New York",t:"La boule de Times Square descend chaque 31 décembre depuis 1907, sauf en 1942 et 1943.",q:"Depuis quelle année la boule de Times Square descend-elle au Nouvel An ?",a:"1907",w:["1999","1789"]},
+{c:"Asie",t:"Le Nouvel An chinois de 2027 tombe le 6 février et ouvre l'année de la Chèvre de feu.",q:"Quel animal symbolise l'année lunaire 2027 ?",a:"La Chèvre",w:["Le Tigre","Le Rat"]},
 {c:"Histoire",t:"Le 31 décembre est la fête de Sylvestre Ier, pape mort un 31 décembre en 335 : d'où le nom de Saint-Sylvestre.",q:"Qui a donné son nom à la Saint-Sylvestre ?",a:"Un pape",w:["Un roi de France","Un navigateur"]},
 {c:"Espace",t:"En 2026, l'équipage d'Artemis II a fait le tour de la Lune, une première depuis 1972.",q:"Comment s'appelle la mission qui a fait le tour de la Lune en 2026 ?",a:"Artemis II",w:["Apollo 11","Voyager"]},
 {c:"Belgique",t:"Le chou de Bruxelles est riche en vitamine C : environ 100 mg pour 100 g cru selon la table Ciqual.",q:"De quelle vitamine le chou de Bruxelles est-il riche ?",a:"La vitamine C",w:["La vitamine D","La vitamine B12"]},
