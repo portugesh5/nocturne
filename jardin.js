@@ -4,6 +4,7 @@
 "use strict";
 NOC.cwThemes=[
 {id:"nouvel",n:"Bonne année",k:"年",mots:[
+ ["SAEHAE","« Nouvelle année » en coréen"],
  ["KIRIBATI","Pays qui passe en premier à la nouvelle année"],
  ["JANUS","Dieu à deux visages qui a nommé janvier"],
  ["CHEVRE","Animal de l'année lunaire 2027"],
@@ -28,6 +29,9 @@ NOC.cwThemes=[
  ["WENSEN","« Vœux » en néerlandais"],
 ]},
 {id:"appris",n:"Ce que tu as appris",k:"学",mots:[
+ ["REPARATION","Un droit européen depuis juillet 2026"],
+ ["ABONNEMENT","Il faudra te prévenir avant qu'il se renouvelle"],
+ ["LEV","Ancienne monnaie de la Bulgarie"],
  ["ZERODAY","Faille sans correctif : zéro jour pour se préparer"],
  ["CORRECTIF","Mise à jour qui bouche une faille"],
  ["CVSS","Note de gravité d'une faille, sur 10"],
@@ -106,6 +110,7 @@ NOC.cwThemes=[
  ["HOUX","Feuilles piquantes et boules rouges de l'hiver"], ["GUI","On s'embrasse dessous au Nouvel An"],
  ["ABEILLE","Elle butine et fait le miel"],["LAVANDE","Fleur violette de Provence"],["PIVOINE","Grosse fleur ronde de mai"],["HERISSON","Petit mammifère piquant qui mange les limaces"],["ROSEE","Gouttes du petit matin"],["TULIPE","Fleur emblème des Pays-Bas"],["ERABLE","Arbre aux feuilles rouges en automne"],["PAPILLON","Il sort de sa chrysalide"],["LUCIOLE","Insecte qui brille la nuit"],["MOUSSE","Tapis vert à l'ombre"],["BAMBOU","Il pousse de plus d'un mètre par jour"],["GLYCINE","Grappes mauves sur la pergola"],["COCCINELLE","Rouge à points noirs"],["JASMIN","Fleur blanche très parfumée"],["ARROSOIR","Pour donner à boire aux plantes"]]},
 {id:"voyage",n:"En voyage",k:"旅",mots:[
+ ["BOK","Bonheur, en coréen"],
  ["TOURISME","Il sera durable en 2027, selon l'ONU"],
  ["FUSEAU","Horaire, il fait changer l'heure"],
  ["BOSINGAK","Pavillon de la cloche à Séoul"],
@@ -134,6 +139,7 @@ NOC.cwThemes=[
  ["PIANO","En italien, il veut dire « doucement »"],
  ["SYNONYME","Mot de même sens"],["VERBE","Il se conjugue"],["ACCENT","Aigu, grave ou circonflexe"],["RIME","Sons qui se répondent en fin de vers"],["DICTEE","Exercice où l'on écrit ce qu'on entend"],["VIRGULE","Petite pause dans la phrase"],["ADJECTIF","Il qualifie le nom"],["PROVERBE","Petite phrase de sagesse populaire"],["ROMAN","Long récit de fiction"],["POEME","Texte en vers"],["ALPHABET","De A à Z"],["ANAGRAMME","CHIEN en est une de NICHE"],["LETTRE","On la cachette avec un sceau"],["CONTE","Il était une fois"]]},
 {id:"sciences",n:"Ciel & sciences",k:"星",mots:[
+ ["CURIOSITY","Robot record de longévité sur Mars"],
  ["ARTEMIS","Mission qui a fait le tour de la Lune en 2026"],
  ["ZIRCON","Cristal qui garde la mémoire des montagnes"],
  ["COPERNICUS","Il a mesuré les feux de forêt de 2026"],
@@ -159,6 +165,9 @@ NOC.cwThemes=[
 
 // Curiosités en plus (7 par jour, ces nouvelles s'ajoutent à la rotation)
 NOC.curiosites.push(
+{c:"Corée",t:"Pour souhaiter la bonne année en coréen : « saehae bok mani badeuseyo », recevez beaucoup de bonheur dans la nouvelle année."},
+{c:"Ciel",t:"Une étoile filante est un grain de poussière, souvent pas plus gros qu'un grain de sable, qui brûle en entrant dans l'atmosphère."},
+{c:"Espace",t:"Un jour sur Mars, appelé « sol », dure 24 heures et 39 minutes."},
 {c:"Cyber",t:"CVE, CVSS, zero-day : le CVE est la carte d'identité d'une faille, le CVSS sa note sur 10, et la zero-day laisse zéro jour pour se préparer."},
 {c:"Histoire",t:"Janvier doit son nom à Janus, le dieu romain aux deux visages : l'un regarde l'année passée, l'autre l'année qui vient."},
 {c:"Monde",t:"Les îles de la Ligne, à Kiribati, vivent à UTC+14 : elles passent à la nouvelle année 13 heures avant la Belgique."},
@@ -222,6 +231,9 @@ NOC.curiosites.push(
 
 // Culture générale en plus (10 par jour, avec le quiz du lendemain)
 NOC.culture.push(
+{c:"Culture",t:"Les films « Dracula » et « Frankenstein » de 1931 entrent dans le domaine public américain le 1er janvier 2027.",q:"Que peut-on faire avec une œuvre du domaine public ?",a:"L'utiliser librement",w:["Rien du tout","Seulement la regarder au musée"]},
+{c:"Ciel",t:"Le 2 août 2027, une éclipse totale de Soleil plongera Louxor, en Égypte, dans la nuit pendant plus de 6 minutes.",q:"Dans quel pays l'éclipse du 2 août 2027 sera-t-elle la plus longue ?",a:"L'Égypte",w:["La Norvège","Le Canada"]},
+{c:"Europe",t:"La Bulgarie a adopté l'euro le 1er janvier 2026 et est devenue le 21e pays de la zone euro.",q:"Quel pays est devenu le 21e membre de la zone euro en 2026 ?",a:"La Bulgarie",w:["La Suisse","La Norvège"]},
 {c:"Histoire",t:"C'est le calendrier julien de Jules César, en 45 avant notre ère, qui a fixé le début de l'année au 1er janvier.",q:"Qui a fixé le début de l'année au 1er janvier ?",a:"Jules César",w:["Napoléon","Charlemagne"]},
 {c:"New York",t:"La boule de Times Square descend chaque 31 décembre depuis 1907, sauf en 1942 et 1943.",q:"Depuis quelle année la boule de Times Square descend-elle au Nouvel An ?",a:"1907",w:["1999","1789"]},
 {c:"Asie",t:"Le Nouvel An chinois de 2027 tombe le 6 février et ouvre l'année de la Chèvre de feu.",q:"Quel animal symbolise l'année lunaire 2027 ?",a:"La Chèvre",w:["Le Tigre","Le Rat"]},

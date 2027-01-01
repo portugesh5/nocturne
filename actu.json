@@ -1,6 +1,434 @@
 {
-"updated": "2026-12-31",
+"updated": "2027-01-01",
 "editions": [
+{
+"d": "2027-01-01",
+"brief": "Bonne année 2027 ! Pour commencer l'année : une pluie d'étoiles filantes dans la nuit du 3 au 4 janvier, et la plus longue éclipse totale sur terre avant 2114, qui se verra le 2 août depuis l'Égypte.",
+"items": [
+{
+"cat": "Ciel",
+"ic": "🌠",
+"t": "Première pluie d'étoiles filantes de l'année : la nuit du 3 au 4",
+"s": "Les Quadrantides, première grande pluie d'étoiles filantes de l'année, atteignent leur pic dans la nuit du 3 au 4 janvier 2027. La Lune, un fin croissant éclairé à environ 18 %, ne gênera presque pas.",
+"why": "Le pic est court, quelques heures seulement, et le meilleur moment est la fin de nuit, avant l'aube. Par ciel très noir, on peut voir plusieurs dizaines de météores par heure.",
+"x": "Une étoile filante n'est pas une étoile : c'est un petit grain de poussière qui brûle en entrant dans l'atmosphère, à très grande vitesse.",
+"mots": [
+{
+"m": "Étoile filante",
+"d": "un grain de poussière qui brûle dans l'atmosphère."
+},
+{
+"m": "Pic",
+"d": "le moment où il y en a le plus."
+},
+{
+"m": "Croissant",
+"d": "une Lune peu éclairée, en forme de C."
+}
+],
+"src": {
+"n": "EarthSky",
+"u": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/"
+},
+"q": "Quand est le pic des Quadrantides 2027 ?",
+"a": "La nuit du 3 au 4 janvier",
+"w": [
+"Le 14 juillet",
+"Le 25 décembre"
+]
+},
+{
+"cat": "Ciel",
+"ic": "🌑",
+"t": "L'« éclipse du siècle » aura lieu le 2 août 2027",
+"s": "Le 2 août 2027, une éclipse totale de Soleil traversera le sud de l'Europe, l'Afrique du Nord et le Moyen-Orient. Près de Louxor, en Égypte, la nuit en plein jour durera environ 6 minutes 20.",
+"why": "Ce sera la plus longue éclipse totale visible depuis la terre ferme entre 1991 et 2114. Depuis la Belgique, on ne la verra pas totale.",
+"x": "Une éclipse totale se produit quand la Lune passe exactement devant le Soleil et le cache entièrement. Il ne faut jamais la regarder sans lunettes spéciales.",
+"mots": [
+{
+"m": "Éclipse",
+"d": "quand un astre en cache un autre."
+},
+{
+"m": "Totalité",
+"d": "le moment où le Soleil est entièrement caché."
+},
+{
+"m": "Louxor",
+"d": "une ville d'Égypte, au bord du Nil."
+}
+],
+"src": {
+"n": "Space.com",
+"u": "https://www.space.com/total-solar-eclipse-2027-everything-you-need-to-know-where-when-to-see"
+},
+"q": "Près de quelle ville l'éclipse du 2 août 2027 sera-t-elle la plus longue ?",
+"a": "Louxor",
+"w": [
+"Bruxelles",
+"Tokyo"
+]
+},
+{
+"cat": "Culture",
+"ic": "📚",
+"t": "Dracula et Frankenstein entrent dans le domaine public",
+"s": "Depuis ce 1er janvier, aux États-Unis, les œuvres publiées en 1931 entrent dans le domaine public : les films « Dracula » et « Frankenstein » d'Universal, « Les Lumières de la ville » de Chaplin, ou encore le tableau « La Persistance de la mémoire » de Dalí.",
+"why": "Chacun peut désormais les copier, les montrer ou s'en inspirer librement, dans ce pays. Les règles changent d'un pays à l'autre.",
+"x": "Le domaine public, c'est quand les droits d'auteur ont expiré : l'œuvre appartient à tout le monde.",
+"mots": [
+{
+"m": "Domaine public",
+"d": "quand une œuvre peut être utilisée librement."
+},
+{
+"m": "Droit d'auteur",
+"d": "la protection d'une œuvre par la loi."
+},
+{
+"m": "Expirer",
+"d": "arriver à la fin de sa durée."
+}
+],
+"src": {
+"n": "Popular Science",
+"u": "https://www.popsci.com/technology/dracula-frankenstein-enter-public-domain-2027/"
+},
+"q": "De quelle année sont les œuvres qui entrent dans le domaine public américain en 2027 ?",
+"a": "1931",
+"w": [
+"2001",
+"1531"
+]
+},
+{
+"cat": "Espace",
+"ic": "🤖",
+"t": "Curiosity, le robot qui tient le record sur une autre planète",
+"s": "Le 23 décembre, le robot Curiosity de la NASA a atteint son 5 112e jour martien. Il devient l'engin en activité depuis le plus longtemps sur une autre planète, un jour de plus que le robot Opportunity.",
+"why": "Curiosity s'est posé sur Mars en 2012. Prévu pour une mission d'environ deux ans, il explore encore le cratère Gale et grimpe le mont Sharp.",
+"x": "Un jour martien, appelé « sol », dure 24 heures et 39 minutes, un peu plus qu'un jour sur Terre.",
+"mots": [
+{
+"m": "Sol",
+"d": "un jour sur Mars."
+},
+{
+"m": "Rover",
+"d": "un robot qui roule sur une autre planète."
+},
+{
+"m": "Cratère",
+"d": "un grand creux laissé par une météorite."
+}
+],
+"src": {
+"n": "Tazzora (d'après la NASA / JPL)",
+"u": "https://buttondown.com/tazzora/archive/tazzora-nasas-curiosity-mars-rover-becomes-the/"
+},
+"q": "Combien de jours martiens Curiosity avait-il atteints le 23 décembre ?",
+"a": "5 112",
+"w": [
+"12",
+"500 000"
+]
+},
+{
+"cat": "Corée",
+"ic": "🎊",
+"t": "« Bonne année » en coréen : 새해 복 많이 받으세요",
+"s": "En Corée, on se souhaite la bonne année en disant « saehae bok mani badeuseyo », littéralement « recevez beaucoup de bonheur dans la nouvelle année ». On le dit le 1er janvier, et surtout au Nouvel An lunaire.",
+"why": "Le Nouvel An lunaire 2027 tombera le samedi 6 février : c'est la plus grande fête familiale de l'année en Corée, avec la soupe tteokguk.",
+"x": "Le mot « bok » (복) veut dire bonheur, chance : on le retrouve brodé sur des petits sacs porte-bonheur.",
+"mots": [
+{
+"m": "Saehae",
+"d": "nouvelle année, en coréen."
+},
+{
+"m": "Bok",
+"d": "bonheur, bonne fortune."
+},
+{
+"m": "Nouvel An lunaire",
+"d": "la fête du début de l'année selon la Lune."
+}
+],
+"src": {
+"n": "Korea.net",
+"u": "https://www.korea.net/NewsFocus/FoodTravel/view?articleId=304805"
+},
+"q": "Que veut dire « bok » en coréen ?",
+"a": "Bonheur, chance",
+"w": [
+"Neige",
+"Riz"
+]
+}
+],
+"be": [
+{
+"cat": "Emploi",
+"ic": "🧹",
+"t": "Fin des flexi-jobs dans le nettoyage",
+"s": "Depuis ce 1er janvier 2027, les flexi-jobs ne sont plus autorisés dans le secteur du nettoyage (commission paritaire 121).",
+"why": "Les flexi-jobs sont des petits boulots complémentaires avec des cotisations réduites. Le secteur du nettoyage en est désormais exclu.",
+"x": "Une commission paritaire, c'est l'organe où patrons et syndicats d'un secteur fixent ses règles, comme les salaires minimums.",
+"mots": [
+{
+"m": "Flexi-job",
+"d": "un petit job complémentaire à cotisations réduites."
+},
+{
+"m": "Commission paritaire",
+"d": "l'organe qui fixe les règles d'un secteur."
+},
+{
+"m": "Cotisation",
+"d": "la somme versée à la sécurité sociale."
+}
+],
+"src": {
+"n": "UCM",
+"u": "https://www.ucm.be/actualites/quelles-nouveautes-dans-votre-gestion-sociale-au-01-01-2027"
+},
+"q": "Dans quel secteur les flexi-jobs sont-ils interdits depuis 2027 ?",
+"a": "Le nettoyage",
+"w": [
+"La boulangerie",
+"L'informatique"
+]
+},
+{
+"cat": "Formation",
+"ic": "🎓",
+"t": "Wallonie : le congé-éducation payé se réforme",
+"s": "En Wallonie, la réforme du congé-éducation payé commence progressivement au 1er janvier 2027. Les nouveaux droits liés à « Mon capital formation » s'appliqueront à partir du 1er septembre 2027.",
+"why": "Le congé-éducation payé permet à un travailleur de suivre une formation tout en gardant son salaire pendant les heures de cours.",
+"x": "Se former en cours de carrière aide à évoluer dans son métier ou à en changer. Les détails pratiques seront précisés d'ici septembre.",
+"mots": [
+{
+"m": "Congé-éducation payé",
+"d": "un congé pour se former, payé."
+},
+{
+"m": "Formation",
+"d": "un cours pour apprendre un métier ou une compétence."
+},
+{
+"m": "Progressivement",
+"d": "petit à petit."
+}
+],
+"src": {
+"n": "Acerta",
+"u": "https://www.acerta.be/fr/inspiration/vers-la-fin-du-conge-education-paye-en-wallonie"
+},
+"q": "À partir de quand s'appliquent les droits « Mon capital formation » ?",
+"a": "Le 1er septembre 2027",
+"w": [
+"Le 1er janvier 2030",
+"Hier"
+]
+},
+{
+"cat": "Emploi",
+"ic": "🧭",
+"t": "Wallonie : l'accompagnement des demandeurs d'emploi évolue",
+"s": "Au 1er janvier, la Wallonie fait évoluer l'accompagnement des demandeurs d'emploi, et réforme aussi les aides à la promotion de l'emploi (APE), versées à des employeurs publics et associatifs.",
+"why": "Les moyens APE seront progressivement intégrés aux budgets des ministres, selon leurs compétences.",
+"x": "Les APE sont des aides de la Région qui aident des communes, des CPAS ou des associations à payer des emplois.",
+"mots": [
+{
+"m": "Demandeur d'emploi",
+"d": "une personne qui cherche du travail."
+},
+{
+"m": "APE",
+"d": "les aides à la promotion de l'emploi, en Wallonie."
+},
+{
+"m": "Accompagnement",
+"d": "l'aide apportée pour trouver un emploi."
+}
+],
+"src": {
+"n": "La Libre (Belga)",
+"u": "https://www.lalibre.be/dernieres-depeches/2026/12/27/nouveau-le-1er-janvier-la-wallonie-reforme-les-aides-a-la-promotion-de-lemploi-RH5KVEAXKFF5ZAI4D5FC64JG74/"
+},
+"q": "Que veut dire APE en Wallonie ?",
+"a": "Aides à la promotion de l'emploi",
+"w": [
+"Association des pêcheurs",
+"Agence pour l'électricité"
+]
+}
+],
+"bank": [
+{
+"cat": "Euro",
+"ic": "🇧🇬",
+"t": "Bulgarie : les banques ne sont plus obligées d'échanger les levs",
+"s": "La Bulgarie est passée à l'euro le 1er janvier 2026. Depuis ce 1er janvier 2027, les banques commerciales et les bureaux de poste bulgares ne sont plus obligés d'échanger gratuitement les billets et pièces en lev, et peuvent facturer des frais.",
+"why": "La banque centrale bulgare continue, elle, d'échanger les levs, sans date limite.",
+"x": "Quand un pays adopte l'euro, l'ancienne monnaie peut encore être échangée pendant un temps, puis seulement auprès de la banque centrale.",
+"mots": [
+{
+"m": "Lev",
+"d": "l'ancienne monnaie de la Bulgarie."
+},
+{
+"m": "Zone euro",
+"d": "les pays qui utilisent l'euro."
+},
+{
+"m": "Banque centrale",
+"d": "la banque qui gère la monnaie d'un pays."
+}
+],
+"src": {
+"n": "BCE",
+"u": "https://ecb.europa.eu/euro/changeover/bulgaria/html/index.da.html"
+},
+"q": "Depuis quand la Bulgarie utilise-t-elle l'euro ?",
+"a": "Le 1er janvier 2026",
+"w": [
+"Depuis 1999",
+"Pas encore"
+]
+},
+{
+"cat": "Abonnements",
+"ic": "🔔",
+"t": "Bientôt un rappel obligatoire avant le renouvellement d'un abonnement",
+"s": "Avec la réforme belge du droit de la consommation, les entreprises devront, à partir du 1er mai 2027, rappeler au client qu'un abonnement va se renouveler automatiquement, selon le cabinet d'avocats CMS.",
+"why": "Le but : éviter de payer une année de plus un abonnement qu'on avait oublié (salle de sport, streaming, magazine). La réforme touche aussi la vente en ligne et les allégations « vertes ».",
+"x": "Un renouvellement tacite, c'est quand un contrat se prolonge tout seul si on ne le résilie pas à temps. Bon réflexe : noter dans son agenda la date limite de résiliation.",
+"mots": [
+{
+"m": "Renouvellement tacite",
+"d": "un contrat qui se prolonge automatiquement."
+},
+{
+"m": "Résilier",
+"d": "mettre fin à un contrat."
+},
+{
+"m": "Allégation verte",
+"d": "une promesse écologique sur un produit."
+}
+],
+"src": {
+"n": "CMS (cabinet d'avocats)",
+"u": "https://cms.law/en/bel/legal-updates/belgian-consumer-law-reform-new-rules-on-online-sales-subscription-renewals-sustainability-claims-and-consumer-complaints"
+},
+"q": "À partir de quand le rappel avant renouvellement d'abonnement sera-t-il obligatoire ?",
+"a": "Le 1er mai 2027",
+"w": [
+"Hier",
+"En 2040"
+]
+},
+{
+"cat": "Voyage",
+"ic": "🧳",
+"t": "Bagages cabine : une règle européenne en octobre 2027",
+"s": "Un règlement européen sur les bagages cabine, adopté à l'été 2026, entrera en application en octobre 2027. Il doit clarifier ce qu'on peut emporter en cabine dans l'avion.",
+"why": "D'ici là, ce sont toujours les règles de chaque compagnie qui s'appliquent : mieux vaut les vérifier avant de réserver.",
+"x": "Un règlement européen s'applique directement dans tous les pays de l'UE, sans qu'il faille l'écrire dans chaque loi nationale.",
+"mots": [
+{
+"m": "Règlement européen",
+"d": "une règle qui s'applique directement dans toute l'UE."
+},
+{
+"m": "Bagage cabine",
+"d": "le sac qu'on garde avec soi dans l'avion."
+},
+{
+"m": "Compagnie aérienne",
+"d": "l'entreprise qui fait voler les avions."
+}
+],
+"src": {
+"n": "DGCCRF (ministère français de l'Économie)",
+"u": "https://www.economie.gouv.fr/node/3243779"
+},
+"q": "Quand s'appliquera la nouvelle règle européenne sur les bagages cabine ?",
+"a": "En octobre 2027",
+"w": [
+"Aujourd'hui",
+"En 2050"
+]
+}
+],
+"good": [
+{
+"cat": "Consommation",
+"ic": "🔧",
+"t": "Le droit à la réparation est en vigueur dans toute l'UE",
+"s": "Depuis le 31 juillet 2026, la directive européenne sur le droit à la réparation s'applique dans tous les États membres. Elle doit rendre la réparation plus facile et plus intéressante que le remplacement.",
+"why": "Elle vise des produits comme les lave-linge, les réfrigérateurs ou les smartphones : les fabricants doivent proposer la réparation à un prix raisonnable.",
+"x": "Réparer plutôt que jeter, c'est moins de déchets et souvent moins cher. Pense à demander un devis de réparation avant de racheter.",
+"mots": [
+{
+"m": "Directive",
+"d": "une règle européenne que chaque pays adapte dans sa loi."
+},
+{
+"m": "Réparation",
+"d": "remettre en état un objet abîmé."
+},
+{
+"m": "Devis",
+"d": "une estimation du prix avant le travail."
+}
+],
+"src": {
+"n": "Commission européenne",
+"u": "https://commission.europa.eu/news-and-media/news/right-repair-new-consumer-rights-easy-and-attractive-repairs-2026-07-31_fr"
+},
+"q": "Depuis quand le droit à la réparation s'applique-t-il dans toute l'UE ?",
+"a": "Le 31 juillet 2026",
+"w": [
+"Le 1er janvier 2000",
+"Jamais"
+]
+},
+{
+"cat": "Énergie",
+"ic": "☀️",
+"t": "Record de panneaux solaires sur les toits au Royaume-Uni",
+"s": "En 2026, plus de 270 000 installations solaires ont été posées sur des toits au Royaume-Uni, selon le gouvernement britannique : un record, battu avant même la fin de l'année. Le record précédent datait de 2011.",
+"why": "Les maisons, mais aussi des supermarchés et des stades, se sont équipés. Produire son électricité sur son toit aide à réduire sa facture.",
+"x": "Un panneau solaire transforme la lumière du soleil en électricité, même par temps nuageux, mais moins qu'en plein soleil.",
+"mots": [
+{
+"m": "Panneau solaire",
+"d": "une plaque qui transforme la lumière en électricité."
+},
+{
+"m": "Installation",
+"d": "ici, un équipement solaire posé sur un toit."
+},
+{
+"m": "Record",
+"d": "le meilleur résultat jamais atteint."
+}
+],
+"src": {
+"n": "Gouvernement britannique",
+"u": "https://www.gov.uk/government/news/sports-stadiums-and-supermarkets-drive-2026-solar-revolution"
+},
+"q": "Combien d'installations solaires sur les toits le Royaume-Uni a-t-il posées en 2026 ?",
+"a": "Plus de 270 000",
+"w": [
+"Environ 27",
+"Aucune"
+]
+}
+]
+},
 {
 "d": "2026-12-31",
 "brief": "Bon réveillon ! Les premiers au monde à passer en 2027 seront les habitants des îles de la Ligne, à Kiribati, 13 heures avant nous. Et dès demain, en Brabant wallon, le mètre cube d'eau augmente un peu.",
@@ -5561,358 +5989,6 @@
 "w": [
 "Tonnerre",
 "Petit roi"
-]
-}
-]
-},
-{
-"d": "2026-12-16",
-"brief": "Deux gorilles ont inventé une « échelle vivante » pour attraper des feuilles, et chez BNP Paribas Fortis, les virements en ligne sont désormais plafonnés à 5 000 € par jour par défaut contre la fraude.",
-"items": [
-{
-"cat": "Animaux",
-"ic": "🦍",
-"t": "Deux gorilles font l'échelle pour attraper leur goûter",
-"s": "Au safari de Ramat Gan, en Israël, deux gorilles femelles ont été filmées en train de coopérer : l'une se met à quatre pattes, l'autre monte sur son dos pour attraper des branches à environ 4,5 m. Des chercheurs de l'université de Tel-Aviv l'ont décrit dans la revue Primates.",
-"why": "Personne ne leur a appris. Ce serait peut-être la première « échelle vivante » vraiment coopérative observée chez des primates autres que nous. Détail drôle : la fois suivante, la plus forte a tout mangé seule.",
-"x": "Les gorilles savent utiliser des outils, mais coopérer à deux pour un même but est plus rare. Ici, une clôture électrique empêchait de grimper au tronc : elles ont trouvé une autre solution, ensemble.",
-"mots": [
-{
-"m": "Primates",
-"d": "le groupe d'animaux des singes, des grands singes et des humains."
-},
-{
-"m": "Coopération",
-"d": "travailler à plusieurs pour atteindre un but commun."
-}
-],
-"src": {
-"n": "ScienceAlert",
-"u": "https://sciencealert.com/gorillas-caught-on-camera-forming-a-living-ladder-in-what-may-be-a-world-first"
-},
-"q": "Comment les deux gorilles ont-elles atteint les branches en hauteur ?",
-"a": "L'une est montée sur le dos de l'autre",
-"w": [
-"Avec une échelle en bois",
-"En lançant des pierres"
-]
-},
-{
-"cat": "Histoire",
-"ic": "🔐",
-"t": "Un cadenas à code de 1583 s'ouvre enfin",
-"s": "Ce cadenas en laiton vient de l'Ann Francis, un navire marchand qui a fait naufrage au large du pays de Galles en 1583. Des chercheurs de l'université de Cardiff l'ont scanné aux rayons X sans l'abîmer, ont trouvé le code à quatre lettres « ANCE », et il s'est ouvert pour la première fois depuis plus de 400 ans.",
-"why": "Les cadenas à code existaient déjà au 16e siècle ! Le mystère reste entier : on ignore ce qu'il protégeait et ce que veut dire « ANCE ». Il est exposé gratuitement au musée de Swansea.",
-"x": "Un micro-scanner (micro-CT) prend des centaines de radios d'un objet sous tous les angles, puis l'ordinateur reconstruit l'intérieur en 3D. On a ainsi « vu » la position des roues du cadenas sans le démonter.",
-"mots": [
-{
-"m": "Micro-CT",
-"d": "un scanner très précis, comme à l'hôpital, mais pour de petits objets."
-},
-{
-"m": "Laiton",
-"d": "un métal doré fait de cuivre et de zinc."
-}
-],
-"src": {
-"n": "Smithsonian",
-"u": "https://www.smithsonianmag.com/smart-news/this-mysterious-combination-lock-sank-in-a-1583-shipwreck-when-engineers-cracked-the-code-it-clicked-open-for-the-first-time-in-more-than-400-years-180989864/"
-},
-"q": "Quel code a ouvert le cadenas du naufrage de 1583 ?",
-"a": "ANCE",
-"w": [
-"ROSE",
-"1583"
-]
-},
-{
-"cat": "Mots",
-"ic": "📖",
-"t": "Le mot de l'année 2026 ? « Human »",
-"s": "Le dictionnaire Cambridge a choisi « human » (humain) comme mot de l'année 2026, en réponse aux inquiétudes face à l'IA. Le dictionnaire Oxford, lui, a choisi « slopaganda », de la propagande fabriquée en masse avec des contenus d'IA de mauvaise qualité.",
-"why": "Les mots de l'année sont un miroir : en 2026, ce qui a marqué les gens, c'est la place de l'IA et l'envie de rester bien humain.",
-"x": "Chaque année, les grands dictionnaires anglais regardent quels mots ont été les plus cherchés ou ont le plus progressé, et en choisissent un qui résume l'année. « Slop » veut dire « bouillie » : on l'utilise pour les contenus d'IA bâclés.",
-"mots": [
-{
-"m": "Slopaganda",
-"d": "mot-valise : « slop » (bouillie) + « propaganda »."
-},
-{
-"m": "Zeitgeist",
-"d": "mot allemand pour « l'esprit du temps », l'air d'une époque."
-}
-],
-"src": {
-"n": "Cambridge English",
-"u": "https://www.cambridgeenglish.org/news/view/human-is-the-cambridge-dictionary-word-of-the-year-2026/"
-},
-"q": "Quel mot le dictionnaire Cambridge a-t-il choisi pour 2026 ?",
-"a": "Human",
-"w": [
-"Robot",
-"Hope"
-]
-},
-{
-"cat": "Ciel",
-"ic": "🌠",
-"t": "Les Géminides, la plus belle pluie d'étoiles filantes de l'année",
-"s": "Le pic a eu lieu dans la nuit du 13 au 14 décembre, avec jusqu'à environ 50 étoiles filantes par heure sous un ciel bien noir selon la NASA. Cette année, la Lune ne gênait presque pas. On peut encore en apercevoir quelques-unes jusque vers le 17 décembre.",
-"why": "Contrairement à la plupart des pluies d'étoiles filantes, les Géminides ne viennent pas d'une comète mais d'un astéroïde, 3200 Phaéton, qui laisse derrière lui une traînée de poussières.",
-"x": "Une étoile filante n'est pas une étoile : c'est un grain de poussière qui entre dans l'atmosphère à grande vitesse et brûle en laissant une traînée de lumière. Quand la Terre traverse un nuage de ces grains, on voit une « pluie ».",
-"mots": [
-{
-"m": "Météore",
-"d": "le nom savant de l'étoile filante."
-},
-{
-"m": "Radiant",
-"d": "le point du ciel d'où les étoiles filantes semblent partir (ici, la constellation des Gémeaux)."
-}
-],
-"src": {
-"n": "NASA",
-"u": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/"
-},
-"q": "D'où viennent les poussières des Géminides ?",
-"a": "D'un astéroïde",
-"w": [
-"D'une comète",
-"De la Lune"
-]
-},
-{
-"cat": "Japon",
-"ic": "🏸",
-"t": "À Tokyo, on achète des raquettes porte-bonheur",
-"s": "Du 17 au 19 décembre, la foire Hagoita-ichi se tient près du temple Senso-ji, à Asakusa. On y vend des hagoita, des raquettes en bois décorées de personnages en relief, qui portent chance pour la nouvelle année.",
-"why": "Le hagoita servait à un jeu de volant traditionnel du Nouvel An, le hanetsuki. Aujourd'hui, les plus belles raquettes sont surtout décoratives, accrochées à la maison comme un porte-bonheur.",
-"x": "Au Japon, le Nouvel An est LA grande fête de famille, bien plus que Noël. Décembre est rempli de petites traditions pour préparer une année heureuse : grand ménage, objets porte-bonheur, plats spéciaux.",
-"mots": [
-{
-"m": "Hagoita",
-"d": "une raquette en bois, souvent très décorée."
-},
-{
-"m": "Hanetsuki",
-"d": "un jeu de volant japonais du Nouvel An, sans filet."
-}
-],
-"src": {
-"n": "Kanpai",
-"u": "https://www.kanpai.fr/voyage-japon/decembre-que-faire"
-},
-"q": "Que vend-on à la foire Hagoita-ichi de Tokyo ?",
-"a": "Des raquettes porte-bonheur",
-"w": [
-"Des sabres en bois",
-"Des lanternes rouges"
-]
-}
-],
-"be": [
-{
-"cat": "Politique",
-"ic": "🏛️",
-"t": "Le gouvernement fédéral a démissionné",
-"s": "Le 12 décembre, faute d'accord sur le budget 2027, le Premier ministre Bart De Wever a présenté la démission de son gouvernement au roi Philippe. Selon l'AFP, le roi l'a acceptée et a demandé au gouvernement de rester en place pour les affaires courantes.",
-"why": "Concrètement, l'État continue de fonctionner : salaires, pensions et services publics sont payés. Mais les grandes nouvelles décisions sont en pause tant qu'il n'y a pas de solution.",
-"x": "En Belgique, quand un gouvernement démissionne, il reste « en affaires courantes » : il gère le quotidien mais ne lance pas de grandes réformes. Sans budget voté, l'État dépense chaque mois au maximum un douzième du budget de l'année d'avant : ce sont les « douzièmes provisoires ».",
-"mots": [
-{
-"m": "Affaires courantes",
-"d": "la gestion du quotidien par un gouvernement démissionnaire."
-},
-{
-"m": "Douzièmes provisoires",
-"d": "un douzième du budget précédent autorisé chaque mois, en attendant un vrai budget."
-},
-{
-"m": "Budget",
-"d": "le plan des recettes et des dépenses de l'État pour l'année."
-}
-],
-"src": {
-"n": "La Libre (Belga)",
-"u": "https://www.lalibre.be/dernieres-depeches/2026/12/12/chute-du-gouvernement-belge-faute-daccord-sur-le-budget-AJYN36WY4ZA5NL7T46POKBLGT4/"
-},
-"q": "Pourquoi le gouvernement fédéral a-t-il démissionné le 12 décembre ?",
-"a": "Faute d'accord sur le budget 2027",
-"w": [
-"À cause d'une grève",
-"Pour des élections anticipées prévues"
-]
-},
-{
-"cat": "Énergie",
-"ic": "⚛️",
-"t": "Nucléaire : la décision avec Engie repoussée à juin 2027",
-"s": "Le gouvernement et Engie devaient s'entendre le 12 décembre sur la reprise des centrales nucléaires belges par l'État. Vu la crise politique, ils ont prolongé leur lettre d'intention jusqu'au 30 juin 2027.",
-"why": "L'avenir de l'électricité nucléaire en Belgique, et donc une partie de nos factures futures, se décidera l'an prochain.",
-"x": "Engie est l'entreprise qui exploite les centrales de Doel (près d'Anvers) et Tihange (près de Huy). Une lettre d'intention, c'est une promesse écrite de négocier, pas encore un contrat.",
-"mots": [
-{
-"m": "Lettre d'intention",
-"d": "un document où deux parties s'engagent à négocier un accord."
-},
-{
-"m": "Doel et Tihange",
-"d": "les deux sites de centrales nucléaires en Belgique."
-}
-],
-"src": {
-"n": "DH (Belga)",
-"u": "https://www.dhnet.be/dernieres-depeches/2026/12/12/prolongation-du-nucleaire-le-gouvernement-et-engie-conviennent-dune-nouvelle-date-butoir-au-30-juin-2027-3A4RVCIPJ5HRNMZGLANMY55X3A/"
-},
-"q": "Jusqu'à quand la lettre d'intention entre l'État et Engie est-elle prolongée ?",
-"a": "Le 30 juin 2027",
-"w": [
-"Le 31 décembre 2026",
-"Le 1er janvier 2030"
-]
-}
-],
-"bank": [
-{
-"cat": "Fraude",
-"ic": "🛑",
-"t": "BNP Paribas Fortis : 5 000 € par jour maximum, par défaut",
-"s": "Depuis la semaine du 8 décembre, la limite quotidienne par défaut des virements en ligne chez BNP Paribas Fortis est de 5 000 € par jour, tous comptes confondus. Si on l'augmente, il faut attendre 4 heures avant que la nouvelle limite s'active.",
-"why": "Ces 4 heures d'attente cassent la pression des escrocs, qui poussent leurs victimes à agir tout de suite. C'est l'une des mesures du plan anti-hameçonnage voulu par le ministre Rob Beenders et Febelfin.",
-"x": "Le phishing (hameçonnage), c'est un faux message ou un faux appel qui imite la banque pour voler les codes. Avec une limite plus basse et un délai, même si un fraudeur prend la main, il ne peut pas tout vider d'un coup.",
-"mots": [
-{
-"m": "Phishing",
-"d": "une arnaque par faux mail, SMS ou appel pour voler des codes ou de l'argent."
-},
-{
-"m": "Febelfin",
-"d": "la fédération des banques et institutions financières belges."
-},
-{
-"m": "Plafond",
-"d": "le montant maximum autorisé sur une période."
-}
-],
-"src": {
-"n": "BNP Paribas Fortis",
-"u": "https://www.bnpparibasfortis.be/fr/public/article/limite-virement-protection-fraude"
-},
-"q": "Combien de temps faut-il attendre chez BNP Paribas Fortis quand on augmente sa limite de virement ?",
-"a": "4 heures",
-"w": [
-"5 minutes",
-"7 jours"
-]
-},
-{
-"cat": "Fraude",
-"ic": "🧱",
-"t": "Après Belfius, Argenta renforce aussi ses protections",
-"s": "Le 9 décembre, La Libre a rapporté qu'Argenta renforce à son tour son dispositif contre les arnaques bancaires, après Belfius. Cela s'ajoute à des mesures existantes comme la vérification du nom et du numéro de compte du bénéficiaire, et un délai supplémentaire pour certaines opérations sensibles.",
-"why": "Les banques belges avancent dans le même sens : ralentir un peu certaines opérations pour laisser le temps de repérer une fraude. Des victimes de phishing réclament aussi d'être remboursées plus vite.",
-"x": "On parle de « slow banking » : quelques minutes ou heures d'attente sur des opérations à risque (gros virement, nouvelle limite), pour casser l'urgence que créent les escrocs.",
-"mots": [
-{
-"m": "Slow banking",
-"d": "ralentir volontairement certaines opérations bancaires pour plus de sécurité."
-},
-{
-"m": "Bénéficiaire",
-"d": "la personne qui reçoit l'argent d'un virement."
-}
-],
-"src": {
-"n": "La Libre",
-"u": "https://lalibre.be/economie/2026/12/09/au-tour-dargenta-de-prendre-des-mesures-anti-fraudes-ZCNFZIXJ7RHFVKQMYTCBIPX4TE"
-},
-"q": "Quelle banque a renforcé ses protections anti-arnaques après Belfius ?",
-"a": "Argenta",
-"w": [
-"La Banque nationale",
-"bpost"
-]
-},
-{
-"cat": "Règles",
-"ic": "🔎",
-"t": "Le nom du bénéficiaire est vérifié avant chaque virement",
-"s": "Depuis octobre 2025, une règle européenne oblige les banques à vérifier, avant un virement en euros, que le nom du bénéficiaire correspond bien au numéro de compte (IBAN). L'appli affiche si le nom correspond, presque, ou pas du tout.",
-"why": "Si l'appli dit « le nom ne correspond pas », c'est un vrai signal d'alarme : mieux vaut s'arrêter et vérifier avant d'envoyer l'argent.",
-"x": "Avant, la banque ne regardait que le numéro de compte, pas le nom. Un escroc pouvait donc se faire passer pour quelqu'un d'autre. C'est le règlement européen sur les virements instantanés qui a rendu ce contrôle obligatoire.",
-"mots": [
-{
-"m": "IBAN",
-"d": "le numéro de compte international, qui commence par BE en Belgique."
-},
-{
-"m": "Vérification du bénéficiaire",
-"d": "en anglais Verification of Payee (VoP), le contrôle nom + IBAN."
-}
-],
-"src": {
-"n": "Test-Achats",
-"u": "https://www.test-achats.be/argent/comptes-a-vue/presse/iban-check-nom-beneficiaire"
-},
-"q": "Que vérifie la banque avant un virement depuis octobre 2025 ?",
-"a": "Que le nom correspond au numéro de compte",
-"w": [
-"L'âge du bénéficiaire",
-"Que le montant est rond"
-]
-}
-],
-"good": [
-{
-"cat": "Nature",
-"ic": "🦦",
-"t": "Les loutres reviennent dans une rivière autrefois très polluée",
-"s": "À Kuala Lumpur, en Malaisie, des petits groupes de loutres sont désormais vus régulièrement le long de la rivière Klang, longtemps parmi les plus sales du pays. Les experts restent prudents, mais y voient un signe que les efforts de nettoyage paient.",
-"why": "Les loutres ont besoin de poissons et d'une eau assez propre pour vivre. Leur retour en pleine ville, c'est la nature qui dit merci.",
-"x": "Certains animaux sont des « indicateurs » : leur présence montre qu'un milieu va mieux. La loutre en fait partie, car elle disparaît vite quand l'eau est trop polluée.",
-"mots": [
-{
-"m": "Espèce indicatrice",
-"d": "un animal ou une plante dont la présence renseigne sur la santé d'un milieu."
-}
-],
-"src": {
-"n": "Malay Mail",
-"u": "https://www.malaymail.com/news/malaysia/2026/11/24/otters-make-a-splash-in-kls-klang-river-bringing-hope-for-cleaner-waters-and-trouble-for-fish-pond-owners/244394"
-},
-"q": "Quel animal est revenu dans la rivière Klang, à Kuala Lumpur ?",
-"a": "La loutre",
-"w": [
-"Le castor",
-"Le crocodile"
-]
-},
-{
-"cat": "Biodiversité",
-"ic": "🦋",
-"t": "92 espèces jamais vues dans les jardins d'un musée de Londres",
-"s": "Les nouveaux jardins du Natural History Museum de Londres, rouverts en 2024, ont accueilli 92 espèces jamais recensées sur place jusque-là, dont le grand paon de nuit, un papillon spectaculaire. Plus de 50 capteurs y surveillent la vie sauvage.",
-"why": "Même en plein cœur d'une capitale, un jardin bien pensé attire vite de nouveaux habitants. Un balcon fleuri ou un coin de jardin laissé un peu sauvage aide aussi.",
-"x": "Les « nouvelles espèces » ici ne sont pas inconnues de la science : elles sont simplement nouvelles pour ce jardin. Certains insectes étaient pourtant observés pour la première fois au Royaume-Uni.",
-"mots": [
-{
-"m": "Biodiversité",
-"d": "la variété de tous les êtres vivants d'un lieu."
-},
-{
-"m": "Capteur",
-"d": "un petit appareil qui enregistre des sons, des images ou des mesures en continu."
-}
-],
-"src": {
-"n": "Blooloop",
-"u": "https://blooloop.com/news/natural-history-museum-species-gardens"
-},
-"q": "Combien d'espèces nouvelles pour ce lieu ont été vues dans les jardins du Natural History Museum ?",
-"a": "92",
-"w": [
-"9",
-"920"
 ]
 }
 ]
