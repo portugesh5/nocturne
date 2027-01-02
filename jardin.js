@@ -4,6 +4,8 @@
 "use strict";
 NOC.cwThemes=[
 {id:"nouvel",n:"Bonne année",k:"年",mots:[
+ ["HATSUYUME","Premier rêve de l'année au Japon"],
+ ["DRINGUELLE","Étrennes wallonnes des enfants"],
  ["SAEHAE","« Nouvelle année » en coréen"],
  ["KIRIBATI","Pays qui passe en premier à la nouvelle année"],
  ["JANUS","Dieu à deux visages qui a nommé janvier"],
@@ -68,6 +70,8 @@ NOC.cwThemes=[
  ["ECHARPE","Chun en porte une en hiver"],["BOUGIE","Petite flamme de l'Avent"]
 ]},
 {id:"japon",n:"Japon",k:"日",mots:[
+ ["FAUCON","2e rêve le plus chanceux au Japon"],
+ ["AUBERGINE","3e rêve porte-bonheur, nasu en japonais"],
  ["OMISOKA","Le réveillon du 31 au Japon"],
  ["HOKKAIDO","Île du nord où dansent les grues"],
  ["POULET","Plat de Noël au Japon depuis 1974"],
@@ -86,6 +90,8 @@ NOC.cwThemes=[
  ["BUCHE","Gâteau roulé qui imite un rondin de Noël"],
  ["CREPE","Fine galette de la Chandeleur"],["FOUET","Pour monter les blancs en neige"],["CANNELLE","Épice en bâton, parfum de Noël"],["SOUFFLE","Il retombe si on ouvre le four trop tôt"],["RISOTTO","Riz crémeux à l'italienne"],["VANILLE","Gousse d'une orchidée"],["BASILIC","Herbe du pesto"],["GAUFRE","Belge, de Liège ou de Bruxelles"],["MOUTARDE","Elle monte au nez"],["RAMEN","Bol de nouilles en bouillon"],["CARAMEL","Sucre fondu qui dore"],["SPECULOOS","Biscuit à la cassonade de la Saint-Nicolas"],["OMELETTE","On ne la fait pas sans casser des œufs"],["CITRON","Agrume jaune et acide"],["TAJINE","Plat mijoté au couvercle conique"]]},
 {id:"belgique",n:"Belgique",k:"白",mots:[
+ ["TIMBRE","Il coûte 1,77 € depuis janvier"],
+ ["BOUKETE","Crêpe liégeoise au sarrasin"],
  ["TRIANGLE","Bientôt plus toujours obligatoire sur l'autoroute"],
  ["TRANCHEE","Fossé des soldats de 1914 à Ploegsteert"],
  ["ROBOT","Il a opéré un œil à Bruxelles, une première"],
@@ -139,6 +145,8 @@ NOC.cwThemes=[
  ["PIANO","En italien, il veut dire « doucement »"],
  ["SYNONYME","Mot de même sens"],["VERBE","Il se conjugue"],["ACCENT","Aigu, grave ou circonflexe"],["RIME","Sons qui se répondent en fin de vers"],["DICTEE","Exercice où l'on écrit ce qu'on entend"],["VIRGULE","Petite pause dans la phrase"],["ADJECTIF","Il qualifie le nom"],["PROVERBE","Petite phrase de sagesse populaire"],["ROMAN","Long récit de fiction"],["POEME","Texte en vers"],["ALPHABET","De A à Z"],["ANAGRAMME","CHIEN en est une de NICHE"],["LETTRE","On la cachette avec un sceau"],["CONTE","Il était une fois"]]},
 {id:"sciences",n:"Ciel & sciences",k:"星",mots:[
+ ["VOYAGER","Sonde à un jour-lumière de la Terre"],
+ ["MERCURE","Planète visitée par BepiColombo"],
  ["CURIOSITY","Robot record de longévité sur Mars"],
  ["ARTEMIS","Mission qui a fait le tour de la Lune en 2026"],
  ["ZIRCON","Cristal qui garde la mémoire des montagnes"],
@@ -165,6 +173,9 @@ NOC.cwThemes=[
 
 // Curiosités en plus (7 par jour, ces nouvelles s'ajoutent à la rotation)
 NOC.curiosites.push(
+{c:"Japon",t:"Au Japon, rêver du mont Fuji, d'un faucon ou d'une aubergine la nuit du 1er au 2 janvier porterait chance toute l'année."},
+{c:"Belgique",t:"Le mot « dringuelle », les étrennes en Wallonie, vient du néerlandais « drinkgeld » : l'argent pour boire, un pourboire."},
+{c:"Espace",t:"Un message envoyé à Voyager 1 met 24 heures pour l'atteindre : la sonde est à un jour-lumière de la Terre."},
 {c:"Corée",t:"Pour souhaiter la bonne année en coréen : « saehae bok mani badeuseyo », recevez beaucoup de bonheur dans la nouvelle année."},
 {c:"Ciel",t:"Une étoile filante est un grain de poussière, souvent pas plus gros qu'un grain de sable, qui brûle en entrant dans l'atmosphère."},
 {c:"Espace",t:"Un jour sur Mars, appelé « sol », dure 24 heures et 39 minutes."},
@@ -231,6 +242,9 @@ NOC.curiosites.push(
 
 // Culture générale en plus (10 par jour, avec le quiz du lendemain)
 NOC.culture.push(
+{c:"Japon",t:"Les fukubukuro sont des sacs surprise vendus au Japon au début de l'année, remplis d'articles au hasard.",q:"Qu'est-ce qu'un fukubukuro ?",a:"Un sac surprise du Nouvel An",w:["Un gâteau de riz","Un bonnet d'hiver"]},
+{c:"Espace",t:"La mission BepiColombo a placé deux sondes en orbite autour de Mercure fin 2026, après 8 ans de voyage.",q:"Quelle est la planète la plus proche du Soleil ?",a:"Mercure",w:["Vénus","Mars"]},
+{c:"Santé",t:"La variole est la seule maladie humaine éradiquée ; le ver de Guinée pourrait être la deuxième.",q:"Quelle est la seule maladie humaine déjà éradiquée ?",a:"La variole",w:["La grippe","Le rhume"]},
 {c:"Culture",t:"Les films « Dracula » et « Frankenstein » de 1931 entrent dans le domaine public américain le 1er janvier 2027.",q:"Que peut-on faire avec une œuvre du domaine public ?",a:"L'utiliser librement",w:["Rien du tout","Seulement la regarder au musée"]},
 {c:"Ciel",t:"Le 2 août 2027, une éclipse totale de Soleil plongera Louxor, en Égypte, dans la nuit pendant plus de 6 minutes.",q:"Dans quel pays l'éclipse du 2 août 2027 sera-t-elle la plus longue ?",a:"L'Égypte",w:["La Norvège","Le Canada"]},
 {c:"Europe",t:"La Bulgarie a adopté l'euro le 1er janvier 2026 et est devenue le 21e pays de la zone euro.",q:"Quel pays est devenu le 21e membre de la zone euro en 2026 ?",a:"La Bulgarie",w:["La Suisse","La Norvège"]},
@@ -316,3 +330,20 @@ NOC.nutrition.push(
 NOC.fiches.push(
 {t:"La soupe maison, championne de l'hiver",x:"Un bol de soupe de légumes, c'est de l'eau, des fibres et des vitamines d'un coup. Ajoute une poignée de lentilles corail : elles cuisent en 15 minutes et apportent des protéines.",d:"Prépare une soupe avec au moins 3 légumes différents cette semaine."},
 {t:"Les agrumes, soleil de décembre",x:"Clémentines, oranges, pamplemousses : c'est leur pleine saison. Croquer le fruit entier plutôt que boire le jus garde les fibres et rassasie mieux.",d:"Remplace un dessert sucré par deux clémentines aujourd'hui."});
+
+/* Défi express « Quiz de l'actu » (2027-01-02) : 5 questions piochées dans les 14 dernières éditions du Monde du jour.
+   Rien dans S ; si actu.json n'est pas encore chargé, le défi pioche en culture générale. */
+(function(){
+  let QA=[];
+  try{fetch('actu.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{
+    if(!j||!j.editions)return;
+    QA=j.editions.flatMap(e=>['items','be','bank','good'].flatMap(k=>(e[k]||[]).filter(x=>x.q&&x.a&&x.w&&x.w.length)));
+  }).catch(()=>{})}catch(e){}
+  function qActu(){
+    if(!QA.length)return (typeof qCul==='function')?qCul():null;
+    const x=QA[Math.floor(Math.random()*QA.length)];
+    const o=shuffle([x.a,...x.w.slice(0,2)]);
+    return {q:x.q,o,a:o.indexOf(x.a),e:(x.ic?x.ic+' ':'')+x.t};
+  }
+  try{if(typeof DEFIS!=='undefined'&&!DEFIS.some(d=>d[0]==='actu'))DEFIS.splice(DEFIS.length-1,0,['actu','🌍','Quiz de l\'actu','Le monde des 2 dernières semaines',qActu])}catch(e){}
+})();

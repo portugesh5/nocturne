@@ -1,6 +1,434 @@
 {
-"updated": "2027-01-01",
+"updated": "2027-01-02",
 "editions": [
+{
+"d": "2027-01-02",
+"brief": "Les soldes d'hiver commencent aujourd'hui. Au Japon, c'est la nuit du « premier rêve » de l'année : rêver du mont Fuji porte chance. Et Voyager 1 est désormais à un jour-lumière de la Terre.",
+"items": [
+{
+"cat": "Japon",
+"ic": "💤",
+"t": "Hatsuyume : le premier rêve de l'année porte chance",
+"s": "Au Japon, le premier rêve de la nouvelle année, le hatsuyume, est censé annoncer l'année à venir. On le situe souvent dans la nuit du 1er au 2 janvier. Les plus chanceux rêvent, dans l'ordre : du mont Fuji, d'un faucon, puis d'une aubergine.",
+"why": "Ce sont des jeux de mots : Fuji évoque l'immortalité, le faucon (taka) la hauteur et la réussite, et l'aubergine (nasu) veut aussi dire « accomplir ».",
+"x": "La croyance remonte au début de l'époque d'Edo, il y a environ 400 ans. Certains glissent une image de bateau porte-bonheur sous l'oreiller pour bien rêver.",
+"mots": [
+{
+"m": "Hatsuyume",
+"d": "le premier rêve de l'année au Japon."
+},
+{
+"m": "Faucon",
+"d": "un oiseau de proie rapide."
+},
+{
+"m": "Jeu de mots",
+"d": "quand un mot fait penser à un autre."
+}
+],
+"src": {
+"n": "nippon.com",
+"u": "https://www.nippon.com/en/nipponblog/m00061/"
+},
+"q": "Quel est le rêve le plus chanceux pour le hatsuyume ?",
+"a": "Le mont Fuji",
+"w": [
+"Un chat noir",
+"La pluie"
+]
+},
+{
+"cat": "Espace",
+"ic": "📡",
+"t": "Voyager 1 est à un jour-lumière de la Terre",
+"s": "Le 18 novembre 2026, la sonde Voyager 1 est devenue le premier objet humain à atteindre un jour-lumière de distance : environ 25,9 milliards de kilomètres. Un signal envoyé de la Terre met donc 24 heures pour lui parvenir.",
+"why": "Lancée en 1977, elle a mis 49 ans, 2 mois et 11 jours pour y arriver. Sa jumelle, Voyager 2, atteindra ce cap vers novembre 2035.",
+"x": "Un jour-lumière, c'est la distance que parcourt la lumière en 24 heures. La lumière du Soleil, elle, nous arrive en à peine 8 minutes.",
+"mots": [
+{
+"m": "Sonde",
+"d": "un engin spatial sans équipage."
+},
+{
+"m": "Jour-lumière",
+"d": "la distance parcourue par la lumière en un jour."
+},
+{
+"m": "Signal",
+"d": "un message envoyé par ondes radio."
+}
+],
+"src": {
+"n": "NASA / JPL",
+"u": "https://www.jpl.nasa.gov/news/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
+},
+"q": "Combien de temps met un signal pour atteindre Voyager 1 ?",
+"a": "Environ 24 heures",
+"w": [
+"1 seconde",
+"1 an"
+]
+},
+{
+"cat": "Espace",
+"ic": "☿️",
+"t": "BepiColombo : deux sondes autour de Mercure",
+"s": "Après 8 ans de voyage, la mission européenne et japonaise BepiColombo est entrée en orbite autour de Mercure le 21 novembre 2026, puis s'est séparée en deux sondes début décembre.",
+"why": "La sonde européenne MPO étudiera la surface, la japonaise Mio le champ magnétique. Leurs observations scientifiques doivent commencer vers avril 2027.",
+"x": "Mercure est la planète la plus proche du Soleil : difficile à atteindre, car il faut freiner énormément pour ne pas tomber vers le Soleil.",
+"mots": [
+{
+"m": "Orbite",
+"d": "le chemin d'un objet autour d'un autre."
+},
+{
+"m": "Mercure",
+"d": "la planète la plus proche du Soleil."
+},
+{
+"m": "Champ magnétique",
+"d": "une force invisible autour d'une planète, comme un aimant."
+}
+],
+"src": {
+"n": "ESA",
+"u": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
+},
+"q": "Autour de quelle planète tournent les sondes de BepiColombo ?",
+"a": "Mercure",
+"w": [
+"Mars",
+"Jupiter"
+]
+},
+{
+"cat": "Japon",
+"ic": "🛍️",
+"t": "Fukubukuro : les sacs surprise du Nouvel An japonais",
+"s": "Au Japon, les soldes du Nouvel An, les hatsu-uri, commencent souvent le 2 janvier. Les magasins y vendent des fukubukuro, des « sacs de la chance » fermés, remplis d'articles au hasard, vendus bien moins cher que leur valeur.",
+"why": "On ne sait pas ce qu'il y a dedans avant de l'ouvrir, et on ne peut ni l'échanger ni le rembourser. Certaines marques organisent maintenant des tirages au sort tant la demande est forte.",
+"x": "La tradition s'est répandue dans les grands magasins au XXe siècle. C'est un peu une pochette surprise géante pour bien commencer l'année.",
+"mots": [
+{
+"m": "Fukubukuro",
+"d": "un sac surprise vendu au Nouvel An japonais."
+},
+{
+"m": "Hatsu-uri",
+"d": "les premières ventes de l'année au Japon."
+},
+{
+"m": "Tirage au sort",
+"d": "un choix fait par le hasard."
+}
+],
+"src": {
+"n": "Japan Travel (office du tourisme japonais)",
+"u": "https://www.japan.travel/en/japan-magazine/hatsu-uri-japans-own-black-friday/"
+},
+"q": "Peut-on échanger un fukubukuro ?",
+"a": "Non, ni échange ni remboursement",
+"w": [
+"Oui, toujours",
+"Seulement le lendemain"
+]
+},
+{
+"cat": "Wallonie",
+"ic": "🥨",
+"t": "Dringuelles et pièce sous l'assiette : le Nouvel An wallon",
+"s": "En Wallonie, le Nouvel An a ses traditions : les dringuelles, ces étrennes offertes aux enfants, les boukètes, et à Liège, la choucroute du Nouvel An avec une pièce glissée sous l'assiette pour attirer la prospérité.",
+"why": "Le cougnou, pain brioché en forme d'enfant emmailloté, fait aussi partie des douceurs des fêtes en Belgique.",
+"x": "« Dringuelle » vient du néerlandais « drinkgeld », littéralement « argent pour boire », c'est-à-dire un pourboire.",
+"mots": [
+{
+"m": "Dringuelle",
+"d": "les étrennes, un petit cadeau en argent."
+},
+{
+"m": "Boukète",
+"d": "une crêpe épaisse au sarrasin, spécialité liégeoise."
+},
+{
+"m": "Prospérité",
+"d": "la richesse, l'abondance."
+}
+],
+"src": {
+"n": "Les Frontaliers",
+"u": "https://www.lesfrontaliers.lu/detente/les-traditions-du-nouvel-an-les-plus-insolites-en-europe/"
+},
+"q": "Que glisse-t-on sous l'assiette de choucroute à Liège ?",
+"a": "Une pièce de monnaie",
+"w": [
+"Une plume",
+"Une feuille de laurier"
+]
+}
+],
+"be": [
+{
+"cat": "Soldes",
+"ic": "🛍️",
+"t": "Les soldes démarrent… mais leur avenir est en débat",
+"s": "Les soldes d'hiver ont commencé ce samedi 2 janvier et durent jusqu'au 31. Mais depuis un arrêt du Conseil d'État en mai 2026, les règles belges strictes sur les périodes de soldes sont jugées contraires au droit européen.",
+"why": "La loi n'a pas encore changé. L'e-commerce demande de supprimer ces règles, les commerçants indépendants craignent au contraire pour leur activité. Le débat continue.",
+"x": "En Belgique, les soldes ont lieu deux fois par an, en janvier et en juillet, avec une période d'attente avant, où les réductions sont limitées.",
+"mots": [
+{
+"m": "Soldes",
+"d": "une période officielle de prix réduits."
+},
+{
+"m": "Conseil d'État",
+"d": "une haute juridiction administrative belge."
+},
+{
+"m": "Arrêt",
+"d": "une décision de justice."
+}
+],
+"src": {
+"n": "DH",
+"u": "https://www.dhnet.be/conso/consommation/2026/12/30/changement-de-dates-conseil-detat-e-commerce-pouvoir-dachat-bientot-la-fin-des-soldes-tels-quon-les-connait-en-belgique-de-largent-qui-dort-NDEGPJN245EB5MWG7VJSL257LQ/"
+},
+"q": "Jusqu'à quand durent les soldes d'hiver 2027 ?",
+"a": "Le 31 janvier",
+"w": [
+"Le 3 janvier",
+"Le 31 mars"
+]
+},
+{
+"cat": "Poste",
+"ic": "✉️",
+"t": "Le timbre passe à 1,77 €",
+"s": "Depuis le 1er janvier, bpost a augmenté ses tarifs : le timbre Non Prior à l'unité passe de 1,63 à 1,77 €, le Prior de 2,52 à 2,73 €, et les colis nationaux prépayés d'environ 4,5 % en moyenne.",
+"why": "Acheter les timbres en carnet reste un peu moins cher. bpost explique la hausse par la baisse du volume de courrier et la hausse des coûts salariaux.",
+"x": "Le Non Prior arrive en quelques jours ouvrables ; le Prior est censé arriver le jour ouvrable suivant.",
+"mots": [
+{
+"m": "Non Prior",
+"d": "l'envoi standard, un peu plus lent."
+},
+{
+"m": "Prior",
+"d": "l'envoi rapide, le lendemain."
+},
+{
+"m": "Jour ouvrable",
+"d": "un jour de semaine travaillé."
+}
+],
+"src": {
+"n": "La Libre (Belga)",
+"u": "https://www.lalibre.be/dernieres-depeches/2026/12/27/nouveau-le-1er-janvier-bpost-augmente-ses-tarifs-pour-les-lettres-et-les-colis-NM6LXXXP6BHIVM6WLI2CXCCI7I/"
+},
+"q": "Combien coûte désormais un timbre Non Prior à l'unité ?",
+"a": "1,77 €",
+"w": [
+"0,77 €",
+"7,17 €"
+]
+},
+{
+"cat": "Train",
+"ic": "🚆",
+"t": "Les billets de train plus chers au 1er février",
+"s": "Au 1er février 2027, les tickets SNCB augmentent de 4,06 % et les abonnements de 4,70 %, en suivant l'indice des prix. La carte Train+, elle, reste à 6 € par mois ou 48 € par an pour les 26-64 ans.",
+"why": "Les principales réductions sont maintenues. La hausse est prévue par le contrat de service public entre la SNCB et l'État.",
+"x": "Un abonnement, c'est un titre de transport pour voyager autant qu'on veut sur un trajet pendant une période.",
+"mots": [
+{
+"m": "Abonnement",
+"d": "un titre pour voyager souvent, payé d'avance."
+},
+{
+"m": "Indice des prix",
+"d": "la mesure de l'évolution des prix."
+},
+{
+"m": "Service public",
+"d": "un service assuré pour tous les citoyens."
+}
+],
+"src": {
+"n": "DH (Belga)",
+"u": "https://www.dhnet.be/dernieres-depeches/2026/12/15/les-tickets-et-abonnements-sncb-en-hausse-de-plus-de-4-en-fevrier-XILL74XUFNG5ZEZVFP7T5YCK3Q/"
+},
+"q": "Quel produit SNCB ne change pas de prix ?",
+"a": "La carte Train+",
+"w": [
+"Tous les billets",
+"Les abonnements"
+]
+}
+],
+"bank": [
+{
+"cat": "Arnaques",
+"ic": "🕸️",
+"t": "Soldes en ligne : comment repérer une fausse boutique",
+"s": "Pendant les soldes, les fausses boutiques en ligne se multiplient : elles imitent de vrais sites belges, encaissent l'argent et disparaissent. La police donne quelques vérifications simples avant de payer.",
+"why": "Se demander si le prix est réaliste, chercher l'adresse et les conditions de vente, vérifier l'entreprise dans la Banque-Carrefour des Entreprises, et se méfier des avis trop parfaits.",
+"x": "En cas d'arnaque, on signale au point de contact du SPF Économie et on porte plainte à la police. Un label de qualité aide, mais n'est pas une garantie absolue.",
+"mots": [
+{
+"m": "Fausse boutique",
+"d": "un faux site de vente qui encaisse sans livrer."
+},
+{
+"m": "Banque-Carrefour des Entreprises",
+"d": "le registre officiel des entreprises belges."
+},
+{
+"m": "Label",
+"d": "un logo de qualité accordé par un organisme."
+}
+],
+"src": {
+"n": "Police belge",
+"u": "https://www.police.be/5998/fr/node/28215"
+},
+"q": "Quel registre officiel permet de vérifier une entreprise belge ?",
+"a": "La Banque-Carrefour des Entreprises",
+"w": [
+"Un réseau social",
+"L'annuaire des restaurants"
+]
+},
+{
+"cat": "Promos",
+"ic": "🏷️",
+"t": "Prix barrés en ligne : tous ne calculent pas pareil",
+"s": "Test-Achats a relevé que certaines grandes plateformes en ligne calculent leurs réductions sur d'autres bases que le prix le plus bas des 30 derniers jours, par exemple le « prix le plus affiché » des 90 derniers jours.",
+"why": "Résultat : une réduction peut sembler plus grosse qu'elle ne l'est. Le bon réflexe : comparer le prix final avec d'autres sites plutôt que de se fier au pourcentage.",
+"x": "En Belgique, pour une réduction chiffrée (-20 %, -30 %), le prix barré doit normalement être le prix le plus bas pratiqué dans les 30 jours avant la promo.",
+"mots": [
+{
+"m": "Prix barré",
+"d": "l'ancien prix affiché à côté du prix réduit."
+},
+{
+"m": "Plateforme",
+"d": "un grand site de vente en ligne."
+},
+{
+"m": "Pourcentage",
+"d": "une part sur 100."
+}
+],
+"src": {
+"n": "Test-Achats",
+"u": "https://www.test-achats.be/famille-prive/soldes/presse/fausses-promotions-en-ligne"
+},
+"q": "Quel est le bon réflexe face à un gros pourcentage de réduction ?",
+"a": "Comparer le prix final ailleurs",
+"w": [
+"Acheter tout de suite",
+"Croire le pourcentage"
+]
+},
+{
+"cat": "Virements",
+"ic": "▶️",
+"t": "Les virements entre banques reprennent lundi",
+"s": "Les systèmes de paiement européens sont fermés du 1er au 3 janvier : les virements classiques entre deux banques différentes reprendront lundi 4 janvier. Les virements instantanés et ceux entre comptes de la même banque fonctionnent toujours.",
+"why": "Si tu attends un paiement ou dois en faire un ce week-end, le virement instantané est la solution, quand la banque le propose.",
+"x": "Ces pauses reviennent chaque année aux jours fériés des fêtes : ce n'est pas une panne.",
+"mots": [
+{
+"m": "Virement classique",
+"d": "un virement traité les jours ouvrables."
+},
+{
+"m": "Virement instantané",
+"d": "un virement qui arrive en quelques secondes."
+},
+{
+"m": "Jour férié",
+"d": "un jour de fête où les banques ne traitent pas tout."
+}
+],
+"src": {
+"n": "Test-Achats",
+"u": "https://www.test-achats.be/argent/comptes-a-vue/news/virements-bancaires-fetes-fin-annee"
+},
+"q": "Quand reprennent les virements classiques entre banques ?",
+"a": "Lundi 4 janvier",
+"w": [
+"Demain matin",
+"En février"
+]
+}
+],
+"good": [
+{
+"cat": "Santé",
+"ic": "💉",
+"t": "Décès dus à la rougeole : un plus bas historique",
+"s": "Selon l'OMS, les décès dus à la rougeole sont tombés en 2025 à leur plus bas niveau historique. La vaccination aurait sauvé plus de 60 millions de vies dans le monde depuis 2000.",
+"why": "L'OMS rappelle que des écarts importants subsistent entre pays riches et pays pauvres, et que la vigilance reste nécessaire.",
+"x": "La rougeole est une maladie virale très contagieuse, surtout chez les enfants. Elle peut être évitée grâce à un vaccin.",
+"mots": [
+{
+"m": "Rougeole",
+"d": "une maladie virale très contagieuse."
+},
+{
+"m": "OMS",
+"d": "l'Organisation mondiale de la santé."
+},
+{
+"m": "Vaccination",
+"d": "le fait de se protéger d'une maladie par un vaccin."
+}
+],
+"src": {
+"n": "OPS / OMS",
+"u": "https://paho.org/en/news/30-11-2026-historic-low-measles-deaths-immunization-gaps-threaten-progress"
+},
+"q": "Combien de vies la vaccination contre la rougeole aurait-elle sauvées depuis 2000 ?",
+"a": "Plus de 60 millions",
+"w": [
+"Environ 600",
+"Aucune"
+]
+},
+{
+"cat": "Santé",
+"ic": "🪱",
+"t": "Le ver de Guinée presque éradiqué",
+"s": "Seulement 10 cas humains de maladie du ver de Guinée ont été recensés dans le monde en 2025, le chiffre le plus bas jamais enregistré. Dans les années 1980, on en comptait environ 3,5 millions par an.",
+"why": "Sans vaccin ni médicament, ce résultat vient surtout de la prévention : filtrer l'eau de boisson et surveiller chaque cas. Ce pourrait être la deuxième maladie humaine éradiquée après la variole.",
+"x": "Éradiquer, c'est faire disparaître une maladie partout dans le monde, pour toujours.",
+"mots": [
+{
+"m": "Éradiquer",
+"d": "faire disparaître complètement."
+},
+{
+"m": "Variole",
+"d": "la seule maladie humaine déjà éradiquée."
+},
+{
+"m": "Prévention",
+"d": "les gestes qui évitent une maladie."
+}
+],
+"src": {
+"n": "Euronews",
+"u": "https://www.euronews.com/2026/02/04/guinea-worm-is-close-to-being-the-second-disease-eradicated-in-history-following-smallpox"
+},
+"q": "Combien de cas humains du ver de Guinée en 2025 ?",
+"a": "10",
+"w": [
+"10 000",
+"3,5 millions"
+]
+}
+]
+},
 {
 "d": "2027-01-01",
 "brief": "Bonne année 2027 ! Pour commencer l'année : une pluie d'étoiles filantes dans la nuit du 3 au 4 janvier, et la plus longue éclipse totale sur terre avant 2114, qui se verra le 2 août depuis l'Égypte.",
@@ -5561,434 +5989,6 @@
 "w": [
 "Le Maroc",
 "La Norvège"
-]
-}
-]
-},
-{
-"d": "2026-12-17",
-"brief": "Le Japon a choisi 嵐, « tempête », comme kanji de l'année, et une décision européenne rappelle qu'en cas d'opération non autorisée, la banque doit d'abord rembourser, puis discuter.",
-"items": [
-{
-"cat": "Histoire",
-"ic": "🏺",
-"t": "Une tombe égyptienne intacte depuis 3 500 ans",
-"s": "Près du temple de la reine Hatshepsout, à Louxor, une équipe égyptienne menée par Zahi Hawass a trouvé la tombe de Teti-Nefer, un gouverneur de la 17e dynastie. Annoncée le 12 décembre, elle contenait encore son cercueil, ses vases canopes et même du mobilier en bois.",
-"why": "Les tombes retrouvées sans avoir été pillées sont rarissimes : la plupart ont été vidées dès l'Antiquité. Tout part maintenant au Grand Musée égyptien pour une exposition.",
-"x": "Imagine une chambre fermée depuis 3 500 ans, que personne n'a ouverte. Les archéologues y trouvent les objets exactement là où on les a posés le jour de l'enterrement. Les vases canopes servaient à garder les organes du défunt, séparés de la momie.",
-"mots": [
-{
-"m": "Dynastie",
-"d": "une suite de rois ou de dirigeants d'une même famille, qui sert aussi à dater une époque."
-},
-{
-"m": "Vases canopes",
-"d": "quatre pots où les Égyptiens rangeaient les organes du défunt."
-},
-{
-"m": "Louxor",
-"d": "ville d'Égypte, l'ancienne Thèbes, pleine de temples et de tombes."
-}
-],
-"src": {
-"n": "Archaeology Magazine",
-"u": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"
-},
-"q": "Près de quel temple a-t-on trouvé la tombe de Teti-Nefer ?",
-"a": "Celui de la reine Hatshepsout",
-"w": [
-"Celui d'Abou Simbel",
-"La grande pyramide de Khéops"
-]
-},
-{
-"cat": "Japon",
-"ic": "🌀",
-"t": "Le kanji de l'année 2026 : 嵐, « tempête »",
-"s": "Le 14 décembre, au temple Kiyomizu-dera de Kyoto, le grand prêtre a calligraphié 嵐 (arashi) sur une immense feuille de papier washi. Il a récolté 45 473 voix sur 218 570 au vote national.",
-"why": "Ce mot résume l'année des Japonais : les typhons et les fortes pluies, mais aussi la fin du célèbre groupe pop Arashi. 2e place : 高, « haut, cher », à cause de la vie chère.",
-"x": "Chaque année depuis 1995, les Japonais votent pour UN caractère qui résume l'année. Le résultat est peint en direct au pinceau géant, à la télé. En 2025, c'était 熊, « ours ».",
-"mots": [
-{
-"m": "Kanji",
-"d": "un caractère d'écriture japonais venu de Chine, qui représente une idée ou un mot."
-},
-{
-"m": "Washi",
-"d": "le papier traditionnel japonais, très résistant."
-},
-{
-"m": "Arashi",
-"d": "« tempête » en japonais, et le nom d'un groupe pop très connu."
-}
-],
-"src": {
-"n": "Tokyo Weekender",
-"u": "https://www.tokyoweekender.com/japan-life/news-and-opinion/arashi-kanji-of-the-year-2026/"
-},
-"q": "Quel kanji a été choisi pour résumer 2026 au Japon ?",
-"a": "嵐, « tempête »",
-"w": [
-"熊, « ours »",
-"愛, « amour »"
-]
-},
-{
-"cat": "Espace",
-"ic": "🌠",
-"t": "Dernières étoiles filantes de l'année : les Ursides",
-"s": "Après les Géminides, une petite pluie d'étoiles filantes culmine vers le 22 décembre : les Ursides. Comptez 5 à 10 météores par heure dans un ciel bien noir.",
-"why": "Elles tombent pile au moment du solstice d'hiver, la nuit la plus longue de l'année. Cette fois, la Lune presque pleine va en cacher beaucoup : le mieux est de regarder avant l'aube, quand elle est basse.",
-"x": "Une étoile filante n'est pas une étoile : c'est un grain de poussière laissé par une comète, qui brûle en entrant dans l'air. Les Ursides semblent venir de la Petite Ourse, d'où leur nom.",
-"mots": [
-{
-"m": "Météore",
-"d": "le trait de lumière d'une poussière qui brûle dans l'atmosphère."
-},
-{
-"m": "Comète",
-"d": "une boule de glace et de poussière qui laisse une traînée derrière elle."
-},
-{
-"m": "Petite Ourse",
-"d": "la constellation qui contient l'étoile Polaire."
-}
-],
-"src": {
-"n": "EarthSky",
-"u": "https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/"
-},
-"q": "Vers quelle date culminent les Ursides en 2026 ?",
-"a": "Le 22 décembre",
-"w": [
-"Le 1er janvier",
-"Le 14 février"
-]
-},
-{
-"cat": "Préhistoire",
-"ic": "🕊️",
-"t": "Deux oiseaux sculptés il y a 40 000 ans, plus petits qu'un ongle",
-"s": "Dans la grotte de Hohle Fels, en Allemagne, des archéologues ont trouvé deux minuscules oiseaux taillés dans de l'ivoire de mammouth. Chacun mesure moins de 2,5 cm.",
-"why": "Ils comptent parmi les plus anciennes sculptures du monde. Les oiseaux sont très rares dans l'art de l'âge glaciaire, ce qui rend la trouvaille précieuse : certains l'ont appelée « la découverte de l'année ».",
-"x": "Il y a 40 000 ans, des humains comme nous chassaient le mammouth en Europe. Avec des outils en pierre, ils ont gravé de vrais petits bijoux. Talisman personnel ou symbole du groupe ? On ne sait pas encore.",
-"mots": [
-{
-"m": "Ivoire",
-"d": "la matière des défenses d'éléphant ou de mammouth."
-},
-{
-"m": "Âge glaciaire",
-"d": "une longue période très froide, où la glace couvrait une grande partie de l'Europe."
-},
-{
-"m": "Talisman",
-"d": "un objet censé porter chance ou protéger."
-}
-],
-"src": {
-"n": "Smithsonian Magazine",
-"u": "https://www.smithsonianmag.com/smart-news/archaeologists-discover-two-thumbnail-sized-bird-sculptures-carved-from-mammoth-ivory-40000-years-ago-180989239/"
-},
-"q": "En quoi sont taillés les petits oiseaux de Hohle Fels ?",
-"a": "En ivoire de mammouth",
-"w": [
-"En os de baleine",
-"En ambre"
-]
-},
-{
-"cat": "Terre",
-"ic": "🪨",
-"t": "Les plus vieilles roches d'Asie : 3,95 milliards d'années",
-"s": "Des géologues chinois ont daté des roches de la province du Hebei à environ 3,95 milliards d'années. Ce sont les plus anciennes connues en Asie.",
-"why": "La Terre a 4,5 milliards d'années. Une roche de presque 4 milliards d'années, c'est un témoin des tout premiers continents, à une époque où la vie n'existait peut-être pas encore.",
-"x": "Les roches gardent en elles des minuscules cristaux qu'on peut dater, un peu comme une horloge naturelle. Plus elles sont vieilles, plus elles racontent la jeunesse de notre planète.",
-"mots": [
-{
-"m": "Géologue",
-"d": "un scientifique qui étudie les roches et l'histoire de la Terre."
-},
-{
-"m": "Datation",
-"d": "la méthode pour connaître l'âge d'un objet ou d'une roche."
-},
-{
-"m": "Hebei",
-"d": "une province du nord de la Chine, autour de Pékin."
-}
-],
-"src": {
-"n": "CGTN",
-"u": "https://news.cgtn.com/news/2026-11-20/Oldest-known-rocks-in-Asia-discovered-in-north-China-1SemLLKBTDq/share_amp.html"
-},
-"q": "Quel âge ont les plus vieilles roches d'Asie découvertes en Chine ?",
-"a": "Environ 3,95 milliards d'années",
-"w": [
-"Environ 4 millions d'années",
-"Environ 300 000 ans"
-]
-}
-],
-"be": [
-{
-"cat": "Mobilité",
-"ic": "🚆",
-"t": "Une nouvelle gare dans le Brabant wallon : Braine-Alliance",
-"s": "Depuis le dimanche 13 décembre, la SNCB applique la 1re phase de son plan de transport 2026-2029. Nouveauté près de chez toi : la gare de Braine-Alliance, entre Braine-l'Alleud et Lillois, avec un train par heure dans chaque sens. En semaine, 4 trains S par heure relient Bruxelles et Louvain-la-Neuve.",
-"why": "Beaucoup d'horaires ont bougé, parfois de plusieurs heures. Avant un trajet habituel, un coup d'œil à l'appli SNCB évite les surprises.",
-"x": "Chaque année en décembre, la SNCB change ses horaires. Cette fois, c'est le début d'un grand plan en 3 étapes (2026, 2027, 2028) avec plus de trains tôt le matin et tard le soir.",
-"mots": [
-{
-"m": "SNCB",
-"d": "la société nationale des chemins de fer belges."
-},
-{
-"m": "Train S",
-"d": "un train de banlieue qui dessert les gares autour des grandes villes."
-},
-{
-"m": "Plan de transport",
-"d": "l'organisation de tous les trains et horaires pour plusieurs années."
-}
-],
-"src": {
-"n": "Paris Match Belgique",
-"u": "https://www.parismatch.be/lifestyle/voitures-et-mobilite/2026/12/09/la-premiere-phase-du-nouveau-plan-de-transport-de-la-sncb-entre-en-vigueur-ce-dimanche-voici-ce-que-contient-WIMVN246KREJXCVTKQJ2PV6LTQ/"
-},
-"q": "Comment s'appelle la nouvelle gare ouverte le 13 décembre ?",
-"a": "Braine-Alliance",
-"w": [
-"Waterloo-Sud",
-"Nivelles-Nord"
-]
-},
-{
-"cat": "IA",
-"ic": "🤖",
-"t": "Une entreprise belge sur deux utilise l'IA",
-"s": "Selon Statbel, 50,3 % des entreprises belges d'au moins 10 personnes utilisent au moins une technologie d'intelligence artificielle en 2026, contre 34,5 % en 2025. Chez les grandes entreprises, c'est presque 9 sur 10.",
-"why": "L'usage le plus courant est l'analyse de texte (38,5 % des entreprises) : trier des mails, résumer des documents, répondre aux clients. Autrement dit, l'IA arrive surtout dans les bureaux.",
-"x": "Il y a deux ans, c'était une entreprise sur quatre. Aujourd'hui, une sur deux. L'IA n'est plus un truc de géants de la tech : on la croise au service client, à la compta, aux RH.",
-"mots": [
-{
-"m": "Statbel",
-"d": "l'office belge de statistique."
-},
-{
-"m": "Analyse de texte",
-"d": "quand une IA lit et comprend des textes pour les trier ou les résumer."
-},
-{
-"m": "Point de pourcentage",
-"d": "l'écart entre deux pourcentages : de 34,5 % à 50,3 %, c'est +15,8 points."
-}
-],
-"src": {
-"n": "ITdaily",
-"u": "https://itdaily.com/blogs/software/belgian-companies-ai-use-statbel/"
-},
-"q": "Quelle part des entreprises belges (10 personnes et plus) utilise l'IA en 2026 ?",
-"a": "Environ la moitié",
-"w": [
-"Une sur dix",
-"Presque toutes"
-]
-},
-{
-"cat": "IA",
-"ic": "🔐",
-"t": "Ce qu'on confie à un chatbot peut changer de mains",
-"s": "L'entreprise américaine Character.AI, connue pour ses personnages qu'on fait parler avec l'IA, est en faillite depuis octobre. Sa vente pourrait inclure l'historique des conversations des utilisateurs adultes, et 42 procureurs généraux américains s'y opposent.",
-"why": "C'est un rappel simple et utile : une conversation avec une IA est stockée par une entreprise. Si elle fait faillite, ses données peuvent faire partie de ce qui est vendu.",
-"x": "Quand on tape un message à une IA, il part sur les serveurs de l'entreprise. Ce qu'elle en fait dépend de ses règles, qui peuvent changer avec un nouveau propriétaire. Le bon réflexe : ne jamais y mettre de mots de passe, de numéros de compte ou de secrets.",
-"mots": [
-{
-"m": "Chatbot",
-"d": "un programme avec lequel on discute par écrit."
-},
-{
-"m": "Faillite",
-"d": "quand une entreprise ne peut plus payer ses dettes et doit être vendue ou fermée."
-},
-{
-"m": "Données",
-"d": "les informations enregistrées sur toi : messages, nom, habitudes."
-}
-],
-"src": {
-"n": "Malwarebytes",
-"u": "https://www.malwarebytes.com/fr/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it"
-},
-"q": "Que faut-il éviter de confier à un chatbot ?",
-"a": "Ses mots de passe et numéros de compte",
-"w": [
-"Une recette de cuisine",
-"Une question de culture générale"
-]
-}
-],
-"bank": [
-{
-"cat": "Plaintes",
-"ic": "⚖️",
-"t": "Fraude : la banque rembourse d'abord, elle discute ensuite",
-"s": "Dans un arrêt du 15 octobre (affaire C-70/25), la Cour de justice de l'Union européenne a jugé qu'en cas d'opération de paiement non autorisée, la banque doit rembourser le client tout de suite, même si elle pense qu'il a été gravement négligent. Elle peut ensuite lui réclamer l'argent, si elle prouve cette négligence.",
-"why": "Test-Achats a salué l'arrêt. Attention à la limite : il ne vise pas les virements que la victime a elle-même autorisés sous l'effet d'une arnaque. En Belgique, un procès pénal contre Belfius pour un refus de remboursement est fixé au 14 octobre 2027.",
-"x": "Avant, certaines banques refusaient de rembourser en disant « vous avez donné vos codes, c'est votre faute ». Maintenant, l'ordre est clair : d'abord rendre l'argent au client, ensuite prouver la faute s'il y en a une.",
-"mots": [
-{
-"m": "CJUE",
-"d": "la Cour de justice de l'Union européenne, qui interprète les lois européennes pour tous les pays."
-},
-{
-"m": "Opération non autorisée",
-"d": "un paiement que le client n'a pas validé lui-même."
-},
-{
-"m": "Négligence grave",
-"d": "une imprudence très sérieuse, à prouver par la banque."
-}
-],
-"src": {
-"n": "Test-Achats",
-"u": "https://www.test-achats.be/argent/comptes-a-vue/presse/testachats-salue-larret-de-la-cjue"
-},
-"q": "Selon la CJUE, que doit faire la banque face à une opération non autorisée ?",
-"a": "Rembourser d'abord, discuter ensuite",
-"w": [
-"Attendre la fin de l'enquête",
-"Rembourser seulement la moitié"
-]
-},
-{
-"cat": "Crédit",
-"ic": "💳",
-"t": "Crédit à la consommation : plafonds de taux relevés d'un point",
-"s": "Depuis le 1er décembre, plusieurs taux maximums légaux des crédits à la consommation de plus de 5 000 € ont augmenté d'un point de pourcentage. Ils s'appliquent aux nouveaux contrats, et aux crédits à taux variable lors de leur révision.",
-"why": "Un plafond n'est pas un prix imposé : la banque n'est pas obligée d'augmenter son taux. Un crédit à taux fixe déjà signé ne change pas.",
-"x": "En Belgique, l'État fixe un taux maximum (le TAEG max) pour éviter les crédits trop chers. Il est revu deux fois par an, le 1er juin et le 1er décembre.",
-"mots": [
-{
-"m": "TAEG",
-"d": "le taux annuel effectif global : le vrai coût total d'un crédit, frais compris."
-},
-{
-"m": "Taux variable",
-"d": "un taux qui peut monter ou descendre pendant le crédit."
-},
-{
-"m": "Plafond",
-"d": "le maximum autorisé par la loi."
-}
-],
-"src": {
-"n": "The Brussels Times",
-"u": "https://www.brusselstimes.com/2430037/costly-consumer-credit-crypto-data-hybrid-cars-what-changes-in-belgium-on-1-december"
-},
-"q": "Combien de fois par an les taux maximums des crédits à la consommation sont-ils revus ?",
-"a": "Deux fois (1er juin et 1er décembre)",
-"w": [
-"Une fois tous les 5 ans",
-"Chaque semaine"
-]
-},
-{
-"cat": "Règles",
-"ic": "🗂️",
-"t": "Le fichier de la BNB s'étend aux comptes-titres et crypto",
-"s": "Depuis décembre, le Point de contact central (PCC) de la Banque nationale enregistre aussi les comptes-titres et les comptes de cryptoactifs. Les banques et prestataires concernés doivent les déclarer.",
-"why": "Ce n'est pas une nouvelle taxe. Le PCC sert surtout au fisc et à la justice pour savoir où une personne a des comptes, dans des cas prévus par la loi.",
-"x": "La BNB tient un grand registre qui dit « telle personne a un compte dans telle banque », sans le détail des opérations. Il couvrait déjà les comptes bancaires classiques, il ajoute maintenant les placements en titres et en cryptomonnaies.",
-"mots": [
-{
-"m": "BNB",
-"d": "la Banque nationale de Belgique."
-},
-{
-"m": "Compte-titres",
-"d": "un compte où l'on garde des actions, des obligations ou des fonds."
-},
-{
-"m": "Cryptoactif",
-"d": "une monnaie ou un actif numérique comme le bitcoin."
-}
-],
-"src": {
-"n": "Business AM",
-"u": "https://fr.businessam.be/?p=302408"
-},
-"q": "Qu'ajoute le PCC de la BNB depuis décembre ?",
-"a": "Les comptes-titres et les comptes crypto",
-"w": [
-"Les cartes de fidélité",
-"Les comptes Netflix"
-]
-}
-],
-"good": [
-{
-"cat": "Planète",
-"ic": "🌊",
-"t": "Au pays de Galles, fini les lingettes au plastique dès demain",
-"s": "Le 18 décembre, le pays de Galles devient la première nation du Royaume-Uni à interdire la vente de lingettes humides contenant du plastique, en magasin comme en ligne. L'Irlande du Nord et l'Angleterre suivront en mai 2027, l'Écosse en août 2027.",
-"why": "Ces lingettes jetées aux toilettes bouchent les égouts et finissent en microplastiques dans les rivières et sur les plages. Les remplacer par des versions sans plastique, c'est moins de déchets qui durent des siècles.",
-"x": "Beaucoup de lingettes contiennent des fibres de plastique invisibles. Elles ne se décomposent pas : elles se cassent en petits morceaux que mangent les poissons. Les lingettes médicales et réutilisables restent autorisées.",
-"mots": [
-{
-"m": "Microplastiques",
-"d": "de minuscules morceaux de plastique, souvent invisibles à l'œil nu."
-},
-{
-"m": "Biodégradable",
-"d": "qui se décompose naturellement dans la nature."
-},
-{
-"m": "Pays de Galles",
-"d": "une des quatre nations du Royaume-Uni."
-}
-],
-"src": {
-"n": "Gouvernement gallois",
-"u": "https://www.gov.wales/ban-wet-wipes-containing-plastic-guidance-businesses"
-},
-"q": "Quelle nation interdit la première les lingettes au plastique, le 18 décembre ?",
-"a": "Le pays de Galles",
-"w": [
-"L'Écosse",
-"La Belgique"
-]
-},
-{
-"cat": "Animaux",
-"ic": "🦏",
-"t": "Un bébé rhinocéros blanc est né : Mavuno",
-"s": "Le Wildlife World Zoo, en Arizona, a annoncé le 11 décembre la naissance d'un petit rhinocéros blanc, baptisé Mavuno, qui veut dire « récolte » en swahili.",
-"why": "Le rhinocéros blanc a frôlé l'extinction au début du 20e siècle. Chaque naissance dans un programme d'élevage aide à garder une population en bonne santé.",
-"x": "Il existe deux espèces en Afrique : le blanc et le noir. Le « blanc » n'est pas blanc du tout : son nom viendrait d'un mot qui désignait sa large bouche, faite pour brouter l'herbe.",
-"mots": [
-{
-"m": "Swahili",
-"d": "une langue parlée en Afrique de l'Est."
-},
-{
-"m": "Extinction",
-"d": "la disparition complète d'une espèce."
-},
-{
-"m": "Élevage de conservation",
-"d": "faire naître des animaux en zoo pour protéger leur espèce."
-}
-],
-"src": {
-"n": "KOLD News",
-"u": "https://www.kold.com/2026/12/11/wildlife-world-zoo-welcomes-baby-white-rhinoceros-mavuno/"
-},
-"q": "Que veut dire Mavuno en swahili ?",
-"a": "Récolte",
-"w": [
-"Tonnerre",
-"Petit roi"
 ]
 }
 ]
